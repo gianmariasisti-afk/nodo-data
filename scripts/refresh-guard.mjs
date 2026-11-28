@@ -63,7 +63,7 @@ if (changed.includes("v1/files.json")) {
   }
   const ids = (d) => d.files.map((f) => f.id);
   if (!same(ids(now), ids(was))) refused.push(`files.json: file list changed: ${ids(was).join(",")} -> ${ids(now).join(",")}`);
-  const FILE = new Set(scopes.has("files") ? ["status", "stage", "next", "sources", "caveats", "checked"] : []);
+  const FILE = new Set(scopes.has("files") ? ["status", "stage", "next", "sources", "caveats", "checked", "lede", "ledeChecked"] : []);
   if (scopes.has("meps")) FILE.add("meps");
   const byId = Object.fromEntries(was.files.map((f) => [f.id, f]));
   for (const f of now.files) {
