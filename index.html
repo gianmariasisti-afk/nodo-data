@@ -6758,6 +6758,8 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
       if (x.past) out.push({ tone: "warn", ic: "files", t: x.short + ": " + (x.past === 1 ? "a next step is" : x.past + " next steps are") + " in the past", s: "The app hides past dates. The Monday refresh replaces them; status checked " + adDay(x.checked) + "." });
       if (x.checkedDays > 8) out.push({ tone: "warn", ic: "files", t: x.short + ": status not checked for " + adPl(x.checkedDays, "day"), s: "Last checked " + adDay(x.checked) + "." });
     });
+    /* Summaries older than the file's newest step, event or news item (scripts/freshness.mjs, since 28 Nov 2026). */
+    (s.summaries || []).forEach((x) => out.push({ tone: "warn", ic: "files", t: x.short + ": summary may be out of date", s: (x.reasons || []).join("; ") + ". The Monday and Thursday refresh rewrites it." }));
     const r = s.reference || {}, p = r.presidency, pr = r.permrepsExtra;
     if (p && p.next && !p.nextProfile && p.daysToHandover <= 60) out.push({ tone: "warn", ic: "flag", t: "No profile yet for the " + p.next + " Presidency", s: "It takes over in " + adPl(p.daysToHandover, "day") + "." });
     if (pr && pr.oldestDays > 40) out.push({ tone: "warn", ic: "group", t: "Hand-added perm reps need a recheck", s: adPl(pr.entries, "entry", "entries") + ". The oldest was checked " + adPl(pr.oldestDays, "day") + " ago." });
@@ -7296,7 +7298,7 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
     fpOpen0(id, keep, startTab);
     const f = FILE_BY[id], p = $("profile"); if (!f || !p || state.open !== "file:" + id) return;
     const bio = p.querySelector(".hero .bio");
-    if (bio) bio.outerHTML = `<div class="fp-track">${edTrack(f)}</div>${f.lede || f.status ? `<p class="bio">${esc(flStatus(f))}</p>` : ""}`;
+    if (bio) bio.outerHTML = `<div class="fp-track">${edTrack(f)}</div>${f.lede || f.status ? `<p class="bio">${esc(flStatus(f))}${f.ledeChecked || f.checked ? ` <span class="fp-asof">As of ${esc(fmtD(fromIso(f.ledeChecked || f.checked), { day: "numeric", month: "short" }))}</span>` : ""}</p>` : ""}`;
     const chk = p.querySelector(".hero .cap"); if (chk && /^Status checked/.test(chk.textContent)) chk.remove();
     const stats = p.querySelector(".stats");
     const ahead = (f.next || []).filter((x) => x.date && x.date >= todayIso()).sort((a, b) => a.date.localeCompare(b.date)), nx1 = ahead[0], nDates = ahead.length, nPast = UPD.status === "done" ? tdSinceItems([f], addD(new Date(), -120)).length : 0;
@@ -9512,6 +9514,21 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
   let CS = null;
   const CS_BY_WHAT = new Map();
   const CS_VOTE = new Set(["deal-vote", "mandate-vote", "vote", "opinion-vote"]);
+  /* Meetings of the file's Council configuration in the next 14 days join its next dates (28 Nov 2026: the
+     3 December Competitiveness Council was missing from the Industrial Accelerator Act). Marked when no agenda links
+     the file, so nobody reads it as a confirmed agenda item; a dated Council step already in next wins. */
+  function coMerge() {
+    const t = todayIso(), end = isoD(new Date(Date.now() + 14 * 864e5));
+    FILES.forEach((f) => {
+      f.next = (f.next || []).filter((x) => !x.co);
+      const confs = (f.council && f.council.configs) || []; if (!confs.length) return;
+      (CO.meetings || []).filter((m) => m.kind === "council" && !m.informal && m.conf && confs.includes(m.conf) && m.start >= t && m.start <= end).forEach((m) => {
+        if (f.next.some((x) => x.date === m.start && /council/i.test(x.what || ""))) return;
+        f.next.push({ date: m.start, what: `${m.title} · agenda not yet linked to this file`, src: "council-calendar", co: m });
+      });
+    });
+  }
+  coMerge();
   function csMerge() {
     if (!CS) return;
     const t = todayIso();
@@ -9683,7 +9700,7 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
     if (co.configs) srcs.push("the Council's meeting pages");
     press.forEach((x) => srcs.push(x.src + ", " + x.when));
     const pp = (f.parts || []).filter((q) => q.procedure), procs = pp.length ? [...(f.procedure && !pp.some((q) => q.procedure === f.procedure) ? [`${f.short} ${f.procedure}`] : []), ...pp.map((q) => `${q.short || q.title} ${q.procedure}`)] : [f.procedure].filter(Boolean);
-    return { title: f.short, full: !f.title || f.title === f.short ? "" : f.title.startsWith(f.short) ? f.title.slice(f.short.length).replace(/^[\s(]+|[\s)]+$/g, "") : f.title, stage: (STAGE[f.stage] || [])[0] || FL_STATION[ED_STAGE.indexOf(f.stage)] || "", procs, lede: flStatus(f),
+    return { title: f.short, full: !f.title || f.title === f.short ? "" : f.title.startsWith(f.short) ? f.title.slice(f.short.length).replace(/^[\s(]+|[\s)]+$/g, "") : f.title, stage: (STAGE[f.stage] || [])[0] || FL_STATION[ED_STAGE.indexOf(f.stage)] || "", procs, lede: flStatus(f), asOf: f.ledeChecked || f.checked ? fmtD(fromIso(f.ledeChecked || f.checked), { day: "numeric", month: "long" }) : "",
       next: [...next, ...undated], lead: (f.ep && f.ep.lead || []).join(", "), epBlocks, coms, cabs, pres, confs, wps, mine, press, srcs: [...new Set(srcs)] };
   }
   async function brPdf(f, o, lvl = 0) {
@@ -9728,7 +9745,7 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
     if (x0.full) para(x0.full, { size: 9, color: MUTED, lh: 1.35 });
     if (x0.procs.length) para(x0.procs.join(" · "), { size: 8.5, color: MUTED, gap: 4 });
     /* where it stands, then the next dates in a lime band: date on the left, the step beside it */
-    over("Where it stands"); para(x0.lede, { size: 10.5, lh: 1.45, gap: 4 });
+    over("Where it stands" + (x0.asOf ? " · as of " + x0.asOf : "")); para(x0.lede, { size: 10.5, lh: 1.45, gap: 4 });
     if (x0.next.length) {
       const dw = 92, tw = CW - 24 - dw, rows = x0.next.map((n) => ({ n, ls: wrap(n.what, R, 9.5, tw) }));
       const hN = 30 + rows.reduce((h, r) => h + r.ls.length * 13 + 5, 0);
@@ -11057,6 +11074,7 @@ html:has(body.nx-on-home) { background: var(--ed-ground); }
 .cl-chip span { font-size: 18px; line-height: 1; }
 /* A file's page */
 .fp-track { margin: var(--space-3) 0 var(--space-2); }
+.fp-asof { white-space: nowrap; font-size: var(--text-xs, 12px); color: var(--ink-faint, var(--ink-muted)); }
 .fp-cal { display: flex; align-items: center; gap: var(--space-3); width: 100%; margin-top: var(--space-4); padding: 12px 14px; border: 0; border-radius: var(--radius-md); background: var(--surface); box-shadow: inset 0 0 0 1.5px var(--hairline); color: var(--ink); font: inherit; text-align: left; cursor: pointer; }
 .fp-cal__ic { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; flex: none; border-radius: 50%; background: var(--surface-sunken); }
 .fp-cal__ic .eu-icon, .fp-cal__go .eu-icon { width: 18px; height: 18px; }
