@@ -25,7 +25,9 @@ const MOVES = [
   /^Act signed/,
   /^Published in the Official Journal/,
 ];
-export const isMove = (e) => e.kind === "milestone" && MOVES.some((r) => r.test(e.title || ""));
+// Events on a file with parts carry the part's name in front (since 28 Nov 2026): "Global Europe: plenary vote".
+const unpart = (t) => { const m = /^[^:]{1,40}: ([a-z].*)$/.exec(t); return m ? m[1].charAt(0).toUpperCase() + m[1].slice(1) : t; };
+export const isMove = (e) => e.kind === "milestone" && MOVES.some((r) => r.test(e.title || "") || r.test(unpart(e.title || "")));
 
 const DOW = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
 
