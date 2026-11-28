@@ -9665,8 +9665,10 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
       const by = (r) => xs.filter((x) => x.role === r);
       const rap = by("rapporteur"), sh = by("shadow"), op = by("opinion-rapporteur"), rel = by("relevant");
       return { name: q.name, lead: [...new Set(rap.map((x) => x.committee))].join(", "),
-        rap: rap.map((x) => (new Set(rap.map((r) => r.committee)).size > 1 && x.committee ? x.committee + ": " : "") + who(ep(x), true)), sh: sh.map((x) => who(ep(x), false)),
-        op: op.map((x) => `${x.committee}: ${who(ep(x), false)}`).slice(0, lvl >= 2 ? 4 : 99), opMore: lvl >= 2 ? Math.max(0, op.length - 4) : 0, rel: rel.map((x) => who(ep(x), false)) };
+        rap: rap.map((x) => (new Set(rap.map((r) => r.committee)).size > 1 && x.committee ? x.committee + ": " : "") + who(ep(x), true)),
+        /* Level 4, the last cut: shadows as a count per group, so a file with three parts still fits one page. */
+        sh: lvl >= 4 ? (() => { const g = new Map(); sh.forEach((x) => { const k = brGroup(ep(x)) || "other"; g.set(k, (g.get(k) || 0) + 1); }); return sh.length ? [`${sh.length}: ${[...g.entries()].map(([k, n]) => n > 1 ? `${k} ${n}` : k).join(", ")}`] : []; })() : sh.map((x) => who(ep(x), false)),
+        op: op.map((x) => `${x.committee}: ${who(ep(x), false)}`).slice(0, lvl >= 4 ? 2 : lvl >= 2 ? 4 : 99), opMore: lvl >= 2 ? Math.max(0, op.length - (lvl >= 4 ? 2 : 4)) : 0, rel: rel.map((x) => who(ep(x), false)) };
     }).filter((b) => b.rap.length || b.sh.length || b.op.length || b.rel.length);
     const coms = m.base.filter((x) => BYKEY.get(x.key).t === "ec").map((x) => { const c = BYKEY.get(x.key).o; const t = c.title === "President" ? "President of the European Commission" : [c.title, (c.portfolio || []).join(", ")].filter(Boolean).join(" for "); return `${c.name}, ${t}${x.role === "lead" ? " (lead)" : ""}`; });
     /* Cabinets under their Commissioner's name (28 Nov 2026: a Hoekstra adviser read as Séjourné's). */
@@ -9674,7 +9676,10 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
     m.base.filter((x) => BYKEY.get(x.key).t === "cab").forEach((x) => { const c = BYKEY.get(x.key).o, who0 = (c.com && c.com.name) || "";
       const why = x.why && lvl < 1 ? x.why.replace(/;.*$/, "").replace(/\s*\([^)]*\)/g, "").trim() : "";
       if (!cabG.has(who0)) cabG.set(who0, []); cabG.get(who0).push(`${c.name}${why ? ` (${why})` : ""}`); });
-    const cabs = [...cabG.entries()].map(([k, v]) => ({ label: cabG.size > 1 && k ? "Cabinet " + k.split(" ").pop() : "Cabinet", text: v.join("; ") }));
+    /* One block either way (a block per Commissioner pushed the MFF brief to two pages); the family name is the name
+       without its first word ("von der Leyen", not "Leyen"). */
+    const fam = (n) => String(n || "").split(" ").slice(1).join(" ") || n;
+    const cabs = cabG.size > 1 ? [{ label: "Cabinets", text: [...cabG.entries()].map(([k, v]) => `${fam(k)}: ${v.join("; ")}`).join(" · ") }] : [...cabG.values()].map((v) => ({ label: "Cabinet", text: v.join("; ") }));
     const co = f.council || {}, pres = co.presidency ? (BR_PRES[co.presidency] ? BR_PRES[co.presidency] + " Presidency" : "Presidency: " + countryName(co.presidency)) : "";
     const confs = (co.configs || []).map((id) => (CONF_BY[id] ? CONF_BY[id].name : id));
     const wps = (co.workingParties || []).filter((w) => !w.part).map((w) => w.name);
@@ -9790,7 +9795,7 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
     /* Over one page: cut words, never shrink the type. First one latest development instead of two and the cabinet
        without portfolios, then shorter
        opinion lists, then no latest developments. A file with many parts (the MFF) may still take two pages. */
-    if (doc.getPageCount() > 1 && lvl < 3) return brPdf(f, o, lvl + 1);
+    if (doc.getPageCount() > 1 && lvl < 4) return brPdf(f, o, lvl + 1);
     const bytes = await doc.save();
     return { blob: new Blob([bytes], { type: "application/pdf" }), name: `nodo - ${String(f.short).replace(/[\\/:*?"<>|]+/g, " ").trim()} - brief - ${todayIso()}.pdf`, pages: doc.getPageCount() };
   }
