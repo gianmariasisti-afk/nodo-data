@@ -9636,6 +9636,7 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
   }
   const brGroup = (p) => String(p.group || "").replace(/^Greens\/EFA$/, "Greens/EFA");
   /* What goes on the page, as plain data. */
+  const BR_PRES = { IE: "Irish", LT: "Lithuanian", EL: "Greek", GR: "Greek", IT: "Italian", LV: "Latvian", NL: "Dutch", CY: "Cypriot", DK: "Danish", PL: "Polish", BE: "Belgian", HU: "Hungarian" };
   function brData(f, o, lvl = 0) {
     const m = membersOf(f), keep = new Set(m.base.map((x) => x.key)), t = todayIso();
     const ep = (x) => { const e = BYKEY.get("ep:" + x.id); return e && e.o; };
@@ -9647,17 +9648,24 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
       const by = (r) => xs.filter((x) => x.role === r);
       const rap = by("rapporteur"), sh = by("shadow"), op = by("opinion-rapporteur"), rel = by("relevant");
       return { name: q.name, lead: [...new Set(rap.map((x) => x.committee))].join(", "),
-        rap: rap.map((x) => who(ep(x), true)), sh: sh.map((x) => who(ep(x), false)),
+        rap: rap.map((x) => (new Set(rap.map((r) => r.committee)).size > 1 && x.committee ? x.committee + ": " : "") + who(ep(x), true)), sh: sh.map((x) => who(ep(x), false)),
         op: op.map((x) => `${x.committee}: ${who(ep(x), false)}`).slice(0, lvl >= 2 ? 4 : 99), opMore: lvl >= 2 ? Math.max(0, op.length - 4) : 0, rel: rel.map((x) => who(ep(x), false)) };
     }).filter((b) => b.rap.length || b.sh.length || b.op.length || b.rel.length);
     const coms = m.base.filter((x) => BYKEY.get(x.key).t === "ec").map((x) => { const c = BYKEY.get(x.key).o; const t = c.title === "President" ? "President of the European Commission" : [c.title, (c.portfolio || []).join(", ")].filter(Boolean).join(" for "); return `${c.name}, ${t}${x.role === "lead" ? " (lead)" : ""}`; });
-    const cabs = m.base.filter((x) => BYKEY.get(x.key).t === "cab").map((x) => { const c = BYKEY.get(x.key).o; return `${c.name}${x.why && lvl < 1 ? ` (${x.why.replace(/;.*$/, "")})` : ""}`; });
-    const co = f.council || {}, pres = co.presidency ? countryName(co.presidency) + " Presidency" : "";
+    /* Cabinets under their Commissioner's name (28 Nov 2026: a Hoekstra adviser read as Séjourné's). */
+    const cabG = new Map();
+    m.base.filter((x) => BYKEY.get(x.key).t === "cab").forEach((x) => { const c = BYKEY.get(x.key).o, who0 = (c.com && c.com.name) || "";
+      const why = x.why && lvl < 1 ? x.why.replace(/;.*$/, "").replace(/\s*\([^)]*\)/g, "").trim() : "";
+      if (!cabG.has(who0)) cabG.set(who0, []); cabG.get(who0).push(`${c.name}${why ? ` (${why})` : ""}`); });
+    const cabs = [...cabG.entries()].map(([k, v]) => ({ label: cabG.size > 1 && k ? "Cabinet " + k.split(" ").pop() : "Cabinet", text: v.join("; ") }));
+    const co = f.council || {}, pres = co.presidency ? (BR_PRES[co.presidency] ? BR_PRES[co.presidency] + " Presidency" : "Presidency: " + countryName(co.presidency)) : "";
     const confs = (co.configs || []).map((id) => (CONF_BY[id] ? CONF_BY[id].name : id));
     const wps = (co.workingParties || []).filter((w) => !w.part).map((w) => w.name);
     const ahead = (f.next || []).filter((x) => x.date && x.date >= t).sort((a, b) => a.date.localeCompare(b.date) || String((a.cs || {}).time || "99").localeCompare(String((b.cs || {}).time || "99")));
-    const next = ahead.slice(0, 4).map((x) => ({ when: fmtD(fromIso(x.date), { weekday: "short", day: "numeric", month: "short" }) + (x.cs && x.cs.time ? ", " + x.cs.time : ""), what: clClean(x.what) }));
-    const undated = ahead.length < 3 ? (f.next || []).filter((x) => !x.date).slice(0, 3 - ahead.length).map((x) => ({ when: "No date", what: clClean(String(x.what).replace(/[:;,]\s*no (?:date|dates|day) set(?: yet)?\.?$/i, "")) })) : [];
+    /* A brief is sent on: an indicative date says so (28 Nov 2026: a plenary "vote" read as fixed). */
+    const brWhat = (w) => clClean(w) + (/indicative/i.test(w) && !/indicative/i.test(clClean(w)) ? " (indicative date)" : "");
+    const next = ahead.slice(0, 4).map((x) => ({ when: fmtD(fromIso(x.date), { weekday: "short", day: "numeric", month: "short" }) + (x.cs && x.cs.time ? ", " + x.cs.time : ""), what: brWhat(x.what) }));
+    const undated = ahead.length < 3 ? (f.next || []).filter((x) => !x.date).slice(0, 3 - ahead.length).map((x) => ({ when: "Not set yet", what: clClean(String(x.what).replace(/[:;,]\s*no (?:date|dates|day) set(?: yet)?\.?$/i, "")) })) : [];
     const mine = [];
     if (o.mine) {
       const lab = (k) => AP.label(f.id, k);
@@ -9667,14 +9675,15 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
       if (o.priv) AP.contacts(f.id).forEach((c) => mine.push({ label: c.label || "Your contact", text: [c.name, [c.role, c.org].filter(Boolean).join(", ")].filter(Boolean).join(" · ") }));
     }
     const press = ((PRESS && PRESS.files && PRESS.files[f.id]) || []).slice().sort((a, b) => b.date.localeCompare(a.date)).slice(0, lvl >= 3 ? 0 : lvl >= 1 ? 1 : 2)
-      .map((x) => ({ when: fmtD(fromIso(x.date), { day: "numeric", month: "short" }), src: x.source, text: x.text }));
+      .map((x) => { const sw = String(x.source || "").replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), t0 = String(x.text || "").replace(new RegExp("^(?:according to )?" + sw + "(?: reports| says| writes)?(?: that)?,?\\s+", "i"), "");
+        return { when: fmtD(fromIso(x.date), { day: "numeric", month: "short" }), src: x.source, text: t0.charAt(0).toUpperCase() + t0.slice(1) }; });
     const srcs = ["the Parliament's Legislative Observatory and Open Data Portal", "the Commission's team pages"];
     const docs = [...new Set(ahead.filter((x) => x.cs).map((x) => `${x.cs.committee.split("–")[0]} ${x.cs.src.startsWith("ep-draft-") ? "draft report" : "draft agenda"}`))];
     if (docs.length) srcs.push("committee documents (" + docs.join(", ") + ")");
     if (co.configs) srcs.push("the Council's meeting pages");
     press.forEach((x) => srcs.push(x.src + ", " + x.when));
     const pp = (f.parts || []).filter((q) => q.procedure), procs = pp.length ? [...(f.procedure && !pp.some((q) => q.procedure === f.procedure) ? [`${f.short} ${f.procedure}`] : []), ...pp.map((q) => `${q.short || q.title} ${q.procedure}`)] : [f.procedure].filter(Boolean);
-    return { title: f.short, full: f.title && f.title !== f.short ? f.title : "", stage: (STAGE[f.stage] || [])[0] || FL_STATION[ED_STAGE.indexOf(f.stage)] || "", procs, lede: flStatus(f),
+    return { title: f.short, full: !f.title || f.title === f.short ? "" : f.title.startsWith(f.short) ? f.title.slice(f.short.length).replace(/^[\s(]+|[\s)]+$/g, "") : f.title, stage: (STAGE[f.stage] || [])[0] || FL_STATION[ED_STAGE.indexOf(f.stage)] || "", procs, lede: flStatus(f),
       next: [...next, ...undated], lead: (f.ep && f.ep.lead || []).join(", "), epBlocks, coms, cabs, pres, confs, wps, mine, press, srcs: [...new Set(srcs)] };
   }
   async function brPdf(f, o, lvl = 0) {
@@ -9702,8 +9711,8 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
       ls.forEach((l) => { page.drawText(l, { x, y: y - size, size, font, color }); y -= size * lh; }); y -= gap;
     };
     /* "Label · text" with the label in semibold */
-    const lead = (label, txt, { size = 10, x = M, w = CW, color = INK, gap = 2 } = {}) => {
-      const lw = S.widthOfTextAtSize(label + "  ", size), ls = wrap(txt, R, size, w - lw);
+    const lead = (label, txt, { size = 10, x = M, w = CW, color = INK, gap = 2, lw: lw0 = 0 } = {}) => {
+      const lw = Math.max(lw0, S.widthOfTextAtSize(label + "  ", size)), ls = wrap(txt, R, size, w - lw);
       room(Math.max(1, ls.length) * size * 1.4);
       page.drawText(label, { x, y: y - size, size, font: S, color: INK });
       ls.forEach((l, i) => { page.drawText(l, { x: x + lw, y: y - size, size, font: R, color }); y -= size * 1.4; });
@@ -9745,14 +9754,14 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
     /* Commission and Council */
     if (x0.coms.length || x0.cabs.length) { over("Commission");
       x0.coms.forEach((c) => para(c, { size: 10 }));
-      if (x0.cabs.length) lead("Cabinet", x0.cabs.join("; "), { color: MUTED }); }
+      x0.cabs.forEach((c) => lead(c.label, c.text, { color: MUTED })); }
     if (x0.pres || x0.confs.length || x0.wps.length) { over("Council");
       para([x0.pres, ...x0.confs].filter(Boolean).join(" · "), { size: 10 });
       if (x0.wps.length) lead(x0.wps.length > 1 ? "Working parties" : "Working party", x0.wps.join("; "), { color: MUTED }); }
     /* Your people */
     if (x0.mine.length) { over("Your people on this file"); x0.mine.forEach((p) => lead(p.label, p.text)); }
     /* Latest developments */
-    if (x0.press.length) { over("Latest developments"); x0.press.forEach((p) => lead(`${p.when} · ${p.src}.`, p.text, { gap: 4 })); }
+    if (x0.press.length) { over("Latest developments"); const plw = Math.max(...x0.press.map((p) => S.widthOfTextAtSize(`${p.when} · ${p.src}  `, 10))); x0.press.forEach((p) => lead(`${p.when} · ${p.src}`, p.text, { gap: 4, lw: plw })); }
     /* footer on every page */
     const foot = `Sources: ${x0.srcs.join("; ")}. Made with nodo from public sources on ${day}. Check names and dates against the source before external use. getnodo.eu`;
     doc.getPages().forEach((pg, i, all) => {
