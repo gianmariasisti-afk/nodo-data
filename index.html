@@ -9687,7 +9687,7 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
     /* A brief is sent on: an indicative date says so (28 Nov 2026: a plenary "vote" read as fixed). */
     const brWhat = (w) => clClean(w) + (/indicative/i.test(w) && !/indicative/i.test(clClean(w)) ? " (indicative date)" : "");
     const next = ahead.slice(0, 4).map((x) => ({ when: fmtD(fromIso(x.date), { weekday: "short", day: "numeric", month: "short" }) + (x.cs && x.cs.time ? ", " + x.cs.time : ""), what: brWhat(x.what) }));
-    const undated = ahead.length < 3 ? (f.next || []).filter((x) => !x.date).slice(0, 3 - ahead.length).map((x) => ({ when: "Not set yet", what: clClean(String(x.what).replace(/[:;,]\s*no (?:date|dates|day) set(?: yet)?\.?$/i, "")) })) : [];
+    const undated = ahead.length < 3 ? (f.next || []).filter((x) => !x.date).slice(0, 3 - ahead.length).map((x) => ({ when: "Not set yet", what: clClean(String(x.what).replace(/[:;,]\s*(?:no (?:date|dates|day) set(?: yet)?|the Observatory no longer gives an indicative date)\.?$/i, "")) })) : [];
     const mine = [];
     if (o.mine) {
       const lab = (k) => AP.label(f.id, k);
