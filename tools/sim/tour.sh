@@ -12,8 +12,9 @@ xcrun simctl uninstall $D eu.getnodo.app; xcrun simctl install $D $APP
 xcrun simctl launch --console-pty --terminate-running-process $D eu.getnodo.app 2>&1 | while IFS= read -r line; do
   echo "$line" >> $S/tour-$M.log
   case "$line" in
-    *TOUR:END*) break ;;
+    *TOUR:END*) pkill -f "simctl launch --console-pty"; break ;;
     *TOUR:*) t=$(echo "$line" | sed 's/.*TOUR:\([0-9]*\):\([a-z0-9-]*\).*/\1-\2/'); xcrun simctl io $D screenshot --type=jpeg $S/shots/$M-$t.jpg >/dev/null 2>&1 ;;
   esac
 done
+pkill -f "simctl launch --console-pty" 2>/dev/null
 echo DONE >> $S/tour-$M.log
