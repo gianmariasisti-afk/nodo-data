@@ -6292,9 +6292,10 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
         <span class="ep-head__l"><button class="eu-iconbtn ep-back" type="button" data-view="people" aria-label="Back to People">${icon("back")}</button>
           <h1 class="ep-title"><button class="ep-switch" type="button" data-epswitch="co" aria-haspopup="dialog">Council${NX_SVG.chev}</button></h1></span>
         <span class="ep-head__r"><p class="cap count" id="coCount" aria-live="polite"></p></span></div>`);
-    v.insertAdjacentHTML("beforeend", `<div class="ep-dock" id="coDock"><label class="eu-search">${icon("search")}<input id="coq" type="search" placeholder="Search the Council" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Search delegations and configurations"></label>
+    /* No search bar here since 28 Nov 2026: the search on Today finds Council countries and configurations (one search
+       bar in nodo, rule of 30 Oct). The dock keeps the QMV calculator only, as a floating button. */
+    v.insertAdjacentHTML("beforeend", `<div class="ep-dock co-dock--solo" id="coDock">
       <button class="ep-filter" type="button" data-coqmv aria-label="Count a qualified majority"><svg class="eu-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M5 20h14M5 8h14M8 8l-3 6h6zM16 8l-3 6h6z"/></svg>QMV</button></div>`);
-    let tm; $("coq").addEventListener("input", (e) => { clearTimeout(tm); tm = setTimeout(() => { state.co.q = e.target.value; state.co.v = "home"; renderCo(); }, 150); });
   })();
 
   const coBase = renderCo;
@@ -6355,7 +6356,7 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
     if (t.closest("[data-coqmv]")) return coOpenQmv();
     const cv = t.closest("[data-cov]");
     if (cv) { e.stopPropagation(); state.co.v = cv.dataset.cov; if (state.view !== "co") { coKeep = true; return setView("co"); } renderCo(); scrollTo({ top: 0 });
-      const f = document.querySelector("#vCo .ep-back") || $("coq"); if (f && cv.dataset.cov !== "home") f.focus({ preventScroll: true }); return; }
+      const f = document.querySelector("#vCo .ep-back"); if (f && cv.dataset.cov !== "home") f.focus({ preventScroll: true }); return; }
     /* A QMV toggle keeps its place and focus in the sheet after the repaint. */
     const qm = t.closest("#sheet [data-qmv], #sheet [data-qmvset]");
     if (qm) { const k = qm.dataset.qmv, s = qm.dataset.qmvset, top = $("sheet").scrollTop;
@@ -11807,6 +11808,10 @@ body { overflow-x: hidden; }
 
 /* One-page brief (28 Nov 2026). */
 .br-intro { margin: var(--space-3) 0 var(--space-4); font-size: 15px; line-height: 21px; color: var(--ink-muted); }
+
+/* Council: the dock holds only the QMV button (28 Nov 2026). */
+.ep-dock.co-dock--solo { left: auto; right: calc(env(safe-area-inset-right, 0px) + 16px); margin: 0; padding: 0; background: none; box-shadow: none; }
+.ep-dock.co-dock--solo .ep-filter { height: 52px; padding: 0 20px; box-shadow: var(--shadow-float); }
 </style>
 <style>
 #nxBadge{position:fixed;top:max(2px,calc(env(safe-area-inset-top,0px) - 12px));left:50%;transform:translateX(-50%);z-index:2147483000;pointer-events:none;padding:0 6px;border-radius:999px;background:rgba(20,20,19,.55);color:#fff;font:700 8px/12px -apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:.08em}
