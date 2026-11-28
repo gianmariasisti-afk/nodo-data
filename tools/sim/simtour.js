@@ -6,7 +6,8 @@
   const byText = (t, sel = "button, a, [role=button], li, label, span, h2, h3, b") =>
     [...document.querySelectorAll(sel)].find((el) => el.offsetParent !== null && (el.textContent || "").trim().includes(t));
   const click = async (el, ms = 900) => { if (!el) return false; el.scrollIntoView({ block: "center" }); el.click(); await wait(ms); return true; };
-  const fill = (el, v) => { if (!el) return; el.focus(); el.value = v; el.dispatchEvent(new Event("input", { bubbles: true })); el.dispatchEvent(new Event("change", { bubbles: true })); };
+  /* The value is set without focus: a focused field brings up the keyboard in the Simulator and hides the screen. */
+  const fill = (el, v) => { if (!el) return; el.value = v; el.dispatchEvent(new Event("input", { bubbles: true })); el.dispatchEvent(new Event("change", { bubbles: true })); };
   let n = 0;
   const shot = async (label) => { n++; log(`TOUR:${String(n).padStart(2, "0")}:${label}`); await wait(1800); };
   const check = (k, v) => log(`CHECK:${k}:${typeof v === "string" ? v.replace(/\s+/g, " ").slice(0, 300) : JSON.stringify(v)}`);
@@ -37,7 +38,8 @@
     await click(byText("Continue with Google"));
     fill(document.querySelector("input[placeholder='First and last name']"), "Test User");
     fill(document.querySelector("input[type=email]"), "test@example.eu");
-    await click([...document.querySelectorAll("button")].find((b) => b.offsetParent && /^Continue$/.test(b.textContent.trim())), 1500);
+    await click([...document.querySelectorAll("button")].find((b) => b.offsetParent && /^Continue/.test(b.textContent.trim())), 1500);
+    check("signed-in", !document.querySelector("input[type=email]") || !document.querySelector("input[type=email]").offsetParent);
     await click(byText("Open Today"), 1800);
     await click(byText("Skip tour"), 900);
     await shot("today-top"); wide();
