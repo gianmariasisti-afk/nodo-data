@@ -6770,6 +6770,8 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
       if (x.past) out.push({ tone: "warn", ic: "files", t: x.short + ": " + (x.past === 1 ? "a next step is" : x.past + " next steps are") + " in the past", s: "The app hides past dates. The Monday refresh replaces them; status checked " + adDay(x.checked) + "." });
       if (x.checkedDays > 8) out.push({ tone: "warn", ic: "files", t: x.short + ": status not checked for " + adPl(x.checkedDays, "day"), s: "Last checked " + adDay(x.checked) + "." });
     });
+    /* Summaries older than the file's newest step, event or news item (scripts/freshness.mjs, since 28 Nov 2026). */
+    (s.summaries || []).forEach((x) => out.push({ tone: "warn", ic: "files", t: x.short + ": summary may be out of date", s: (x.reasons || []).join("; ") + ". The Monday and Thursday refresh rewrites it." }));
     const r = s.reference || {}, p = r.presidency, pr = r.permrepsExtra;
     if (p && p.next && !p.nextProfile && p.daysToHandover <= 60) out.push({ tone: "warn", ic: "flag", t: "No profile yet for the " + p.next + " Presidency", s: "It takes over in " + adPl(p.daysToHandover, "day") + "." });
     if (pr && pr.oldestDays > 40) out.push({ tone: "warn", ic: "group", t: "Hand-added perm reps need a recheck", s: adPl(pr.entries, "entry", "entries") + ". The oldest was checked " + adPl(pr.oldestDays, "day") + " ago." });
@@ -7308,7 +7310,7 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
     fpOpen0(id, keep, startTab);
     const f = FILE_BY[id], p = $("profile"); if (!f || !p || state.open !== "file:" + id) return;
     const bio = p.querySelector(".hero .bio");
-    if (bio) bio.outerHTML = `<div class="fp-track">${edTrack(f)}</div>${f.lede || f.status ? `<p class="bio">${esc(flStatus(f))}</p>` : ""}`;
+    if (bio) bio.outerHTML = `<div class="fp-track">${edTrack(f)}</div>${f.lede || f.status ? `<p class="bio">${esc(flStatus(f))}${f.ledeChecked || f.checked ? ` <span class="fp-asof">As of ${esc(fmtD(fromIso(f.ledeChecked || f.checked), { day: "numeric", month: "short" }))}</span>` : ""}</p>` : ""}`;
     const chk = p.querySelector(".hero .cap"); if (chk && /^Status checked/.test(chk.textContent)) chk.remove();
     const stats = p.querySelector(".stats");
     const ahead = (f.next || []).filter((x) => x.date && x.date >= todayIso()).sort((a, b) => a.date.localeCompare(b.date)), nx1 = ahead[0], nDates = ahead.length, nPast = UPD.status === "done" ? tdSinceItems([f], addD(new Date(), -120)).length : 0;
@@ -9524,6 +9526,21 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
   let CS = null;
   const CS_BY_WHAT = new Map();
   const CS_VOTE = new Set(["deal-vote", "mandate-vote", "vote", "opinion-vote"]);
+  /* Meetings of the file's Council configuration in the next 14 days join its next dates (28 Nov 2026: the
+     3 December Competitiveness Council was missing from the Industrial Accelerator Act). Marked when no agenda links
+     the file, so nobody reads it as a confirmed agenda item; a dated Council step already in next wins. */
+  function coMerge() {
+    const t = todayIso(), end = isoD(new Date(Date.now() + 14 * 864e5));
+    FILES.forEach((f) => {
+      f.next = (f.next || []).filter((x) => !x.co);
+      const confs = (f.council && f.council.configs) || []; if (!confs.length) return;
+      (CO.meetings || []).filter((m) => m.kind === "council" && !m.informal && m.conf && confs.includes(m.conf) && m.start >= t && m.start <= end).forEach((m) => {
+        if (f.next.some((x) => x.date === m.start && /council/i.test(x.what || ""))) return;
+        f.next.push({ date: m.start, what: `${m.title} · agenda not yet linked to this file`, src: "council-calendar", co: m });
+      });
+    });
+  }
+  coMerge();
   function csMerge() {
     if (!CS) return;
     const t = todayIso();
@@ -9660,8 +9677,10 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
       const by = (r) => xs.filter((x) => x.role === r);
       const rap = by("rapporteur"), sh = by("shadow"), op = by("opinion-rapporteur"), rel = by("relevant");
       return { name: q.name, lead: [...new Set(rap.map((x) => x.committee))].join(", "),
-        rap: rap.map((x) => (new Set(rap.map((r) => r.committee)).size > 1 && x.committee ? x.committee + ": " : "") + who(ep(x), true)), sh: sh.map((x) => who(ep(x), false)),
-        op: op.map((x) => `${x.committee}: ${who(ep(x), false)}`).slice(0, lvl >= 2 ? 4 : 99), opMore: lvl >= 2 ? Math.max(0, op.length - 4) : 0, rel: rel.map((x) => who(ep(x), false)) };
+        rap: rap.map((x) => (new Set(rap.map((r) => r.committee)).size > 1 && x.committee ? x.committee + ": " : "") + who(ep(x), true)),
+        /* Level 4, the last cut: shadows as a count per group, so a file with three parts still fits one page. */
+        sh: lvl >= 4 ? (() => { const g = new Map(); sh.forEach((x) => { const k = brGroup(ep(x)) || "other"; g.set(k, (g.get(k) || 0) + 1); }); return sh.length ? [`${sh.length}: ${[...g.entries()].map(([k, n]) => n > 1 ? `${k} ${n}` : k).join(", ")}`] : []; })() : sh.map((x) => who(ep(x), false)),
+        op: op.map((x) => `${x.committee}: ${who(ep(x), false)}`).slice(0, lvl >= 4 ? 2 : lvl >= 2 ? 4 : 99), opMore: lvl >= 2 ? Math.max(0, op.length - (lvl >= 4 ? 2 : 4)) : 0, rel: rel.map((x) => who(ep(x), false)) };
     }).filter((b) => b.rap.length || b.sh.length || b.op.length || b.rel.length);
     const coms = m.base.filter((x) => BYKEY.get(x.key).t === "ec").map((x) => { const c = BYKEY.get(x.key).o; const t = c.title === "President" ? "President of the European Commission" : [c.title, (c.portfolio || []).join(", ")].filter(Boolean).join(" for "); return `${c.name}, ${t}${x.role === "lead" ? " (lead)" : ""}`; });
     /* Cabinets under their Commissioner's name (28 Nov 2026: a Hoekstra adviser read as Séjourné's). */
@@ -9669,7 +9688,10 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
     m.base.filter((x) => BYKEY.get(x.key).t === "cab").forEach((x) => { const c = BYKEY.get(x.key).o, who0 = (c.com && c.com.name) || "";
       const why = x.why && lvl < 1 ? x.why.replace(/;.*$/, "").replace(/\s*\([^)]*\)/g, "").trim() : "";
       if (!cabG.has(who0)) cabG.set(who0, []); cabG.get(who0).push(`${c.name}${why ? ` (${why})` : ""}`); });
-    const cabs = [...cabG.entries()].map(([k, v]) => ({ label: cabG.size > 1 && k ? "Cabinet " + k.split(" ").pop() : "Cabinet", text: v.join("; ") }));
+    /* One block either way (a block per Commissioner pushed the MFF brief to two pages); the family name is the name
+       without its first word ("von der Leyen", not "Leyen"). */
+    const fam = (n) => String(n || "").split(" ").slice(1).join(" ") || n;
+    const cabs = cabG.size > 1 ? [{ label: "Cabinets", text: [...cabG.entries()].map(([k, v]) => `${fam(k)}: ${v.join("; ")}`).join(" · ") }] : [...cabG.values()].map((v) => ({ label: "Cabinet", text: v.join("; ") }));
     const co = f.council || {}, pres = co.presidency ? (BR_PRES[co.presidency] ? BR_PRES[co.presidency] + " Presidency" : "Presidency: " + countryName(co.presidency)) : "";
     const confs = (co.configs || []).map((id) => (CONF_BY[id] ? CONF_BY[id].name : id));
     const wps = (co.workingParties || []).filter((w) => !w.part).map((w) => w.name);
@@ -9695,7 +9717,7 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
     if (co.configs) srcs.push("the Council's meeting pages");
     press.forEach((x) => srcs.push(x.src + ", " + x.when));
     const pp = (f.parts || []).filter((q) => q.procedure), procs = pp.length ? [...(f.procedure && !pp.some((q) => q.procedure === f.procedure) ? [`${f.short} ${f.procedure}`] : []), ...pp.map((q) => `${q.short || q.title} ${q.procedure}`)] : [f.procedure].filter(Boolean);
-    return { title: f.short, full: !f.title || f.title === f.short ? "" : f.title.startsWith(f.short) ? f.title.slice(f.short.length).replace(/^[\s(]+|[\s)]+$/g, "") : f.title, stage: (STAGE[f.stage] || [])[0] || FL_STATION[ED_STAGE.indexOf(f.stage)] || "", procs, lede: flStatus(f),
+    return { title: f.short, full: !f.title || f.title === f.short ? "" : f.title.startsWith(f.short) ? f.title.slice(f.short.length).replace(/^[\s(]+|[\s)]+$/g, "") : f.title, stage: (STAGE[f.stage] || [])[0] || FL_STATION[ED_STAGE.indexOf(f.stage)] || "", procs, lede: flStatus(f), asOf: f.ledeChecked || f.checked ? fmtD(fromIso(f.ledeChecked || f.checked), { day: "numeric", month: "long" }) : "",
       next: [...next, ...undated], lead: (f.ep && f.ep.lead || []).join(", "), epBlocks, coms, cabs, pres, confs, wps, mine, press, srcs: [...new Set(srcs)] };
   }
   async function brPdf(f, o, lvl = 0) {
@@ -9740,7 +9762,7 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
     if (x0.full) para(x0.full, { size: 9, color: MUTED, lh: 1.35 });
     if (x0.procs.length) para(x0.procs.join(" · "), { size: 8.5, color: MUTED, gap: 4 });
     /* where it stands, then the next dates in a lime band: date on the left, the step beside it */
-    over("Where it stands"); para(x0.lede, { size: 10.5, lh: 1.45, gap: 4 });
+    over("Where it stands" + (x0.asOf ? " · as of " + x0.asOf : "")); para(x0.lede, { size: 10.5, lh: 1.45, gap: 4 });
     if (x0.next.length) {
       const dw = 92, tw = CW - 24 - dw, rows = x0.next.map((n) => ({ n, ls: wrap(n.what, R, 9.5, tw) }));
       const hN = 30 + rows.reduce((h, r) => h + r.ls.length * 13 + 5, 0);
@@ -9785,7 +9807,7 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
     /* Over one page: cut words, never shrink the type. First one latest development instead of two and the cabinet
        without portfolios, then shorter
        opinion lists, then no latest developments. A file with many parts (the MFF) may still take two pages. */
-    if (doc.getPageCount() > 1 && lvl < 3) return brPdf(f, o, lvl + 1);
+    if (doc.getPageCount() > 1 && lvl < 4) return brPdf(f, o, lvl + 1);
     const bytes = await doc.save();
     return { blob: new Blob([bytes], { type: "application/pdf" }), name: `nodo - ${String(f.short).replace(/[\\/:*?"<>|]+/g, " ").trim()} - brief - ${todayIso()}.pdf`, pages: doc.getPageCount() };
   }
@@ -11074,6 +11096,7 @@ html:has(body.nx-on-home) { background: var(--ed-ground); }
 .cl-chip span { font-size: 18px; line-height: 1; }
 /* A file's page */
 .fp-track { margin: var(--space-3) 0 var(--space-2); }
+.fp-asof { white-space: nowrap; font-size: var(--text-xs, 12px); color: var(--ink-faint, var(--ink-muted)); }
 .fp-cal { display: flex; align-items: center; gap: var(--space-3); width: 100%; margin-top: var(--space-4); padding: 12px 14px; border: 0; border-radius: var(--radius-md); background: var(--surface); box-shadow: inset 0 0 0 1.5px var(--hairline); color: var(--ink); font: inherit; text-align: left; cursor: pointer; }
 .fp-cal__ic { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; flex: none; border-radius: 50%; background: var(--surface-sunken); }
 .fp-cal__ic .eu-icon, .fp-cal__go .eu-icon { width: 18px; height: 18px; }
