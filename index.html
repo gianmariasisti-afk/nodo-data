@@ -9768,8 +9768,22 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
     const bytes = await doc.save();
     return { blob: new Blob([bytes], { type: "application/pdf" }), name: `nodo - ${String(f.short).replace(/[\\/:*?"<>|]+/g, " ").trim()} - brief - ${todayIso()}.pdf`, pages: doc.getPageCount() };
   }
+  /* iOS opens the share sheet only straight from a tap. Making the PDF can outlast that, and then share() refuses
+     (NotAllowedError). In the store app a web download does nothing, so the PDF is kept and the button asks for one
+     more tap, which shares at once (28 Nov 2026, found in the Simulator). On the web the download stays the fallback. */
+  async function brDeliver(out) {
+    const file = new File([out.blob], out.name, { type: out.blob.type });
+    let can = false; try { can = !!(navigator.canShare && navigator.share && navigator.canShare({ files: [file] })); } catch { can = false; }
+    if (can) {
+      try { await navigator.share({ files: [file], title: out.name }); return "shared"; }
+      catch (err) { if (err && err.name === "AbortError") return "cancelled"; if (err && err.name === "NotAllowedError") return "tap"; }
+    }
+    if (window.nodoNative) return can ? "tap" : "failed";
+    return xpDeliver(out);
+  }
   function brOpen(id) {
     const f = FILE_BY[id]; if (!f) return;
+    BR.ready = null;
     state.sheet = "br:" + id;
     if ($("sheet").hidden) layer.sheet = document.activeElement;
     const nAdd = membersOf(f).added.length, nLab = Object.keys((AP.d.labels || {})[f.id] || {}).length, nPriv = AP.contacts(f.id).length;
@@ -9805,11 +9819,18 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
     if (sw && !sw.disabled) { e.preventDefault(); e.stopImmediatePropagation(); const k = sw.dataset.brsw; BR[k] = !BR[k]; sw.setAttribute("aria-checked", String(BR[k])); return; }
     if (go && !go.disabled) {
       e.preventDefault(); e.stopImmediatePropagation();
-      go.disabled = true; const lab = $("brGoT"); if (lab) lab.textContent = "Making the PDF…";
+      const lab = $("brGoT");
       const o = { mine: BR.mine && (membersOf(f).added.length > 0 || Object.keys((AP.d.labels || {})[f.id] || {}).length > 0), priv: BR.priv && AP.contacts(f.id).length > 0 };
-      brPdf(f, o).then((out) => xpDeliver(out).then((how) => {
+      const key = f.id + "|" + o.mine + "|" + o.priv;
+      /* A PDF made on an earlier tap goes straight to the share sheet, inside this tap (see brDeliver). */
+      const made = BR.ready && BR.ready.key === key ? Promise.resolve(BR.ready.out) : brPdf(f, o);
+      go.disabled = true; if (lab && !BR.ready) lab.textContent = "Making the PDF…";
+      made.then((out) => brDeliver(out).then((how) => {
         go.disabled = false; if (lab) lab.textContent = "Share PDF";
-        if (how === "cancelled") return;
+        if (how === "cancelled") { BR.ready = { key, out }; return; }
+        if (how === "tap") { BR.ready = { key, out }; if (lab) lab.textContent = "PDF ready · Tap to share"; return; }
+        BR.ready = null;
+        if (how === "failed") return toast("Sharing is not available on this device.");
         closeSheet();
         Track.log("brief", { section: "file", item: f.id, results: out.pages });
         toast(how === "shared" ? "Brief ready" : `Saved ${out.name}`, 2600);

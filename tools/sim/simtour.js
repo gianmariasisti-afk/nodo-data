@@ -27,7 +27,7 @@
   navigator.share = async (d) => {
     const f = d && d.files && d.files[0];
     if (f) { const b = new Uint8Array(await f.arrayBuffer()); const txt = new TextDecoder("latin1").decode(b); check("shared-file", { name: f.name, type: f.type, bytes: b.length, pages: (txt.match(/\/Type\s*\/Page[^s]/g) || []).length }); }
-    if (realShare) { try { await realShare(d); check("real-share", "opened"); } catch (e) { check("real-share", e.name); } }
+    if (realShare) { try { await realShare(d); check("real-share", "opened"); } catch (e) { check("real-share", e.name); throw e; } }
   };
 
   async function run() {
@@ -53,7 +53,9 @@
       await click(document.querySelector("[data-xpmore]"), 700); await shot("file-menu");
       await click(document.querySelector("[data-bropen]"), 900); await shot("brief-sheet");
       const go = document.querySelector("[data-brgo]"); check("brief-go", !!go);
-      await click(go, 6000); await shot("after-brief");
+      await click(go, 6000); check("brief-button-after-tap", (document.getElementById("brGoT") || {}).textContent || "sheet closed");
+      await shot("after-brief");
+      await click(document.querySelector("[data-brgo]"), 1500); check("brief-second-tap", (document.getElementById("brGoT") || {}).textContent || "sheet closed");
       document.querySelector("[data-sheet-close]") && document.querySelector("[data-sheet-close]").click(); await wait(600);
       const add = byText("Add a person"); check("add-person-entry", !!add);
       if (await click(add, 900)) { await shot("add-person-sheet"); document.querySelector("[data-sheet-close]") && document.querySelector("[data-sheet-close]").click(); await wait(500); }
