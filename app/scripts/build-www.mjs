@@ -3,6 +3,7 @@
 // with a bundled copy in www/data as the offline fallback (the web app already reads data/ when the host fails).
 import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync, existsSync } from "node:fs";
 import { dirname, join } from "node:path";
+import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 
 const APP = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -24,10 +25,15 @@ if (!existsSync(CAP_JS)) throw new Error("Run npm install in app/ first: @capaci
 cpSync(CAP_JS, join(WWW, "capacitor.js"));
 
 // Offline fallback for the six files the app needs to open.
+// --data-ref=origin/main takes them from that git ref instead of the working tree, so a build made from an app
+// branch (launch-fixes) still bundles the data that is live today. Run `git fetch` first.
+const DATA_REF = (process.argv.find((a) => a.startsWith("--data-ref=")) || "").slice(11);
 mkdirSync(join(WWW, "data"), { recursive: true });
 for (const f of ["meps", "commission", "calendar", "council", "agenda", "files"]) {
-  cpSync(join(ROOT, "v1", f + ".json"), join(WWW, "data", f + ".json"));
+  if (DATA_REF) writeFileSync(join(WWW, "data", f + ".json"), execFileSync("git", ["show", `${DATA_REF}:v1/${f}.json`], { cwd: ROOT, maxBuffer: 64 << 20 }));
+  else cpSync(join(ROOT, "v1", f + ".json"), join(WWW, "data", f + ".json"));
 }
+if (DATA_REF) console.log("bundled data from", DATA_REF);
 
 // index.html: load the native bridge right after config.js so it can adjust the configuration.
 let html = readFileSync(join(ROOT, "index.html"), "utf8");
