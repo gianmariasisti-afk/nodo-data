@@ -53,7 +53,7 @@ export function prefsOf(body) {
 }
 
 function hidden(e, body) {
-  if (e.kind !== "people" || !e.personId || /^Rapporteur named/.test(e.title || "")) return false;
+  if (e.kind !== "people" || !e.personId || /^Rapporteur named/.test(unpart(e.title || ""))) return false;
   const l = body && body.lists && body.lists[e.fileId];
   return !!(l && (l.rem || []).includes("ep:" + e.personId));
 }
@@ -75,7 +75,7 @@ function filePhrase(items) {
   const people = items.filter((x) => x.kind === "people"), press = items.filter((x) => x.kind === "press"), steps = items.filter((x) => x.kind !== "people" && x.kind !== "press");
   const out = [];
   if (steps.length === 1) out.push(stageWords(steps[0].title)); else if (steps.length) out.push(`${steps.length} new steps`);
-  const rap = people.filter((x) => /^(Co-)?[Rr]apporteur named/.test(x.title || ""));
+  const rap = people.filter((x) => /^(Co-)?[Rr]apporteur named/.test(unpart(x.title || "")));
   if (rap.length) out.push(rap.length === 1 ? "rapporteur named" : `${rap.length} rapporteurs named`);
   const shadows = people.filter((x) => /shadow/i.test(x.title || "")), others = people.length - rap.length - shadows.length;
   if (shadows.length) out.push(plural(shadows.length, "new shadow rapporteur", "new shadow rapporteurs"));

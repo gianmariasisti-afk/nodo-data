@@ -136,3 +136,11 @@ test('a move on a file with parts is still a move', async () => {
   assert.equal(isMove({ kind: 'milestone', title: 'TEN-E: amendments tabled in committee' }), false);
   assert.equal(isMove({ kind: 'people', title: 'Global Europe: rapporteur named' }), false);
 });
+
+test('a rapporteur named on a part still reads as a rapporteur in the roundup', () => {
+  const now = '2026-12-01T07:30:00Z';
+  const fb = { 'mff-2028-2034': { id: 'mff-2028-2034', short: 'MFF 2028–2034' } };
+  const m = planFor({ now, body: { follow: ['mff-2028-2034'] }, updates: [{ id: 'r1', fileId: 'mff-2028-2034', kind: 'people', title: 'Global Europe: rapporteur named', personId: '1', firstSeen: '2026-11-30T10:00:00Z' }], scheduled: [], fileBy: fb, sent: [] });
+  assert.equal(m.kind, 'day');
+  assert.match(m.body, /Rapporteur named/);
+});
