@@ -60,7 +60,8 @@
       await click(document.querySelector("[data-brgo]"), 1500); check("brief-second-tap", (document.getElementById("brGoT") || {}).textContent || "sheet closed");
       document.querySelector("[data-sheet-close]") && document.querySelector("[data-sheet-close]").click(); await wait(600);
       const add = byText("Add a person"); check("add-person-entry", !!add);
-      if (await click(add, 900)) { await shot("add-person-sheet"); document.querySelector("[data-sheet-close]") && document.querySelector("[data-sheet-close]").click(); await wait(500); }
+      if (await click(add, 900)) { await shot("add-person-sheet"); await wait(2500); await shot("add-person-settled");
+        const inp = document.querySelector("#sheet input"); if (inp) { const r = inp.getBoundingClientRect(); check("add-person-field", { top: Math.round(r.top), bottom: Math.round(r.bottom), vv: Math.round(visualViewport.height), ih: innerHeight }); } document.querySelector("[data-sheet-close]") && document.querySelector("[data-sheet-close]").click(); await wait(500); }
     }
     if (await search("mff", "MFF")) {
       await click(document.querySelector("[data-xpmore]"), 700); await click(document.querySelector("[data-bropen]"), 900);
@@ -74,16 +75,15 @@
       if (call) { call.scrollIntoView({ block: "center" }); await wait(500); }
       await shot("mep-office");
     }
-    const co = document.querySelector('[data-view="co"]'); await click(co, 2000);
-    check("council-search-bar", !!document.getElementById("coq"));
+    if (await click(document.getElementById("nxOpen"), 900)) {
+      const ad = document.querySelector(".ad-entry"); check("admin-row-hidden", !ad || ad.hidden);
+      await shot("menu");
+      await click(document.querySelector('#nxMenu [data-nx="co"]'), 2000);
+    } else check("menu-button", "not found");
+    check("council-view", !!document.querySelector("#coDock") && !document.getElementById("coq"));
     await shot("council"); wide();
     const qmv = document.querySelector("#coDock button"); check("qmv-button", !!qmv);
     if (await click(qmv, 1200)) { await shot("qmv"); document.querySelector("[data-sheet-close]") && document.querySelector("[data-sheet-close]").click(); await wait(500); }
-    const burger = document.querySelector("[data-nx-open], .nx-burger, #nxOpen, [aria-label='Menu']");
-    if (await click(burger, 900)) {
-      const ad = document.querySelector(".ad-entry"); check("admin-row-hidden", !ad || ad.hidden);
-      await shot("menu");
-    } else check("menu-button", "not found");
     log("TOUR:END");
   }
   if (document.readyState === "complete") run(); else addEventListener("load", run);
