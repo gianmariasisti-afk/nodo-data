@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-11-28T16:00:37.129Z",
+ "generated": "2026-11-28T17:31:00.314Z",
  "files": {
   "meps": {
    "path": "meps.json",
@@ -41,8 +41,8 @@
   "files": {
    "path": "files.json",
    "description": "Legislative files linked to MEPs, Commissioners, cabinet members and Council configurations",
-   "bytes": 228199,
-   "sha256": "31b04b4aa02a35413705e57d69cd9b0071f9d6d7b93b5105ae36e88c119757c0"
+   "bytes": 230340,
+   "sha256": "2fe555d570ba6db36f127c907f3688e0a4843ad9104e374802e5724bafb2a5dc"
   },
   "updates": {
    "path": "updates/updates.json",
@@ -71,8 +71,8 @@
   "auto": {
    "path": "auto-files.json",
    "description": "Auto pages: codecision files nodo does not follow, read weekly from the Legislative Observatory (shape of files.json entries, auto: true)",
-   "bytes": 548611,
-   "sha256": "e9ce22b2029aad865d73ec760966833f846ff3511d1f0d1d9782db63d1dc58f7"
+   "bytes": 547696,
+   "sha256": "38b816715ea0f2449dc28825c9e148fb584c4417a7fe3f5cc4a142398852848f"
   },
   "searchTerms": {
    "path": "search-terms.json",
