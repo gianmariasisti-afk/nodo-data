@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-11-28T12:48:41.119Z",
+ "generated": "2026-11-28T14:45:08.253Z",
  "files": {
   "meps": {
    "path": "meps.json",
@@ -41,8 +41,8 @@
   "files": {
    "path": "files.json",
    "description": "Legislative files linked to MEPs, Commissioners, cabinet members and Council configurations",
-   "bytes": 228199,
-   "sha256": "31b04b4aa02a35413705e57d69cd9b0071f9d6d7b93b5105ae36e88c119757c0"
+   "bytes": 229696,
+   "sha256": "13858c7b12d018c15d84fb5f6e82245cdf840d1bc2abaaa303bdd6865a5db239"
   },
   "updates": {
    "path": "updates/updates.json",
@@ -59,8 +59,8 @@
   "press": {
    "path": "press.json",
    "description": "Latest developments: dated press and institutional items on nodo's files, each with nodo's own takeaway and a link to the source",
-   "bytes": 16737,
-   "sha256": "24fc07fb4f59634694610e9a6ee14fe6bec4648e69c9494f5839d92bc2e8f8df"
+   "bytes": 17952,
+   "sha256": "6a3c3ba8900acfa6c2cc2875966e91e7b200893ff95125184b82ce769f8d6067"
   },
   "sources": {
    "path": "sources.json",
@@ -71,8 +71,8 @@
   "auto": {
    "path": "auto-files.json",
    "description": "Auto pages: codecision files nodo does not follow, read weekly from the Legislative Observatory (shape of files.json entries, auto: true)",
-   "bytes": 548611,
-   "sha256": "e9ce22b2029aad865d73ec760966833f846ff3511d1f0d1d9782db63d1dc58f7"
+   "bytes": 547696,
+   "sha256": "38b816715ea0f2449dc28825c9e148fb584c4417a7fe3f5cc4a142398852848f"
   },
   "searchTerms": {
    "path": "search-terms.json",

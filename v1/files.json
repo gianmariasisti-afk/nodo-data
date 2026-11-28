@@ -1426,12 +1426,12 @@
    "procedure": "2026/0068(COD)",
    "proposal": "COM(2026)100",
    "stage": "positions-in-preparation",
-   "status": "Proposed 4 March 2026. The Irish Presidency circulated a 'partner origin' compromise in late July 2026, which departs substantially from the Commission text; the Council's industry working party had the third Presidency compromise text (doc 14387/26) on its agenda on 26 and 27 October and takes up the fourth (doc 15418/26) on 27 November. In Parliament, the joint INTA-ITRE-IMCO committee received more than 5,000 amendments to its draft report (Agence Europe, 15 October) and ENVI adopted its opinion on 22 October; the indicative plenary vote is 14 December 2026 and no committee vote date is set. Leaders listed the act among their competitiveness priorities at the 15–16 October European Council.",
+   "status": "Proposed 4 March 2026. The Irish Presidency circulated a 'partner origin' compromise in late July 2026, which departs substantially from the Commission text; the Council's industry working party had the third Presidency compromise text (doc 14387/26) on its agenda on 26 and 27 October and the fourth and final one (doc 15418/26), submitted on 23 November, on 27 November. Competitiveness ministers debate the act on 3 December on a Presidency discussion note; the Presidency wants a Council negotiating mandate before the end of 2026 (Agence Europe, 27 November). In Parliament, the joint INTA-ITRE-IMCO committee received more than 5,000 amendments to its draft report (Agence Europe, 15 October) and ENVI adopted its opinion on 22 October; the indicative plenary vote is 14 December 2026 and no committee vote date is set. Agence Europe (19 November) reports a Parliament vote expected on 14 December instead of 1 December, without saying whether in committee or in plenary. Leaders listed the act among their competitiveness priorities at the 15–16 October European Council.",
    "next": [
     {
-     "date": "2026-11-27",
-     "what": "Industry working party: fourth Presidency compromise text (doc 15418/26)",
-     "src": "council-cm-4915"
+     "date": "2026-12-03",
+     "what": "Competitiveness Council: ministers debate the act ahead of a Council negotiating mandate",
+     "src": "agenceurope-13992"
     },
     {
      "date": "2026-12-14",
@@ -1735,11 +1735,26 @@
      "id": "council-cm-4915",
      "title": "Council: notice of meeting CM 4915/26, Working Party on Competitiveness and Growth (Industry), 27 Nov 2026",
      "url": "https://data.consilium.europa.eu/doc/document/CM-4915-2026-INIT/en/pdf"
+    },
+    {
+     "id": "agenceurope-13985",
+     "title": "Agence Europe: Council and Parliament mandates unlikely before mid-December (19 Nov 2026)",
+     "url": "https://agenceurope.eu/en/bulletin/article/13985/8/industrial-accelerator-act-eu-council-and-european-parliament-unlikely-to-have-negotiating-mandates-before-mid-december"
+    },
+    {
+     "id": "agenceurope-13989",
+     "title": "Agence Europe: Irish Presidency's fourth IAA compromise (24 Nov 2026)",
+     "url": "https://agenceurope.eu/en/bulletin/article/13989/8/eu-council-irish-presidency-launches-final-industrial-accelerator-negotiations-ahead-of-ministerial-debate-on-3-december"
+    },
+    {
+     "id": "agenceurope-13992",
+     "title": "Agence Europe: ministers asked to clear way for a Council mandate on 3 December (27 Nov 2026)",
+     "url": "https://agenceurope.eu/en/bulletin/article/13992/1/industrial-accelerator-eu27-ministers-asked-to-clear-way-for-council-of-eu-negotiating-mandate-on-3-december"
     }
    ],
-   "checked": "2026-11-23",
-   "lede": "The Council works through the third Presidency compromise; INTA-ITRE-IMCO sorts more than 5,000 amendments.",
-   "ledeChecked": "2026-11-23"
+   "checked": "2026-11-28",
+   "lede": "The Irish Presidency's fourth and final compromise is on the table: competitiveness ministers debate it on 3 December, before a Council mandate wanted by the end of 2026. INTA-ITRE-IMCO still sorts more than 5,000 amendments.",
+   "ledeChecked": "2026-11-28"
   },
   {
    "id": "digital-networks-act",
