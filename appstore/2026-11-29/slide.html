@@ -1,0 +1,29 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Outfit;src:url(outfit-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:Figtree;src:url(figtree-latin-500-normal.woff2);font-weight:500}
+html,body{margin:0;width:402px;height:874px;overflow:hidden;background:#0E1B4D}
+.wm{position:absolute;left:28px;top:34px;height:30px}
+.cap{position:absolute;left:28px;right:28px;top:86px;font:500 34px/1.12 Outfit;color:#F3F1EA;letter-spacing:-.5px}
+.cap i{font-style:normal;color:#F5B800}
+.sub{position:absolute;left:28px;right:28px;font:500 15px/1.35 Figtree;color:#AEB6D6}
+.phone{position:absolute;left:50%;width:352px;transform:translateX(-50%);border-radius:46px 46px 0 0;background:#05091f;padding:9px 9px 0;box-shadow:0 30px 60px rgba(0,0,0,.45);overflow:hidden}
+.screen{border-radius:38px 38px 0 0;overflow:hidden;position:relative;background:#fff}
+.screen img{width:352px;display:block}
+.paper{position:absolute;background:#fff;box-shadow:0 20px 50px rgba(0,0,0,.5);border-radius:4px;overflow:hidden}
+.paper img{width:100%;display:block}
+</style></head><body>
+<img class="wm" src="wm.svg">
+<div class="cap" id="cap"></div><div class="sub" id="sub"></div>
+<div class="phone" id="ph"><div class="screen" id="sc"><img id="im"></div></div>
+<div class="paper" id="pp" hidden><img src="brief_page.png"></div>
+<script>
+const q=new URLSearchParams(location.search);
+document.getElementById('cap').innerHTML=q.get('cap').replace(/\.$/,'<i>.</i>');
+const sub=document.getElementById('sub'); sub.textContent=q.get('sub')||''; 
+const capH=document.getElementById('cap').getBoundingClientRect().bottom; sub.style.top=(capH+12)+'px';
+const T0=+q.get('top'), y0=+(q.get('y0')||0), s=352/402;
+const ph=document.getElementById('ph'); ph.style.top=T0+'px'; ph.style.height=(874-T0)+'px';
+const im=document.getElementById('im'); im.src=q.get('img'); im.style.marginTop=(-y0*s)+'px';
+document.getElementById('sc').style.height=(874-T0-9)+'px';
+if(q.get('paper')){const p=document.getElementById('pp');p.hidden=false;const [x,y,w,r]=q.get('paper').split(',').map(Number);Object.assign(p.style,{left:x+'px',top:y+'px',width:w+'px',transform:'rotate('+r+'deg)'});}
+</script></body></html>
