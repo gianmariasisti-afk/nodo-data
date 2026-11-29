@@ -2,6 +2,7 @@
    Prints one JSON object:
    - freshness: when each data file was last built, from the file itself
    - files: per priority file, the last date in `next` and how many dates are still ahead
+   - summaries: files whose lede/status is older than their newest step, event or news item (scripts/freshness.mjs)
    - manifest: entries in v1/manifest.json whose size or checksum no longer matches the file, or that are not entries at all
    Usage: node scripts/status-data.mjs [today YYYY-MM-DD] */
 import fs from "node:fs";
@@ -9,6 +10,7 @@ import path from "node:path";
 import crypto from "node:crypto";
 import { fileURLToPath } from "node:url";
 import { readHeartbeats } from "./task-heartbeat.mjs";
+import { staleSummaries } from "./freshness.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const V1 = path.join(ROOT, "v1");
@@ -66,6 +68,10 @@ const reference = {
     return { files: xs.filter((l) => l.length).length, of: ((files && files.files) || []).length, newest: dates[dates.length - 1] || null, newestDays: ageDays(dates[dates.length - 1]) }; })(),
 };
 
+/* Files whose summary (lede, status) is older than their newest step, event or news item (scripts/freshness.mjs). */
+let pendingPress = []; try { pendingPress = JSON.parse(fs.readFileSync(path.join(ROOT, "data-cache", "press", "pending.json"), "utf8")); } catch { /* none */ }
+const summaries = staleSummaries({ files: (files && files.files) || [], updates: upd, press: read("press.json"), pending: pendingPress, today });
+
 const manifest = [];
 const man = read("manifest.json");
 if (!man || !man.files) manifest.push({ entry: "*", problem: "manifest.json missing or has no files map" });
@@ -86,4 +92,4 @@ try {
     .map((e) => ({ at: day(e.at), source: e.source, changes: (e.changes || []).map((c) => `${c.type}: ${c.name || c.slug}${c.commissioner ? " (" + c.commissioner + ")" : ""}`) }));
 } catch { /* nothing applied yet */ }
 
-console.log(JSON.stringify({ today, freshness, files: fileDates, reference, manifest, autonomy }));
+console.log(JSON.stringify({ today, freshness, files: fileDates, reference, summaries, manifest, autonomy }));

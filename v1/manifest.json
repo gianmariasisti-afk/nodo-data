@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-11-28T06:41:33.430Z",
+ "generated": "2026-11-29T04:31:40.486Z",
  "files": {
   "meps": {
    "path": "meps.json",
@@ -36,19 +36,19 @@
    "path": "activity/index.json",
    "description": "MEP activity: speeches, written questions, rapporteur and shadow roles (one file per MEP in activity/)",
    "bytes": 166,
-   "sha256": "78d397d642b47bf30f96e78ded2438216432372c203ee3b7d7be99e76023ebf0"
+   "sha256": "ae77ff2a1f1630218e1d6693f70445872b19e9f13af47dc1dc89051008a935fc"
   },
   "files": {
    "path": "files.json",
    "description": "Legislative files linked to MEPs, Commissioners, cabinet members and Council configurations",
-   "bytes": 227158,
-   "sha256": "bab0636d4e6386e53fcdf63d57dba2186bb6aa09dda9e0eb3e0d7c64674fa524"
+   "bytes": 230340,
+   "sha256": "2fe555d570ba6db36f127c907f3688e0a4843ad9104e374802e5724bafb2a5dc"
   },
   "updates": {
    "path": "updates/updates.json",
    "description": "Update stream for priority files: EP procedure events, Council dates, stage changes (also timelines.json and push-queue.json in the same folder)",
-   "bytes": 107751,
-   "sha256": "d4f413b62be581a60ac58422e5f5726942b1fb7c21117ac38f372a2b2c4296aa"
+   "bytes": 114169,
+   "sha256": "3091f93119469f152e53bb81b42e9b74f92bb5f7072ec0047f0ad231528a340f"
   },
   "minutes": {
    "path": "minutes.json",
@@ -71,8 +71,8 @@
   "auto": {
    "path": "auto-files.json",
    "description": "Auto pages: codecision files nodo does not follow, read weekly from the Legislative Observatory (shape of files.json entries, auto: true)",
-   "bytes": 548611,
-   "sha256": "e9ce22b2029aad865d73ec760966833f846ff3511d1f0d1d9782db63d1dc58f7"
+   "bytes": 547696,
+   "sha256": "38b816715ea0f2449dc28825c9e148fb584c4417a7fe3f5cc4a142398852848f"
   },
   "searchTerms": {
    "path": "search-terms.json",
@@ -85,6 +85,18 @@
    "description": "How each MEP voted in the committee responsible's final roll-call vote on nodo's files, from the reports on the Parliament's Open Data Portal",
    "bytes": 2179,
    "sha256": "20f42c7653ba347cbae2bd83a9f5b55e70e89d497dd4393b233088c9db950754"
+  },
+  "committeeSteps": {
+   "path": "committee-steps.json",
+   "description": "Dated committee steps ahead on nodo's files, from the committees' draft agendas and draft reports",
+   "bytes": 8191,
+   "sha256": "2afb41be0892257f9a29d41ae2f17970a4cdf993543161e41ea6a89ef9c473c4"
+  },
+  "offices": {
+   "path": "offices.json",
+   "description": "MEP offices (Brussels, Strasbourg) and accredited assistants, names only, from the MEP pages",
+   "bytes": 244474,
+   "sha256": "4054926790b907d2b1504cab78884e97e32d7b1027c22530e3bfee0c769d39d5"
   }
  }
 }

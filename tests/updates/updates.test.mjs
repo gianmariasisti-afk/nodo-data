@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { mkdtemp, cp, readFile, writeFile, rm } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { run, procedureId, procedureIds } from '../../scripts/build-updates.mjs';
+import { run, procedureId, procedureIds, normaliseProcedure } from '../../scripts/build-updates.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const FIX = path.join(here, 'fixtures');
@@ -225,4 +225,31 @@ test('a one-off server error is retried; a persistent one fails the file', async
     assert.equal(r3.failures.length, 1);
     assert.equal(m, 1, 'a 404 is not retried');
   } finally { await w.cleanup(); }
+});
+
+test('a trilogue mandate confirmed in plenary is one plain card that names the part', () => {
+  const file = { id: 'mff-2028-2034', procedure: '2025/0571(APP)', parts: [{ id: 'global-europe', short: 'Global Europe', procedure: '2025/0227(COD)' }] };
+  const act = (id, type, date = '2026-11-25') => ({ activity_id: id, activity_date: date, had_activity_type: `def/ep-activities/${type}` });
+  const proc = {
+    process_id: '2025-0227',
+    consists_of: [
+      act('2025-0227-DEC-PLEIN1-2026-11-25', 'PLENARY_ENDORSE_COMMITTEE_INTERINSTITUTIONAL_NEGOTIATIONS'),
+      act('MTG-PL-2026-11-25-PVCRE-ITM-8-3', 'PLENARY_VOTE'),
+      act('MTG-PL-2026-11-25-VOT-ITM-1', 'PLENARY_VOTE_RESULTS'),
+      act('2025-0227-DEC-ADCP-2026-10-19', 'COMMITTEE_ADOPTING_REPORT', '2026-10-19'),
+      act('X-2026-09-01', 'SOMETHING_NEW_FROM_THE_EP', '2026-09-01'),
+    ],
+  };
+  const ev = normaliseProcedure(file, proc, { pid: '2025-0227', main: false });
+  const on25 = ev.filter((e) => e.date === '2026-11-25');
+  assert.equal(on25.length, 1);
+  assert.equal(on25[0].title, 'Global Europe: trilogue mandate confirmed in plenary');
+  assert.equal(on25[0].kind, 'milestone');
+  assert.equal(on25[0].part, 'global-europe');
+  assert.ok(ev.some((e) => e.title === 'Global Europe: report adopted in committee'));
+  assert.ok(ev.some((e) => e.title === 'Global Europe: something new from the ep'));
+  // the main procedure of a file without parts keeps plain titles
+  const plain = normaliseProcedure({ id: 'x' }, { process_id: '2025-0001', consists_of: [act('a', 'PLENARY_VOTE')] }, { pid: '2025-0001' });
+  assert.equal(plain[0].title, 'Plenary vote');
+  assert.equal(plain[0].part, undefined);
 });

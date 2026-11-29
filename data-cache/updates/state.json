@@ -1654,7 +1654,9 @@
     "kids-act:ep:2026-0286-NMSR-256859-2026-11-26": true,
     "environmental-omnibus:ep:2025-0391-DEC-DCPL-2026-11-25": true,
     "environmental-omnibus:ep:2025-0391-DEC-REFBAK-2026-11-25": true,
-    "environmental-omnibus:ep:2025-0395-NMCP-257043-JURI-2026-11-18": true
+    "environmental-omnibus:ep:2025-0395-NMCP-257043-JURI-2026-11-18": true,
+    "mff-2028-2034:next:2026-12-17:6d6556": true,
+    "industrial-accelerator-act:next:2026-12-03:2c6dde": true
   },
   "seeded": {
     "mff-2028-2034": true,

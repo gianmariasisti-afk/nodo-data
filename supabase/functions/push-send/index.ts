@@ -101,14 +101,18 @@ async function loadUpdates(db: ReturnType<typeof createClient>, write: boolean) 
   }
 
   // First-seen times: new ids get now; on the very first run everything is seeded as old.
+  // All of push_seen is read in pages of 1000. (Until 28 Nov 2026 it asked for the ids in batches of 300 with
+  // .in(): ids run to 65 characters, so each request address was about 10 KB and failed before reaching the
+  // database: the scheduled runs answered 500, as seen on 27 Nov; the last notification logged went out on 24 Nov.)
   const ids = items.map((x) => x.id);
   const seen = new Map<string, string>();
-  for (let i = 0; i < ids.length; i += 300) {
-    const { data, error } = await db.from("push_seen").select("id, first_seen").in("id", ids.slice(i, i + 300));
+  for (let from = 0; ; from += 1000) {
+    const { data, error } = await db.from("push_seen").select("id, first_seen").order("id").range(from, from + 999);
     if (error) throw error;
     (data || []).forEach((r: { id: string; first_seen: string }) => seen.set(r.id, r.first_seen));
+    if (!data || data.length < 1000) break;
   }
-  const { count } = await db.from("push_seen").select("id", { count: "exact", head: true });
+  const count = seen.size;
   const stamp = count ? new Date().toISOString() : "2000-01-01T00:00:00Z";
   const fresh = ids.filter((id) => !seen.has(id));
   if (write && fresh.length) {
