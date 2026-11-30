@@ -1767,7 +1767,8 @@
     "biotech-act:next:2026-11-25:a5871d": true,
     "mff-2028-2034:next:2026-11-26:294cc9": true,
     "industrial-accelerator-act:next:2026-11-27:759f6d": true,
-    "military-mobility:next:2026-11-27:b67ccc": true
+    "military-mobility:next:2026-11-27:b67ccc": true,
+    "digital-euro:next:2026-11-30:7a5c09": true
   },
   "seededProcs": {
     "2025-0571": true,

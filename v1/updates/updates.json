@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T00:00:00Z",
+  "generatedAt": "2026-11-30T00:00:00Z",
   "events": [
     {
       "id": "cap-2028-2034:next:2027-01-27:7e2fa2",
@@ -3956,20 +3956,6 @@
       "kind": "milestone",
       "title": "Performance: committee opinions adopted",
       "count": 2,
-      "push": false
-    },
-    {
-      "id": "tech-sovereignty-package:ep:2026-0139-NMCP-256979-ITRE-2026-08-31",
-      "fileId": "tech-sovereignty-package",
-      "date": "2026-08-31",
-      "source": "ep",
-      "proc": "2026-0139",
-      "part": "chips-act-2",
-      "kind": "people",
-      "title": "Chips Act 2.0: rapporteur named",
-      "personId": "256979",
-      "group": "EPP",
-      "committee": "ITRE",
       "push": false
     }
   ]
