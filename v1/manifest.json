@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-11-30T06:41:42.109Z",
+ "generated": "2026-11-30T08:27:41.104Z",
  "files": {
   "meps": {
    "path": "meps.json",
@@ -17,8 +17,8 @@
   "calendar": {
    "path": "calendar.json",
    "description": "Parliament calendar: plenary, committee and group weeks",
-   "bytes": 3111,
-   "sha256": "184ead0052939f0187a3e45ed15c0e13154bea92b4ed584f03402edb79524fea"
+   "bytes": 3110,
+   "sha256": "5681608b365de48c5ab78089b484d79d2d117db5bb6531801664399c3e9bac8a"
   },
   "council": {
    "path": "council.json",
@@ -41,8 +41,8 @@
   "files": {
    "path": "files.json",
    "description": "Legislative files linked to MEPs, Commissioners, cabinet members and Council configurations",
-   "bytes": 230340,
-   "sha256": "2fe555d570ba6db36f127c907f3688e0a4843ad9104e374802e5724bafb2a5dc"
+   "bytes": 238300,
+   "sha256": "63baa5aa7f6794863e26c809290bdd5049f8a263e22a906ca862ce4cc5ad4c9a"
   },
   "updates": {
    "path": "updates/updates.json",
@@ -71,8 +71,8 @@
   "auto": {
    "path": "auto-files.json",
    "description": "Auto pages: codecision files nodo does not follow, read weekly from the Legislative Observatory (shape of files.json entries, auto: true)",
-   "bytes": 547696,
-   "sha256": "38b816715ea0f2449dc28825c9e148fb584c4417a7fe3f5cc4a142398852848f"
+   "bytes": 544359,
+   "sha256": "eb3d21196dd79ecd6f95e65acdb14e50ddde7f482a830f4ae9b85dcb2c729bf8"
   },
   "searchTerms": {
    "path": "search-terms.json",
