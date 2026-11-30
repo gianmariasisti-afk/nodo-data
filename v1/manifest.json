@@ -23,8 +23,8 @@
   "council": {
    "path": "council.json",
    "description": "Council of the EU: configurations, meetings, presidency rotation, voting weights",
-   "bytes": 85776,
-   "sha256": "50460e753b7b08c63fd0e78ff9b959059897923ba2d814a88f7e82fbc24417e6"
+   "bytes": 86047,
+   "sha256": "1809057f700b7c99d9b459ff132ccc4e7b8b6a1f4c0eb712b5de855cc7bd87fd"
   },
   "agenda": {
    "path": "agenda.json",
