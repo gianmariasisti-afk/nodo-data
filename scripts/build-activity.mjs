@@ -402,12 +402,37 @@ for (const [id, r] of Object.entries(dCache)) {
   }
 }
 
+/* Guard the speeches before anything is written. On 1 Dec 2026 the API answered without errors but returned
+   2,207 speeches instead of 34,399, and the collapsed lists were published. Speeches only accumulate during a term, so:
+   - an MEP whose fresh list is empty while the previous file had speeches keeps the previous ones;
+   - if the fresh total still falls below 80% of the previous run, the whole stage counts as failed: every MEP keeps
+     the previous speeches and the run fails, which opens the issue. */
+const prevFiles = new Map();
+for (const m of MEPS) prevFiles.set(String(m.id), await readJson(path.join(OUT, String(m.id) + ".json"), null));
+const prevSpeeches = (id) => ((prevFiles.get(id) && prevFiles.get(id).items) || []).filter((x) => x.type === "speech").length;
+if (okStage.speech) {
+  let emptied = 0, fresh = 0, before = 0;
+  for (const m of MEPS) {
+    const id = String(m.id), p = prevSpeeches(id);
+    before += p;
+    if (speechFailed.has(id)) { fresh += p; continue; }
+    if (items.get(id).speech.length === 0 && p > 0) { speechFailed.add(id); emptied++; fresh += p; continue; }
+    fresh += items.get(id).speech.length;
+  }
+  if (emptied) log(`speeches: ${emptied} MEPs came back empty, previous speeches kept`);
+  if (ids.size > 100 && before > 0 && fresh < before * 0.8) {
+    okStage.speech = false;
+    stageErr.speech = `speeches fell from ${before} to ${fresh}; previous speeches kept for every MEP`;
+    log("speeches stage rejected:", stageErr.speech);
+  }
+}
+
 /* write per-MEP files, keeping the previous items of a stage that failed */
 let changed = 0, total = { speech: 0, question: 0, role: 0 };
 const cmp = (a, b) => (a.date && b.date ? (a.date < b.date ? 1 : a.date > b.date ? -1 : 0) : a.date ? -1 : b.date ? 1 : 0);
 for (const m of MEPS) {
   const id = String(m.id), f = path.join(OUT, id + ".json");
-  const prev = await readJson(f, null), it = items.get(id);
+  const prev = prevFiles.get(id), it = items.get(id);
   const keep = (stage, type) => (okStage[stage] && !(stage === "speech" && speechFailed.has(id)) ? it[stage] : ((prev && prev.items) || []).filter((x) => (stage === "role" ? x.type === "opinion" || x.type === "report" : x.type === type)));
   const all = [...keep("speech", "speech"), ...keep("question", "question"), ...keep("role")].sort(cmp);
   total.speech += all.filter((x) => x.type === "speech").length; total.question += all.filter((x) => x.type === "question").length; total.role += all.filter((x) => x.role && x.type !== "speech").length;
