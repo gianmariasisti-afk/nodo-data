@@ -1,33 +1,6 @@
 {
- "run": "2026-11-30T17:17:29.017Z",
+ "run": "2026-12-01T05:17:22.930Z",
  "sessions": {
-  "2026-11-23": {
-   "days": {
-    "2026-11-23": {
-     "status": 200,
-     "activities": 11
-    },
-    "2026-11-24": {
-     "status": 200,
-     "activities": 26
-    },
-    "2026-11-25": {
-     "status": 200,
-     "activities": 44
-    },
-    "2026-11-26": {
-     "status": 200,
-     "activities": 17
-    }
-   },
-   "types": {
-    "def/ep-activities/MEETING_PART": 28,
-    "def/ep-activities/PLENARY_DEBATE": 31,
-    "def/ep-activities/PLENARY_VOTE": 39
-   },
-   "items": 70,
-   "unchanged": true
-  },
   "2026-12-14": {
    "days": {
     "2026-12-14": {
