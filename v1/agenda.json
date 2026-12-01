@@ -1886,79 +1886,483 @@
   },
   "2026-12-14": {
    "stage": "draft",
-   "updated": "2026-11-26",
+   "updated": "2026-12-01",
    "link": "https://www.europarl.europa.eu/plenary/en/agendas.html",
    "src": {
     "api": "foreseen-activities",
-    "sha256": "e79185a5f9f702492dfb3065ef0cd5d4e649fa460b7f6161681cb475fe7325f4"
+    "sha256": "d5baceb50ea385b38c524c14a1e3a0ce06c7e6114c0fbc7b74fe43260c4d81aa"
    },
    "days": {
     "2026-12-14": [
      {
       "time": "17:00–20:00",
-      "type": "other",
-      "title": ""
+      "type": "debate",
+      "title": "One-minute speeches (Rule 179)"
+     },
+     {
+      "time": "17:00–20:00",
+      "type": "debate",
+      "title": "EU rare disease action plan",
+      "sub": "2025/2130(INL)",
+      "rapporteur": "Nicolás González Casares",
+      "rapporteurs": [
+       "197718"
+      ],
+      "committee": "SANT"
+     },
+     {
+      "time": "17:00–20:00",
+      "type": "debate",
+      "title": "Resumption of session and order of business"
      }
     ],
     "2026-12-15": [
      {
       "time": "09:00–11:50",
       "type": "other",
-      "title": ""
+      "title": "Joint Debate - Automotive package"
      },
      {
       "time": "12:00–12:30",
       "type": "other",
-      "title": ""
+      "title": "Award of the Sakharov Prize"
      },
      {
       "time": "12:30–13:30",
-      "type": "other",
-      "title": ""
+      "type": "votes",
+      "title": "CO2 emission performance standards for new light duty vehicles and vehicle labelling",
+      "sub": "C10-0355/2025 · A10-0315/2026 · ***I",
+      "rapporteur": "Massimiliano Salini",
+      "rapporteurs": [
+       "125670"
+      ],
+      "committee": "ENVI"
+     },
+     {
+      "time": "12:30–13:30",
+      "type": "votes",
+      "title": "Restoration of the rule of law and fundamental values of the Union in Hungary (following the 2026 parliamentary elections)",
+      "sub": "2026/2946(RSP)"
+     },
+     {
+      "time": "12:30–13:30",
+      "type": "votes",
+      "title": "Exemption of certain N2 electric vehicles from the requirement to install and use a speed limitation device (Omnibus IX on automotive)",
+      "sub": "C10-0356/2025 · A10-0285/2026 · ***I",
+      "rapporteur": "Merja Kyllönen",
+      "rapporteurs": [
+       "124736"
+      ],
+      "committee": "TRAN"
+     },
+     {
+      "time": "12:30–13:30",
+      "type": "votes",
+      "title": "Clean corporate vehicles",
+      "sub": "C10-0357/2025 · A10-0316/2026 · ***I",
+      "rapporteur": "Tiemo Wölken, François Kalfon",
+      "rapporteurs": [
+       "185619",
+       "256908"
+      ],
+      "committee": "ENVI"
+     },
+     {
+      "time": "12:30–13:30",
+      "type": "votes",
+      "title": "Competitiveness of the banking sector in the European Union",
+      "sub": "2026/2112(INI)",
+      "rapporteur": "Isabel Benjumea Benjumea",
+      "rapporteurs": [
+       "197679"
+      ],
+      "committee": "ECON"
+     },
+     {
+      "time": "12:30–13:30",
+      "type": "votes",
+      "title": "Directive on payment services in the Internal Market",
+      "sub": "C10-0285/2026 · ***II",
+      "rapporteur": "Morten Løkkegaard",
+      "rapporteurs": [
+       "96709"
+      ],
+      "committee": "ECON"
+     },
+     {
+      "time": "12:30–13:30",
+      "type": "votes",
+      "title": "(ECON 07/12) Appointment of a Member of the Executive Board of the European Central Bank"
+     },
+     {
+      "time": "12:30–13:30",
+      "type": "votes",
+      "title": "(ECON 07/12) Appointment of a Member of the Executive Board of the European Central Bank"
+     },
+     {
+      "time": "12:30–13:30",
+      "type": "votes",
+      "title": "Simplification of some requirements and reduction of administrative burden in the areas of batteries and industrial emissions reporting (Omnibus VIII on environmental legislation)",
+      "sub": "C10-0334/2025 · ***I",
+      "rapporteur": "Susana Solís Pérez",
+      "rapporteurs": [
+       "197784"
+      ],
+      "committee": "ENVI"
+     },
+     {
+      "time": "12:30–13:30",
+      "type": "votes",
+      "title": "Deliberations of the Committee on Petitions in 2025",
+      "sub": "2026/2072(INI)",
+      "rapporteur": "Nils Ušakovs",
+      "rapporteurs": [
+       "197810"
+      ],
+      "committee": "PETI"
+     },
+     {
+      "time": "12:30–13:30",
+      "type": "votes",
+      "title": "Texts on which debate is closed"
+     },
+     {
+      "time": "12:30–13:30",
+      "type": "votes",
+      "title": "(ECON 07/12) Appointment of the President of the European Central Bank"
+     },
+     {
+      "time": "12:30–13:30",
+      "type": "votes",
+      "title": "(possibly) Votes on requests for urgent procedure (Rule 170)"
+     },
+     {
+      "time": "12:30–13:30",
+      "type": "votes",
+      "title": "Revised heat and fuel benchmark values for 2026-2030",
+      "sub": "C10-0189/2026 · A10-0276/2026 · ***I",
+      "rapporteur": "Adam Jarubas",
+      "rapporteurs": [
+       "197517"
+      ],
+      "committee": "ENVI"
+     },
+     {
+      "time": "12:30–13:30",
+      "type": "votes",
+      "title": "Regulation on payment services in the Internal Market",
+      "sub": "C10-0284/2026 · ***II",
+      "rapporteur": "René Repasi",
+      "rapporteurs": [
+       "229839"
+      ],
+      "committee": "ECON"
+     },
+     {
+      "time": "12:30–13:30",
+      "type": "votes",
+      "title": "Simplification of technical requirements and testing procedures for motor vehicles (Omnibus IX on automotive)",
+      "sub": "C10-0354/2025 · A10-0303/2026 · ***I",
+      "rapporteur": "Michael Bloss, Andreas Schwab, Merja Kyllönen",
+      "rapporteurs": [
+       "197449",
+       "28223",
+       "124736"
+      ],
+      "committee": "ENVI"
+     },
+     {
+      "time": "12:30–13:30",
+      "type": "votes",
+      "title": "Simplification of some requirements and reduction of administrative burden in waste and industrial emissions legislation (Omnibus VIII on environmental legislation)",
+      "sub": "C10-0336/2025 · ***I",
+      "rapporteur": "Susana Solís Pérez",
+      "rapporteurs": [
+       "197784"
+      ],
+      "committee": "ENVI"
+     },
+     {
+      "time": "12:30–13:30",
+      "type": "votes",
+      "title": "Combating the sexual abuse and sexual exploitation of children and child sexual abuse material. Recast",
+      "sub": "C9-0028/2024 · A10-0097/2025 · ***I",
+      "rapporteur": "Jeroen Lenaers",
+      "rapporteurs": [
+       "95074"
+      ],
+      "committee": "LIBE"
      },
      {
       "time": "13:30–15:00",
-      "type": "other",
-      "title": ""
+      "type": "debate",
+      "title": "Maritime transport: monitoring, reporting and verification and alignment with revisions of the EU Emissions Trading System",
+      "sub": "C10-0190/2026 · ***I",
+      "rapporteur": "Peter Liese",
+      "rapporteurs": [
+       "1927"
+      ],
+      "committee": "ENVI"
+     },
+     {
+      "time": "13:30–15:00",
+      "type": "debate",
+      "title": "EU Emissions Trading System and market stability reserve: competitiveness and cost-effective decarbonisation",
+      "sub": "C10-0188/2026 · ***I",
+      "rapporteur": "Peter Liese",
+      "rapporteurs": [
+       "1927"
+      ],
+      "committee": "ENVI"
      },
      {
       "time": "15:00–20:00",
-      "type": "other",
-      "title": ""
+      "type": "debate",
+      "title": "Question Time (VPC/HR)"
+     },
+     {
+      "time": "15:00–20:00",
+      "type": "debate",
+      "title": "Question Time (Commission)"
+     },
+     {
+      "time": "15:00–20:00",
+      "type": "debate",
+      "title": "Scrutiny session"
+     },
+     {
+      "time": "15:00–20:00",
+      "type": "debate",
+      "title": "Explanations of votes"
+     },
+     {
+      "time": "15:00–20:00",
+      "type": "debate",
+      "title": "Debate on foreign affairs issues in the presence of the Vice-President of the Commission/High Representative of the Union for Foreign Affairs and Security Policy (to be defined)"
      }
     ],
     "2026-12-16": [
      {
       "time": "09:00–11:50",
-      "type": "other",
-      "title": ""
+      "type": "debate",
+      "title": "Preparation of the European Council meeting 17-18 December 2026",
+      "sub": "2026/2976(RSP)"
      },
      {
       "time": "12:00–13:00",
-      "type": "other",
-      "title": ""
+      "type": "votes",
+      "title": "Simplifying and reducing the burden of the rules on medical devices and in vitro diagnostic medical devices",
+      "sub": "C10-0360/2025 · ***I",
+      "rapporteur": "Oliver Schenk",
+      "rapporteurs": [
+       "256979"
+      ],
+      "committee": "SANT"
+     },
+     {
+      "time": "12:00–13:00",
+      "type": "votes",
+      "title": "2000 Hague Convention on the International Protection of Adults: authorisation for certain Member States to become parties",
+      "sub": "C10-0231/2026 · ***",
+      "rapporteur": "Jana Toom",
+      "rapporteurs": [
+       "124700"
+      ],
+      "committee": "JURI"
+     },
+     {
+      "time": "12:00–13:00",
+      "type": "votes",
+      "title": "Dock dues scheme in the French outermost regions",
+      "sub": "C10-0253/2026 · *",
+      "rapporteur": "Gabriella Gerzsenyi",
+      "rapporteurs": [
+       "256866"
+      ],
+      "committee": "REGI"
+     },
+     {
+      "time": "12:00–13:00",
+      "type": "votes",
+      "title": "Texts on which debate is closed"
+     },
+     {
+      "time": "12:00–13:00",
+      "type": "votes",
+      "title": "Suspending the application of the rules on extended producer responsibility for batteries and waste batteries and packaging and packaging waste (Omnibus VIII on environmental legislation)",
+      "sub": "C10-0335/2025 · A10-0266/2026 · ***I",
+      "rapporteur": "Ingeborg Ter Laak",
+      "rapporteurs": [
+       "256968"
+      ],
+      "committee": "ENVI"
+     },
+     {
+      "time": "12:00–13:00",
+      "type": "votes",
+      "title": "EU-UK agreement in respect of Gibraltar",
+      "sub": "C10-0186/2026 · ***",
+      "rapporteur": "Thijs Reuten, Nina Carberry",
+      "rapporteurs": [
+       "218347",
+       "257296"
+      ],
+      "committee": "AFET"
+     },
+     {
+      "time": "12:00–13:00",
+      "type": "votes",
+      "title": "The International Court of Justice’s judgment on Myanmar",
+      "sub": "2026/3002(RSP)"
+     },
+     {
+      "time": "12:00–13:00",
+      "type": "votes",
+      "title": "Introducing a book-and-claim mechanism for aviation",
+      "sub": "2026/2040(INI)",
+      "rapporteur": "Jan-Christoph Oetjen",
+      "rapporteurs": [
+       "197432"
+      ],
+      "committee": "TRAN"
+     },
+     {
+      "time": "12:00–13:00",
+      "type": "votes",
+      "title": "Recommendation to the Council on EU priorities for the 71st session of the UN Commission on the Status of Women",
+      "sub": "2026/2124(INI)",
+      "rapporteur": "Giusi Princi",
+      "rapporteurs": [
+       "257128"
+      ],
+      "committee": "FEMM"
+     },
+     {
+      "time": "12:00–13:00",
+      "type": "votes",
+      "title": "Evaluating the successes achieved and lessons learned from EU enlargements since 2004 in the implementation of the EU budget",
+      "sub": "A10-0306/2026 · 2025/2071(INI)",
+      "rapporteur": "Tomáš Zdechovský",
+      "rapporteurs": [
+       "124713"
+      ],
+      "committee": "CONT"
      },
      {
       "time": "13:00–20:00",
-      "type": "other",
-      "title": ""
+      "type": "debate",
+      "title": "Future revision of the EPPO Regulation",
+      "sub": "A10-0317/2026 · 2026/2125(INL)",
+      "rapporteur": "Gilles Boyer, Raquel García Hermida-Van Der Walle",
+      "rapporteurs": [
+       "197577",
+       "256970"
+      ],
+      "committee": "CONT"
+     },
+     {
+      "time": "13:00–20:00",
+      "type": "debate",
+      "title": "Explanations of votes"
+     },
+     {
+      "time": "13:00–20:00",
+      "type": "debate",
+      "title": "Topical debate requested by a political group (S&D) (Rule 169)"
+     },
+     {
+      "time": "13:00–20:00",
+      "type": "debate",
+      "title": "Debates on cases of breaches of human rights, democracy and the rule of law (Rule 150)"
      }
     ],
     "2026-12-17": [
      {
       "time": "09:00–11:50",
-      "type": "other",
-      "title": ""
+      "type": "debate",
+      "title": "EU–Indonesia Comprehensive Economic Partnership Agreement",
+      "sub": "C10-0316/2026 · ***",
+      "rapporteur": "Iuliu Winkler",
+      "rapporteurs": [
+       "39725"
+      ],
+      "committee": "INTA"
+     },
+     {
+      "time": "09:00–11:50",
+      "type": "debate",
+      "title": "EU–Indonesia Comprehensive Economic Partnership Agreement (Interim report)",
+      "sub": "2026/0182R(NLE)",
+      "rapporteur": "Iuliu Winkler",
+      "rapporteurs": [
+       "39725"
+      ],
+      "committee": "INTA"
+     },
+     {
+      "time": "09:00–11:50",
+      "type": "debate",
+      "title": "EU–Indonesia Investment Protection Agreement",
+      "sub": "C10-0315/2026 · ***",
+      "rapporteur": "Iuliu Winkler",
+      "rapporteurs": [
+       "39725"
+      ],
+      "committee": "INTA"
      },
      {
       "time": "12:00–14:00",
-      "type": "other",
-      "title": ""
+      "type": "votes",
+      "title": "Strategic political relations with Australia – potential for deeper ties in the face of a volatile international order",
+      "sub": "A10-0307/2026 · 2026/2034(INI)",
+      "rapporteur": "Željana Zovko",
+      "rapporteurs": [
+       "185341"
+      ],
+      "committee": "AFET"
+     },
+     {
+      "time": "12:00–14:00",
+      "type": "votes",
+      "title": "The need to strengthen the position of older persons in the European Union by addressing the challenges they face in accessing age-related benefits across Member States",
+      "sub": "2026/2788(RSP)"
+     },
+     {
+      "time": "12:00–14:00",
+      "type": "votes",
+      "title": "EU-Korea Digital Trade Agreement (Resolution)",
+      "sub": "2025/0273M(NLE)",
+      "rapporteur": "Lina Gálvez",
+      "rapporteurs": [
+       "197702"
+      ],
+      "committee": "INTA"
+     },
+     {
+      "time": "12:00–14:00",
+      "type": "votes",
+      "title": "EU-Korea Digital Trade Agreement",
+      "sub": "C10-0143/2026 · ***",
+      "rapporteur": "Lina Gálvez",
+      "rapporteurs": [
+       "197702"
+      ],
+      "committee": "INTA"
+     },
+     {
+      "time": "12:00–14:00",
+      "type": "votes",
+      "title": "Texts on which debate is closed"
      },
      {
       "time": "15:00–16:00",
-      "type": "other",
-      "title": ""
+      "type": "debate",
+      "title": "Major interpellations (Rule 145)"
+     },
+     {
+      "time": "15:00–16:00",
+      "type": "debate",
+      "title": "Explanations of votes"
      }
     ]
    }
