@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-26T08:59:33.649Z",
+ "generated": "2026-12-01T08:52:51.091Z",
  "windowDays": 30,
  "maxPerFile": 3,
  "files": {
@@ -105,6 +105,19 @@
   ],
   "digital-omnibus-data": [
    {
+    "id": "b342bdc537",
+    "date": "2026-11-10",
+    "source": "MLex",
+    "inst": "press",
+    "kind": "press",
+    "text": "MLex reports that IMCO's opinion on the Digital Omnibus recommends exempting cloud providers from some switching obligations for certain older contracts.",
+    "url": "https://www.mlex.com/mlex/articles/2548297",
+    "people": [],
+    "stage": false,
+    "paywall": true,
+    "added": "2026-12-01"
+   },
+   {
     "id": "ad2f447303",
     "date": "2026-10-21",
     "source": "Council press release",
@@ -116,6 +129,23 @@
     "people": [],
     "paywall": false,
     "added": "2026-10-28"
+   }
+  ],
+  "food-feed-omnibus": [
+   {
+    "id": "35c8cf73e1",
+    "date": "2026-11-24",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports that rapporteurs and shadows on the omnibus pesticide rules found no compromise on 23 November. They are to meet again on 14 December; a joint AGRI-ENVI vote could follow in January or February 2027.",
+    "url": "https://agenceurope.eu/en/bulletin/article/13989/36/meps-vote-on-pesticide-authorisation-rules-postponed-until-early-2027",
+    "people": [
+     "ep:96787"
+    ],
+    "stage": false,
+    "paywall": true,
+    "added": "2026-12-01"
    }
   ],
   "grids-package": [
@@ -147,6 +177,19 @@
    }
   ],
   "industrial-accelerator-act": [
+   {
+    "id": "849405c334",
+    "date": "2026-11-24",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports that the Irish Presidency submitted a fourth Industrial Accelerator Act compromise on 23 November, to be discussed in the working party on 27 November. Ministers are to hold a policy debate on 3 December.",
+    "url": "https://agenceurope.eu/en/bulletin/article/13989/8/eu-council-irish-presidency-launches-final-industrial-accelerator-negotiations-ahead-of-ministerial-debate-on-3-december",
+    "people": [],
+    "stage": false,
+    "paywall": true,
+    "added": "2026-12-01"
+   },
    {
     "id": "278d7f2491",
     "date": "2026-11-10",
@@ -236,6 +279,35 @@
    }
   ],
   "mff-2028-2034": [
+   {
+    "id": "e686738fd1",
+    "date": "2026-11-25",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports that Parliament confirmed the ITRE mandate on the European Competitiveness Fund on 25 November by 386 votes to 252, with 23 abstentions, after a challenge led by the PfE group.",
+    "url": "https://agenceurope.eu/en/bulletin/article/13990/8/opening-defence-funds-to-all-third-countries-european-parliament-mandate-on-european-competitiveness-fund-confirmed",
+    "people": [
+     "ep:28226",
+     "ep:124784"
+    ],
+    "stage": true,
+    "paywall": true,
+    "added": "2026-12-01"
+   },
+   {
+    "id": "1e1c6749e8",
+    "date": "2026-11-24",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports that the leaders of Poland, Czechia, Hungary and Slovakia called Costa's negotiating box unacceptable on 23 November and plan to coordinate on cohesion and CAP funding.",
+    "url": "https://agenceurope.eu/en/bulletin/article/13989/4/mff-2028-2034-peter-magyar-warns-antonio-costa-that-26-and-27-november-european-council-will-be-completely-pointless-for-budget-talks",
+    "people": [],
+    "stage": false,
+    "paywall": true,
+    "added": "2026-12-01"
+   },
    {
     "id": "6ee40b6927",
     "date": "2026-11-22",

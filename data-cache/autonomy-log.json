@@ -216,5 +216,77 @@
     "check": "headline announces the 11 Nov Coreper step; text states it as done (tense rule); failed second look on 26 Nov"
    }
   ]
+ },
+ {
+  "at": "2026-12-01T08:52:47.716Z",
+  "source": "press",
+  "changes": [
+   {
+    "type": "published",
+    "name": "digital-omnibus-data: MLex 2026-11-10",
+    "url": "https://www.mlex.com/mlex/articles/2548297",
+    "check": "verified on two runs"
+   },
+   {
+    "type": "published",
+    "name": "industrial-accelerator-act: Agence Europe 2026-11-24",
+    "url": "https://agenceurope.eu/en/bulletin/article/13989/8/eu-council-irish-presidency-launches-final-industrial-accelerator-negotiations-ahead-of-ministerial-debate-on-3-december",
+    "check": "verified on two runs"
+   },
+   {
+    "type": "published",
+    "name": "mff-2028-2034: Agence Europe 2026-11-25",
+    "url": "https://agenceurope.eu/en/bulletin/article/13990/8/opening-defence-funds-to-all-third-countries-european-parliament-mandate-on-european-competitiveness-fund-confirmed",
+    "check": "verified on two runs"
+   },
+   {
+    "type": "published",
+    "name": "mff-2028-2034: Agence Europe 2026-11-24",
+    "url": "https://agenceurope.eu/en/bulletin/article/13989/4/mff-2028-2034-peter-magyar-warns-antonio-costa-that-26-and-27-november-european-council-will-be-completely-pointless-for-budget-talks",
+    "check": "verified on two runs"
+   },
+   {
+    "type": "published",
+    "name": "food-feed-omnibus: Agence Europe 2026-11-24",
+    "url": "https://agenceurope.eu/en/bulletin/article/13989/36/meps-vote-on-pesticide-authorisation-rules-postponed-until-early-2027",
+    "check": "verified on two runs"
+   },
+   {
+    "type": "dropped",
+    "name": "biotech-act: Euractiv (5b18535552)",
+    "url": "https://www.rapporteur.com/news/ireland-drops-cross-border-trials-language-from-biotech-act-draft/",
+    "check": "not submitted again by 2 later runs"
+   },
+   {
+    "type": "dropped",
+    "name": "kids-act: Euractiv (43f07c467a)",
+    "url": "https://www.rapporteur.com/news/interview-kids-act-rapporteur-expects-backing-for-under-15s-ban/",
+    "check": "not submitted again by 2 later runs"
+   },
+   {
+    "type": "dropped",
+    "name": "mff-2028-2034: Agence Europe (efa661a8ff)",
+    "url": "https://agenceurope.eu/en/bulletin/article/13987/2/mff-2028-2034-germany-france-european-parliament-antonio-costas-compromise-proposal-draws-a-range-of-criticism",
+    "check": "failed its second look"
+   },
+   {
+    "type": "dropped",
+    "name": "industrial-accelerator-act: MLex (ae22631b5c)",
+    "url": "https://www.mlex.com/mlex/articles/2548982",
+    "check": "failed its second look"
+   },
+   {
+    "type": "dropped",
+    "name": "mff-2028-2034: Agence Europe (37dbac2bfc)",
+    "url": "https://agenceurope.eu/en/bulletin/article/13990/28/mff-2028-2034-meps-welcome-package-of-new-own-resources-proposed-by-antonio-costa",
+    "check": "failed its second look"
+   },
+   {
+    "type": "dropped",
+    "name": "cap-2028-2034: Agence Europe (0c3c4978cd)",
+    "url": "https://agenceurope.eu/en/bulletin/article/13990/24/european-parliament-negotiators-call-for-additional-eur93-billion-for-cap-2028-2034",
+    "check": "failed its second look"
+   }
+  ]
  }
 ]

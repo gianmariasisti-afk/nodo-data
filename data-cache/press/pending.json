@@ -1,221 +1,5 @@
 [
  {
-  "id": "5b18535552",
-  "firstSeen": "2026-11-19",
-  "item": {
-   "file": "biotech-act",
-   "date": "2026-11-17",
-   "source": "Euractiv",
-   "inst": "press",
-   "kind": "press",
-   "text": "Euractiv reports that the Irish Presidency dropped language on cross-border clinical trials from its Biotech Act draft. EU countries are split over how to help patients join trials abroad.",
-   "url": "https://www.rapporteur.com/news/ireland-drops-cross-border-trials-language-from-biotech-act-draft/",
-   "people": [],
-   "stage": false,
-   "paywall": false
-  },
-  "missed": 1,
-  "lastMissed": "2026-11-30"
- },
- {
-  "id": "43f07c467a",
-  "firstSeen": "2026-11-19",
-  "item": {
-   "file": "kids-act",
-   "date": "2026-11-17",
-   "source": "Euractiv",
-   "inst": "press",
-   "kind": "press",
-   "text": "Euractiv reports that Laura Ballarín Cereza (S&D), rapporteur on the KIDS Act, expects backing for a ban for under-15s. She also wants age limits for risky AI systems.",
-   "url": "https://www.rapporteur.com/news/interview-kids-act-rapporteur-expects-backing-for-under-15s-ban/",
-   "people": [
-    "ep:247735"
-   ],
-   "stage": false,
-   "paywall": false
-  },
-  "missed": 1,
-  "lastMissed": "2026-11-30"
- },
- {
-  "id": "efa661a8ff",
-  "firstSeen": "2026-11-23",
-  "item": {
-   "file": "mff-2028-2034",
-   "date": "2026-11-22",
-   "source": "Agence Europe",
-   "inst": "press",
-   "kind": "press",
-   "text": "Agence Europe reports that co-rapporteur Siegfried Mureşan called Costa's proposal unacceptable. Germany, the Netherlands and Sweden said it is still too large, and France called it very disappointing.",
-   "url": "https://agenceurope.eu/en/bulletin/article/13987/2/mff-2028-2034-germany-france-european-parliament-antonio-costas-compromise-proposal-draws-a-range-of-criticism",
-   "people": [
-    "ep:124802"
-   ],
-   "stage": false,
-   "paywall": true
-  },
-  "missed": 1,
-  "lastMissed": "2026-11-30"
- },
- {
-  "id": "ae22631b5c",
-  "firstSeen": "2026-11-23",
-  "item": {
-   "file": "industrial-accelerator-act",
-   "date": "2026-11-11",
-   "source": "MLex",
-   "inst": "press",
-   "kind": "press",
-   "text": "MLex reports that Parliament's committee vote on the Industrial Accelerator Act is set for 1 December, with compromises on the main political questions not yet agreed. Anna Cavazzini said the EPP is engaging constructively.",
-   "url": "https://www.mlex.com/mlex/articles/2548982",
-   "people": [
-    "ep:86793"
-   ],
-   "stage": false,
-   "paywall": true
-  },
-  "missed": 1,
-  "lastMissed": "2026-11-30"
- },
- {
-  "id": "b342bdc537",
-  "firstSeen": "2026-11-24",
-  "item": {
-   "file": "digital-omnibus-data",
-   "date": "2026-11-10",
-   "source": "MLex",
-   "inst": "press",
-   "kind": "press",
-   "text": "MLex reports that IMCO's opinion on the Digital Omnibus recommends exempting cloud providers from some switching obligations for certain older contracts.",
-   "url": "https://www.mlex.com/mlex/articles/2548297",
-   "people": [],
-   "stage": false,
-   "paywall": true
-  },
-  "missed": 1,
-  "lastMissed": "2026-11-30"
- },
- {
-  "id": "849405c334",
-  "firstSeen": "2026-11-26",
-  "item": {
-   "file": "industrial-accelerator-act",
-   "date": "2026-11-24",
-   "source": "Agence Europe",
-   "inst": "press",
-   "kind": "press",
-   "text": "Agence Europe reports that the Irish Presidency submitted a fourth Industrial Accelerator Act compromise on 23 November, to be discussed in the working party on 27 November. Ministers are to hold a policy debate on 3 December.",
-   "url": "https://agenceurope.eu/en/bulletin/article/13989/8/eu-council-irish-presidency-launches-final-industrial-accelerator-negotiations-ahead-of-ministerial-debate-on-3-december",
-   "people": [],
-   "stage": false,
-   "paywall": true
-  },
-  "missed": 1,
-  "lastMissed": "2026-11-30"
- },
- {
-  "id": "e686738fd1",
-  "firstSeen": "2026-11-26",
-  "item": {
-   "file": "mff-2028-2034",
-   "date": "2026-11-25",
-   "source": "Agence Europe",
-   "inst": "press",
-   "kind": "press",
-   "text": "Agence Europe reports that Parliament confirmed the ITRE mandate on the European Competitiveness Fund on 25 November by 386 votes to 252, with 23 abstentions, after a challenge led by the PfE group.",
-   "url": "https://agenceurope.eu/en/bulletin/article/13990/8/opening-defence-funds-to-all-third-countries-european-parliament-mandate-on-european-competitiveness-fund-confirmed",
-   "people": [
-    "ep:28226",
-    "ep:124784"
-   ],
-   "stage": true,
-   "paywall": true
-  },
-  "missed": 1,
-  "lastMissed": "2026-11-30"
- },
- {
-  "id": "37dbac2bfc",
-  "firstSeen": "2026-11-26",
-  "item": {
-   "file": "mff-2028-2034",
-   "date": "2026-11-25",
-   "source": "Agence Europe",
-   "inst": "press",
-   "kind": "press",
-   "text": "Agence Europe reports that own resources co-rapporteurs Danuše Nerudová and Sandra Gómez López welcomed the revenue side of Costa's negotiating box but said Parliament will not accept its spending cuts.",
-   "url": "https://agenceurope.eu/en/bulletin/article/13990/28/mff-2028-2034-meps-welcome-package-of-new-own-resources-proposed-by-antonio-costa",
-   "people": [
-    "ep:256847",
-    "ep:256997"
-   ],
-   "stage": false,
-   "paywall": true
-  },
-  "missed": 1,
-  "lastMissed": "2026-11-30"
- },
- {
-  "id": "1e1c6749e8",
-  "firstSeen": "2026-11-26",
-  "item": {
-   "file": "mff-2028-2034",
-   "date": "2026-11-24",
-   "source": "Agence Europe",
-   "inst": "press",
-   "kind": "press",
-   "text": "Agence Europe reports that the leaders of Poland, Czechia, Hungary and Slovakia called Costa's negotiating box unacceptable on 23 November and plan to coordinate on cohesion and CAP funding.",
-   "url": "https://agenceurope.eu/en/bulletin/article/13989/4/mff-2028-2034-peter-magyar-warns-antonio-costa-that-26-and-27-november-european-council-will-be-completely-pointless-for-budget-talks",
-   "people": [],
-   "stage": false,
-   "paywall": true
-  },
-  "missed": 1,
-  "lastMissed": "2026-11-30"
- },
- {
-  "id": "0c3c4978cd",
-  "firstSeen": "2026-11-26",
-  "item": {
-   "file": "cap-2028-2034",
-   "date": "2026-11-25",
-   "source": "Agence Europe",
-   "inst": "press",
-   "kind": "press",
-   "text": "Agence Europe reports that Norbert Lins, Dario Nardella and Barry Cowen wrote to António Costa on 24 November asking for about €93bn more for the CAP than his negotiating box provides.",
-   "url": "https://agenceurope.eu/en/bulletin/article/13990/24/european-parliament-negotiators-call-for-additional-eur93-billion-for-cap-2028-2034",
-   "people": [
-    "ep:124808",
-    "ep:257111",
-    "ep:257297"
-   ],
-   "stage": false,
-   "paywall": true
-  },
-  "missed": 1,
-  "lastMissed": "2026-11-30"
- },
- {
-  "id": "35c8cf73e1",
-  "firstSeen": "2026-11-26",
-  "item": {
-   "file": "food-feed-omnibus",
-   "date": "2026-11-24",
-   "source": "Agence Europe",
-   "inst": "press",
-   "kind": "press",
-   "text": "Agence Europe reports that rapporteurs and shadows on the omnibus pesticide rules found no compromise on 23 November. They are to meet again on 14 December; a joint AGRI-ENVI vote could follow in January or February 2027.",
-   "url": "https://agenceurope.eu/en/bulletin/article/13989/36/meps-vote-on-pesticide-authorisation-rules-postponed-until-early-2027",
-   "people": [
-    "ep:96787"
-   ],
-   "stage": false,
-   "paywall": true
-  },
-  "missed": 1,
-  "lastMissed": "2026-11-30"
- },
- {
   "id": "a731778550",
   "firstSeen": "2026-11-30",
   "item": {
@@ -229,6 +13,40 @@
    "people": [],
    "stage": true,
    "paywall": false
+  },
+  "missed": 1,
+  "lastMissed": "2026-12-01"
+ },
+ {
+  "id": "2bf540ded0",
+  "firstSeen": "2026-12-01",
+  "item": {
+   "file": "affordable-housing-act",
+   "date": "2026-11-28",
+   "source": "Agence Europe",
+   "inst": "press",
+   "kind": "press",
+   "text": "Agence Europe reports that the Irish Presidency is to ask member states whether a directive would be a better instrument than a regulation for the Affordable Housing Act.",
+   "url": "https://agenceurope.eu/en/bulletin/article/13992/9/affordable-housing-regulation-irish-eu-council-presidency-to-ask-member-states-whether-directive-would-be-better-instrument",
+   "people": [],
+   "stage": false,
+   "paywall": true
+  }
+ },
+ {
+  "id": "2eeb925971",
+  "firstSeen": "2026-12-01",
+  "item": {
+   "file": "ets-review",
+   "date": "2026-11-28",
+   "source": "Agence Europe",
+   "inst": "press",
+   "kind": "press",
+   "text": "Agence Europe reports that Malta, backed by Cyprus, Greece and Italy, is to raise the impact of the ETS revision on maritime and aviation competitiveness at the Transport Council of 30 November.",
+   "url": "https://agenceurope.eu/en/bulletin/article/13992/2/rail-package-road-safety-and-impact-of-ets-revision-on-aviation-and-maritime-sectors-on-eu-countries-agenda",
+   "people": [],
+   "stage": false,
+   "paywall": true
   }
  }
 ]
