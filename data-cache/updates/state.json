@@ -1656,7 +1656,27 @@
     "environmental-omnibus:ep:2025-0391-DEC-REFBAK-2026-11-25": true,
     "environmental-omnibus:ep:2025-0395-NMCP-257043-JURI-2026-11-18": true,
     "mff-2028-2034:next:2026-12-17:6d6556": true,
-    "industrial-accelerator-act:next:2026-12-03:2c6dde": true
+    "industrial-accelerator-act:next:2026-12-03:2c6dde": true,
+    "mff-2028-2034:next:2026-12-03:90fa68": true,
+    "mff-2028-2034:next:2026-12-02:db0192": true,
+    "industrial-accelerator-act:next:2026-12-03:b40838": true,
+    "digital-networks-act:next:2026-12-01:313c19": true,
+    "digital-fairness-act:next:2026-12-07:64b73c": true,
+    "tech-sovereignty-package:next:2026-12-07:aa1f0c": true,
+    "tech-sovereignty-package:next:2026-12-01:a07c85": true,
+    "grids-package:next:2026-12-02:6b5dc3": true,
+    "biotech-act:ep:2025-0405-DEC-REFBAK-2026-11-25": true,
+    "military-mobility:next:2026-12-02:135fdf": true,
+    "kids-act:next:2026-12-02:6117ad": true,
+    "ets-review:next:2026-12-11:a41f18": true,
+    "cybersecurity-act-2:next:2026-12-01:69b87f": true,
+    "affordable-housing-act:next:2026-12-02:49c991": true,
+    "affordable-housing-act:ep:2026-0268-NMCOR-275087-IMCO-2026-11-16": true,
+    "affordable-housing-act:ep:2026-0268-NMCOR-97399-IMCO-2026-11-16": true,
+    "business-wallets:next:2026-12-02:eac43d": true,
+    "fair-labour-mobility:next:2026-12-07:a81bf3": true,
+    "fair-labour-mobility:next:2026-12-04:fb112f": true,
+    "environmental-omnibus:next:2026-12-01:59dd45": true
   },
   "seeded": {
     "mff-2028-2034": true,
@@ -1768,7 +1788,11 @@
     "mff-2028-2034:next:2026-11-26:294cc9": true,
     "industrial-accelerator-act:next:2026-11-27:759f6d": true,
     "military-mobility:next:2026-11-27:b67ccc": true,
-    "digital-euro:next:2026-11-30:7a5c09": true
+    "digital-euro:next:2026-11-30:7a5c09": true,
+    "digital-networks-act:next:2026-12-01:313c19": true,
+    "tech-sovereignty-package:next:2026-12-01:a07c85": true,
+    "cybersecurity-act-2:next:2026-12-01:69b87f": true,
+    "environmental-omnibus:next:2026-12-01:59dd45": true
   },
   "seededProcs": {
     "2025-0571": true,
