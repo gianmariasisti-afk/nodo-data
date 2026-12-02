@@ -1,6 +1,6 @@
 {
  "task": "press-scan",
- "at": "2026-12-01T08:53:15.671Z",
+ "at": "2026-12-02T08:55:34.686Z",
  "result": "ok",
- "note": "5 published, 3 waiting for a second look, 6 dropped (4 failed second look, 2 missed looks)"
+ "note": "2 published, 1 waiting for a second look, 0 dropped; no new items: page fetches refused this run and search returned headlines only"
 }
