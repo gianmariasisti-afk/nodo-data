@@ -1,56 +1,118 @@
 {
-  "generatedAt": "2026-12-01T00:00:00Z",
+  "generatedAt": "2026-12-02T00:00:00Z",
   "events": [
     {
-      "id": "digital-networks-act:next:2026-12-01:313c19",
-      "fileId": "digital-networks-act",
-      "date": "2026-12-01",
+      "id": "mff-2028-2034:next:2026-12-02:db0192",
+      "fileId": "mff-2028-2034",
+      "date": "2026-12-02",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "Telecoms Council: progress report on the Digital Networks Act (doc 15968/26)",
+      "title": "Coreper II: follow-up to the 26 November special European Council",
       "push": true,
-      "pushOn": "2026-12-01"
+      "pushOn": "2026-12-02"
     },
     {
-      "id": "tech-sovereignty-package:next:2026-12-01:a07c85",
-      "fileId": "tech-sovereignty-package",
-      "date": "2026-12-01",
+      "id": "ai-act-implementation:next:2026-12-02:cd1ee7",
+      "fileId": "ai-act-implementation",
+      "date": "2026-12-02",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "Telecoms Council: progress report on the CADA (doc 16007/26)",
+      "title": "New AI Act prohibitions apply; marking deadline for generative AI already on the market",
       "push": true,
-      "pushOn": "2026-12-01"
+      "pushOn": "2026-12-02"
     },
     {
-      "id": "biotech-act:ep:2025-0405-DEC-REFBAK-2026-11-25",
-      "fileId": "biotech-act",
-      "date": "2026-11-25",
+      "id": "grids-package:next:2026-12-02:6b5dc3",
+      "fileId": "grids-package",
+      "date": "2026-12-02",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Coreper I (2 and 4 December): permitting final compromise text (doc 15919/26) with a view to agreement; Presidency debriefing on the TEN-E trilogue",
+      "push": true,
+      "pushOn": "2026-12-02"
+    },
+    {
+      "id": "grids-package:ep:2025-0399-MEET-TRI1-2026-12-01",
+      "fileId": "grids-package",
+      "date": "2026-12-01",
       "source": "ep",
-      "proc": "2025-0405",
-      "part": "directive",
+      "proc": "2025-0399",
+      "part": "ten-e",
       "kind": "milestone",
-      "title": "Directive: trilogue mandate confirmed in plenary",
+      "title": "TEN-E: trilogue",
       "push": true
     },
     {
-      "id": "cybersecurity-act-2:next:2026-12-01:69b87f",
-      "fileId": "cybersecurity-act-2",
-      "date": "2026-12-01",
+      "id": "military-mobility:next:2026-12-02:135fdf",
+      "fileId": "military-mobility",
+      "date": "2026-12-02",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "Telecoms Council: Presidency information on the Cybersecurity Act 2 and the NIS2 amendment (any other business)",
+      "title": "Coreper II: preparation for the trilogue (doc 16378/26)",
       "push": true,
-      "pushOn": "2026-12-01"
+      "pushOn": "2026-12-02"
     },
     {
-      "id": "environmental-omnibus:next:2026-12-01:59dd45",
-      "fileId": "environmental-omnibus",
-      "date": "2026-12-01",
+      "id": "kids-act:next:2026-12-02:6117ad",
+      "fileId": "kids-act",
+      "date": "2026-12-02",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "Antici Group (Simplification): Presidency information on the INSPIRE negotiations with Parliament",
+      "title": "Audiovisual and Media Working Party: Presidency compromise text on Chapter III (doc 16454/26) and Chapters VIII and IX",
       "push": true,
-      "pushOn": "2026-12-01"
+      "pushOn": "2026-12-02"
+    },
+    {
+      "id": "cap-2028-2034:next:2026-12-02:967903",
+      "fileId": "cap-2028-2034",
+      "date": "2026-12-02",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "AGRI shadow rapporteurs meet on compromises (CAP and CMO)",
+      "push": true,
+      "pushOn": "2026-12-02"
+    },
+    {
+      "id": "affordable-housing-act:next:2026-12-02:49c991",
+      "fileId": "affordable-housing-act",
+      "date": "2026-12-02",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Council internal market working party (attachés): exchange of views on the Presidency steering note (doc 18210/26)",
+      "push": true,
+      "pushOn": "2026-12-02"
+    },
+    {
+      "id": "business-wallets:next:2026-12-02:eac43d",
+      "fileId": "business-wallets",
+      "date": "2026-12-02",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Coreper I (2 and 4 December): preparation for the next trilogue (doc 16098/26)",
+      "push": true,
+      "pushOn": "2026-12-02"
+    },
+    {
+      "id": "environmental-omnibus:ep:2025-0394-DEC-ADCP-2026-12-01",
+      "fileId": "environmental-omnibus",
+      "date": "2026-12-01",
+      "source": "ep",
+      "proc": "2025-0394",
+      "part": "env-directive",
+      "kind": "milestone",
+      "title": "Directive: report adopted in committee",
+      "push": true
+    },
+    {
+      "id": "environmental-omnibus:ep:2025-0397-DEC-ADCP-2026-12-01",
+      "fileId": "environmental-omnibus",
+      "date": "2026-12-01",
+      "source": "ep",
+      "proc": "2025-0397",
+      "part": "batteries",
+      "kind": "milestone",
+      "title": "Batteries: report adopted in committee",
+      "push": true
     }
   ]
 }

@@ -1676,7 +1676,17 @@
     "business-wallets:next:2026-12-02:eac43d": true,
     "fair-labour-mobility:next:2026-12-07:a81bf3": true,
     "fair-labour-mobility:next:2026-12-04:fb112f": true,
-    "environmental-omnibus:next:2026-12-01:59dd45": true
+    "environmental-omnibus:next:2026-12-01:59dd45": true,
+    "tech-sovereignty-package:ep:2026-0139-NMSR-237465-2026-09-18": true,
+    "grids-package:ep:2025-0399-MEET-TRI1-2026-12-01": true,
+    "grids-package:ep:2026-0203:opinions:2026-12-01": true,
+    "grids-package:ep:2025-0399-NMSR-197802-2026-11-30": true,
+    "medical-devices:ep:2025-0404-NMSR-256878-2026-10-07": true,
+    "medical-devices:ep:2025-0404-NMSR-197443-2026-04-23": true,
+    "kids-act:ep:2026-0286-NMSR-277057-2026-11-30": true,
+    "public-procurement-act:ep:2026-0265-NMSR-261797-2026-11-25": true,
+    "environmental-omnibus:ep:2025-0394-DEC-ADCP-2026-12-01": true,
+    "environmental-omnibus:ep:2025-0397-DEC-ADCP-2026-12-01": true
   },
   "seeded": {
     "mff-2028-2034": true,
@@ -1792,7 +1802,15 @@
     "digital-networks-act:next:2026-12-01:313c19": true,
     "tech-sovereignty-package:next:2026-12-01:a07c85": true,
     "cybersecurity-act-2:next:2026-12-01:69b87f": true,
-    "environmental-omnibus:next:2026-12-01:59dd45": true
+    "environmental-omnibus:next:2026-12-01:59dd45": true,
+    "mff-2028-2034:next:2026-12-02:db0192": true,
+    "ai-act-implementation:next:2026-12-02:cd1ee7": true,
+    "grids-package:next:2026-12-02:6b5dc3": true,
+    "military-mobility:next:2026-12-02:135fdf": true,
+    "kids-act:next:2026-12-02:6117ad": true,
+    "cap-2028-2034:next:2026-12-02:967903": true,
+    "affordable-housing-act:next:2026-12-02:49c991": true,
+    "business-wallets:next:2026-12-02:eac43d": true
   },
   "seededProcs": {
     "2025-0571": true,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T00:00:00Z",
+  "generatedAt": "2026-12-02T00:00:00Z",
   "events": [
     {
       "id": "cap-2028-2034:next:2027-01-27:7e2fa2",
@@ -262,6 +262,28 @@
       "pushOn": "2026-12-01"
     },
     {
+      "id": "environmental-omnibus:ep:2025-0394-DEC-ADCP-2026-12-01",
+      "fileId": "environmental-omnibus",
+      "date": "2026-12-01",
+      "source": "ep",
+      "proc": "2025-0394",
+      "part": "env-directive",
+      "kind": "milestone",
+      "title": "Directive: report adopted in committee",
+      "push": true
+    },
+    {
+      "id": "environmental-omnibus:ep:2025-0397-DEC-ADCP-2026-12-01",
+      "fileId": "environmental-omnibus",
+      "date": "2026-12-01",
+      "source": "ep",
+      "proc": "2025-0397",
+      "part": "batteries",
+      "kind": "milestone",
+      "title": "Batteries: report adopted in committee",
+      "push": true
+    },
+    {
       "id": "environmental-omnibus:next:2026-12-01:59dd45",
       "fileId": "environmental-omnibus",
       "date": "2026-12-01",
@@ -270,6 +292,29 @@
       "title": "Antici Group (Simplification): Presidency information on the INSPIRE negotiations with Parliament",
       "push": true,
       "pushOn": "2026-12-01"
+    },
+    {
+      "id": "grids-package:ep:2025-0399-MEET-TRI1-2026-12-01",
+      "fileId": "grids-package",
+      "date": "2026-12-01",
+      "source": "ep",
+      "proc": "2025-0399",
+      "part": "ten-e",
+      "kind": "milestone",
+      "title": "TEN-E: trilogue",
+      "push": true
+    },
+    {
+      "id": "grids-package:ep:2026-0203:opinions:2026-12-01",
+      "fileId": "grids-package",
+      "date": "2026-12-01",
+      "source": "ep",
+      "proc": "2026-0203",
+      "part": "network-charges",
+      "kind": "milestone",
+      "title": "Network charges: committee opinions adopted",
+      "count": 1,
+      "push": false
     },
     {
       "id": "tech-sovereignty-package:next:2026-12-01:a07c85",
@@ -290,6 +335,31 @@
       "title": "Working Party on Financial Services (digital euro)",
       "push": true,
       "pushOn": "2026-11-30"
+    },
+    {
+      "id": "grids-package:ep:2025-0399-NMSR-197802-2026-11-30",
+      "fileId": "grids-package",
+      "date": "2026-11-30",
+      "source": "ep",
+      "proc": "2025-0399",
+      "part": "ten-e",
+      "kind": "people",
+      "title": "TEN-E: shadow rapporteur recorded",
+      "personId": "197802",
+      "group": "Greens/EFA",
+      "push": false
+    },
+    {
+      "id": "kids-act:ep:2026-0286-NMSR-277057-2026-11-30",
+      "fileId": "kids-act",
+      "date": "2026-11-30",
+      "source": "ep",
+      "proc": "2026-0286",
+      "kind": "people",
+      "title": "Opinion shadow rapporteur recorded",
+      "personId": "277057",
+      "group": "EPP",
+      "push": false
     },
     {
       "id": "digital-networks-act:ep:amendments:2026-11-26",
@@ -437,6 +507,18 @@
       "kind": "milestone",
       "title": "ECF: trilogue mandate confirmed in plenary",
       "push": true
+    },
+    {
+      "id": "public-procurement-act:ep:2026-0265-NMSR-261797-2026-11-25",
+      "fileId": "public-procurement-act",
+      "date": "2026-11-25",
+      "source": "ep",
+      "proc": "2026-0265",
+      "kind": "people",
+      "title": "Opinion shadow rapporteur recorded",
+      "personId": "261797",
+      "group": "PfE",
+      "push": false
     },
     {
       "id": "savings-investments-union:ep:2025-0362-DEC-PLEIN1-2026-11-25",
@@ -2599,6 +2681,18 @@
       "push": false
     },
     {
+      "id": "medical-devices:ep:2025-0404-NMSR-256878-2026-10-07",
+      "fileId": "medical-devices",
+      "date": "2026-10-07",
+      "source": "ep",
+      "proc": "2025-0404",
+      "kind": "people",
+      "title": "Shadow rapporteur recorded",
+      "personId": "256878",
+      "group": "PfE",
+      "push": false
+    },
+    {
       "id": "savings-investments-union:ep:2025-0361-DEC-PLEIN1-2026-10-07",
       "fileId": "savings-investments-union",
       "date": "2026-10-07",
@@ -3309,6 +3403,19 @@
       "push": false
     },
     {
+      "id": "tech-sovereignty-package:ep:2026-0139-NMSR-237465-2026-09-18",
+      "fileId": "tech-sovereignty-package",
+      "date": "2026-09-18",
+      "source": "ep",
+      "proc": "2026-0139",
+      "part": "chips-act-2",
+      "kind": "people",
+      "title": "Chips Act 2.0: shadow rapporteur recorded",
+      "personId": "237465",
+      "group": "S&D",
+      "push": false
+    },
+    {
       "id": "tech-sovereignty-package:ep:2026-0139-NMSR-88882-2026-09-18",
       "fileId": "tech-sovereignty-package",
       "date": "2026-09-18",
@@ -3814,20 +3921,6 @@
       "push": false
     },
     {
-      "id": "ets-review:ep:2026-0212-NMCP-188096-ITRE-2026-09-09",
-      "fileId": "ets-review",
-      "date": "2026-09-09",
-      "source": "ep",
-      "proc": "2026-0212",
-      "part": "directive",
-      "kind": "people",
-      "title": "Directive: opinion rapporteur named",
-      "personId": "188096",
-      "group": "EPP",
-      "committee": "ITRE",
-      "push": false
-    },
-    {
       "id": "ets-review:ep:2026-0212-NMSR-256805-2026-09-09",
       "fileId": "ets-review",
       "date": "2026-09-09",
@@ -3980,146 +4073,6 @@
       "title": "Opinion shadow rapporteur recorded",
       "personId": "256951",
       "group": "ESN",
-      "push": false
-    },
-    {
-      "id": "environmental-omnibus:ep:2025-0394:opinions:2026-09-02",
-      "fileId": "environmental-omnibus",
-      "date": "2026-09-02",
-      "source": "ep",
-      "proc": "2025-0394",
-      "part": "env-directive",
-      "kind": "milestone",
-      "title": "Directive: committee opinions adopted",
-      "count": 1,
-      "push": false
-    },
-    {
-      "id": "ets-review:ep:2026-0210-NMSR-256951-2026-09-02",
-      "fileId": "ets-review",
-      "date": "2026-09-02",
-      "source": "ep",
-      "proc": "2026-0210",
-      "part": "maritime",
-      "kind": "people",
-      "title": "Maritime MRV: shadow rapporteur recorded",
-      "personId": "256951",
-      "group": "ESN",
-      "push": false
-    },
-    {
-      "id": "ets-review:ep:2026-0210-NMSR-257169-2026-09-02",
-      "fileId": "ets-review",
-      "date": "2026-09-02",
-      "source": "ep",
-      "proc": "2026-0210",
-      "part": "maritime",
-      "kind": "people",
-      "title": "Maritime MRV: shadow rapporteur recorded",
-      "personId": "257169",
-      "group": "S&D",
-      "push": false
-    },
-    {
-      "id": "ets-review:ep:2026-0211-NMCP-197517-ENVI-2026-09-02",
-      "fileId": "ets-review",
-      "date": "2026-09-02",
-      "source": "ep",
-      "proc": "2026-0211",
-      "part": "benchmarks",
-      "kind": "people",
-      "title": "Benchmarks: rapporteur named",
-      "personId": "197517",
-      "group": "EPP",
-      "committee": "ENVI",
-      "push": false
-    },
-    {
-      "id": "ets-review:ep:2026-0211-NMSR-256951-2026-09-02",
-      "fileId": "ets-review",
-      "date": "2026-09-02",
-      "source": "ep",
-      "proc": "2026-0211",
-      "part": "benchmarks",
-      "kind": "people",
-      "title": "Benchmarks: shadow rapporteur recorded",
-      "personId": "256951",
-      "group": "ESN",
-      "push": false
-    },
-    {
-      "id": "ets-review:ep:2026-0211-NMSR-257169-2026-09-02",
-      "fileId": "ets-review",
-      "date": "2026-09-02",
-      "source": "ep",
-      "proc": "2026-0211",
-      "part": "benchmarks",
-      "kind": "people",
-      "title": "Benchmarks: shadow rapporteur recorded",
-      "personId": "257169",
-      "group": "S&D",
-      "push": false
-    },
-    {
-      "id": "ets-review:ep:2026-0212-NMSR-256951-2026-09-02",
-      "fileId": "ets-review",
-      "date": "2026-09-02",
-      "source": "ep",
-      "proc": "2026-0212",
-      "part": "directive",
-      "kind": "people",
-      "title": "Directive: shadow rapporteur recorded",
-      "personId": "256951",
-      "group": "ESN",
-      "push": false
-    },
-    {
-      "id": "mff-2028-2034:ep:2025-0240:opinions:2026-09-02",
-      "fileId": "mff-2028-2034",
-      "date": "2026-09-02",
-      "source": "ep",
-      "proc": "2025-0240",
-      "part": "nrpp",
-      "kind": "milestone",
-      "title": "NRPP: committee opinions adopted",
-      "count": 1,
-      "push": false
-    },
-    {
-      "id": "mff-2028-2034:ep:2025-0545:opinions:2026-09-02",
-      "fileId": "mff-2028-2034",
-      "date": "2026-09-02",
-      "source": "ep",
-      "proc": "2025-0545",
-      "part": "performance",
-      "kind": "milestone",
-      "title": "Performance: committee opinions adopted",
-      "count": 2,
-      "push": false
-    },
-    {
-      "id": "savings-investments-union:ep:2025-0363:opinions:2026-09-02",
-      "fileId": "savings-investments-union",
-      "date": "2026-09-02",
-      "source": "ep",
-      "proc": "2025-0363",
-      "part": "pepp",
-      "kind": "milestone",
-      "title": "PEPP: committee opinions adopted",
-      "count": 1,
-      "push": false
-    },
-    {
-      "id": "tech-sovereignty-package:ep:2026-0138-NMSR-257087-2026-09-02",
-      "fileId": "tech-sovereignty-package",
-      "date": "2026-09-02",
-      "source": "ep",
-      "proc": "2026-0138",
-      "part": "cada",
-      "kind": "people",
-      "title": "CADA: shadow rapporteur recorded",
-      "personId": "257087",
-      "group": "S&D",
       "push": false
     }
   ]
