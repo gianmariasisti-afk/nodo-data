@@ -165,19 +165,27 @@ function speechUrl(r) {
 }
 
 /* ---------- stage 1: plenary speeches, one request series per MEP ---------- */
+/* Term 10 is selected by sitting date, not by parliamentary-term. From 1 Dec 2026 the API's parliamentary-term=10
+   filter returns only a fraction of each MEP's speeches (Lukas Sieper: 47 of 608; checked 2 Dec 2026), while the
+   sitting-date range returns them all. The date is also checked here, so a looser API answer cannot add term-9 rows.
+   The page cap was 6 (600 speeches), which cut the busiest speakers (Roberta Metsola has about 1,400 in term 10). */
+const TERM_START = "2024-07-16";
+const SPEECH_MAX_PAGES = 40;
 const speechFailed = new Set();
 async function speeches() {
   let n = 0;
+  const until = NOW.toISOString().slice(0, 10);
   for (const m of MEPS) {
     const id = String(m.id);
     try {
-      const rows = await pageAll("/speeches", { "person-id": id, "parliamentary-term": 10 }, { limit: 100, maxPages: 6 });
+      const rows = await pageAll("/speeches", { "person-id": id, "sitting-date": TERM_START, "sitting-date-end": until }, { limit: 100, maxPages: SPEECH_MAX_PAGES });
+      if (rows.length >= SPEECH_MAX_PAGES * 100) log("speeches: page cap reached for", id, "list may be cut");
       const seen = new Set();
       for (const r of rows) {
         const key = r.activity_id || r.id;
         const title = pick(r.activity_label) || pick(r.label);
         const date = String(r.activity_date || "").slice(0, 10);
-        if (!key || !title || !date || seen.has(key)) continue;
+        if (!key || !title || !date || date < TERM_START || seen.has(key)) continue;
         seen.add(key);
         const url = speechUrl(r);
         items.get(id).speech.push({ type: "speech", id: String(key), date, title: title.replace(/\s*\((debate|debates)\)\s*$/i, "").trim(), meta: "Plenary debate", role: "Speaker", ...(url ? { url } : {}) });
