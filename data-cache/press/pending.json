@@ -1,39 +1,5 @@
 [
  {
-  "id": "a731778550",
-  "firstSeen": "2026-11-30",
-  "item": {
-   "file": "savings-investments-union",
-   "date": "2026-11-19",
-   "source": "Council press release",
-   "inst": "council",
-   "kind": "institutional",
-   "text": "Council and Parliament negotiators struck a deal on 19 November on simpler transparency rules for sustainable financial products.",
-   "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/19/sustainability-council-and-parliament-strike-deal-on-simpler-transparency-rules-for-financial-product/",
-   "people": [],
-   "stage": true,
-   "paywall": false
-  },
-  "missed": 1,
-  "lastMissed": "2026-12-01"
- },
- {
-  "id": "2bf540ded0",
-  "firstSeen": "2026-12-01",
-  "item": {
-   "file": "affordable-housing-act",
-   "date": "2026-11-28",
-   "source": "Agence Europe",
-   "inst": "press",
-   "kind": "press",
-   "text": "Agence Europe reports that the Irish Presidency is to ask member states whether a directive would be a better instrument than a regulation for the Affordable Housing Act.",
-   "url": "https://agenceurope.eu/en/bulletin/article/13992/9/affordable-housing-regulation-irish-eu-council-presidency-to-ask-member-states-whether-directive-would-be-better-instrument",
-   "people": [],
-   "stage": false,
-   "paywall": true
-  }
- },
- {
   "id": "2eeb925971",
   "firstSeen": "2026-12-01",
   "item": {
@@ -47,6 +13,8 @@
    "people": [],
    "stage": false,
    "paywall": true
-  }
+  },
+  "missed": 1,
+  "lastMissed": "2026-12-02"
  }
 ]

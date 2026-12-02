@@ -288,5 +288,23 @@
     "check": "failed its second look"
    }
   ]
+ },
+ {
+  "at": "2026-12-02T08:55:23.250Z",
+  "source": "press",
+  "changes": [
+   {
+    "type": "published",
+    "name": "savings-investments-union: Council press release 2026-11-19",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/19/sustainability-council-and-parliament-strike-deal-on-simpler-transparency-rules-for-financial-product/",
+    "check": "verified on two runs"
+   },
+   {
+    "type": "published",
+    "name": "affordable-housing-act: Agence Europe 2026-11-28",
+    "url": "https://agenceurope.eu/en/bulletin/article/13992/9/affordable-housing-regulation-irish-eu-council-presidency-to-ask-member-states-whether-directive-would-be-better-instrument",
+    "check": "verified on two runs"
+   }
+  ]
  }
 ]

@@ -1,8 +1,23 @@
 {
- "generated": "2026-12-01T08:52:51.091Z",
+ "generated": "2026-12-02T08:55:27.229Z",
  "windowDays": 30,
  "maxPerFile": 3,
  "files": {
+  "affordable-housing-act": [
+   {
+    "id": "2bf540ded0",
+    "date": "2026-11-28",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports that the Irish Presidency is to ask member states whether a directive would be a better instrument than a regulation for the Affordable Housing Act.",
+    "url": "https://agenceurope.eu/en/bulletin/article/13992/9/affordable-housing-regulation-irish-eu-council-presidency-to-ask-member-states-whether-directive-would-be-better-instrument",
+    "people": [],
+    "stage": false,
+    "paywall": true,
+    "added": "2026-12-02"
+   }
+  ],
   "biotech-act": [
    {
     "id": "3e8e612ff8",
@@ -462,6 +477,21 @@
     "stage": false,
     "paywall": true,
     "added": "2026-11-16"
+   }
+  ],
+  "savings-investments-union": [
+   {
+    "id": "a731778550",
+    "date": "2026-11-19",
+    "source": "Council press release",
+    "inst": "council",
+    "kind": "institutional",
+    "text": "Council and Parliament negotiators struck a deal on 19 November on simpler transparency rules for sustainable financial products.",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/19/sustainability-council-and-parliament-strike-deal-on-simpler-transparency-rules-for-financial-product/",
+    "people": [],
+    "stage": true,
+    "paywall": false,
+    "added": "2026-12-02"
    }
   ],
   "tech-sovereignty-package": [
