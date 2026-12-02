@@ -1,7 +1,52 @@
 {
- "generated": "2026-12-01T05:23:14.443Z",
+ "generated": "2026-12-02T05:23:14.350Z",
  "windowDays": 30,
  "items": [
+  {
+   "title": "EXCLUSIVE: Military mobility compromise in sight ahead of crunch talk",
+   "url": "https://www.rapporteur.com/news/exclusive-military-mobility-compromise-in-sight-ahead-of-crunch-talk/",
+   "date": "2026-12-02",
+   "summary": "Negotiators want to strike a deal at a 9 December trilogue",
+   "feed": "euractiv",
+   "source": "Euractiv",
+   "inst": "press",
+   "kind": "press",
+   "files": [
+    "military-mobility"
+   ],
+   "people": [],
+   "seen": "2026-12-02"
+  },
+  {
+   "title": "Ireland pitches stronger design safety rules under EU Kids Act",
+   "url": "https://www.rapporteur.com/news/ireland-pitches-stronger-design-safety-rules-under-eu-kids-act/",
+   "date": "2026-12-01",
+   "summary": "Compromise text prepared by presidency expands settings which must be off by default",
+   "feed": "euractiv",
+   "source": "Euractiv",
+   "inst": "press",
+   "kind": "press",
+   "files": [
+    "kids-act"
+   ],
+   "people": [],
+   "seen": "2026-12-02"
+  },
+  {
+   "title": "VOLTAGE: Grids package faces its final hurdle",
+   "url": "https://www.rapporteur.com/news/voltage-grids-package-faces-its-final-hurdle/",
+   "date": "2026-12-01",
+   "summary": "In today's edition: CBAM deal, Energiewende, industrial emissions",
+   "feed": "euractiv",
+   "source": "Euractiv",
+   "inst": "press",
+   "kind": "press",
+   "files": [
+    "grids-package"
+   ],
+   "people": [],
+   "seen": "2026-12-02"
+  },
   {
    "title": "FIREPOWER: Deadline for SAFE leftover requests",
    "url": "https://www.rapporteur.com/news/firepower-deadline-for-safe-leftover-requests/",
