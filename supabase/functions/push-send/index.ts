@@ -89,7 +89,8 @@ async function send(d: Device, m: Msg): Promise<{ ok: boolean; gone?: boolean; r
 /** Android. The tap data mirrors the iPhone's "nodo" dictionary; FCM data values must be strings, so files is JSON. */
 async function fcm(d: Device, m: Msg): Promise<{ ok: boolean; gone?: boolean; reason?: string }> {
   if (!Deno.env.get("FCM_SERVICE_ACCOUNT")) return { ok: false, reason: "FCM_SERVICE_ACCOUNT not set" };
-  const { token, project } = await fcmAuth();
+  let token: string, project: string;
+  try { ({ token, project } = await fcmAuth()); } catch (e) { return { ok: false, reason: String((e as Error).message || e).slice(0, 200) }; }
   const urgent = m.kind === "move" || m.kind === "test";
   const message = {
     token: d.token,
