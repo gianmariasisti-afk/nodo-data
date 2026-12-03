@@ -241,9 +241,10 @@
     {
      "id": "197773",
      "role": "opinion-rapporteur",
-     "committee": "PECH",
-     "basis": "ep-open-data",
-     "ref": "PECH-AD-781214"
+     "committee": "AGRI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0543(COD)",
+     "part": "horizon"
     },
     {
      "id": "257068",
@@ -872,6 +873,357 @@
      "basis": "ep-procedure-file",
      "ref": "2025/0545(COD)",
      "part": "performance"
+    },
+    {
+     "id": "28226",
+     "role": "rapporteur",
+     "committee": "ITRE",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0543(COD)",
+     "part": "horizon"
+    },
+    {
+     "id": "197702",
+     "role": "shadow",
+     "committee": "ITRE",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0543(COD)",
+     "part": "horizon"
+    },
+    {
+     "id": "256882",
+     "role": "shadow",
+     "committee": "ITRE",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0543(COD)",
+     "part": "horizon"
+    },
+    {
+     "id": "197572",
+     "role": "shadow",
+     "committee": "ITRE",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0543(COD)",
+     "part": "horizon"
+    },
+    {
+     "id": "197624",
+     "role": "shadow",
+     "committee": "ITRE",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0543(COD)",
+     "part": "horizon"
+    },
+    {
+     "id": "197802",
+     "role": "shadow",
+     "committee": "ITRE",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0543(COD)",
+     "part": "horizon"
+    },
+    {
+     "id": "256952",
+     "role": "shadow",
+     "committee": "ITRE",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0543(COD)",
+     "part": "horizon"
+    },
+    {
+     "id": "124691",
+     "role": "opinion-rapporteur",
+     "committee": "SEDE",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0543(COD)",
+     "part": "horizon"
+    },
+    {
+     "id": "197463",
+     "role": "opinion-rapporteur",
+     "committee": "CONT",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0543(COD)",
+     "part": "horizon"
+    },
+    {
+     "id": "257119",
+     "role": "opinion-rapporteur",
+     "committee": "REGI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0543(COD)",
+     "part": "horizon"
+    },
+    {
+     "id": "197589",
+     "role": "opinion-rapporteur",
+     "committee": "CULT",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0543(COD)",
+     "part": "horizon"
+    },
+    {
+     "id": "2341",
+     "role": "rapporteur",
+     "committee": "AFET",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0227(COD)",
+     "part": "global-europe"
+    },
+    {
+     "id": "197498",
+     "role": "rapporteur",
+     "committee": "DEVE",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0227(COD)",
+     "part": "global-europe"
+    },
+    {
+     "id": "197408",
+     "role": "shadow",
+     "committee": "AFET-DEVE",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0227(COD)",
+     "part": "global-europe"
+    },
+    {
+     "id": "197670",
+     "role": "shadow",
+     "committee": "AFET-DEVE",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0227(COD)",
+     "part": "global-europe"
+    },
+    {
+     "id": "124715",
+     "role": "shadow",
+     "committee": "AFET-DEVE",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0227(COD)",
+     "part": "global-europe"
+    },
+    {
+     "id": "257029",
+     "role": "shadow",
+     "committee": "AFET-DEVE",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0227(COD)",
+     "part": "global-europe"
+    },
+    {
+     "id": "220871",
+     "role": "shadow",
+     "committee": "AFET-DEVE",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0227(COD)",
+     "part": "global-europe"
+    },
+    {
+     "id": "257056",
+     "role": "shadow",
+     "committee": "AFET-DEVE",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0227(COD)",
+     "part": "global-europe"
+    },
+    {
+     "id": "840",
+     "role": "shadow",
+     "committee": "AFET-DEVE",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0227(COD)",
+     "part": "global-europe"
+    },
+    {
+     "id": "257110",
+     "role": "shadow",
+     "committee": "AFET-DEVE",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0227(COD)",
+     "part": "global-europe"
+    },
+    {
+     "id": "197772",
+     "role": "shadow",
+     "committee": "AFET-DEVE",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0227(COD)",
+     "part": "global-europe"
+    },
+    {
+     "id": "197500",
+     "role": "shadow",
+     "committee": "AFET-DEVE",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0227(COD)",
+     "part": "global-europe"
+    },
+    {
+     "id": "257009",
+     "role": "shadow",
+     "committee": "AFET-DEVE",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0227(COD)",
+     "part": "global-europe"
+    },
+    {
+     "id": "197468",
+     "role": "shadow",
+     "committee": "AFET-DEVE",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0227(COD)",
+     "part": "global-europe"
+    },
+    {
+     "id": "256942",
+     "role": "shadow",
+     "committee": "AFET-DEVE",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0227(COD)",
+     "part": "global-europe"
+    },
+    {
+     "id": "256959",
+     "role": "shadow",
+     "committee": "AFET-DEVE",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0227(COD)",
+     "part": "global-europe"
+    },
+    {
+     "id": "256987",
+     "role": "opinion-rapporteur",
+     "committee": "PECH",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0227(COD)",
+     "part": "global-europe"
+    },
+    {
+     "id": "197400",
+     "role": "opinion-rapporteur",
+     "committee": "FEMM",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0227(COD)",
+     "part": "global-europe"
+    },
+    {
+     "id": "124893",
+     "role": "rapporteur",
+     "committee": "CULT",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0222(COD)",
+     "part": "erasmus"
+    },
+    {
+     "id": "256935",
+     "role": "shadow",
+     "committee": "CULT",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0222(COD)",
+     "part": "erasmus"
+    },
+    {
+     "id": "256859",
+     "role": "shadow",
+     "committee": "CULT",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0222(COD)",
+     "part": "erasmus"
+    },
+    {
+     "id": "257149",
+     "role": "shadow",
+     "committee": "CULT",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0222(COD)",
+     "part": "erasmus"
+    },
+    {
+     "id": "197589",
+     "role": "shadow",
+     "committee": "CULT",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0222(COD)",
+     "part": "erasmus"
+    },
+    {
+     "id": "257139",
+     "role": "shadow",
+     "committee": "CULT",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0222(COD)",
+     "part": "erasmus"
+    },
+    {
+     "id": "256952",
+     "role": "shadow",
+     "committee": "CULT",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0222(COD)",
+     "part": "erasmus"
+    },
+    {
+     "id": "257457",
+     "role": "shadow",
+     "committee": "CULT",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0222(COD)",
+     "part": "erasmus"
+    },
+    {
+     "id": "257140",
+     "role": "opinion-rapporteur",
+     "committee": "DEVE",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0222(COD)",
+     "part": "erasmus"
+    },
+    {
+     "id": "106936",
+     "role": "opinion-rapporteur",
+     "committee": "CONT",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0222(COD)",
+     "part": "erasmus"
+    },
+    {
+     "id": "256964",
+     "role": "opinion-rapporteur",
+     "committee": "EMPL",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0222(COD)",
+     "part": "erasmus"
+    },
+    {
+     "id": "197773",
+     "role": "opinion-rapporteur",
+     "committee": "PECH",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0571R(APP)"
+    },
+    {
+     "id": "257068",
+     "role": "opinion-rapporteur",
+     "committee": "BUDG",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0543(COD)",
+     "part": "horizon"
+    },
+    {
+     "id": "197448",
+     "role": "opinion-rapporteur",
+     "committee": "BUDG",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0227(COD)",
+     "part": "global-europe"
+    },
+    {
+     "id": "257011",
+     "role": "opinion-rapporteur",
+     "committee": "BUDG",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0222(COD)",
+     "part": "erasmus"
     }
    ],
    "commission": {
@@ -2422,6 +2774,14 @@
      "basis": "ep-procedure-file",
      "ref": "2026/0138(COD)",
      "part": "cada"
+    },
+    {
+     "id": "237465",
+     "role": "shadow",
+     "committee": "ITRE",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0139(COD)",
+     "part": "chips-act-2"
     }
    ],
    "commission": {
@@ -3060,6 +3420,30 @@
      "basis": "ep-open-data",
      "ref": "2026/0203(COD)",
      "part": "network-charges"
+    },
+    {
+     "id": "197802",
+     "role": "shadow",
+     "committee": "ITRE",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0399(COD)",
+     "part": "ten-e"
+    },
+    {
+     "id": "256839",
+     "role": "shadow",
+     "committee": "ITRE",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0203(COD)",
+     "part": "network-charges"
+    },
+    {
+     "id": "197697",
+     "role": "opinion-rapporteur",
+     "committee": "ECON",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0203(COD)",
+     "part": "network-charges"
     }
    ],
    "commission": {
@@ -3332,6 +3716,20 @@
      "committee": "REGI",
      "basis": "ep-procedure-file",
      "ref": "2025/0221(COD)"
+    },
+    {
+     "id": "267485",
+     "role": "shadow",
+     "committee": "ITRE-TRAN",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0221(COD)"
+    },
+    {
+     "id": "23781",
+     "role": "opinion-rapporteur",
+     "committee": "BUDG",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0221(COD)"
     }
    ],
    "commission": {
@@ -3476,70 +3874,80 @@
      "role": "rapporteur",
      "committee": "ENVI",
      "basis": "ep-procedure-file",
-     "ref": "2025/0420(COD)"
+     "ref": "2025/0420(COD)",
+     "part": "light-duty"
     },
     {
      "id": "256903",
      "role": "shadow",
      "committee": "ENVI",
      "basis": "ep-procedure-file",
-     "ref": "2025/0420(COD)"
+     "ref": "2025/0420(COD)",
+     "part": "light-duty"
     },
     {
      "id": "197578",
      "role": "shadow",
      "committee": "ENVI",
      "basis": "ep-procedure-file",
-     "ref": "2025/0420(COD)"
+     "ref": "2025/0420(COD)",
+     "part": "light-duty"
     },
     {
      "id": "197537",
      "role": "shadow",
      "committee": "ENVI",
      "basis": "ep-procedure-file",
-     "ref": "2025/0420(COD)"
+     "ref": "2025/0420(COD)",
+     "part": "light-duty"
     },
     {
      "id": "257038",
      "role": "shadow",
      "committee": "ENVI",
      "basis": "ep-procedure-file",
-     "ref": "2025/0420(COD)"
+     "ref": "2025/0420(COD)",
+     "part": "light-duty"
     },
     {
      "id": "197449",
      "role": "shadow",
      "committee": "ENVI",
      "basis": "ep-procedure-file",
-     "ref": "2025/0420(COD)"
+     "ref": "2025/0420(COD)",
+     "part": "light-duty"
     },
     {
      "id": "2268",
      "role": "shadow",
      "committee": "ENVI",
      "basis": "ep-procedure-file",
-     "ref": "2025/0420(COD)"
+     "ref": "2025/0420(COD)",
+     "part": "light-duty"
     },
     {
      "id": "256951",
      "role": "shadow",
      "committee": "ENVI",
      "basis": "ep-procedure-file",
-     "ref": "2025/0420(COD)"
+     "ref": "2025/0420(COD)",
+     "part": "light-duty"
     },
     {
      "id": "219652",
      "role": "opinion-rapporteur",
      "committee": "ITRE",
      "basis": "ep-procedure-file",
-     "ref": "2025/0420(COD)"
+     "ref": "2025/0420(COD)",
+     "part": "light-duty"
     },
     {
      "id": "124807",
      "role": "opinion-rapporteur",
      "committee": "TRAN",
      "basis": "ep-procedure-file",
-     "ref": "2025/0420(COD)"
+     "ref": "2025/0420(COD)",
+     "part": "light-duty"
     },
     {
      "id": "185619",
@@ -3938,6 +4346,13 @@
      "committee": "IMCO",
      "basis": "ep-procedure-file",
      "ref": "2025/0404(COD)"
+    },
+    {
+     "id": "257068",
+     "role": "opinion-rapporteur",
+     "committee": "BUDG",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0404(COD)"
     }
    ],
    "commission": {
@@ -4292,6 +4707,14 @@
     },
     {
      "id": "256942",
+     "role": "shadow",
+     "committee": "ENVI-SANT",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0405(COD)",
+     "part": "directive"
+    },
+    {
+     "id": "256878",
      "role": "shadow",
      "committee": "ENVI-SANT",
      "basis": "ep-procedure-file",
@@ -5357,6 +5780,20 @@
      "committee": "IMCO",
      "basis": "ep-procedure-file",
      "ref": "2026/0286(COD)"
+    },
+    {
+     "id": "257014",
+     "role": "opinion-rapporteur",
+     "committee": "SANT",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0286(COD)"
+    },
+    {
+     "id": "197845",
+     "role": "opinion-rapporteur",
+     "committee": "ITRE",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0286(COD)"
     }
    ],
    "commission": {
@@ -5990,6 +6427,142 @@
      "basis": "ep-open-data",
      "ref": "2026/0212(COD)",
      "part": "directive"
+    },
+    {
+     "id": "197517",
+     "role": "rapporteur",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0211(COD)",
+     "part": "benchmarks"
+    },
+    {
+     "id": "257169",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0211(COD)",
+     "part": "benchmarks"
+    },
+    {
+     "id": "197829",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0211(COD)",
+     "part": "benchmarks"
+    },
+    {
+     "id": "257086",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0211(COD)",
+     "part": "benchmarks"
+    },
+    {
+     "id": "214839",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0211(COD)",
+     "part": "benchmarks"
+    },
+    {
+     "id": "197449",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0211(COD)",
+     "part": "benchmarks"
+    },
+    {
+     "id": "256805",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0211(COD)",
+     "part": "benchmarks"
+    },
+    {
+     "id": "256951",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0211(COD)",
+     "part": "benchmarks"
+    },
+    {
+     "id": "1927",
+     "role": "rapporteur",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0210(COD)",
+     "part": "maritime"
+    },
+    {
+     "id": "257169",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0210(COD)",
+     "part": "maritime"
+    },
+    {
+     "id": "197528",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0210(COD)",
+     "part": "maritime"
+    },
+    {
+     "id": "197820",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0210(COD)",
+     "part": "maritime"
+    },
+    {
+     "id": "214839",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0210(COD)",
+     "part": "maritime"
+    },
+    {
+     "id": "197449",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0210(COD)",
+     "part": "maritime"
+    },
+    {
+     "id": "256805",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0210(COD)",
+     "part": "maritime"
+    },
+    {
+     "id": "256951",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0210(COD)",
+     "part": "maritime"
+    },
+    {
+     "id": "256920",
+     "role": "opinion-rapporteur",
+     "committee": "TRAN",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0210(COD)",
+     "part": "maritime"
     }
    ],
    "commission": {
@@ -6321,6 +6894,182 @@
      "basis": "ep-open-data",
      "ref": "2025/0361(COD)",
      "part": "sfdr"
+    },
+    {
+     "id": "257094",
+     "role": "rapporteur",
+     "committee": "ECON",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0381(COD)",
+     "part": "settlement"
+    },
+    {
+     "id": "1917",
+     "role": "shadow",
+     "committee": "ECON",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0381(COD)",
+     "part": "settlement"
+    },
+    {
+     "id": "197800",
+     "role": "shadow",
+     "committee": "ECON",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0381(COD)",
+     "part": "settlement"
+    },
+    {
+     "id": "270261",
+     "role": "shadow",
+     "committee": "ECON",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0381(COD)",
+     "part": "settlement"
+    },
+    {
+     "id": "197818",
+     "role": "shadow",
+     "committee": "ECON",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0381(COD)",
+     "part": "settlement"
+    },
+    {
+     "id": "197439",
+     "role": "shadow",
+     "committee": "ECON",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0381(COD)",
+     "part": "settlement"
+    },
+    {
+     "id": "257126",
+     "role": "shadow",
+     "committee": "ECON",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0381(COD)",
+     "part": "settlement"
+    },
+    {
+     "id": "197800",
+     "role": "rapporteur",
+     "committee": "ECON",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0382(COD)",
+     "part": "market-2"
+    },
+    {
+     "id": "1917",
+     "role": "shadow",
+     "committee": "ECON",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0382(COD)",
+     "part": "market-2"
+    },
+    {
+     "id": "270261",
+     "role": "shadow",
+     "committee": "ECON",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0382(COD)",
+     "part": "market-2"
+    },
+    {
+     "id": "257094",
+     "role": "shadow",
+     "committee": "ECON",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0382(COD)",
+     "part": "market-2"
+    },
+    {
+     "id": "197818",
+     "role": "shadow",
+     "committee": "ECON",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0382(COD)",
+     "part": "market-2"
+    },
+    {
+     "id": "197439",
+     "role": "shadow",
+     "committee": "ECON",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0382(COD)",
+     "part": "market-2"
+    },
+    {
+     "id": "257126",
+     "role": "shadow",
+     "committee": "ECON",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0382(COD)",
+     "part": "market-2"
+    },
+    {
+     "id": "197581",
+     "role": "rapporteur",
+     "committee": "ECON",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0363(COD)",
+     "part": "pepp"
+    },
+    {
+     "id": "257237",
+     "role": "shadow",
+     "committee": "ECON",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0363(COD)",
+     "part": "pepp"
+    },
+    {
+     "id": "28307",
+     "role": "shadow",
+     "committee": "ECON",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0363(COD)",
+     "part": "pepp"
+    },
+    {
+     "id": "103246",
+     "role": "shadow",
+     "committee": "ECON",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0363(COD)",
+     "part": "pepp"
+    },
+    {
+     "id": "257077",
+     "role": "shadow",
+     "committee": "ECON",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0363(COD)",
+     "part": "pepp"
+    },
+    {
+     "id": "201945",
+     "role": "shadow",
+     "committee": "ECON",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0363(COD)",
+     "part": "pepp"
+    },
+    {
+     "id": "190517",
+     "role": "shadow",
+     "committee": "ECON",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0363(COD)",
+     "part": "pepp"
+    },
+    {
+     "id": "256889",
+     "role": "opinion-rapporteur",
+     "committee": "EMPL",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0363(COD)",
+     "part": "pepp"
     }
    ],
    "commission": {
@@ -6540,6 +7289,78 @@
      "basis": "ep-open-data",
      "ref": "2026/0011(COD)",
      "part": "csa2"
+    },
+    {
+     "id": "197549",
+     "role": "rapporteur",
+     "committee": "ITRE",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0012(COD)",
+     "part": "nis2"
+    },
+    {
+     "id": "197402",
+     "role": "shadow",
+     "committee": "ITRE",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0012(COD)",
+     "part": "nis2"
+    },
+    {
+     "id": "96833",
+     "role": "shadow",
+     "committee": "ITRE",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0012(COD)",
+     "part": "nis2"
+    },
+    {
+     "id": "256883",
+     "role": "shadow",
+     "committee": "ITRE",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0012(COD)",
+     "part": "nis2"
+    },
+    {
+     "id": "257021",
+     "role": "shadow",
+     "committee": "ITRE",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0012(COD)",
+     "part": "nis2"
+    },
+    {
+     "id": "96709",
+     "role": "shadow",
+     "committee": "ITRE",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0012(COD)",
+     "part": "nis2"
+    },
+    {
+     "id": "187917",
+     "role": "shadow",
+     "committee": "ITRE",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0012(COD)",
+     "part": "nis2"
+    },
+    {
+     "id": "128483",
+     "role": "shadow",
+     "committee": "ITRE",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0012(COD)",
+     "part": "nis2"
+    },
+    {
+     "id": "257028",
+     "role": "opinion-rapporteur",
+     "committee": "IMCO",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0012(COD)",
+     "part": "nis2"
     }
    ],
    "commission": {
@@ -6676,6 +7497,13 @@
      "committee": "ENVI",
      "basis": "ep-open-data",
      "ref": "2026/0265(COD)"
+    },
+    {
+     "id": "197627",
+     "role": "shadow",
+     "committee": "IMCO",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0265(COD)"
     }
    ],
    "commission": {
@@ -6763,6 +7591,27 @@
      "role": "opinion-rapporteur",
      "committee": "EMPL",
      "basis": "ep-open-data",
+     "ref": "2026/0268(COD)"
+    },
+    {
+     "id": "97399",
+     "role": "rapporteur",
+     "committee": "IMCO",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0268(COD)"
+    },
+    {
+     "id": "275087",
+     "role": "rapporteur",
+     "committee": "IMCO",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0268(COD)"
+    },
+    {
+     "id": "256853",
+     "role": "shadow",
+     "committee": "IMCO",
+     "basis": "ep-procedure-file",
      "ref": "2026/0268(COD)"
     }
    ],
@@ -6927,6 +7776,13 @@
      "role": "opinion-rapporteur",
      "committee": "EMPL",
      "basis": "ep-open-data",
+     "ref": "2026/0074(COD)"
+    },
+    {
+     "id": "197573",
+     "role": "shadow",
+     "committee": "JURI",
+     "basis": "ep-procedure-file",
      "ref": "2026/0074(COD)"
     }
    ],
@@ -7256,6 +8112,158 @@
      "basis": "ep-open-data",
      "ref": "2026/0274(COD)",
      "part": "skills"
+    },
+    {
+     "id": "256874",
+     "role": "shadow",
+     "committee": "EMPL",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0274(COD)",
+     "part": "skills"
+    },
+    {
+     "id": "95074",
+     "role": "rapporteur",
+     "committee": "EMPL",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0272(COD)",
+     "part": "ela"
+    },
+    {
+     "id": "197435",
+     "role": "shadow",
+     "committee": "EMPL",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0272(COD)",
+     "part": "ela"
+    },
+    {
+     "id": "261796",
+     "role": "shadow",
+     "committee": "EMPL",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0272(COD)",
+     "part": "ela"
+    },
+    {
+     "id": "197794",
+     "role": "shadow",
+     "committee": "EMPL",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0272(COD)",
+     "part": "ela"
+    },
+    {
+     "id": "124700",
+     "role": "shadow",
+     "committee": "EMPL",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0272(COD)",
+     "part": "ela"
+    },
+    {
+     "id": "257139",
+     "role": "shadow",
+     "committee": "EMPL",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0272(COD)",
+     "part": "ela"
+    },
+    {
+     "id": "256890",
+     "role": "shadow",
+     "committee": "EMPL",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0272(COD)",
+     "part": "ela"
+    },
+    {
+     "id": "202073",
+     "role": "rapporteur",
+     "committee": "EMPL",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0271(COD)",
+     "part": "esspass"
+    },
+    {
+     "id": "197406",
+     "role": "shadow",
+     "committee": "EMPL",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0271(COD)",
+     "part": "esspass"
+    },
+    {
+     "id": "261796",
+     "role": "shadow",
+     "committee": "EMPL",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0271(COD)",
+     "part": "esspass"
+    },
+    {
+     "id": "257116",
+     "role": "shadow",
+     "committee": "EMPL",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0271(COD)",
+     "part": "esspass"
+    },
+    {
+     "id": "256870",
+     "role": "shadow",
+     "committee": "EMPL",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0271(COD)",
+     "part": "esspass"
+    },
+    {
+     "id": "198076",
+     "role": "shadow",
+     "committee": "EMPL",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0271(COD)",
+     "part": "esspass"
+    },
+    {
+     "id": "257023",
+     "role": "shadow",
+     "committee": "EMPL",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0271(COD)",
+     "part": "esspass"
+    },
+    {
+     "id": "256831",
+     "role": "shadow",
+     "committee": "IMCO",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0273(COD)",
+     "part": "qualifications"
+    },
+    {
+     "id": "202073",
+     "role": "shadow",
+     "committee": "IMCO",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0273(COD)",
+     "part": "qualifications"
+    },
+    {
+     "id": "197447",
+     "role": "opinion-rapporteur",
+     "committee": "EMPL",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0273(COD)",
+     "part": "qualifications"
+    },
+    {
+     "id": "197589",
+     "role": "opinion-rapporteur",
+     "committee": "EMPL",
+     "basis": "ep-procedure-file",
+     "ref": "2026/0275(COD)",
+     "part": "tcn"
     }
    ],
    "commission": {
@@ -7482,6 +8490,334 @@
      "basis": "ep-open-data",
      "ref": "2025/0391(COD)",
      "part": "assessments"
+    },
+    {
+     "id": "214839",
+     "role": "rapporteur",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0393(COD)",
+     "part": "inspire"
+    },
+    {
+     "id": "197839",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0393(COD)",
+     "part": "inspire"
+    },
+    {
+     "id": "257169",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0393(COD)",
+     "part": "inspire"
+    },
+    {
+     "id": "197691",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0393(COD)",
+     "part": "inspire"
+    },
+    {
+     "id": "257090",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0393(COD)",
+     "part": "inspire"
+    },
+    {
+     "id": "197466",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0393(COD)",
+     "part": "inspire"
+    },
+    {
+     "id": "257135",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0393(COD)",
+     "part": "inspire"
+    },
+    {
+     "id": "256951",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0393(COD)",
+     "part": "inspire"
+    },
+    {
+     "id": "197784",
+     "role": "rapporteur",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0394(COD)",
+     "part": "env-directive"
+    },
+    {
+     "id": "256936",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0394(COD)",
+     "part": "env-directive"
+    },
+    {
+     "id": "197528",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0394(COD)",
+     "part": "env-directive"
+    },
+    {
+     "id": "197572",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0394(COD)",
+     "part": "env-directive"
+    },
+    {
+     "id": "197769",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0394(COD)",
+     "part": "env-directive"
+    },
+    {
+     "id": "197466",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0394(COD)",
+     "part": "env-directive"
+    },
+    {
+     "id": "270719",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0394(COD)",
+     "part": "env-directive"
+    },
+    {
+     "id": "256951",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0394(COD)",
+     "part": "env-directive"
+    },
+    {
+     "id": "188096",
+     "role": "opinion-rapporteur",
+     "committee": "ITRE",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0394(COD)",
+     "part": "env-directive"
+    },
+    {
+     "id": "256946",
+     "role": "opinion-rapporteur",
+     "committee": "AGRI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0394(COD)",
+     "part": "env-directive"
+    },
+    {
+     "id": "256968",
+     "role": "rapporteur",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0395(COD)",
+     "part": "epr-reg"
+    },
+    {
+     "id": "197440",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0395(COD)",
+     "part": "epr-reg"
+    },
+    {
+     "id": "256876",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0395(COD)",
+     "part": "epr-reg"
+    },
+    {
+     "id": "197607",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0395(COD)",
+     "part": "epr-reg"
+    },
+    {
+     "id": "257061",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0395(COD)",
+     "part": "epr-reg"
+    },
+    {
+     "id": "197466",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0395(COD)",
+     "part": "epr-reg"
+    },
+    {
+     "id": "256913",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0395(COD)",
+     "part": "epr-reg"
+    },
+    {
+     "id": "257043",
+     "role": "opinion-rapporteur",
+     "committee": "JURI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0395(COD)",
+     "part": "epr-reg"
+    },
+    {
+     "id": "256968",
+     "role": "rapporteur",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0396(COD)",
+     "part": "epr-dir"
+    },
+    {
+     "id": "197440",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0396(COD)",
+     "part": "epr-dir"
+    },
+    {
+     "id": "256876",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0396(COD)",
+     "part": "epr-dir"
+    },
+    {
+     "id": "197607",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0396(COD)",
+     "part": "epr-dir"
+    },
+    {
+     "id": "257061",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0396(COD)",
+     "part": "epr-dir"
+    },
+    {
+     "id": "197466",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0396(COD)",
+     "part": "epr-dir"
+    },
+    {
+     "id": "256913",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0396(COD)",
+     "part": "epr-dir"
+    },
+    {
+     "id": "197784",
+     "role": "rapporteur",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0397(COD)",
+     "part": "batteries"
+    },
+    {
+     "id": "256936",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0397(COD)",
+     "part": "batteries"
+    },
+    {
+     "id": "197528",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0397(COD)",
+     "part": "batteries"
+    },
+    {
+     "id": "197572",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0397(COD)",
+     "part": "batteries"
+    },
+    {
+     "id": "197769",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0397(COD)",
+     "part": "batteries"
+    },
+    {
+     "id": "197466",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0397(COD)",
+     "part": "batteries"
+    },
+    {
+     "id": "270719",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0397(COD)",
+     "part": "batteries"
+    },
+    {
+     "id": "256951",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0397(COD)",
+     "part": "batteries"
     }
    ],
    "commission": {
