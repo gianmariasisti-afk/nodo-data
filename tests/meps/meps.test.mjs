@@ -84,3 +84,13 @@ test('a new MEP gets a full record without a photo', async () => {
   assert.equal(rec.socials.x, 'https://x.com/jacek_protas');
   assert.equal(rec.profile, 'https://www.europarl.europa.eu/meps/en/999999');
 });
+
+test('a departure needs an ended mandate in the MEP\'s own record', async () => {
+  const { stillSitting } = await import('../../scripts/build-meps.mjs');
+  const seat = (startDate, endDate) => ({ role: 'def/ep-roles/MEMBER_PARLIAMENT', organization: 'org/ep-10', memberDuring: { startDate, ...(endDate ? { endDate } : {}) } });
+  const DAYX = '2026-12-03';
+  assert.equal(stillSitting({ hasMembership: [seat('2024-07-16')] }, DAYX), true, 'open mandate: still sitting (del Castillo, 3 Dec)');
+  assert.equal(stillSitting({ hasMembership: [seat('2024-07-16', '2026-11-30')] }, DAYX), false, 'ended mandate: a real departure');
+  assert.equal(stillSitting({ hasMembership: [seat('2019-07-02', '2024-07-15'), { role: 'def/ep-roles/MEMBER', organization: 'org/ep-10', memberDuring: { startDate: '2024-07-16' } }] }, DAYX), false, 'only MEMBER_PARLIAMENT counts as a seat');
+  assert.equal(stillSitting(undefined, DAYX), null, 'unreadable record: no decision');
+});
