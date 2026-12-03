@@ -1,9 +1,54 @@
 {
- "generated": "2026-12-02T05:23:14.350Z",
+ "generated": "2026-12-03T05:23:22.048Z",
  "windowDays": 30,
  "items": [
   {
-   "title": "EXCLUSIVE: Military mobility compromise in sight ahead of crunch talk",
+   "title": "Make the EU ETS work for affordable energy",
+   "url": "https://www.politico.eu/sponsored-content/make-the-eu-ets-work-for-affordable-energy/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "date": "2026-12-03",
+   "summary": "The EU ETS review should protect households from rising heating bills, keep electricity affordable for industry and secure predictable funding for investment in cleaner energy.",
+   "feed": "politico-eu",
+   "source": "Politico Europe",
+   "inst": "press",
+   "kind": "press",
+   "files": [
+    "ets-review"
+   ],
+   "people": [],
+   "seen": "2026-12-03"
+  },
+  {
+   "title": "Remarks by Commissioner Zaharieva on the European Research Area Act",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2667",
+   "date": "2026-12-02",
+   "summary": "European Commission Speech Brussels, 02 Dec 2026 Good morning, Today we are delivering on an important commitment of this Commission: a proposal on the European Research Area Act. This initiative takes into ac...",
+   "feed": "ec-presscorner",
+   "source": "Commission press release",
+   "inst": "commission",
+   "kind": "institutional",
+   "files": [
+    "era-act"
+   ],
+   "people": [],
+   "seen": "2026-12-03"
+  },
+  {
+   "title": "Europe’s biotech ambition will be won or lost in national budgets [Partner Content]",
+   "url": "https://www.rapporteur.com/news/europes-biotech-ambition-will-be-won-or-lost-in-national-budgets/",
+   "date": "2026-12-02",
+   "summary": "Europe's share of global industry clinical trials fell from 22% in 2013 to 12% in 2023; the Biotech Act can streamline the rules, but unless the capitals reimburse today's medicines, they will not host tomorrow's trials",
+   "feed": "euractiv",
+   "source": "Euractiv",
+   "inst": "press",
+   "kind": "press",
+   "files": [
+    "biotech-act"
+   ],
+   "people": [],
+   "seen": "2026-12-03"
+  },
+  {
+   "title": "EXCLUSIVE: Military mobility compromise in sight ahead of crunch talks",
    "url": "https://www.rapporteur.com/news/exclusive-military-mobility-compromise-in-sight-ahead-of-crunch-talk/",
    "date": "2026-12-02",
    "summary": "Negotiators want to strike a deal at a 9 December trilogue",
@@ -16,6 +61,36 @@
    ],
    "people": [],
    "seen": "2026-12-02"
+  },
+  {
+   "title": "FIREPOWER: Washington’s colour system to grade allies",
+   "url": "https://www.rapporteur.com/news/firepower-washingtons-colour-system-to-grade-allies/",
+   "date": "2026-12-02",
+   "summary": "In today's edition: NATO ministerial, military mobility, SAFE",
+   "feed": "euractiv",
+   "source": "Euractiv",
+   "inst": "press",
+   "kind": "press",
+   "files": [
+    "military-mobility"
+   ],
+   "people": [],
+   "seen": "2026-12-03"
+  },
+  {
+   "title": "THE HACK: No more AI ‘nudifiers’?",
+   "url": "https://www.rapporteur.com/news/the-hack-no-more-ai-nudifiers/",
+   "date": "2026-12-02",
+   "summary": "In today's edition: Kids Act, smart glasses, cloud sovereignty",
+   "feed": "euractiv",
+   "source": "Euractiv",
+   "inst": "press",
+   "kind": "press",
+   "files": [
+    "kids-act"
+   ],
+   "people": [],
+   "seen": "2026-12-03"
   },
   {
    "title": "Ireland pitches stronger design safety rules under EU Kids Act",
