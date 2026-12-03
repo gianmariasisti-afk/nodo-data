@@ -1,20 +1,119 @@
 [
  {
-  "id": "2eeb925971",
-  "firstSeen": "2026-12-01",
+  "id": "7066166455",
+  "firstSeen": "2026-12-03",
   "item": {
    "file": "ets-review",
-   "date": "2026-11-28",
+   "date": "2026-12-02",
    "source": "Agence Europe",
    "inst": "press",
    "kind": "press",
-   "text": "Agence Europe reports that Malta, backed by Cyprus, Greece and Italy, is to raise the impact of the ETS revision on maritime and aviation competitiveness at the Transport Council of 30 November.",
-   "url": "https://agenceurope.eu/en/bulletin/article/13992/2/rail-package-road-safety-and-impact-of-ets-revision-on-aviation-and-maritime-sectors-on-eu-countries-agenda",
+   "text": "Agence Europe reports that rapporteur Peter Liese announced on 2 December a compromise among ENVI negotiators of the EPP, Renew, S&D, Greens/EFA and The Left, with an ENVI vote on 7 December.",
+   "url": "https://agenceurope.eu/en/bulletin/article/13995/4/ets-peter-liese-indicates-compromise-reached-between-epp-renew-europe-sd-the-left-and-greens-efa",
+   "people": [
+    "ep:1927"
+   ],
+   "stage": false,
+   "paywall": true
+  }
+ },
+ {
+  "id": "449df6681c",
+  "firstSeen": "2026-12-03",
+  "item": {
+   "file": "ets-review",
+   "date": "2026-12-02",
+   "source": "Agence Europe",
+   "inst": "press",
+   "kind": "press",
+   "text": "Agence Europe reports that the Irish Presidency's third ETS compromise, discussed in Coreper on 2 December, sets 40% of ETS revenues for industrial decarbonisation against 50% proposed; a fourth text is due on 7 December.",
+   "url": "https://agenceurope.eu/en/bulletin/article/13995/5/eu-council-presidency-proposes-pilot-phase-to-include-international-carbon-credits-in-ets-from-2031",
    "people": [],
    "stage": false,
    "paywall": true
-  },
-  "missed": 1,
-  "lastMissed": "2026-12-02"
+  }
+ },
+ {
+  "id": "d2d3926114",
+  "firstSeen": "2026-12-03",
+  "item": {
+   "file": "ets-review",
+   "date": "2026-11-30",
+   "source": "Agence Europe",
+   "inst": "press",
+   "kind": "press",
+   "text": "Agence Europe reports that at the Transport Council of 30 November France proposed not extending the ETS to flights outside the EEA, backed by Croatia, Finland, Greece, Latvia and Malta; only Sweden defended the Commission proposal.",
+   "url": "https://agenceurope.eu/en/bulletin/article/13993/8/france-and-malta-oppose-extending-scope-of-ets-to-aviation-and-maritime-sectors-gaining-broad-support",
+   "people": [],
+   "stage": false,
+   "paywall": true
+  }
+ },
+ {
+  "id": "23d82738ef",
+  "firstSeen": "2026-12-03",
+  "item": {
+   "file": "grids-package",
+   "date": "2026-12-02",
+   "source": "Agence Europe",
+   "inst": "press",
+   "kind": "press",
+   "text": "Agence Europe reports that Council and Parliament agreed the TEN-E revision overnight on 1–2 December; grid operators are to allocate 30% of congestion income to cross-border projects by 2032.",
+   "url": "https://agenceurope.eu/en/bulletin/article/13995/3/eu-council-and-european-parliament-have-agreed-on-rules-for-planning-and-funding-cross-border-grid-infrastructure",
+   "people": [],
+   "stage": true,
+   "paywall": true
+  }
+ },
+ {
+  "id": "ade67cbfeb",
+  "firstSeen": "2026-12-03",
+  "item": {
+   "file": "military-mobility",
+   "date": "2026-11-30",
+   "source": "Agence Europe",
+   "inst": "press",
+   "kind": "press",
+   "text": "Agence Europe reports that at the Transport Council of 30 November Denmark opposed earmarking military mobility funds and France and Belgium opposed geographical pre-allocation; talks are set for 9 and 10 December.",
+   "url": "https://agenceurope.eu/en/bulletin/article/13993/31/military-mobility-several-eu-member-states-wish-to-preserve-competitive-nature-of-calls-for-proposals",
+   "people": [],
+   "stage": false,
+   "paywall": true
+  }
+ },
+ {
+  "id": "c7d1f3e46d",
+  "firstSeen": "2026-12-03",
+  "item": {
+   "file": "mff-2028-2034",
+   "date": "2026-12-01",
+   "source": "Agence Europe",
+   "inst": "press",
+   "kind": "press",
+   "text": "Agence Europe reports that the committee vote on the Performance Regulation moved from 30 November to 10 December; co-rapporteurs Jean-Marc Germain and Niclas Herbst seek a deal with Renew and Greens/EFA.",
+   "url": "https://agenceurope.eu/en/bulletin/article/13994/24/mff-2028-2034-negotiations-on-performance-regulation-set-to-accelerate-in-european-parliament",
+   "people": [
+    "ep:256901",
+    "ep:197412"
+   ],
+   "stage": false,
+   "paywall": true
+  }
+ },
+ {
+  "id": "6ded9c62db",
+  "firstSeen": "2026-12-03",
+  "item": {
+   "file": "tech-sovereignty-package",
+   "date": "2026-12-01",
+   "source": "Agence Europe",
+   "inst": "press",
+   "kind": "press",
+   "text": "Agence Europe reports that at the Telecoms Council of 1 December Sweden and Portugal opposed strong European-origin requirements for cloud procurement under CADA; the Presidency plans a second compromise in December.",
+   "url": "https://agenceurope.eu/en/bulletin/article/13994/3/cada-and-dna-at-telecommunications-council-eu27-support-objectives-but-remain-divided-over-some-details",
+   "people": [],
+   "stage": false,
+   "paywall": true
+  }
  }
 ]

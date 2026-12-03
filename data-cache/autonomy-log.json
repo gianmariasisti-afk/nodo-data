@@ -306,5 +306,23 @@
     "check": "verified on two runs"
    }
   ]
+ },
+ {
+  "at": "2026-12-03T08:53:32.613Z",
+  "source": "press",
+  "changes": [
+   {
+    "type": "published",
+    "name": "ets-review: Agence Europe 2026-11-28",
+    "url": "https://agenceurope.eu/en/bulletin/article/13992/2/rail-package-road-safety-and-impact-of-ets-revision-on-aviation-and-maritime-sectors-on-eu-countries-agenda",
+    "check": "verified on two runs"
+   },
+   {
+    "type": "published",
+    "name": "era-act: Commission speech 2026-12-02",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2667",
+    "check": "second source"
+   }
+  ]
  }
 ]

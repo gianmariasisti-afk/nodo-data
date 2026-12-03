@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T08:55:27.229Z",
+ "generated": "2026-12-03T08:53:36.644Z",
  "windowDays": 30,
  "maxPerFile": 3,
  "files": {
@@ -144,6 +144,36 @@
     "people": [],
     "paywall": false,
     "added": "2026-10-28"
+   }
+  ],
+  "era-act": [
+   {
+    "id": "483c710f27",
+    "date": "2026-12-02",
+    "source": "Commission speech",
+    "inst": "commission",
+    "kind": "institutional",
+    "text": "Commissioner Ekaterina Zaharieva presented the Commission's proposal for a European Research Area Act on 2 December 2026.",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2667",
+    "people": [],
+    "stage": true,
+    "paywall": false,
+    "added": "2026-12-03"
+   }
+  ],
+  "ets-review": [
+   {
+    "id": "2eeb925971",
+    "date": "2026-11-28",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports that Malta, backed by Cyprus, Greece and Italy, is to raise the impact of the ETS revision on maritime and aviation competitiveness at the Transport Council of 30 November.",
+    "url": "https://agenceurope.eu/en/bulletin/article/13992/2/rail-package-road-safety-and-impact-of-ets-revision-on-aviation-and-maritime-sectors-on-eu-countries-agenda",
+    "people": [],
+    "stage": false,
+    "paywall": true,
+    "added": "2026-12-03"
    }
   ],
   "food-feed-omnibus": [
