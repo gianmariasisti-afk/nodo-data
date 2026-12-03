@@ -8,6 +8,12 @@ name: Android build
 #   GOOGLE_SERVICES_JSON        Firebase config for eu.getnodo.app (push notifications), pasted whole
 #   NODO_UPLOAD_KEYSTORE_B64    upload keystore, base64 (keytool -genkeypair ... ; base64 -i upload.jks)
 #   NODO_UPLOAD_STORE_PASSWORD, NODO_UPLOAD_KEY_ALIAS, NODO_UPLOAD_KEY_PASSWORD
+#   PLAY_SERVICE_ACCOUNT_JSON   Google Cloud service account with "Release apps to testing tracks" on nodo in
+#                               Play Console: each signed build then goes to the internal testing track by itself.
+#                               (Google requires the very first bundle of a new app to be uploaded by hand.)
+# Variable (optional): PLAY_RELEASE_STATUS = completed (default) or draft, while Play still treats nodo as a draft app.
+# Emulator screenshots are pushed to the android-shots branch (approved by Gianmaria 3 Dec 2026) so they can be
+# read without downloading artifacts; that is the only write this workflow makes to the repo.
 # Runs only on the android branch and by hand, never on main, so the daily data commits start nothing.
 
 on:
@@ -82,6 +88,23 @@ jobs:
         with:
           name: nodo-release-aab
           path: app/android/app/build/outputs/bundle/release/app-release.aab
+      - name: Check whether this build can go to Google Play
+        id: play
+        env:
+          PSA: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+        run: |
+          if [ -n "$PSA" ] && [ -n "${NODO_UPLOAD_KEYSTORE:-}" ]; then echo "upload=yes" >> "$GITHUB_OUTPUT"
+          else echo "::notice::Not sent to Google Play (needs PLAY_SERVICE_ACCOUNT_JSON and the upload key)"; fi
+      - name: Send to Google Play, internal testing
+        if: steps.play.outputs.upload == 'yes'
+        uses: r0adkll/upload-google-play@v1
+        with:
+          serviceAccountJsonPlainText: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+          packageName: eu.getnodo.app
+          releaseFiles: app/android/app/build/outputs/bundle/release/app-release.aab
+          track: internal
+          status: ${{ vars.PLAY_RELEASE_STATUS || 'completed' }}
+          releaseName: "${{ env.NODO_VERSION_NAME }} (${{ env.NODO_VERSION_CODE }})"
 
   smoke:
     needs: build
@@ -115,3 +138,26 @@ jobs:
         with:
           name: smoke-api${{ matrix.api }}
           path: shots-api${{ matrix.api }}
+
+  # Screenshots to the android-shots branch: one commit per run, replaced each time (no history kept).
+  shots:
+    needs: smoke
+    if: always()
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v5
+        with:
+          pattern: smoke-*
+          path: shots
+      - name: Push to android-shots
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd shots
+          echo "Run ${{ github.run_number }} on ${{ github.sha }}" > RUN.txt
+          git init -q -b android-shots
+          git config user.name "nodo bot"; git config user.email "actions@github.com"
+          git add -A && git commit -qm "Android emulator screenshots, run ${{ github.run_number }}"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" android-shots
