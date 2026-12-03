@@ -1,118 +1,37 @@
 {
-  "generatedAt": "2026-12-02T00:00:00Z",
+  "generatedAt": "2026-12-03T00:00:00Z",
   "events": [
     {
-      "id": "mff-2028-2034:next:2026-12-02:db0192",
+      "id": "mff-2028-2034:next:2026-12-03:90fa68",
       "fileId": "mff-2028-2034",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "Coreper II: follow-up to the 26 November special European Council",
+      "title": "AHWP MFF (Global Europe Instrument): preparing interinstitutional engagement and the handover to the Lithuanian Presidency",
       "push": true,
-      "pushOn": "2026-12-02"
+      "pushOn": "2026-12-03"
     },
     {
-      "id": "ai-act-implementation:next:2026-12-02:cd1ee7",
-      "fileId": "ai-act-implementation",
-      "date": "2026-12-02",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "New AI Act prohibitions apply; marking deadline for generative AI already on the market",
-      "push": true,
-      "pushOn": "2026-12-02"
-    },
-    {
-      "id": "grids-package:next:2026-12-02:6b5dc3",
-      "fileId": "grids-package",
-      "date": "2026-12-02",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Coreper I (2 and 4 December): permitting final compromise text (doc 15919/26) with a view to agreement; Presidency debriefing on the TEN-E trilogue",
-      "push": true,
-      "pushOn": "2026-12-02"
-    },
-    {
-      "id": "grids-package:ep:2025-0399-MEET-TRI1-2026-12-01",
-      "fileId": "grids-package",
-      "date": "2026-12-01",
+      "id": "mff-2028-2034:ep:2025-0545:amendments:2026-11-30",
+      "fileId": "mff-2028-2034",
+      "date": "2026-11-30",
       "source": "ep",
-      "proc": "2025-0399",
-      "part": "ten-e",
+      "proc": "2025-0545",
+      "part": "performance",
       "kind": "milestone",
-      "title": "TEN-E: trilogue",
+      "title": "Performance: amendments tabled in committee",
+      "count": 1,
       "push": true
     },
     {
-      "id": "military-mobility:next:2026-12-02:135fdf",
-      "fileId": "military-mobility",
-      "date": "2026-12-02",
+      "id": "industrial-accelerator-act:next:2026-12-03:b40838",
+      "fileId": "industrial-accelerator-act",
+      "date": "2026-12-03",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "Coreper II: preparation for the trilogue (doc 16378/26)",
+      "title": "Competitiveness Council: policy debate on the act (doc 16058/26) ahead of a Council negotiating mandate",
       "push": true,
-      "pushOn": "2026-12-02"
-    },
-    {
-      "id": "kids-act:next:2026-12-02:6117ad",
-      "fileId": "kids-act",
-      "date": "2026-12-02",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Audiovisual and Media Working Party: Presidency compromise text on Chapter III (doc 16454/26) and Chapters VIII and IX",
-      "push": true,
-      "pushOn": "2026-12-02"
-    },
-    {
-      "id": "cap-2028-2034:next:2026-12-02:967903",
-      "fileId": "cap-2028-2034",
-      "date": "2026-12-02",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "AGRI shadow rapporteurs meet on compromises (CAP and CMO)",
-      "push": true,
-      "pushOn": "2026-12-02"
-    },
-    {
-      "id": "affordable-housing-act:next:2026-12-02:49c991",
-      "fileId": "affordable-housing-act",
-      "date": "2026-12-02",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Council internal market working party (attachés): exchange of views on the Presidency steering note (doc 18210/26)",
-      "push": true,
-      "pushOn": "2026-12-02"
-    },
-    {
-      "id": "business-wallets:next:2026-12-02:eac43d",
-      "fileId": "business-wallets",
-      "date": "2026-12-02",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Coreper I (2 and 4 December): preparation for the next trilogue (doc 16098/26)",
-      "push": true,
-      "pushOn": "2026-12-02"
-    },
-    {
-      "id": "environmental-omnibus:ep:2025-0394-DEC-ADCP-2026-12-01",
-      "fileId": "environmental-omnibus",
-      "date": "2026-12-01",
-      "source": "ep",
-      "proc": "2025-0394",
-      "part": "env-directive",
-      "kind": "milestone",
-      "title": "Directive: report adopted in committee",
-      "push": true
-    },
-    {
-      "id": "environmental-omnibus:ep:2025-0397-DEC-ADCP-2026-12-01",
-      "fileId": "environmental-omnibus",
-      "date": "2026-12-01",
-      "source": "ep",
-      "proc": "2025-0397",
-      "part": "batteries",
-      "kind": "milestone",
-      "title": "Batteries: report adopted in committee",
-      "push": true
+      "pushOn": "2026-12-03"
     }
   ]
 }
