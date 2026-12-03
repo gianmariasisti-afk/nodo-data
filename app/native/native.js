@@ -182,7 +182,10 @@
       const sheet = document.getElementById("sheet");
       if (sheet && !sheet.hidden) { const c = sheet.querySelector("[data-sheet-close]"); if (c) { c.click(); return; } }
       if (canGoBack) { history.back(); return; }
-      App.minimizeApp().catch(() => App.exitApp());
+      /* Fallback: if the app is still in front a moment later (seen on the Android 15 emulator), close it as Android
+         did before version 12. The session stays: the next start opens signed in. */
+      App.minimizeApp().catch(() => {});
+      setTimeout(() => { if (document.visibilityState === "visible") App.exitApp(); }, 600);
     });
   }
 

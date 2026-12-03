@@ -18,6 +18,8 @@ for (const p of ["config.js", "avatars.js", "europe-dots.json", "manifest.webman
   if (existsSync(join(ROOT, p))) cpSync(join(ROOT, p), join(WWW, p), { recursive: true });
 }
 cpSync(join(APP, "native", "native.js"), join(WWW, "native.js"));
+// Shown by Capacitor on Android when the phone's WebView is older than android.minWebViewVersion (capacitor.config.json).
+cpSync(join(APP, "native", "update-webview.html"), join(WWW, "update-webview.html"));
 // Capacitor's JavaScript runtime (registerPlugin and friends). The web app is not bundled, so it is loaded as a script.
 // Without it native.js stops on Capacitor.registerPlugin and the app falls back to the web sign-in options.
 const CAP_JS = join(APP, "node_modules", "@capacitor", "core", "dist", "capacitor.js");
