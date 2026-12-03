@@ -10,6 +10,8 @@ android {
         // CI sets NODO_VERSION_CODE (date-based, e.g. 2026120301) so every upload to Play gets a higher number.
         versionCode((System.getenv("NODO_VERSION_CODE") ?: "1") as Integer)
         versionName(System.getenv("NODO_VERSION_NAME") ?: "1.0")
+        // Native debug symbols go into the release bundle, so Play can read crash reports (Play Console warning, 3 Dec).
+        ndk { debugSymbolLevel 'SYMBOL_TABLE' }
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
