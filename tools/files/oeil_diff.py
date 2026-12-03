@@ -13,6 +13,7 @@ import os
 import re
 import sys
 import time
+import unicodedata
 import urllib.parse
 import urllib.request
 from datetime import date
@@ -21,6 +22,7 @@ from bs4 import BeautifulSoup
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 FILES = os.path.join(ROOT, "v1", "files.json")
+MEPS = os.path.join(ROOT, "v1", "meps.json")
 BASE = "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference="
 ROLES = {"rapporteur", "shadow", "opinion-rapporteur"}
 UA = "Mozilla/5.0 (compatible; nodo-data/1.0; +https://github.com/gianmariasisti-afk/nodo-data)"
@@ -57,9 +59,11 @@ def key_players(html):
         head = T(th.get_text(" ")) if th else ""
         # "Former committee responsible" and "Former committee for opinion" hold the previous term's people
         # (digital euro: Stefan Berger, Emil Radev's 2023 opinion); they are not on the file now (fixed 25 Nov 2026).
-        if not re.search("committee", head, re.I) or re.search("budgetary|former", head, re.I):
+        # "Committee for budgetary assessment" (BUDG) is read as an opinion: nodo lists its rapporteur as one, and
+        # skipping it made every BUDG rapporteur show as "gone" (3 Dec 2026).
+        if not re.search("committee", head, re.I) or re.search("former", head, re.I):
             continue
-        opinion, joint, rows = bool(re.search("opinion", head, re.I)), bool(re.search("joint", head, re.I)), []
+        opinion, joint, rows = bool(re.search("opinion|budgetary", head, re.I)), bool(re.search("joint", head, re.I)), []
         body = t.find("tbody") or t
         for tr in body.find_all("tr", recursive=False):
             badge = tr.select_one(".es_badge-committee")
@@ -75,9 +79,26 @@ def key_players(html):
     return [x for x in out if x["id"]]
 
 
+def directory_ids():
+    """Observatory links for some MEPs carry an id that is not the MEP directory's (Knot 10002779 for 270261,
+    Günther, Tramacere, Schnurrbusch; 3 Dec 2026). Map those by name to the id in v1/meps.json."""
+    meps = json.load(open(MEPS, encoding="utf-8"))["meps"]
+    norm = lambda s: unicodedata.normalize("NFC", re.sub(r"\s+", " ", s)).upper().strip()
+    return {str(m["id"]) for m in meps}, {norm(m["name"]): str(m["id"]) for m in meps}, norm
+
+
+def to_directory(x, ids, by_name, norm):
+    if x["id"] in ids:
+        return x
+    words = x["name"].rsplit(" (", 1)[0].split()  # "FAMILY Given (Group)" -> "Given FAMILY"
+    hit = by_name.get(norm(" ".join([w for w in words if w != w.upper()] + [w for w in words if w == w.upper()])))
+    return {**x, "id": hit} if hit else x
+
+
 def main(argv):
     out_path = argv[argv.index("--out") + 1] if "--out" in argv else None
     files = json.load(open(FILES, encoding="utf-8"))["files"]
+    ids, by_name, norm = directory_ids()
     differences, errors, procedures = [], [], 0
     for f in files:
         targets = [(ref, None) for ref in f.get("procedures") or []] + [(p.get("procedure"), p.get("id")) for p in f.get("parts") or []]
@@ -87,7 +108,7 @@ def main(argv):
             if not ref:
                 continue
             try:
-                live = key_players(get(BASE + urllib.parse.quote(ref, safe="")))
+                live = [to_directory(x, ids, by_name, norm) for x in key_players(get(BASE + urllib.parse.quote(ref, safe="")))]
                 procedures += 1
             except Exception as e:
                 errors.append(f"{ref}: {str(e)[:120]}")
