@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">nodo</string>
+    <string name="title_activity_main">nodo</string>
+    <string name="package_name">eu.getnodo.app</string>
+    <string name="custom_url_scheme">eu.getnodo.app</string>
+</resources>

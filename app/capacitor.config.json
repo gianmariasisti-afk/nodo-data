@@ -3,6 +3,15 @@
   "appName": "nodo",
   "webDir": "www",
   "ios": {
-    "contentInset": "never"
+    "contentInset": "never",
+    "includePlugins": ["@capacitor/app", "@capacitor/browser"]
+  },
+  "android": {
+    "includePlugins": ["@capacitor/app", "@capacitor/browser", "@capacitor/push-notifications", "@capacitor/share", "@capacitor/filesystem"],
+    "backgroundColor": "#0E1B4D"
+  },
+  "plugins": {
+    "SystemBars": { "insetsHandling": "native", "initialViewportFitValueHint": "cover" },
+    "PushNotifications": { "presentationOptions": [] }
   }
 }

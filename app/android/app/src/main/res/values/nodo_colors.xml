@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- nodo palette P1: navy, ultramarine, gold node. -->
+    <color name="nodo_navy">#0E1B4D</color>
+    <color name="nodo_gold">#F5B800</color>
+    <color name="nodo_paper">#FAF9F5</color>
+    <color name="colorPrimary">#0E1B4D</color>
+    <color name="colorPrimaryDark">#0E1B4D</color>
+    <color name="colorAccent">#F5B800</color>
+</resources>

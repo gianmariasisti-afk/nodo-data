@@ -81,12 +81,13 @@
     } catch (e) { console.warn("nodo: Apple token not revoked", e); }
   }
 
-  /* Push notifications (16 Nov 2026), iOS only for now: NodoPushPlugin in SceneDelegate.swift.
-     status() → "prompt" | "granted" | "denied"; request() shows the iOS prompt and returns the new status;
-     register() → { token, env } from Apple; onTap(fn) receives { kind, files } when a notification is opened,
-     including the one that started the app. */
+  /* Push notifications (16 Nov 2026): NodoPushPlugin in SceneDelegate.swift on iOS; on Android (3 Dec 2026) the
+     Capacitor push plugin with Firebase Cloud Messaging, wrapped to the same five calls.
+     status() → "prompt" | "granted" | "denied"; request() shows the system prompt and returns the new status;
+     register() → { token, env } from Apple or Google; onTap(fn) receives { kind, files } when a notification is
+     opened, including the one that started the app. */
   const PushPlugin = platform === "ios" ? Cap.registerPlugin("NodoPush") : null;
-  const push = PushPlugin && {
+  const push = platform === "android" ? androidPush() : PushPlugin && {
     async status() { try { return (await PushPlugin.status()).status; } catch { return "unknown"; } },
     async request() { return (await PushPlugin.request()).status; },
     register() {
@@ -107,6 +108,83 @@
     e.preventDefault();
     Browser.open({ url: url.href, presentationStyle: "popover" }).catch(() => { window.open(url.href, "_blank"); });
   }, true);
+
+  /* ---------- Android (3 Dec 2026) ---------- */
+  function androidPush() {
+    const PN = Cap.registerPlugin("PushNotifications");
+    const Settings = Cap.registerPlugin("NodoSettings");
+    const map = (r) => (r && r.receive === "granted" ? "granted" : r && r.receive === "denied" ? "denied" : "prompt");
+    /* One channel for everything nodo sends: people can switch it off in Android Settings without losing the app. */
+    PN.createChannel({ id: "files", name: "Your files", description: "File moves, the daily roundup and your week ahead", importance: 3, visibility: 0 }).catch(() => {});
+    let waiting = [];
+    PN.addListener("registration", ({ value }) => { const w = waiting; waiting = []; w.forEach((x) => x.ok({ token: value, env: "production" })); });
+    PN.addListener("registrationError", (e) => { const w = waiting; waiting = []; w.forEach((x) => x.no(new Error((e && e.error) || "Google refused the registration"))); });
+    /* FCM data values are strings: push-send puts the file ids in "files" as JSON. */
+    const tapData = (n) => {
+      const d = (n && n.data) || {}; let files = [];
+      try { files = Array.isArray(d.files) ? d.files : JSON.parse(d.files || "[]"); } catch { files = []; }
+      return { kind: d.kind || "", files };
+    };
+    return {
+      async status() { try { return map(await PN.checkPermissions()); } catch { return "unknown"; } },
+      async request() { return map(await PN.requestPermissions()); },
+      register() {
+        return Promise.race([
+          new Promise((ok, no) => { waiting.push({ ok, no }); PN.register().catch(no); }),
+          new Promise((_, no) => setTimeout(() => no(new Error("No answer from Google")), 15000)),
+        ]);
+      },
+      openSettings() { return Settings.openNotifications(); },
+      onTap(fn) { PN.addListener("pushNotificationActionPerformed", (a) => { try { fn(tapData(a && a.notification)); } catch (e) { console.error(e); } }); },
+    };
+  }
+
+  if (platform === "android") {
+    const Share = Cap.registerPlugin("Share");
+    const Filesystem = Cap.registerPlugin("Filesystem");
+    const toB64 = (blob) => new Promise((ok, no) => { const r = new FileReader(); r.onload = () => ok(String(r.result).split(",")[1] || ""); r.onerror = () => no(r.error); r.readAsDataURL(blob); });
+    const safeName = (n) => String(n || "nodo").replace(/[\\/:*?"<>|]+/g, " ").trim() || "nodo";
+    /* Android's WebView has no Web Share. nodo's exports (Excel, CSV, the one-page brief, "Download my data") and
+       its share buttons call navigator.share: the file goes to the app's cache and the Android share sheet opens. */
+    async function shareFiles(files, title) {
+      const uris = [];
+      for (const f of files) {
+        const { uri } = await Filesystem.writeFile({ path: "share/" + safeName(f.name), data: await toB64(f), directory: "CACHE", recursive: true });
+        uris.push(uri);
+      }
+      await Share.share({ title: title || files[0].name, files: uris, dialogTitle: "Share" });
+    }
+    const cancelled = (e) => /cancel/i.test(String((e && (e.message || e.code)) || ""));
+    navigator.canShare = (d) => !!d && (!!(d.files && d.files.length) || !!d.text || !!d.url || !!d.title);
+    navigator.share = async (d) => {
+      try {
+        if (d && d.files && d.files.length) return await shareFiles(d.files, d.title);
+        await Share.share({ title: d && d.title, text: d && d.text, url: d && d.url, dialogTitle: "Share" });
+      } catch (e) {
+        if (cancelled(e)) throw new DOMException("Share cancelled", "AbortError");
+        throw e;
+      }
+    };
+    /* A web download (<a download href="blob:…">) does nothing in the WebView: share the file instead. */
+    document.addEventListener("click", async (e) => {
+      const a = e.target && e.target.closest ? e.target.closest("a[download][href^='blob:']") : null;
+      if (!a) return;
+      e.preventDefault();
+      try { const blob = await (await fetch(a.href)).blob(); await shareFiles([new File([blob], a.getAttribute("download") || "nodo", { type: blob.type })]); }
+      catch (err) { if (!cancelled(err)) console.warn("nodo: download", err); }
+    }, true);
+
+    /* The system Back button and gesture: close the menu first, then step back through nodo's screens (each screen is
+       a history entry), and on the first screen leave nodo the Android way, to the background. */
+    App.addListener("backButton", ({ canGoBack }) => {
+      const menu = document.getElementById("nxMenu");
+      if (menu && !menu.hidden) { menu.dispatchEvent(new KeyboardEvent("keydown", { key: "Escape", bubbles: true })); return; }
+      const sheet = document.getElementById("sheet");
+      if (sheet && !sheet.hidden) { const c = sheet.querySelector("[data-sheet-close]"); if (c) { c.click(); return; } }
+      if (canGoBack) { history.back(); return; }
+      App.minimizeApp().catch(() => App.exitApp());
+    });
+  }
 
   window.nodoNative = {
     platform,

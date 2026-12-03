@@ -1,5 +1,5 @@
 // push-send: nodo's push notifications (approved 16 Nov 2026). Decides per person with plan.js and sends through
-// Apple's push service (APNs). Started by pg_cron every weekday at :30 (see supabase/push.sql).
+// Apple's push service (APNs) to iPhones and, from 3 Dec 2026, Firebase Cloud Messaging (FCM v1) to Android phones. Started by pg_cron every weekday at :30 (see supabase/push.sql).
 //
 // Calls:
 //   cron   header x-nodo-cron = push_settings.cron_secret, body {}   the scheduled run
@@ -10,6 +10,8 @@
 // Secrets (Supabase > Edge Functions > Secrets): APNS_KEY_ID, APNS_PRIVATE_KEY (the .p8 text), APNS_TEAM_ID, each
 // falling back to APPLE_KEY_ID, APPLE_PRIVATE_KEY, APPLE_TEAM_ID (the Sign in with Apple key, which also has APNs). Optional APNS_TOPIC (default eu.getnodo.app). The cron secret is generated in
 // public.push_settings.cron_secret (service role only), which the pg_cron job also reads.
+// Android: FCM_SERVICE_ACCOUNT = the Firebase service-account JSON (Firebase console > Project settings > Service
+// accounts > Generate new private key), pasted whole. Without it Android phones are skipped with a clear reason.
 // Deployed with verify_jwt off: it checks the cron secret or the admin itself.
 import { createClient } from "jsr:@supabase/supabase-js@2";
 import { brussels, planFor } from "./plan.js";
@@ -52,12 +54,67 @@ async function apnsJwt(): Promise<string> {
   return jwtCache.token;
 }
 
+/* ---------- FCM (Android) ---------- */
+let fcmCache: { token: string; exp: number; project: string } | null = null;
+async function fcmAuth(): Promise<{ token: string; project: string }> {
+  const now = Math.floor(Date.now() / 1000);
+  if (fcmCache && now < fcmCache.exp - 300) return fcmCache;
+  const sa = JSON.parse(env("FCM_SERVICE_ACCOUNT")) as { client_email: string; private_key: string; project_id: string; token_uri?: string };
+  const uri = sa.token_uri || "https://oauth2.googleapis.com/token";
+  const der = Uint8Array.from(atob(sa.private_key.replace(/\\n/g, "\n").replace(/-----(BEGIN|END) PRIVATE KEY-----/g, "").replace(/\s+/g, "")), (c) => c.charCodeAt(0));
+  const key = await crypto.subtle.importKey("pkcs8", der, { name: "RSASSA-PKCS1-v1_5", hash: "SHA-256" }, false, ["sign"]);
+  const head = b64urlJson({ alg: "RS256", typ: "JWT" });
+  const claims = b64urlJson({ iss: sa.client_email, scope: "https://www.googleapis.com/auth/firebase.messaging", aud: uri, iat: now, exp: now + 3600 });
+  const sig = new Uint8Array(await crypto.subtle.sign("RSASSA-PKCS1-v1_5", key, new TextEncoder().encode(`${head}.${claims}`)));
+  const res = await fetch(uri, {
+    method: "POST",
+    headers: { "content-type": "application/x-www-form-urlencoded" },
+    body: new URLSearchParams({ grant_type: "urn:ietf:params:oauth:grant-type:jwt-bearer", assertion: `${head}.${claims}.${b64url(sig)}` }),
+  });
+  const j = await res.json().catch(() => ({})) as { access_token?: string; expires_in?: number; error?: string };
+  if (!res.ok || !j.access_token) throw new Error(`Google sign-in for FCM failed: ${j.error || res.status}`);
+  fcmCache = { token: j.access_token, exp: now + (j.expires_in || 3600), project: sa.project_id };
+  return fcmCache;
+}
+
 type Msg = { kind: string; title: string; body: string; event_ids: string[]; file_ids: string[] };
 type Device = { token: string; user_id: string; env: string; platform: string };
 
-/** Sends one notification to one phone. gone = Apple says the token is dead: remove the device. */
+/** Sends one notification to one phone, through Apple or Google. gone = the service says the token is dead: remove the device. */
+async function send(d: Device, m: Msg): Promise<{ ok: boolean; gone?: boolean; reason?: string }> {
+  if (d.platform === "android") return fcm(d, m);
+  return apns(d, m);
+}
+
+/** Android. The tap data mirrors the iPhone's "nodo" dictionary; FCM data values must be strings, so files is JSON. */
+async function fcm(d: Device, m: Msg): Promise<{ ok: boolean; gone?: boolean; reason?: string }> {
+  if (!Deno.env.get("FCM_SERVICE_ACCOUNT")) return { ok: false, reason: "FCM_SERVICE_ACCOUNT not set" };
+  const { token, project } = await fcmAuth();
+  const urgent = m.kind === "move" || m.kind === "test";
+  const message = {
+    token: d.token,
+    notification: { title: m.title, body: m.body },
+    data: { kind: m.kind, files: JSON.stringify(m.file_ids.slice(0, 20)) },
+    android: {
+      priority: urgent ? "HIGH" : "NORMAL",
+      ttl: "43200s",
+      collapse_key: `nodo-${m.kind}`,
+      notification: { channel_id: "files", tag: `nodo-${m.kind}`, icon: "ic_stat_nodo", color: "#F5B800", ...(urgent ? { default_sound: true } : {}) },
+    },
+  };
+  const res = await fetch(`https://fcm.googleapis.com/v1/projects/${project}/messages:send`, {
+    method: "POST",
+    headers: { authorization: `Bearer ${token}`, "content-type": "application/json" },
+    body: JSON.stringify({ message }),
+  });
+  if (res.ok) return { ok: true };
+  const e = ((await res.json().catch(() => ({}))) as { error?: { status?: string; message?: string; details?: { errorCode?: string }[] } }).error || {};
+  const code = (e.details || []).map((x) => x.errorCode).find(Boolean) || e.status || `HTTP ${res.status}`;
+  return { ok: false, reason: `FCM ${code}`, gone: code === "UNREGISTERED" };
+}
+
+/** iPhone. */
 async function apns(d: Device, m: Msg): Promise<{ ok: boolean; gone?: boolean; reason?: string }> {
-  if (d.platform !== "ios") return { ok: false, reason: "platform not supported yet" };
   const host = d.env === "sandbox" ? "https://api.sandbox.push.apple.com" : "https://api.push.apple.com";
   const payload = {
     aps: { alert: { title: m.title, body: m.body }, "thread-id": `nodo-${m.kind}`, ...(m.kind === "move" || m.kind === "test" ? { sound: "default" } : {}) },
@@ -132,11 +189,11 @@ async function testRun(db: ReturnType<typeof createClient>, userId: string) {
   const m: Msg = { kind: "test", title: "nodo test", body: "Notifications reach this phone. Tapping this opens Today.", event_ids: [], file_ids: [] };
   const results = [];
   for (const d of (devs || []) as Device[]) {
-    const r = await apns(d, m);
+    const r = await send(d, m);
     if (r.gone) await db.from("push_devices").delete().eq("token", d.token);
-    results.push({ env: d.env, ok: r.ok, reason: r.reason });
+    results.push({ env: d.platform === "android" ? "android" : d.env, ok: r.ok, reason: r.reason });
   }
-  await db.from("push_log").insert({ user_id: userId, kind: "test", title: m.title, body: m.body, devices: results.length, delivered: results.filter((r) => r.ok).length, error: results.some((r) => !r.ok) ? `${results.find((r) => !r.ok)!.reason} | ${apnsWho()}`.slice(0, 390) : null });
+  await db.from("push_log").insert({ user_id: userId, kind: "test", title: m.title, body: m.body, devices: results.length, delivered: results.filter((r) => r.ok).length, error: results.some((r) => !r.ok) ? `${results.find((r) => !r.ok)!.reason} | ${results.some((r) => !r.ok && r.env !== "android") ? apnsWho() : "android"}`.slice(0, 390) : null });
   return { devices: results.length, results };
 }
 
@@ -175,12 +232,12 @@ async function scheduledRun(db: ReturnType<typeof createClient>, dry: boolean, a
     let ok = 0, err: string | undefined;
     for (const d of byUser.get(uid)!) {
       try {
-        const r = await apns(d, m);
+        const r = await send(d, m);
         if (r.ok) ok++; else err = r.reason;
         if (r.gone) { await db.from("push_devices").delete().eq("token", d.token); out.removed++; }
       } catch (e) { err = String((e as Error).message || e).slice(0, 300); }
     }
-    // Logged even when Apple refused, so a broken setup does not resend the same updates every hour.
+    // Logged even when Apple or Google refused, so a broken setup does not resend the same updates every hour.
     await db.from("push_log").insert({ user_id: uid, kind: m.kind, title: m.title, body: m.body, event_ids: m.event_ids, file_ids: m.file_ids, devices: byUser.get(uid)!.length, delivered: ok, error: err ?? null });
     out.sent++; if (ok) out.delivered++;
   }

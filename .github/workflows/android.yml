@@ -1,0 +1,117 @@
+name: Android build
+
+# Builds nodo for Android from the app code on this branch and the data live on main (as the iOS build does).
+# Every run: a debug APK to install by hand, and a smoke test on an Android emulator with screenshots.
+# With the Play secrets set: a signed release bundle (.aab) for Google Play.
+#
+# Secrets (Settings > Secrets and variables > Actions), all optional until the Play upload:
+#   GOOGLE_SERVICES_JSON        Firebase config for eu.getnodo.app (push notifications), pasted whole
+#   NODO_UPLOAD_KEYSTORE_B64    upload keystore, base64 (keytool -genkeypair ... ; base64 -i upload.jks)
+#   NODO_UPLOAD_STORE_PASSWORD, NODO_UPLOAD_KEY_ALIAS, NODO_UPLOAD_KEY_PASSWORD
+# Runs only on the android branch and by hand, never on main, so the daily data commits start nothing.
+
+on:
+  push:
+    branches: [android]
+    paths: ["app/**", "index.html", "config.js", ".github/workflows/android.yml"]
+  workflow_dispatch:
+    inputs:
+      version_name:
+        description: "Version name shown in Google Play (e.g. 1.0)"
+        default: "1.0"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: android-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  NODO_VERSION_CODE: ${{ github.run_number }}
+  NODO_VERSION_NAME: ${{ inputs.version_name || '1.0' }}
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - name: Fetch main for the bundled data
+        run: git fetch --depth=1 origin main
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: gradle
+      - name: Web app into app/www, then Capacitor sync
+        working-directory: app
+        run: |
+          npm ci
+          node scripts/build-www.mjs --data-ref=origin/main
+          npx cap sync android
+      - name: Firebase config
+        env:
+          GSJ: ${{ secrets.GOOGLE_SERVICES_JSON }}
+        run: |
+          if [ -n "$GSJ" ]; then printf '%s' "$GSJ" > app/android/app/google-services.json; echo "google-services.json written"
+          else echo "::warning::GOOGLE_SERVICES_JSON not set: this build cannot receive notifications"; fi
+      - name: Upload key
+        env:
+          KS: ${{ secrets.NODO_UPLOAD_KEYSTORE_B64 }}
+        run: |
+          if [ -n "$KS" ]; then printf '%s' "$KS" | base64 -d > "$RUNNER_TEMP/upload.jks"; echo "NODO_UPLOAD_KEYSTORE=$RUNNER_TEMP/upload.jks" >> "$GITHUB_ENV"
+          else echo "::notice::No upload key: the release bundle is not signed and cannot go to Google Play"; fi
+      - name: Gradle build
+        working-directory: app/android
+        env:
+          NODO_UPLOAD_STORE_PASSWORD: ${{ secrets.NODO_UPLOAD_STORE_PASSWORD }}
+          NODO_UPLOAD_KEY_ALIAS: ${{ secrets.NODO_UPLOAD_KEY_ALIAS }}
+          NODO_UPLOAD_KEY_PASSWORD: ${{ secrets.NODO_UPLOAD_KEY_PASSWORD }}
+        run: ./gradlew --no-daemon assembleDebug bundleRelease
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nodo-debug-apk
+          path: app/android/app/build/outputs/apk/debug/app-debug.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nodo-release-aab
+          path: app/android/app/build/outputs/bundle/release/app-release.aab
+
+  smoke:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        api: [35, 28]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v5
+        with:
+          name: nodo-debug-apk
+          path: apk
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - name: Launch nodo on the emulator and take screenshots
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api }}
+          arch: x86_64
+          target: google_apis
+          profile: pixel_7
+          disable-animations: true
+          script: bash app/scripts/android-smoke.sh apk/app-debug.apk shots-api${{ matrix.api }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: smoke-api${{ matrix.api }}
+          path: shots-api${{ matrix.api }}

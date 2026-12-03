@@ -8638,6 +8638,9 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
      "Not now" asks once more at the third followed file, then only from You > Notifications.
      A tap opens Today with the notification's files ringed in "Since you last looked"; the week ahead opens
      "Next 7 days"; a file move with no row on Today opens the file. */
+  /* Words for the phone's own settings: "iOS" in the iPhone app, "Android" in the Android app (3 Dec 2026). */
+  const PN_OS = window.nodoNative && window.nodoNative.platform === "android" ? "Android" : "iOS";
+  const PN_GATE = PN_OS === "Android" ? "Google" : "Apple";
   const PN = { api: (window.nodoNative && window.nodoNative.push) || null, on: false, status: "unknown", token: "", uid: "", seen: new Set(), tapped: null };
   const pnNotify = () => Object.assign({ pushMoves: true, pushDaily: true, pushWeek: true, pushMuted: [], pushAsks: 0 }, (state.profile && state.profile.notify) || {});
   const pnSave = (patch) => { if (!state.profile) state.profile = {}; state.profile.notify = { ...((state.profile && state.profile.notify) || {}), ...patch }; saveProfile(); };
@@ -8686,7 +8689,7 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
         <p class="pn-fine">At most one a day. Never at weekends. Only about files you follow.</p>
         <div class="pn-acts"><button class="eu-btn eu-btn--ink eu-btn--block" type="button" data-pnallow>Turn on notifications</button>
           <button class="eu-btn eu-btn--block" type="button" data-pnlater>Not now</button></div>
-        <p class="pn-fine pn-c">iOS asks next. Change it any time in You › Notifications.</p>
+        <p class="pn-fine pn-c">${PN_OS} asks next. Change it any time in You › Notifications.</p>
       </div>`;
     $("scrim").hidden = false; $("sheet").hidden = false; $("sheet").scrollTop = 0;
     syncLayers();
@@ -8702,7 +8705,7 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
       const n = pnNotify(); pnSave({ pushMoves: n.pushMoves !== false, pushDaily: n.pushDaily !== false, pushWeek: n.pushWeek !== false });
       await pnRegister();
       toast("Notifications on. At most one a day.");
-    } else if (st === "denied") toast("Notifications are off in iOS Settings", 2600);
+    } else if (st === "denied") toast(`Notifications are off in ${PN_OS} Settings`, 2600);
   }
   /* After any tap that added a followed file: ask, once the follow's own toast and sheet have settled. */
   document.addEventListener("click", () => {
@@ -8719,7 +8722,7 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
     if (t.closest("[data-pnlater]")) { Track.log("push_ask", { section: "later" }); return closeSheet(); }
     if (t.closest("[data-pntest]")) {
       try { const { data, error } = await SB.client.functions.invoke("push-send", { body: { test: true } }); if (error) throw error;
-        toast(data && data.results && data.results.some((r) => r.ok) ? "Test sent. Lock the phone to see it." : "Apple refused it: " + ((data && data.results && data.results[0] && data.results[0].reason) || "no phone registered"), 3600);
+        toast(data && data.results && data.results.some((r) => r.ok) ? "Test sent. Lock the phone to see it." : PN_GATE + " refused it: " + ((data && data.results && data.results[0] && data.results[0].reason) || "no phone registered"), 3600);
       } catch (err) { toast("Test failed: " + String((err && err.message) || err).slice(0, 80), 3600); }
       return;
     }
@@ -8762,9 +8765,9 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
           ${fol.length ? `<div class="yu-list">${fol.map(fileRow).join("")}</div>` : `<p class="yu-empty pn-pad">You follow no file yet. Star a file to get its news.</p>`}
         </section>`
       : PN.status === "denied"
-        ? `<section class="pn-off" aria-labelledby="pnOff"><h3 id="pnOff">Off in iOS Settings</h3>
+        ? `<section class="pn-off" aria-labelledby="pnOff"><h3 id="pnOff">Off in ${PN_OS} Settings</h3>
             <p>nodo can't send anything until you allow it. Changes still show on Today.</p>
-            <button class="eu-btn" type="button" data-pnios>Open iOS Settings</button></section>`
+            <button class="eu-btn" type="button" data-pnios>Open ${PN_OS} Settings</button></section>`
         : `<section class="pn-off" aria-labelledby="pnOff"><h3 id="pnOff">Not turned on yet</h3>
             <p>File moves right away, a roundup at 08:30 on days your files change, and your week ahead on Monday.</p>
             <button class="eu-btn eu-btn--ink" type="button" data-pnallow>Turn on notifications</button></section>`;
@@ -8862,7 +8865,7 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
   dataNoticeHtml = function () {
     const h = pnNoticeBase();
     if (!PN.api) return h;
-    return h.replace(/<\/div>\s*$/, `<section><h4>Notifications</h4><p>If you allow notifications on your phone, nodo keeps the address Apple gives your phone for them, which files you muted, and a log of what it sent you, so it sends at most one a day and never the same update twice. Turning notifications off in iOS Settings stops them at once; signing out or deleting your account removes the address.</p></section></div>`);
+    return h.replace(/<\/div>\s*$/, `<section><h4>Notifications</h4><p>If you allow notifications on your phone, nodo keeps the address ${PN_GATE} gives your phone for them, which files you muted, and a log of what it sent you, so it sends at most one a day and never the same update twice. Turning notifications off in ${PN_OS} Settings stops them at once; signing out or deleting your account removes the address.</p></section></div>`);
   };
 
   /* ======================= Features promoted from the preview on 2026-11-18 =======================
