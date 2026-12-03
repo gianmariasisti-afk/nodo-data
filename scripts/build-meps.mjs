@@ -4,7 +4,8 @@
    - GET /meps/<id> gives names, email, homepage and memberships (committees, delegations, national party).
    Compared with v1/meps.json:
    - small changes go straight into v1/meps.json: committee and delegation seats and roles, national party, email, homepage, names;
-   - structural changes wait for review: an MEP arriving or leaving, a change of political group, or a member losing every
+   - structural changes wait for review: an MEP arriving or leaving (leaving only once the MEP's own record shows the
+     mandate ended; an MEP missing from show-current but still sitting is kept and noted in report.notListed), a change of political group, or a member losing every
      committee seat at once. They go to data-cache/meps-structural.json, with the full proposal in data-cache/meps-proposed.json,
      for the workflow to put on a review branch.
    data-cache/meps-report.json records what the run checked, so the health status knows the directory was verified today.
@@ -69,6 +70,13 @@ async function listAll(p) {
 
 /* ---------- pure parts (tested) ---------- */
 export const isCurrent = (m, day) => { const p = m.memberDuring || {}; return (!p.startDate || p.startDate <= day) && (!p.endDate || p.endDate >= day); };
+/* Does the MEP's own record show a seat in Parliament today? A MEMBER_PARLIAMENT mandate that has started and not ended.
+   Used before calling someone a departure: the show-current list has twice dropped a sitting MEP for one run
+   (Pilar del Castillo Vera, 1 and 3 Dec 2026). null when the record could not be read. */
+export function stillSitting(detail, day) {
+  if (!detail) return null;
+  return arr(detail.hasMembership).some((m) => last(m.role) === "MEMBER_PARLIAMENT" && isCurrent(m, day));
+}
 export const kindOf = (cls) => {
   const c = last(cls);
   if (/^DELEGATION_/.test(c) || c === "COMMITTEE_PARLIAMENTARY_JOINT") return "delegation";
@@ -188,6 +196,14 @@ async function main() {
     const id = String(m.id);
     if (apiIds.has(id)) continue;
     if (NOT_IN_API[id]) { nextById.set(id, m); proposedById.set(id, m); continue; }
+    /* Second check: the MEP's own record. A running mandate, or a record that cannot be read, means no departure today;
+       the next run looks again. Only an ended or missing mandate goes to review. */
+    let sitting = null;
+    try { const j = await getJson(`/meps/${id}?${J}`); sitting = j === null ? false /* 404: no record at all */ : stillSitting(j.data?.[0], day); } catch { sitting = null; }
+    if (sitting !== false) {
+      (report.notListed ||= []).push({ id, name: m.name, reason: sitting ? "mandate still running in the MEP's own record" : "own record could not be read" });
+      nextById.set(id, m); proposedById.set(id, m); continue;
+    }
     report.structural.push({ type: "left", id, name: m.name, country: m.country, group: m.group });
     nextById.set(id, m); /* stays published until the review is merged */
   }
@@ -200,7 +216,7 @@ async function main() {
   const build = (map, withNew) => { const ids = [...order.filter((id) => map.has(id)), ...(withNew ? [...map.keys()].filter((id) => !byId.has(id)) : [])]; const meps = ids.map((id) => map.get(id)).sort(byName); return { ...file, generated: new Date().toISOString(), count: meps.length, meps }; };
   const next = build(nextById, false);
   const changed = JSON.stringify(next.meps) !== JSON.stringify(file.meps);
-  report.summary = { auto: report.auto.length, structural: report.structural.length, failed: failures, changed };
+  report.summary = { auto: report.auto.length, structural: report.structural.length, failed: failures, notListed: (report.notListed || []).length, changed };
   report.auto = report.auto.slice(0, 120);
   await fs.mkdir(CACHE, { recursive: true });
   await fs.writeFile(path.join(CACHE, "meps-report.json"), JSON.stringify(report, null, 1) + "\n");
