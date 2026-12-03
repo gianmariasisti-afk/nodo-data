@@ -1,57 +1,10 @@
 {
- "run": "2026-12-02T05:11:23.788Z",
- "checked": "2026-12-02",
+ "run": "2026-12-03T05:11:14.628Z",
+ "checked": "2026-12-03",
  "api": 719,
  "nodo": 720,
  "failed": [],
- "auto": [
-  {
-   "id": "185341",
-   "name": "Željana ZOVKO",
-   "changes": {
-    "delegations": {
-     "from": [
-      "DSEE Substitute",
-      "D-US Member",
-      "DNAT Substitute"
-     ],
-     "to": [
-      "DSEE Substitute",
-      "D-US Member"
-     ]
-    }
-   }
-  },
-  {
-   "id": "197810",
-   "name": "Nils UŠAKOVS",
-   "changes": {
-    "party": {
-     "from": "Saskaņa SDP",
-     "to": "ECON"
-    }
-   }
-  },
-  {
-   "id": "256804",
-   "name": "Pekka TOVERI",
-   "changes": {
-    "delegations": {
-     "from": [
-      "DPAC Substitute",
-      "D-UA Chair",
-      "DACP Substitute"
-     ],
-     "to": [
-      "DPAC Substitute",
-      "D-UA Chair",
-      "DACP Substitute",
-      "DNAT Substitute"
-     ]
-    }
-   }
-  }
- ],
+ "auto": [],
  "structural": [
   {
    "type": "left",
@@ -62,9 +15,9 @@
   }
  ],
  "summary": {
-  "auto": 3,
+  "auto": 0,
   "structural": 1,
   "failed": 0,
-  "changed": true
+  "changed": false
  }
 }
