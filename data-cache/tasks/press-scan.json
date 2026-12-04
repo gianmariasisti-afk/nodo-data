@@ -1,6 +1,6 @@
 {
  "task": "press-scan",
- "at": "2026-12-03T08:53:43.532Z",
+ "at": "2026-12-04T08:52:51.675Z",
  "result": "ok",
- "note": "2 published, 7 waiting for a second look, 0 dropped"
+ "note": "8 published, 3 waiting for a second look, 0 dropped; 1 failed second look (6ded9c62db) replaced by a narrower text"
 }
