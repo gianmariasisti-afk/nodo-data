@@ -1,0 +1,23 @@
+12-04 22:00:42.243  2416  2416 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-04 22:00:42.253  2416  2416 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-04 22:00:42.253  2416  2416 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-04 22:00:42.254  2416  2416 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-04 22:00:42.254  2416  2416 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-04 22:00:42.393  2416  2416 I Capacitor/Console: File:  - Line 333 - Msg: undefined
+12-04 22:00:46.428  2416  2416 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-04 22:00:49.805  2416  2416 I Capacitor/Console: File:  - Line 333 - Msg: {"value":"d8FL7lmXQ5-8WRyzxR0XIX:APA91bEU_i_dD4K60J_mu8lM_szMomf78NEez3f3WasJXdqzr_eOsSDy3Rvf6RS21UKaz1XV37ub1MFosSNEDj8lojxED1_zApFAquFy5WF1gPZDordMeBY"}
+12-04 22:00:59.082  2416  2416 I Capacitor/Console: File:  - Line 333 - Msg: {"canGoBack":false}
+12-04 22:00:59.087  2416  2416 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-04 22:00:59.179  2416  2416 I Capacitor/Console: File:  - Line 333 - Msg: undefined
+12-04 22:00:59.691  2416  2416 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-04 22:00:59.720  2416  2416 I Capacitor/Console: File:  - Line 333 - Msg: undefined
+12-04 22:01:05.172  2416  2416 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-04 22:01:05.180  2416  2416 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-04 22:01:05.180  2416  2416 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-04 22:01:05.180  2416  2416 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-04 22:01:05.180  2416  2416 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-04 22:01:05.295  2416  2416 I Capacitor/Console: File:  - Line 333 - Msg: undefined
+12-04 22:01:06.225  2416  2416 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-04 22:01:16.640  2416  2416 I Capacitor/Console: File:  - Line 333 - Msg: {"url":"eu.getnodo.app://auth?code=smoke"}
+12-04 22:01:16.647  2416  2416 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-04 22:01:16.664  2416  2416 I Capacitor/Console: File:  - Line 333 - Msg: undefined
