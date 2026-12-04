@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T05:23:22.048Z",
+ "generated": "2026-12-04T05:23:24.992Z",
  "windowDays": 30,
  "items": [
   {
@@ -16,6 +16,66 @@
    ],
    "people": [],
    "seen": "2026-12-03"
+  },
+  {
+   "title": "Biotech Act is Europe’s chance to turn science into scale [Partner Content]",
+   "url": "https://www.rapporteur.com/news/biotech-act-is-europes-chance-to-turn-science-into-scale/",
+   "date": "2026-12-03",
+   "summary": "Commissioner Olivér Várhelyi and a panel of experts set out what the EU Biotech Act must deliver. New research suggests that meeting the EU's clinical trial targets could give 35,000 Europeans access to breakthrough treatments",
+   "feed": "euractiv",
+   "source": "Euractiv",
+   "inst": "press",
+   "kind": "press",
+   "files": [
+    "biotech-act"
+   ],
+   "people": [],
+   "seen": "2026-12-04"
+  },
+  {
+   "title": "Czechs back Biotech Act but warn against speed at patients’ expense [Partner Content]",
+   "url": "https://www.rapporteur.com/news/czechs-back-biotech-act-but-warn-against-speed-at-patients-expense/",
+   "date": "2026-12-03",
+   "summary": "According to the Czech health ministry, Europe needs faster, more coordinated and more predictable approval of clinical trials",
+   "feed": "euractiv",
+   "source": "Euractiv",
+   "inst": "press",
+   "kind": "press",
+   "files": [
+    "biotech-act"
+   ],
+   "people": [],
+   "seen": "2026-12-04"
+  },
+  {
+   "title": "How to build a competitive and open European automotive industry [Partner Content]",
+   "url": "https://www.rapporteur.com/news/how-to-build-a-competitive-and-open-european-automotive-industry/",
+   "date": "2026-12-03",
+   "summary": "Carmakers, trade partners and analysts at a Rapporteur event warned that the Industrial Accelerator Act's \"made in Europe\" rules must not lock out Korea, Japan and Türkiye",
+   "feed": "euractiv",
+   "source": "Euractiv",
+   "inst": "press",
+   "kind": "press",
+   "files": [
+    "industrial-accelerator-act"
+   ],
+   "people": [],
+   "seen": "2026-12-04"
+  },
+  {
+   "title": "Ukraine debt repayments must not eat EU budget, MEPs warn",
+   "url": "https://www.rapporteur.com/news/ukraine-debt-repayments-must-not-eat-eu-budget-meps-warn/",
+   "date": "2026-12-03",
+   "summary": "An interest bill totalling at least €55 billion weighs on the EU's 2028-2034 budget",
+   "feed": "euractiv",
+   "source": "Euractiv",
+   "inst": "press",
+   "kind": "press",
+   "files": [
+    "mff-2028-2034"
+   ],
+   "people": [],
+   "seen": "2026-12-04"
   },
   {
    "title": "Remarks by Commissioner Zaharieva on the European Research Area Act",
