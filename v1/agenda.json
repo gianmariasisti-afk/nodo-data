@@ -1886,11 +1886,11 @@
   },
   "2026-12-14": {
    "stage": "draft",
-   "updated": "2026-12-01",
+   "updated": "2026-12-04",
    "link": "https://www.europarl.europa.eu/plenary/en/agendas.html",
    "src": {
     "api": "foreseen-activities",
-    "sha256": "d5baceb50ea385b38c524c14a1e3a0ce06c7e6114c0fbc7b74fe43260c4d81aa"
+    "sha256": "7d652ab0fe1649f3877b9a9b82e2b344846107f3f9c2eefc6b55851bcbd77dc2"
    },
    "days": {
     "2026-12-14": [
@@ -1903,7 +1903,7 @@
       "time": "17:00–20:00",
       "type": "debate",
       "title": "EU rare disease action plan",
-      "sub": "2025/2130(INL)",
+      "sub": "A10-0292/2026 · 2025/2130(INL)",
       "rapporteur": "Nicolás González Casares",
       "rapporteurs": [
        "197718"
@@ -1982,7 +1982,7 @@
       "time": "12:30–13:30",
       "type": "votes",
       "title": "Directive on payment services in the Internal Market",
-      "sub": "C10-0285/2026 · ***II",
+      "sub": "C10-0285/2026 · A10-0323/2026 · ***II",
       "rapporteur": "Morten Løkkegaard",
       "rapporteurs": [
        "96709"
@@ -2051,7 +2051,7 @@
       "time": "12:30–13:30",
       "type": "votes",
       "title": "Regulation on payment services in the Internal Market",
-      "sub": "C10-0284/2026 · ***II",
+      "sub": "C10-0284/2026 · A10-0322/2026 · ***II",
       "rapporteur": "René Repasi",
       "rapporteurs": [
        "229839"
@@ -2174,7 +2174,7 @@
       "time": "12:00–13:00",
       "type": "votes",
       "title": "Dock dues scheme in the French outermost regions",
-      "sub": "C10-0253/2026 · *",
+      "sub": "C10-0253/2026 · A10-0325/2026 · *",
       "rapporteur": "Gabriella Gerzsenyi",
       "rapporteurs": [
        "256866"
@@ -2201,7 +2201,7 @@
       "time": "12:00–13:00",
       "type": "votes",
       "title": "EU-UK agreement in respect of Gibraltar",
-      "sub": "C10-0186/2026 · ***",
+      "sub": "C10-0186/2026 · A10-0320/2026 · ***",
       "rapporteur": "Thijs Reuten, Nina Carberry",
       "rapporteurs": [
        "218347",
@@ -2219,7 +2219,7 @@
       "time": "12:00–13:00",
       "type": "votes",
       "title": "Introducing a book-and-claim mechanism for aviation",
-      "sub": "2026/2040(INI)",
+      "sub": "A10-0318/2026 · 2026/2040(INI)",
       "rapporteur": "Jan-Christoph Oetjen",
       "rapporteurs": [
        "197432"
@@ -2292,7 +2292,7 @@
       "time": "09:00–11:50",
       "type": "debate",
       "title": "EU–Indonesia Comprehensive Economic Partnership Agreement (Interim report)",
-      "sub": "2026/0182R(NLE)",
+      "sub": "A10-0321/2026 · 2026/0182R(NLE)",
       "rapporteur": "Iuliu Winkler",
       "rapporteurs": [
        "39725"
@@ -2331,7 +2331,7 @@
       "time": "12:00–14:00",
       "type": "votes",
       "title": "EU-Korea Digital Trade Agreement (Resolution)",
-      "sub": "2025/0273M(NLE)",
+      "sub": "A10-0324/2026 · 2025/0273M(NLE)",
       "rapporteur": "Lina Gálvez",
       "rapporteurs": [
        "197702"
@@ -2342,7 +2342,7 @@
       "time": "12:00–14:00",
       "type": "votes",
       "title": "EU-Korea Digital Trade Agreement",
-      "sub": "C10-0143/2026 · ***",
+      "sub": "C10-0143/2026 · A10-0319/2026 · ***",
       "rapporteur": "Lina Gálvez",
       "rapporteurs": [
        "197702"
