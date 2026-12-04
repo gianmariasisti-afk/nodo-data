@@ -1,23 +1,16 @@
 {
- "run": "2026-12-03T05:11:14.628Z",
- "checked": "2026-12-03",
- "api": 719,
+ "run": "2026-12-04T05:11:25.359Z",
+ "checked": "2026-12-04",
+ "api": 720,
  "nodo": 720,
  "failed": [],
  "auto": [],
- "structural": [
-  {
-   "type": "left",
-   "id": "28390",
-   "name": "Pilar DEL CASTILLO VERA",
-   "country": "ES",
-   "group": "EPP"
-  }
- ],
+ "structural": [],
  "summary": {
   "auto": 0,
-  "structural": 1,
+  "structural": 0,
   "failed": 0,
+  "notListed": 0,
   "changed": false
  }
 }
