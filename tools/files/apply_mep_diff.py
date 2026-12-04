@@ -47,12 +47,15 @@ def main(argv):
         part = next((p["id"] for p in f.get("parts") or [] if p.get("procedure") == d.get("ref")), None)
         mid = str(d["id"])
         same = lambda e: str(e.get("id")) == mid and e.get("role") == d["role"] and e.get("part") == part
+        # new and gone name a committee for non-shadow roles: an MEP can hold one role for two committees
+        # on a procedure, so match the committee too (4 Dec 2026)
+        exact = lambda e: same(e) and (d["role"] == "shadow" or not d.get("committee") or e.get("committee") == d.get("committee"))
         meps = f.setdefault("meps", [])
         if d["change"] == "new":
             if mid not in mep_ids:
                 skipped.append({**d, "why": "MEP id not in meps.json"})
                 continue
-            if any(same(e) for e in meps):
+            if any(exact(e) for e in meps):
                 continue
             e = {"id": mid, "role": d["role"], "committee": d.get("committee") or "", "basis": "ep-procedure-file", "ref": d.get("ref")}
             if part:
@@ -61,12 +64,12 @@ def main(argv):
         elif d["change"] == "gone":
             # Only names the Observatory gave us (or press) can be taken away by the Observatory;
             # names read from committee documents in the open data stay and are reported.
-            keep = [e for e in meps if same(e) and e.get("basis") == "ep-open-data"]
+            keep = [e for e in meps if exact(e) and e.get("basis") == "ep-open-data"]
             if keep:
                 skipped.append({**d, "why": "basis ep-open-data: check by hand"})
                 continue
             before = len(meps)
-            f["meps"] = [e for e in meps if not same(e)]
+            f["meps"] = [e for e in meps if not exact(e)]
             if len(f["meps"]) == before:
                 continue
         elif d["change"] == "committee":

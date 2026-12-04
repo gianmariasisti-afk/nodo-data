@@ -118,19 +118,40 @@ def main(argv):
             # a part's procedure is compared with that part's entries, any other procedure with the entries
             # that belong to no part (a package file also lists its parts' people)
             mine = [e for e in f.get("meps") or [] if e.get("role") in ROLES and e.get("part") == part]
-            key = lambda x: f"{x['id']}|{x['role']}"
-            have = {key(e): e for e in mine}
-            seen = set()
-            for x in live:
-                seen.add(key(x))
-                e = have.get(key(x))
-                if not e:
-                    differences.append({"file": f["id"], "ref": ref, "change": "new", "role": x["role"], "id": x["id"], "name": x["name"], "committee": x["committee"]})
-                elif x["role"] != "shadow" and e.get("committee") != x["committee"]:
-                    differences.append({"file": f["id"], "ref": ref, "change": "committee", "role": x["role"], "id": x["id"], "name": x["name"], "committee": x["committee"], "was": e.get("committee")})
-            for e in mine:
-                if key(e) not in seen:
-                    differences.append({"file": f["id"], "ref": ref, "change": "gone", "role": e["role"], "id": e["id"], "committee": e.get("committee")})
+            # Grouped by MEP and role. An MEP can hold the same non-shadow role for two committees on one
+            # procedure (Bosse: ENVI opinion and BUDG budgetary assessment on 2025/0555; Farreng: EMPL and CULT
+            # opinions on 2026/0275). Comparing by MEP and role alone reported a "committee" change that would
+            # have overwritten a correct entry (fixed 4 Dec 2026). Shadows are still compared without committee.
+            def groups(rows):
+                g = {}
+                for x in rows:
+                    g.setdefault(f"{x['id']}|{x['role']}", []).append(x)
+                return g
+            lg, mg = groups(live), groups(mine)
+            for k, xs in lg.items():
+                es = mg.get(k, [])
+                x0 = xs[0]
+                if not es:
+                    for x in xs:
+                        differences.append({"file": f["id"], "ref": ref, "change": "new", "role": x["role"], "id": x["id"], "name": x["name"], "committee": x["committee"]})
+                    continue
+                if x0["role"] == "shadow":
+                    continue
+                lc = {x["committee"] for x in xs}
+                mc = {e.get("committee") for e in es}
+                if lc == mc:
+                    continue
+                if len(lc) == 1 and len(mc) == 1:  # one role, moved to another committee
+                    differences.append({"file": f["id"], "ref": ref, "change": "committee", "role": x0["role"], "id": x0["id"], "name": x0["name"], "committee": next(iter(lc)), "was": next(iter(mc))})
+                    continue
+                for c in sorted(lc - mc):
+                    differences.append({"file": f["id"], "ref": ref, "change": "new", "role": x0["role"], "id": x0["id"], "name": x0["name"], "committee": c})
+                for c in sorted(mc - lc):
+                    differences.append({"file": f["id"], "ref": ref, "change": "gone", "role": x0["role"], "id": x0["id"], "committee": c})
+            for k, es in mg.items():
+                if k not in lg:
+                    for e in es:
+                        differences.append({"file": f["id"], "ref": ref, "change": "gone", "role": e["role"], "id": e["id"], "committee": e.get("committee")})
             time.sleep(0.5)
     res = {"checked": date.today().isoformat(), "procedures": procedures, "differences": differences, "errors": errors}
     text = json.dumps(res, ensure_ascii=False)

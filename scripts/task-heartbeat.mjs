@@ -16,7 +16,7 @@ import { fileURLToPath } from "node:url";
 /* maxAgeDays: the longest gap between two runs on the task's schedule, plus one day of slack. */
 export const TASKS = {
   "reference-refresh": { name: "nodo reference refresh (Mon and Thu)", maxAgeDays: 5 },
-  "press-scan": { name: "nodo press scan (Mon and Thu)", maxAgeDays: 5 },
+  "press-scan": { name: "nodo press scan (weekdays)", maxAgeDays: 4 },
   "council-minutes": { name: "nodo Council and minutes refresh", maxAgeDays: 5 },
 };
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
