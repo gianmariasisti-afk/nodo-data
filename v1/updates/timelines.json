@@ -11,6 +11,16 @@
       "pushOn": "2026-12-17"
     },
     {
+      "id": "mff-2028-2034:next:2026-12-08:f0b397",
+      "fileId": "mff-2028-2034",
+      "date": "2026-12-08",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "AHWP MFF (European Competitiveness Fund): preparing interinstitutional engagement on ECF Chapters I, II, III and VIII",
+      "push": true,
+      "pushOn": "2026-12-08"
+    },
+    {
       "id": "mff-2028-2034:next:2026-12-07:7cc675",
       "fileId": "mff-2028-2034",
       "date": "2026-12-07",
@@ -29,16 +39,6 @@
       "title": "AHWP MFF (Global Europe Instrument): preparing interinstitutional engagement and the handover to the Lithuanian Presidency",
       "push": true,
       "pushOn": "2026-12-03"
-    },
-    {
-      "id": "mff-2028-2034:next:2026-12-02:db0192",
-      "fileId": "mff-2028-2034",
-      "date": "2026-12-02",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Coreper II: follow-up to the 26 November special European Council",
-      "push": true,
-      "pushOn": "2026-12-02"
     },
     {
       "id": "mff-2028-2034:ep:2025-0545:amendments:2026-11-30",
@@ -8133,16 +8133,6 @@
   ],
   "digital-networks-act": [
     {
-      "id": "digital-networks-act:next:2026-12-01:313c19",
-      "fileId": "digital-networks-act",
-      "date": "2026-12-01",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Telecoms Council: progress report on the Digital Networks Act (doc 15968/26)",
-      "push": true,
-      "pushOn": "2026-12-01"
-    },
-    {
       "id": "digital-networks-act:ep:amendments:2026-11-26",
       "fileId": "digital-networks-act",
       "date": "2026-11-26",
@@ -8448,16 +8438,6 @@
       "title": "Industry working party, 7–8 December: Presidency compromise text on the Chips Act 2.0 (doc 16380/26)",
       "push": true,
       "pushOn": "2026-12-07"
-    },
-    {
-      "id": "tech-sovereignty-package:next:2026-12-01:a07c85",
-      "fileId": "tech-sovereignty-package",
-      "date": "2026-12-01",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Telecoms Council: progress report on the CADA (doc 16007/26)",
-      "push": true,
-      "pushOn": "2026-12-01"
     },
     {
       "id": "tech-sovereignty-package:ep:CJ18-PR-797430-DEPOT-2026-11-17",
@@ -9087,14 +9067,14 @@
   ],
   "ai-act-implementation": [
     {
-      "id": "ai-act-implementation:next:2026-12-02:cd1ee7",
+      "id": "ai-act-implementation:next:2027-12-02:95a2f0",
       "fileId": "ai-act-implementation",
-      "date": "2026-12-02",
+      "date": "2027-12-02",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "New AI Act prohibitions apply; marking deadline for generative AI already on the market",
+      "title": "Annex III high-risk obligations apply",
       "push": true,
-      "pushOn": "2026-12-02"
+      "pushOn": "2027-12-02"
     },
     {
       "id": "ai-act-implementation:ep:2025-0359-PUB-2026-07-24",
@@ -9717,16 +9697,6 @@
   ],
   "grids-package": [
     {
-      "id": "grids-package:next:2026-12-02:6b5dc3",
-      "fileId": "grids-package",
-      "date": "2026-12-02",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Coreper I (2 and 4 December): permitting final compromise text (doc 15919/26) with a view to agreement; Presidency debriefing on the TEN-E trilogue",
-      "push": true,
-      "pushOn": "2026-12-02"
-    },
-    {
       "id": "grids-package:ep:2025-0399-MEET-TRI1-2026-12-01",
       "fileId": "grids-package",
       "date": "2026-12-01",
@@ -9760,6 +9730,20 @@
       "title": "TEN-E: shadow rapporteur recorded",
       "personId": "197802",
       "group": "Greens/EFA",
+      "push": false
+    },
+    {
+      "id": "grids-package:ep:2026-0203-NMCP-197697-ECON-2026-11-19",
+      "fileId": "grids-package",
+      "date": "2026-11-19",
+      "source": "ep",
+      "proc": "2026-0203",
+      "part": "network-charges",
+      "kind": "people",
+      "title": "Network charges: opinion rapporteur named",
+      "personId": "197697",
+      "group": "S&D",
+      "committee": "ECON",
       "push": false
     },
     {
@@ -11730,6 +11714,16 @@
       "pushOn": "2027-01-18"
     },
     {
+      "id": "medical-devices:ep:2025-0404-DEC-ADCP-2026-12-03",
+      "fileId": "medical-devices",
+      "date": "2026-12-03",
+      "source": "ep",
+      "proc": "2025-0404",
+      "kind": "milestone",
+      "title": "Report adopted in committee",
+      "push": true
+    },
+    {
       "id": "medical-devices:ep:opinions:2026-11-10",
       "fileId": "medical-devices",
       "date": "2026-11-10",
@@ -12683,16 +12677,6 @@
   ],
   "digital-euro": [
     {
-      "id": "digital-euro:next:2026-11-30:7a5c09",
-      "fileId": "digital-euro",
-      "date": "2026-11-30",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Working Party on Financial Services (digital euro)",
-      "push": true,
-      "pushOn": "2026-11-30"
-    },
-    {
       "id": "digital-euro:ep:2023-0212-MEET-TRI1-2026-11-18",
       "fileId": "digital-euro",
       "date": "2026-11-18",
@@ -12970,16 +12954,6 @@
     }
   ],
   "food-feed-omnibus": [
-    {
-      "id": "food-feed-omnibus:next:2026-12-14:43a63c",
-      "fileId": "food-feed-omnibus",
-      "date": "2026-12-14",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Plenary vote (indicative date in the Observatory)",
-      "push": true,
-      "pushOn": "2026-12-14"
-    },
     {
       "id": "food-feed-omnibus:ep:amendments:2026-07-28",
       "fileId": "food-feed-omnibus",
@@ -13364,16 +13338,6 @@
   "era-act": [],
   "military-mobility": [
     {
-      "id": "military-mobility:next:2026-12-02:135fdf",
-      "fileId": "military-mobility",
-      "date": "2026-12-02",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Coreper II: preparation for the trilogue (doc 16378/26)",
-      "push": true,
-      "pushOn": "2026-12-02"
-    },
-    {
       "id": "military-mobility:ep:2025-0847-MEET-TRI1-2026-10-20",
       "fileId": "military-mobility",
       "date": "2026-10-20",
@@ -13629,14 +13593,29 @@
   ],
   "kids-act": [
     {
-      "id": "kids-act:next:2026-12-02:6117ad",
+      "id": "kids-act:ep:2026-0286-NMSR-257149-2026-12-02",
       "fileId": "kids-act",
       "date": "2026-12-02",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Audiovisual and Media Working Party: Presidency compromise text on Chapter III (doc 16454/26) and Chapters VIII and IX",
-      "push": true,
-      "pushOn": "2026-12-02"
+      "source": "ep",
+      "proc": "2026-0286",
+      "kind": "people",
+      "title": "Opinion shadow rapporteur recorded",
+      "personId": "257149",
+      "group": "ECR",
+      "push": false
+    },
+    {
+      "id": "kids-act:ep:2026-0286-NMCP-197845-ITRE-2026-12-01",
+      "fileId": "kids-act",
+      "date": "2026-12-01",
+      "source": "ep",
+      "proc": "2026-0286",
+      "kind": "people",
+      "title": "Opinion rapporteur named",
+      "personId": "197845",
+      "group": "S&D",
+      "committee": "ITRE",
+      "push": false
     },
     {
       "id": "kids-act:ep:2026-0286-NMSR-277057-2026-11-30",
@@ -13749,14 +13728,14 @@
       "pushOn": "2027-01-27"
     },
     {
-      "id": "cap-2028-2034:next:2026-12-02:967903",
+      "id": "cap-2028-2034:next:2026-12-11:89db13",
       "fileId": "cap-2028-2034",
-      "date": "2026-12-02",
+      "date": "2026-12-11",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "AGRI shadow rapporteurs meet on compromises (CAP and CMO)",
+      "title": "Council agricultural attachés: Presidency presentation and exchange of views on the CAP regulation (doc 16610/26)",
       "push": true,
-      "pushOn": "2026-12-02"
+      "pushOn": "2026-12-11"
     },
     {
       "id": "cap-2028-2034:ep:opinions:2026-11-19",
@@ -14188,16 +14167,6 @@
     }
   ],
   "ets-review": [
-    {
-      "id": "ets-review:next:2026-12-14:7ad534",
-      "fileId": "ets-review",
-      "date": "2026-12-14",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Indicative plenary date, first reading (Legislative Observatory forecast)",
-      "push": true,
-      "pushOn": "2026-12-14"
-    },
     {
       "id": "ets-review:next:2026-12-11:a41f18",
       "fileId": "ets-review",
@@ -15137,6 +15106,16 @@
     }
   ],
   "savings-investments-union": [
+    {
+      "id": "savings-investments-union:next:2026-12-10:16172e",
+      "fileId": "savings-investments-union",
+      "date": "2026-12-10",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Council financial services attachés: market integration and supervision package (master regulation ST 16345/25 and master directive)",
+      "push": true,
+      "pushOn": "2026-12-10"
+    },
     {
       "id": "savings-investments-union:ep:2025-0362-DEC-PLEIN1-2026-11-25",
       "fileId": "savings-investments-union",
@@ -16291,16 +16270,6 @@
   ],
   "cybersecurity-act-2": [
     {
-      "id": "cybersecurity-act-2:next:2026-12-01:69b87f",
-      "fileId": "cybersecurity-act-2",
-      "date": "2026-12-01",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Telecoms Council: Presidency information on the Cybersecurity Act 2 and the NIS2 amendment (any other business)",
-      "push": true,
-      "pushOn": "2026-12-01"
-    },
-    {
       "id": "cybersecurity-act-2:ep:2026-0012:opinions:2026-11-10",
       "fileId": "cybersecurity-act-2",
       "date": "2026-11-10",
@@ -16999,16 +16968,6 @@
   ],
   "affordable-housing-act": [
     {
-      "id": "affordable-housing-act:next:2026-12-02:49c991",
-      "fileId": "affordable-housing-act",
-      "date": "2026-12-02",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Council internal market working party (attachés): exchange of views on the Presidency steering note (doc 18210/26)",
-      "push": true,
-      "pushOn": "2026-12-02"
-    },
-    {
       "id": "affordable-housing-act:ep:2026-0268-NMCOR-275087-IMCO-2026-11-16",
       "fileId": "affordable-housing-act",
       "date": "2026-11-16",
@@ -17394,16 +17353,6 @@
     }
   ],
   "business-wallets": [
-    {
-      "id": "business-wallets:next:2026-12-02:eac43d",
-      "fileId": "business-wallets",
-      "date": "2026-12-02",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Coreper I (2 and 4 December): preparation for the next trilogue (doc 16098/26)",
-      "push": true,
-      "pushOn": "2026-12-02"
-    },
     {
       "id": "business-wallets:ep:2025-0358-MEET-TRI1-2026-10-14",
       "fileId": "business-wallets",
@@ -18210,6 +18159,38 @@
   ],
   "environmental-omnibus": [
     {
+      "id": "environmental-omnibus:next:2026-12-14:9c2c74",
+      "fileId": "environmental-omnibus",
+      "date": "2026-12-14",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Environmental directive: plenary vote (indicative date in the Observatory)",
+      "push": true,
+      "pushOn": "2026-12-14"
+    },
+    {
+      "id": "environmental-omnibus:next:2026-12-14:d6dd41",
+      "fileId": "environmental-omnibus",
+      "date": "2026-12-14",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Batteries: plenary vote (indicative date in the Observatory)",
+      "push": true,
+      "pushOn": "2026-12-14"
+    },
+    {
+      "id": "environmental-omnibus:ep:2025-0395:opinions:2026-12-03",
+      "fileId": "environmental-omnibus",
+      "date": "2026-12-03",
+      "source": "ep",
+      "proc": "2025-0395",
+      "part": "epr-reg",
+      "kind": "milestone",
+      "title": "EPR packaging: committee opinions adopted",
+      "count": 1,
+      "push": false
+    },
+    {
       "id": "environmental-omnibus:ep:2025-0394-DEC-ADCP-2026-12-01",
       "fileId": "environmental-omnibus",
       "date": "2026-12-01",
@@ -18230,16 +18211,6 @@
       "kind": "milestone",
       "title": "Batteries: report adopted in committee",
       "push": true
-    },
-    {
-      "id": "environmental-omnibus:next:2026-12-01:59dd45",
-      "fileId": "environmental-omnibus",
-      "date": "2026-12-01",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Antici Group (Simplification): Presidency information on the INSPIRE negotiations with Parliament",
-      "push": true,
-      "pushOn": "2026-12-01"
     },
     {
       "id": "environmental-omnibus:ep:2025-0391-DEC-DCPL-2026-11-25",

@@ -1,37 +1,25 @@
 {
-  "generatedAt": "2026-12-03T00:00:00Z",
+  "generatedAt": "2026-12-04T00:00:00Z",
   "events": [
     {
-      "id": "mff-2028-2034:next:2026-12-03:90fa68",
-      "fileId": "mff-2028-2034",
+      "id": "medical-devices:ep:2025-0404-DEC-ADCP-2026-12-03",
+      "fileId": "medical-devices",
       "date": "2026-12-03",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "AHWP MFF (Global Europe Instrument): preparing interinstitutional engagement and the handover to the Lithuanian Presidency",
-      "push": true,
-      "pushOn": "2026-12-03"
-    },
-    {
-      "id": "mff-2028-2034:ep:2025-0545:amendments:2026-11-30",
-      "fileId": "mff-2028-2034",
-      "date": "2026-11-30",
       "source": "ep",
-      "proc": "2025-0545",
-      "part": "performance",
+      "proc": "2025-0404",
       "kind": "milestone",
-      "title": "Performance: amendments tabled in committee",
-      "count": 1,
+      "title": "Report adopted in committee",
       "push": true
     },
     {
-      "id": "industrial-accelerator-act:next:2026-12-03:b40838",
-      "fileId": "industrial-accelerator-act",
-      "date": "2026-12-03",
+      "id": "fair-labour-mobility:next:2026-12-04:fb112f",
+      "fileId": "fair-labour-mobility",
+      "date": "2026-12-04",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "Competitiveness Council: policy debate on the act (doc 16058/26) ahead of a Council negotiating mandate",
+      "title": "Working Party on Social Questions: Presidency compromise text on the ELA revision (ST 16060/26)",
       "push": true,
-      "pushOn": "2026-12-03"
+      "pushOn": "2026-12-04"
     }
   ]
 }
