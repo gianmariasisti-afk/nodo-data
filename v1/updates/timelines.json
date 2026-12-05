@@ -31,16 +31,6 @@
       "pushOn": "2026-12-07"
     },
     {
-      "id": "mff-2028-2034:next:2026-12-03:90fa68",
-      "fileId": "mff-2028-2034",
-      "date": "2026-12-03",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "AHWP MFF (Global Europe Instrument): preparing interinstitutional engagement and the handover to the Lithuanian Presidency",
-      "push": true,
-      "pushOn": "2026-12-03"
-    },
-    {
       "id": "mff-2028-2034:ep:2025-0545:amendments:2026-11-30",
       "fileId": "mff-2028-2034",
       "date": "2026-11-30",
@@ -7693,24 +7683,14 @@
   ],
   "industrial-accelerator-act": [
     {
-      "id": "industrial-accelerator-act:next:2026-12-14:ec707f",
+      "id": "industrial-accelerator-act:next:2026-12-09:c38c5d",
       "fileId": "industrial-accelerator-act",
-      "date": "2026-12-14",
+      "date": "2026-12-09",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "Parliament plenary vote (indicative date)",
+      "title": "Coreper: the Presidency seeks a Council negotiating mandate (reported by Agence Europe)",
       "push": true,
-      "pushOn": "2026-12-14"
-    },
-    {
-      "id": "industrial-accelerator-act:next:2026-12-03:b40838",
-      "fileId": "industrial-accelerator-act",
-      "date": "2026-12-03",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Competitiveness Council: policy debate on the act (doc 16058/26) ahead of a Council negotiating mandate",
-      "push": true,
-      "pushOn": "2026-12-03"
+      "pushOn": "2026-12-09"
     },
     {
       "id": "industrial-accelerator-act:ep:amendments:2026-10-19",
@@ -8657,7 +8637,6 @@
       "kind": "people",
       "title": "CADA: opinion shadow rapporteur recorded",
       "personId": "197842",
-      "group": "ECR",
       "push": false
     },
     {
@@ -11704,14 +11683,35 @@
   "afir-review": [],
   "medical-devices": [
     {
-      "id": "medical-devices:next:2027-01-18:43a63c",
+      "id": "medical-devices:next:2026-12-14:bd7b11",
       "fileId": "medical-devices",
-      "date": "2027-01-18",
+      "date": "2026-12-14",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "Plenary vote (indicative date in the Observatory)",
+      "title": "Plenary vote on the SANT report (14–17 December session, draft agenda)",
       "push": true,
-      "pushOn": "2027-01-18"
+      "pushOn": "2026-12-14"
+    },
+    {
+      "id": "medical-devices:next:2026-12-08:ef802a",
+      "fileId": "medical-devices",
+      "date": "2026-12-08",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "EPSCO (Health) Council: general approach on the Presidency compromise (doc 16416/26)",
+      "push": true,
+      "pushOn": "2026-12-08"
+    },
+    {
+      "id": "medical-devices:ep:tabled:2026-12-04",
+      "fileId": "medical-devices",
+      "date": "2026-12-04",
+      "source": "ep",
+      "proc": "2025-0404",
+      "kind": "procedural",
+      "title": "Report tabled for plenary",
+      "count": 1,
+      "push": false
     },
     {
       "id": "medical-devices:ep:2025-0404-DEC-ADCP-2026-12-03",
@@ -13335,7 +13335,17 @@
       "push": false
     }
   ],
-  "era-act": [],
+  "era-act": [
+    {
+      "id": "era-act:stage:positions-in-preparation",
+      "fileId": "era-act",
+      "date": "2026-12-05",
+      "source": "nodo",
+      "kind": "milestone",
+      "title": "Stage change: pre proposal to positions in preparation",
+      "push": true
+    }
+  ],
   "military-mobility": [
     {
       "id": "military-mobility:ep:2025-0847-MEET-TRI1-2026-10-20",
@@ -14168,6 +14178,16 @@
   ],
   "ets-review": [
     {
+      "id": "ets-review:next:2026-12-14:43a63c",
+      "fileId": "ets-review",
+      "date": "2026-12-14",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Plenary vote (indicative date in the Observatory)",
+      "push": true,
+      "pushOn": "2026-12-14"
+    },
+    {
       "id": "ets-review:next:2026-12-11:a41f18",
       "fileId": "ets-review",
       "date": "2026-12-11",
@@ -14176,6 +14196,16 @@
       "title": "Environment Council: general approach on the ETS directive and the maritime MRV regulation (doc 16375/26)",
       "push": true,
       "pushOn": "2026-12-11"
+    },
+    {
+      "id": "ets-review:next:2026-12-07:9e98e9",
+      "fileId": "ets-review",
+      "date": "2026-12-07",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "ENVI committee vote on Peter Liese's report",
+      "push": true,
+      "pushOn": "2026-12-07"
     },
     {
       "id": "ets-review:ep:2026-0210:opinions:2026-11-23",
@@ -17038,7 +17068,6 @@
       "kind": "people",
       "title": "Opinion shadow rapporteur recorded",
       "personId": "197842",
-      "group": "ECR",
       "push": false
     },
     {
@@ -18177,6 +18206,18 @@
       "title": "Batteries: plenary vote (indicative date in the Observatory)",
       "push": true,
       "pushOn": "2026-12-14"
+    },
+    {
+      "id": "environmental-omnibus:ep:2025-0397:tabled:2026-12-04",
+      "fileId": "environmental-omnibus",
+      "date": "2026-12-04",
+      "source": "ep",
+      "proc": "2025-0397",
+      "part": "batteries",
+      "kind": "procedural",
+      "title": "Batteries: report tabled for plenary",
+      "count": 1,
+      "push": false
     },
     {
       "id": "environmental-omnibus:ep:2025-0395:opinions:2026-12-03",

@@ -1700,7 +1700,15 @@
     "savings-investments-union:next:2026-12-10:16172e": true,
     "environmental-omnibus:next:2026-12-14:9c2c74": true,
     "environmental-omnibus:next:2026-12-14:d6dd41": true,
-    "environmental-omnibus:ep:2025-0395:opinions:2026-12-03": true
+    "environmental-omnibus:ep:2025-0395:opinions:2026-12-03": true,
+    "industrial-accelerator-act:next:2026-12-09:c38c5d": true,
+    "medical-devices:next:2026-12-14:bd7b11": true,
+    "medical-devices:next:2026-12-08:ef802a": true,
+    "medical-devices:ep:tabled:2026-12-04": true,
+    "era-act:stage:positions-in-preparation": true,
+    "ets-review:next:2026-12-14:43a63c": true,
+    "ets-review:next:2026-12-07:9e98e9": true,
+    "environmental-omnibus:ep:2025-0397:tabled:2026-12-04": true
   },
   "seeded": {
     "mff-2028-2034": true,
@@ -1747,7 +1755,7 @@
     "biotech-act": "positions-in-preparation",
     "digital-euro": "trilogue",
     "food-feed-omnibus": "positions-in-preparation",
-    "era-act": "pre-proposal",
+    "era-act": "positions-in-preparation",
     "military-mobility": "trilogue",
     "kids-act": "positions-in-preparation",
     "cef-2028-2034": "positions-in-preparation",

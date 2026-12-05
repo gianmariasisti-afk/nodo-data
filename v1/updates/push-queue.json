@@ -1,25 +1,14 @@
 {
-  "generatedAt": "2026-12-04T00:00:00Z",
+  "generatedAt": "2026-12-05T00:00:00Z",
   "events": [
     {
-      "id": "medical-devices:ep:2025-0404-DEC-ADCP-2026-12-03",
-      "fileId": "medical-devices",
-      "date": "2026-12-03",
-      "source": "ep",
-      "proc": "2025-0404",
-      "kind": "milestone",
-      "title": "Report adopted in committee",
-      "push": true
-    },
-    {
-      "id": "fair-labour-mobility:next:2026-12-04:fb112f",
-      "fileId": "fair-labour-mobility",
-      "date": "2026-12-04",
+      "id": "era-act:stage:positions-in-preparation",
+      "fileId": "era-act",
+      "date": "2026-12-05",
       "source": "nodo",
-      "kind": "scheduled",
-      "title": "Working Party on Social Questions: Presidency compromise text on the ELA revision (ST 16060/26)",
-      "push": true,
-      "pushOn": "2026-12-04"
+      "kind": "milestone",
+      "title": "Stage change: pre proposal to positions in preparation",
+      "push": true
     }
   ]
 }
