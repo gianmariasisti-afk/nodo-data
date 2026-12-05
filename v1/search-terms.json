@@ -70,6 +70,7 @@
   {"name": "environment", "match": ["environment", "nature", "biodiversity", "pollution"], "words": ["environmental", "environment", "pollution", "biodiversity", "forest", "forests", "soil", "water", "groundwater", "deforestation", "wolf", "habitats"], "area": null},
   {"name": "housing", "match": ["housing", "affordable housing"], "words": ["housing"], "area": null},
   {"name": "industry", "match": ["industry", "industrial policy", "competitiveness"], "words": ["industrial", "industry", "competitiveness", "raw materials", "steel", "innovation", "standardisation"], "area": "industry"},
-  {"name": "budget", "match": ["budget", "mff", "eu budget"], "words": ["2028–2034", "2028-2034", "budget", "fund", "programme", "facility"], "area": "budget"}
+  {"name": "budget", "match": ["budget", "mff", "eu budget"], "words": ["2028–2034", "2028-2034", "budget", "fund", "programme", "facility"], "area": "budget"},
+  {"name": "electrification", "match": ["electrification", "electrification action plan", "electrification plan", "2026/595", "com 2026 595"], "words": ["electricity", "electrification", "grids", "network charges", "heat pump", "recharging"], "area": null}
  ]
 }

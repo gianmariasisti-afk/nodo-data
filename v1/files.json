@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T08:21:27Z",
- "asOf": "2026-12-04",
+ "asOf": "2026-12-05",
  "source": "Parliament Open Data Portal (basis ep-open-data); Parliament Legislative Observatory procedure files (basis ep-procedure-file); press and Council documents (basis press); commission.json for commissioners and cabinets",
  "legend": {
   "roles": [
@@ -3225,7 +3225,7 @@
    "sector": "energy",
    "lede": "Council and Parliament agreed the TEN-E revision overnight on 1–2 December, after the 18 November permitting deal; both still need endorsement.",
    "ledeChecked": "2026-12-03",
-   "status": "The Commission proposed both on 10 December 2025; the Council agreed general approaches on 26 June 2026 and Parliament's mandates (ITRE reports by Niels Fuglsang on permitting and Tsvetelina Penkova on TEN-E) were confirmed in plenary on 8 July and 16 September. Council and Parliament reached provisional agreements on the permitting directive on 18 November and on TEN-E overnight on 1–2 December. Agence Europe reports that under the TEN-E deal grid operators put 10% of congestion income into congestion-reducing cross-border projects from 2028, rising to 30% by 2032 (the Commission proposed 25%), and that a new category of priority projects covers infrastructure security and resilience. Coreper had the final permitting text on its 2 and 4 December agenda; both deals still need ITRE, plenary and Council endorsement.",
+   "status": "The Commission proposed both on 10 December 2025; the Council agreed general approaches on 26 June 2026 and Parliament's mandates (ITRE reports by Niels Fuglsang on permitting and Tsvetelina Penkova on TEN-E) were confirmed in plenary on 8 July and 16 September. Council and Parliament reached provisional agreements on the permitting directive on 18 November and on TEN-E overnight on 1–2 December. Agence Europe reports that under the TEN-E deal grid operators put 10% of congestion income into congestion-reducing cross-border projects from 2028, rising to 30% by 2032 (the Commission proposed 25%), and that a new category of priority projects covers infrastructure security and resilience. Coreper had the final permitting text on its 2 and 4 December agenda; both deals still need ITRE, plenary and Council endorsement. The network charges proposal (COM(2026) 600) came on 17 July 2026 with the Electrification Action Plan (COM(2026) 595), a Commission communication with no legislative procedure of its own; it proposes an indicative target of 46% electricity in final energy use by 2040.",
    "next": [
     {
      "date": null,
@@ -3573,6 +3573,16 @@
      "id": "agenceurope-13995-tene",
      "title": "Agence Europe: EU Council and European Parliament have agreed on rules for planning and funding cross-border grid infrastructure",
      "url": "https://agenceurope.eu/en/bulletin/article/13995/3/eu-council-and-european-parliament-have-agreed-on-rules-for-planning-and-funding-cross-border-grid-infrastructure"
+    },
+    {
+     "id": "com-2026-595",
+     "title": "Electrification Action Plan, COM(2026) 595 (Council doc 12072/26)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-12072-2026-INIT/en/pdf"
+    },
+    {
+     "id": "ener-electrification",
+     "title": "Commission, DG Energy: Electrification",
+     "url": "https://energy.ec.europa.eu/topics/eus-energy-system/electrification_en"
     }
    ],
    "checked": "2026-12-03",
@@ -6324,23 +6334,203 @@
    "asOf": "2026-11-16"
   },
   {
+   "added": "2026-12-05",
+   "checked": "2026-12-05",
+   "asOf": "2026-12-05",
+   "ledeChecked": "2026-12-05",
+   "id": "organic-regulation",
+   "short": "Organic regulation",
+   "title": "Organic production and labelling: targeted revision (imports, EU logo, certification)",
+   "kind": "regulation",
+   "area": "agri",
+   "procedure": "2025/0417(COD)",
+   "proposal": "COM(2025)780",
+   "stage": "trilogue",
+   "lede": "Parliament endorsed the deal on 24 November; the Council's formal adoption is the last step, aimed before the end of 2026.",
+   "status": "The Commission proposed it on 16 December 2025 to amend the organic regulation, (EU) 2018/848, after the Court of Justice ruled in October 2024 (Herbaria Kräuterparadies II) that imports recognised only under equivalence cannot carry the EU organic logo. The deal keeps 'organic' terms for products from the 11 countries whose rules are recognised as equivalent, including Argentina, Canada, New Zealand and the United States, and extends that recognition from 31 December 2026 to 31 December 2036. Imports may carry the EU logo only if they also meet the EU's additional production and control requirements. The Commission's idea of allowing the logo on products with less than 5% of such ingredients was dropped. The text also eases rules for smaller operators. AGRI adopted Camilla Laureti's (S&D) report on 14 July 2026; the Irish Presidency and Parliament reached a provisional deal on 20 October, the Special Committee on Agriculture confirmed it on 26 October and AGRI on 4 November. The plenary endorsed it on 24 November by 486 votes to 39, with 140 abstentions. The final text (PE-CONS 68/26) now goes to the Council for formal adoption.",
+   "next": [
+    {
+     "date": null,
+     "what": "Council formal adoption of the final text (PE-CONS 68/26), aimed before the end of 2026",
+     "src": "council-pe-cons-68"
+    },
+    {
+     "date": null,
+     "what": "Publication in the Official Journal"
+    }
+   ],
+   "ep": {
+    "lead": [
+     "AGRI"
+    ],
+    "note": "AGRI leads; ENVI decided not to give an opinion."
+   },
+   "meps": [
+    {
+     "id": "230085",
+     "role": "rapporteur",
+     "committee": "AGRI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0417(COD)"
+    },
+    {
+     "id": "257046",
+     "role": "shadow",
+     "committee": "AGRI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0417(COD)"
+    },
+    {
+     "id": "256886",
+     "role": "shadow",
+     "committee": "AGRI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0417(COD)"
+    },
+    {
+     "id": "197552",
+     "role": "shadow",
+     "committee": "AGRI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0417(COD)"
+    },
+    {
+     "id": "257298",
+     "role": "shadow",
+     "committee": "AGRI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0417(COD)"
+    },
+    {
+     "id": "96752",
+     "role": "shadow",
+     "committee": "AGRI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0417(COD)"
+    },
+    {
+     "id": "256911",
+     "role": "shadow",
+     "committee": "AGRI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0417(COD)"
+    },
+    {
+     "id": "257255",
+     "role": "shadow",
+     "committee": "AGRI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0417(COD)"
+    }
+   ],
+   "commission": {
+    "lead": [
+     "christophe-hansen"
+    ],
+    "associated": []
+   },
+   "dg": {
+    "lead": [
+     "AGRI"
+    ],
+    "basis": "source",
+    "note": "The Parliament's procedure file lists DG Agriculture and Rural Development and Commissioner Hansen."
+   },
+   "cabinet": [
+    {
+     "k": "christophe-hansen~maxi-espeter",
+     "why": "Organic farming in the cabinet portfolio"
+    },
+    {
+     "k": "christophe-hansen~georges-bley",
+     "why": "Agricultural trade policy (imports from equivalent third countries)"
+    },
+    {
+     "k": "christophe-hansen~esther-de-lange",
+     "why": "Head of Cabinet"
+    }
+   ],
+   "council": {
+    "configs": [
+     "AGRIFISH"
+    ],
+    "configsBasis": "source",
+    "presidency": "IE",
+    "note": "The Council agreed its mandate in May 2026; the Irish Presidency negotiated the deal of 20 October.",
+    "workingParties": [
+     {
+      "name": "Special Committee on Agriculture (SCA)",
+      "basis": "source",
+      "note": "Confirmed the final compromise text on 26 October 2026 (CM 4626/26)."
+     }
+    ]
+   },
+   "caveats": [
+    "Rapporteur and shadows come from the Parliament's procedure file.",
+    "The Council has not yet set a date for formal adoption."
+   ],
+   "sources": [
+    {
+     "id": "oeil-2025-0417-cod",
+     "title": "Legislative Observatory: procedure file 2025/0417(COD)",
+     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0417(COD)"
+    },
+    {
+     "id": "council-pr-20261020",
+     "title": "Council press release 832/26: Council and Parliament strike deal on organic farming (20 Oct 2026)",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/10/20/council-and-parliament-strike-deal-on-updated-measures-to-support-organic-farming-in-the-eu/pdf/"
+    },
+    {
+     "id": "ep-pr-20261124",
+     "title": "European Parliament press release: MEPs support new measures to protect the EU's organic agriculture sector (24 Nov 2026)",
+     "url": "https://www.europarl.europa.eu/news/en/press-room/20261119IPR48968/meps-support-new-measures-to-protect-the-eu-s-organic-agriculture-sector"
+    },
+    {
+     "id": "council-st-15752",
+     "title": "Council doc 15752/26: outcome of Parliament's first reading (25 Nov 2026)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15752-2026-INIT/en/pdf"
+    },
+    {
+     "id": "council-pe-cons-68",
+     "title": "PE-CONS 68/26: final text for adoption (30 Nov 2026)",
+     "url": "https://data.consilium.europa.eu/doc/document/PE-68-2026-INIT/en/pdf"
+    },
+    {
+     "id": "council-cm-4626",
+     "title": "Council CM 4626/26: SCA agenda, 26 Oct 2026",
+     "url": "https://data.consilium.europa.eu/doc/document/CM-4626-2026-INIT/en/pdf"
+    },
+    {
+     "id": "eprs-785693",
+     "title": "EPRS briefing: Organic production, targeted updates and simplification",
+     "url": "https://www.europarl.europa.eu/thinktank/en/document/EPRS_BRI(2026)785693"
+    },
+    {
+     "id": "com-2025-780",
+     "title": "Commission proposal COM(2025) 780 (Council doc 16969/25)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-16969-2025-INIT/en/pdf"
+    }
+   ]
+  },
+  {
    "added": "2026-11-26",
    "checked": "2026-12-04",
    "asOf": "2026-11-26",
    "ledeChecked": "2026-12-04",
    "caveats": [
     "Rapporteurs, shadows and opinion rapporteurs come from the Parliament's open data (checked 26 November 2026).",
-    "The PfE shadow on the ENVI report is not listed in the Parliament's open data yet."
+    "The PfE shadow on the ENVI report is not listed in the Parliament's open data yet.",
+    "The ETS2 part is adopted law: its rapporteur and shadows come from the Parliament's procedure file and stay listed as the people who know the ETS2 rules."
    ],
    "id": "ets-review",
-   "short": "ETS review",
-   "title": "EU Emissions Trading System review: competitiveness and cost-effective decarbonisation",
+   "short": "ETS review and ETS2",
+   "title": "EU Emissions Trading System: ETS review and ETS2",
    "kind": "package",
    "area": "energy",
    "procedure": "2026/0212(COD)",
    "stage": "positions-in-preparation",
    "lede": "ENVI votes on Peter Liese's compromise on 7 December, ministers aim for a general approach on 11 December, and the plenary vote is pencilled in for 14 December.",
-   "status": "The Commission proposed the review on 17 July 2026 (COM(2026)616): a directive on the EU ETS and the market stability reserve, plus two companion regulations on 2026–2030 heat and fuel benchmarks and on maritime monitoring and reporting. The 2027 work programme lists it among the priority pending proposals. In the Council, Coreper prepares a general approach on the directive and the maritime regulation for the Environment Council of 11 December (doc 16375/26). In Parliament, ENVI leads with Peter Liese (EPP) as rapporteur; his draft report was tabled on 15 September and amendments in October, BUDG adopted its opinion on 19 November and TRAN on 23 November, ITRE decided not to give an opinion. ENVI negotiators of the EPP, Renew, S&D, Greens/EFA and The Left reached a compromise on 2 December; the ENVI vote is on 7 December and the Observatory gives 14 December as the indicative plenary date.",
+   "status": "The Commission proposed the review on 17 July 2026 (COM(2026)616): a directive on the EU ETS and the market stability reserve, plus two companion regulations on 2026–2030 heat and fuel benchmarks and on maritime monitoring and reporting. The 2027 work programme lists it among the priority pending proposals. In the Council, Coreper prepares a general approach on the directive and the maritime regulation for the Environment Council of 11 December (doc 16375/26). In Parliament, ENVI leads with Peter Liese (EPP) as rapporteur; his draft report was tabled on 15 September and amendments in October, BUDG adopted its opinion on 19 November and TRAN on 23 November, ITRE decided not to give an opinion. ENVI negotiators of the EPP, Renew, S&D, Greens/EFA and The Left reached a compromise on 2 December; the ENVI vote is on 7 December and the Observatory gives 14 December as the indicative plenary date. ETS2, the separate carbon market for buildings, road transport and additional sectors, starts in 2028, with early auctions from 2027; its market stability reserve was strengthened by Decision (EU) 2026/2402 (rapporteur Danuše Nerudová, EPP), adopted on 21 October and published on 28 October 2026. The ETS review proposal leaves ETS2 out of its scope.",
    "next": [
     {
      "date": "2026-12-07",
@@ -6378,13 +6568,20 @@
      "title": "Maritime monitoring, reporting and verification",
      "procedure": "2026/0210(COD)",
      "short": "Maritime MRV"
+    },
+    {
+     "id": "ets2",
+     "title": "ETS2 market stability reserve (buildings, road transport, additional sectors)",
+     "procedure": "2025/0380(COD)",
+     "short": "ETS2",
+     "added": "2026-12-05"
     }
    ],
    "ep": {
     "lead": [
      "ENVI"
     ],
-    "note": "ENVI leads; ITRE, TRAN and BUDG give opinions. People listed are on the directive, 2026/0212(COD)."
+    "note": "ENVI leads; ITRE, TRAN and BUDG give opinions. People on the directive are on 2026/0212(COD); people on ETS2 worked on the market stability reserve decision, 2025/0380(COD), now adopted."
    },
    "meps": [
     {
@@ -6594,6 +6791,70 @@
      "basis": "ep-procedure-file",
      "ref": "2026/0210(COD)",
      "part": "maritime"
+    },
+    {
+     "id": "256847",
+     "role": "rapporteur",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0380(COD)",
+     "part": "ets2"
+    },
+    {
+     "id": "210480",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0380(COD)",
+     "part": "ets2"
+    },
+    {
+     "id": "256843",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0380(COD)",
+     "part": "ets2"
+    },
+    {
+     "id": "197572",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0380(COD)",
+     "part": "ets2"
+    },
+    {
+     "id": "214839",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0380(COD)",
+     "part": "ets2"
+    },
+    {
+     "id": "97236",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0380(COD)",
+     "part": "ets2"
+    },
+    {
+     "id": "256805",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0380(COD)",
+     "part": "ets2"
+    },
+    {
+     "id": "256951",
+     "role": "shadow",
+     "committee": "ENVI",
+     "basis": "ep-procedure-file",
+     "ref": "2025/0380(COD)",
+     "part": "ets2"
     }
    ],
    "commission": {
@@ -6617,6 +6878,10 @@
     {
      "k": "wopke-hoekstra~matthieu-moulonguet",
      "why": "Back-up on the ETS"
+    },
+    {
+     "k": "teresa-ribera~terhi-lehtonen",
+     "why": "Emissions Trading System (ETS and ETS2) in Executive Vice-President Ribera's cabinet"
     }
    ],
    "council": {
@@ -6662,6 +6927,21 @@
      "id": "agenceurope-13995-4",
      "title": "Agence Europe: Peter Liese indicates a compromise among ENVI negotiators (2 Dec 2026)",
      "url": "https://agenceurope.eu/en/bulletin/article/13995/4/ets-peter-liese-indicates-compromise-reached-between-epp-renew-europe-sd-the-left-and-greens-efa"
+    },
+    {
+     "id": "oeil-2025-0380-cod",
+     "title": "Legislative Observatory: procedure file 2025/0380(COD)",
+     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0380(COD)"
+    },
+    {
+     "id": "eurlex-dec-2026-2402",
+     "title": "Decision (EU) 2026/2402 on the ETS2 market stability reserve (OJ, 28 Oct 2026)",
+     "url": "https://eur-lex.europa.eu/eli/dec/2026/2402/oj"
+    },
+    {
+     "id": "clima-20260611",
+     "title": "Commission: agreement on key safeguards for the new emissions trading system for buildings and road transport (11 Jun 2026)",
+     "url": "https://climate.ec.europa.eu/news-other-reads/news/commission-welcomes-agreement-key-safeguards-new-emissions-trading-system-buildings-and-road-2026-06-11_en"
     }
    ]
   },

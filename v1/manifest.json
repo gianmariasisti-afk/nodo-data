@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-05T07:15:57.865Z",
+ "generated": "2026-12-05T12:38:26.775Z",
  "files": {
   "meps": {
    "path": "meps.json",
@@ -41,8 +41,8 @@
   "files": {
    "path": "files.json",
    "description": "Legislative files linked to MEPs, Commissioners, cabinet members and Council configurations",
-   "bytes": 272318,
-   "sha256": "698c8a9253895368d421a31c33a21b96f983d2d44867ba9134c2d29ce579ccd2"
+   "bytes": 282517,
+   "sha256": "10d002345b88a2cd802bcd1e092225acf9d51b4c407543551683961e786606a4"
   },
   "updates": {
    "path": "updates/updates.json",
@@ -71,14 +71,14 @@
   "auto": {
    "path": "auto-files.json",
    "description": "Auto pages: codecision files nodo does not follow, read weekly from the Legislative Observatory (shape of files.json entries, auto: true)",
-   "bytes": 544359,
-   "sha256": "eb3d21196dd79ecd6f95e65acdb14e50ddde7f482a830f4ae9b85dcb2c729bf8"
+   "bytes": 539383,
+   "sha256": "f0e2007fab018f70bc35fdcba7f3eeec980b0672882628c34c7f462e661589c2"
   },
   "searchTerms": {
    "path": "search-terms.json",
    "description": "Search terms: hand-kept nicknames of files (pointing at procedures) and topic words",
-   "bytes": 12264,
-   "sha256": "2b94f07a6a44ee71478feb9612d6bd426c6fdccccb660eefc5e615c64b570f4e"
+   "bytes": 12522,
+   "sha256": "44695f19099498badaa22f5a47c92ad1a49617986a8738cccf380e2802386ffe"
   },
   "committeeVotes": {
    "path": "committee-votes.json",
