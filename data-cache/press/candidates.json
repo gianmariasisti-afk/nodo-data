@@ -1,7 +1,37 @@
 {
- "generated": "2026-12-04T05:23:24.992Z",
+ "generated": "2026-12-05T05:23:14.640Z",
  "windowDays": 30,
  "items": [
+  {
+   "title": "FIREPOWER: EIB, partners to unveil two new defence funds",
+   "url": "https://www.rapporteur.com/news/firepower-eib-partners-to-unveil-two-new-defence-funds/",
+   "date": "2026-12-04",
+   "summary": "In today's edition: cyber defence, MFF, energy infrastructure",
+   "feed": "euractiv",
+   "source": "Euractiv",
+   "inst": "press",
+   "kind": "press",
+   "files": [
+    "mff-2028-2034"
+   ],
+   "people": [],
+   "seen": "2026-12-05"
+  },
+  {
+   "title": "VOLTAGE: The ‘Ketchup War’ is back on",
+   "url": "https://www.rapporteur.com/news/voltage-the-ketchup-war-is-back-on/",
+   "date": "2026-12-04",
+   "summary": "In today's edition: Russian oil ban, energy security, Made in Europe",
+   "feed": "euractiv",
+   "source": "Euractiv",
+   "inst": "press",
+   "kind": "press",
+   "files": [
+    "industrial-accelerator-act"
+   ],
+   "people": [],
+   "seen": "2026-12-05"
+  },
   {
    "title": "Make the EU ETS work for affordable energy",
    "url": "https://www.politico.eu/sponsored-content/make-the-eu-ets-work-for-affordable-energy/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
