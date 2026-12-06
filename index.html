@@ -9842,7 +9842,7 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
      4. Answers on Today, one card each: Full page (Follow, Open page), Covered by another file (opens it, with the
         reason), Automatic page, Not followed yet (the reason, and a file to look at when there is one).
      Usage: `request` (query, item = kind) as before, `request_confirm` (item = what was opened), `view` / `ask-sent`. */
-  const AK_EMAIL = false; /* switch on when request answers are emailed (request_emails_due has a sender) */
+  const AK_EMAIL = true; /* answers are emailed from hello@getnodo.eu: a scheduled task saves each one as a Mail draft that Gianmaria sends (request_email_drafts) */
   const AK_KINDS = [["law", "Law in the making"], ["trade", "Trade agreement"], ["plan", "Commission plan or strategy"], ["person", "A person"], ["other", "Something else"]];
   const AK = { kind: new Map(), demand: new Map(), asking: new Set(), EMAIL: "nodo.askEmail" };
   const akKey = (q) => fold(String(q || "")).replace(/\s+/g, " ").trim();
