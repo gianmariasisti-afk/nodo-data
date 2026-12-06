@@ -14176,6 +14176,208 @@
       "push": false
     }
   ],
+  "organic-regulation": [
+    {
+      "id": "organic-regulation:ep:2025-0417-DEC-DCPL-2026-11-24",
+      "fileId": "organic-regulation",
+      "date": "2026-11-24",
+      "source": "ep",
+      "proc": "2025-0417",
+      "kind": "milestone",
+      "title": "Parliament adopted its position",
+      "push": true
+    },
+    {
+      "id": "organic-regulation:ep:MTG-PL-2026-11-24-PVCRE-ITM-6-7",
+      "fileId": "organic-regulation",
+      "date": "2026-11-24",
+      "source": "ep",
+      "proc": "2025-0417",
+      "kind": "milestone",
+      "title": "Plenary vote",
+      "push": true
+    },
+    {
+      "id": "organic-regulation:ep:tabled:2026-11-18",
+      "fileId": "organic-regulation",
+      "date": "2026-11-18",
+      "source": "ep",
+      "proc": "2025-0417",
+      "kind": "procedural",
+      "title": "Report tabled for plenary",
+      "count": 4,
+      "push": false
+    },
+    {
+      "id": "organic-regulation:ep:2025-0417-DEC-VOAGT-2026-11-04",
+      "fileId": "organic-regulation",
+      "date": "2026-11-04",
+      "source": "ep",
+      "proc": "2025-0417",
+      "kind": "milestone",
+      "title": "Committee endorsed the trilogue agreement",
+      "push": true
+    },
+    {
+      "id": "organic-regulation:ep:2025-0417-MEET-TRI1-2026-10-20",
+      "fileId": "organic-regulation",
+      "date": "2026-10-20",
+      "source": "ep",
+      "proc": "2025-0417",
+      "kind": "milestone",
+      "title": "Trilogue",
+      "push": true
+    },
+    {
+      "id": "organic-regulation:ep:2025-0417-DEC-PLEIN1-2026-09-16",
+      "fileId": "organic-regulation",
+      "date": "2026-09-16",
+      "source": "ep",
+      "proc": "2025-0417",
+      "kind": "milestone",
+      "title": "Trilogue mandate confirmed in plenary",
+      "push": true
+    },
+    {
+      "id": "organic-regulation:ep:tabled:2026-07-29",
+      "fileId": "organic-regulation",
+      "date": "2026-07-29",
+      "source": "ep",
+      "proc": "2025-0417",
+      "kind": "procedural",
+      "title": "Report tabled for plenary",
+      "count": 1,
+      "push": false
+    },
+    {
+      "id": "organic-regulation:ep:2025-0417-DEC-ADCP-2026-07-14",
+      "fileId": "organic-regulation",
+      "date": "2026-07-14",
+      "source": "ep",
+      "proc": "2025-0417",
+      "kind": "milestone",
+      "title": "Report adopted in committee",
+      "push": true
+    },
+    {
+      "id": "organic-regulation:ep:amendments:2026-03-26",
+      "fileId": "organic-regulation",
+      "date": "2026-03-26",
+      "source": "ep",
+      "proc": "2025-0417",
+      "kind": "milestone",
+      "title": "Amendments tabled in committee",
+      "count": 1,
+      "push": true
+    },
+    {
+      "id": "organic-regulation:ep:2025-0417-NMCP-230085-AGRI-2026-03-17",
+      "fileId": "organic-regulation",
+      "date": "2026-03-17",
+      "source": "ep",
+      "proc": "2025-0417",
+      "kind": "people",
+      "title": "Rapporteur named",
+      "personId": "230085",
+      "group": "S&D",
+      "committee": "AGRI",
+      "push": false
+    },
+    {
+      "id": "organic-regulation:ep:2025-0417-NMSR-256886-2026-03-17",
+      "fileId": "organic-regulation",
+      "date": "2026-03-17",
+      "source": "ep",
+      "proc": "2025-0417",
+      "kind": "people",
+      "title": "Shadow rapporteur recorded",
+      "personId": "256886",
+      "group": "PfE",
+      "push": false
+    },
+    {
+      "id": "organic-regulation:ep:2025-0417-NMSR-256911-2026-03-17",
+      "fileId": "organic-regulation",
+      "date": "2026-03-17",
+      "source": "ep",
+      "proc": "2025-0417",
+      "kind": "people",
+      "title": "Shadow rapporteur recorded",
+      "personId": "256911",
+      "group": "The Left",
+      "push": false
+    },
+    {
+      "id": "organic-regulation:ep:2025-0417-NMSR-257046-2026-03-17",
+      "fileId": "organic-regulation",
+      "date": "2026-03-17",
+      "source": "ep",
+      "proc": "2025-0417",
+      "kind": "people",
+      "title": "Shadow rapporteur recorded",
+      "personId": "257046",
+      "group": "EPP",
+      "push": false
+    },
+    {
+      "id": "organic-regulation:ep:2025-0417-NMSR-96752-2026-03-17",
+      "fileId": "organic-regulation",
+      "date": "2026-03-17",
+      "source": "ep",
+      "proc": "2025-0417",
+      "kind": "people",
+      "title": "Shadow rapporteur recorded",
+      "personId": "96752",
+      "group": "Greens/EFA",
+      "push": false
+    },
+    {
+      "id": "organic-regulation:ep:2025-0417-NMSR-197552-2026-03-10",
+      "fileId": "organic-regulation",
+      "date": "2026-03-10",
+      "source": "ep",
+      "proc": "2025-0417",
+      "kind": "people",
+      "title": "Shadow rapporteur recorded",
+      "personId": "197552",
+      "group": "ECR",
+      "push": false
+    },
+    {
+      "id": "organic-regulation:ep:2025-0417-NMSR-257255-2026-03-10",
+      "fileId": "organic-regulation",
+      "date": "2026-03-10",
+      "source": "ep",
+      "proc": "2025-0417",
+      "kind": "people",
+      "title": "Shadow rapporteur recorded",
+      "personId": "257255",
+      "group": "ESN",
+      "push": false
+    },
+    {
+      "id": "organic-regulation:ep:2025-0417-NMSR-257298-2026-03-03",
+      "fileId": "organic-regulation",
+      "date": "2026-03-03",
+      "source": "ep",
+      "proc": "2025-0417",
+      "kind": "people",
+      "title": "Shadow rapporteur recorded",
+      "personId": "257298",
+      "group": "Renew",
+      "push": false
+    },
+    {
+      "id": "organic-regulation:ep:2025-0417-ANPRO-2026-01-27",
+      "fileId": "organic-regulation",
+      "date": "2026-01-27",
+      "source": "ep",
+      "proc": "2025-0417",
+      "kind": "procedural",
+      "title": "Referred to committee",
+      "push": false
+    }
+  ],
   "ets-review": [
     {
       "id": "ets-review:next:2026-12-14:43a63c",
@@ -14255,6 +14457,17 @@
       "push": true
     },
     {
+      "id": "ets-review:ep:2025-0380-PUB-2026-10-28",
+      "fileId": "ets-review",
+      "date": "2026-10-28",
+      "source": "ep",
+      "proc": "2025-0380",
+      "part": "ets2",
+      "kind": "milestone",
+      "title": "ETS2: published in the Official Journal",
+      "push": true
+    },
+    {
       "id": "ets-review:ep:2026-0211-DEC-DCPL-2026-10-22",
       "fileId": "ets-review",
       "date": "2026-10-22",
@@ -14274,6 +14487,17 @@
       "part": "benchmarks",
       "kind": "milestone",
       "title": "Benchmarks: trilogue mandate confirmed in plenary",
+      "push": true
+    },
+    {
+      "id": "ets-review:ep:2025-0380-SIGN-2026-10-21",
+      "fileId": "ets-review",
+      "date": "2026-10-21",
+      "source": "ep",
+      "proc": "2025-0380",
+      "part": "ets2",
+      "kind": "milestone",
+      "title": "ETS2: act signed",
       "push": true
     },
     {
@@ -14643,6 +14867,17 @@
       "push": false
     },
     {
+      "id": "ets-review:ep:2025-0380-DEC-DCPL-2026-09-15",
+      "fileId": "ets-review",
+      "date": "2026-09-15",
+      "source": "ep",
+      "proc": "2025-0380",
+      "part": "ets2",
+      "kind": "milestone",
+      "title": "ETS2: parliament adopted its position",
+      "push": true
+    },
+    {
       "id": "ets-review:ep:2026-0211-NMSR-257086-2026-09-15",
       "fileId": "ets-review",
       "date": "2026-09-15",
@@ -14701,6 +14936,17 @@
       "part": "benchmarks",
       "kind": "milestone",
       "title": "Benchmarks: plenary vote",
+      "push": true
+    },
+    {
+      "id": "ets-review:ep:MTG-PL-2026-09-15-PVCRE-ITM-5-9",
+      "fileId": "ets-review",
+      "date": "2026-09-15",
+      "source": "ep",
+      "proc": "2025-0380",
+      "part": "ets2",
+      "kind": "milestone",
+      "title": "ETS2: plenary vote",
       "push": true
     },
     {
@@ -14806,6 +15052,18 @@
       "push": false
     },
     {
+      "id": "ets-review:ep:2025-0380:tabled:2026-09-09",
+      "fileId": "ets-review",
+      "date": "2026-09-09",
+      "source": "ep",
+      "proc": "2025-0380",
+      "part": "ets2",
+      "kind": "procedural",
+      "title": "ETS2: report tabled for plenary",
+      "count": 5,
+      "push": false
+    },
+    {
       "id": "ets-review:ep:2026-0210-NMSR-197820-2026-09-09",
       "fileId": "ets-review",
       "date": "2026-09-09",
@@ -14855,6 +15113,18 @@
       "title": "Directive: shadow rapporteur recorded",
       "personId": "256805",
       "group": "The Left",
+      "push": false
+    },
+    {
+      "id": "ets-review:ep:2025-0380:tabled:2026-09-08",
+      "fileId": "ets-review",
+      "date": "2026-09-08",
+      "source": "ep",
+      "proc": "2025-0380",
+      "part": "ets2",
+      "kind": "procedural",
+      "title": "ETS2: report tabled for plenary",
+      "count": 1,
       "push": false
     },
     {
@@ -15027,6 +15297,213 @@
       "personId": "1927",
       "group": "EPP",
       "committee": "ENVI",
+      "push": false
+    },
+    {
+      "id": "ets-review:ep:2025-0380-DEC-VOAGT-2026-07-06",
+      "fileId": "ets-review",
+      "date": "2026-07-06",
+      "source": "ep",
+      "proc": "2025-0380",
+      "part": "ets2",
+      "kind": "milestone",
+      "title": "ETS2: committee endorsed the trilogue agreement",
+      "push": true
+    },
+    {
+      "id": "ets-review:ep:2025-0380-MEET-TRI1-2026-06-10",
+      "fileId": "ets-review",
+      "date": "2026-06-10",
+      "source": "ep",
+      "proc": "2025-0380",
+      "part": "ets2",
+      "kind": "milestone",
+      "title": "ETS2: trilogue",
+      "push": true
+    },
+    {
+      "id": "ets-review:ep:2025-0380-DEC-DCPL-2026-04-29",
+      "fileId": "ets-review",
+      "date": "2026-04-29",
+      "source": "ep",
+      "proc": "2025-0380",
+      "part": "ets2",
+      "kind": "procedural",
+      "title": "ETS2: plenary amendments",
+      "push": false
+    },
+    {
+      "id": "ets-review:ep:2025-0380-DEC-REFBAK-2026-04-29",
+      "fileId": "ets-review",
+      "date": "2026-04-29",
+      "source": "ep",
+      "proc": "2025-0380",
+      "part": "ets2",
+      "kind": "milestone",
+      "title": "ETS2: trilogue mandate confirmed in plenary",
+      "push": true
+    },
+    {
+      "id": "ets-review:ep:2025-0380:tabled:2026-04-17",
+      "fileId": "ets-review",
+      "date": "2026-04-17",
+      "source": "ep",
+      "proc": "2025-0380",
+      "part": "ets2",
+      "kind": "procedural",
+      "title": "ETS2: report tabled for plenary",
+      "count": 1,
+      "push": false
+    },
+    {
+      "id": "ets-review:ep:2025-0380-DEC-ADCP-2026-04-15",
+      "fileId": "ets-review",
+      "date": "2026-04-15",
+      "source": "ep",
+      "proc": "2025-0380",
+      "part": "ets2",
+      "kind": "milestone",
+      "title": "ETS2: report adopted in committee",
+      "push": true
+    },
+    {
+      "id": "ets-review:ep:2025-0380:amendments:2026-03-17",
+      "fileId": "ets-review",
+      "date": "2026-03-17",
+      "source": "ep",
+      "proc": "2025-0380",
+      "part": "ets2",
+      "kind": "milestone",
+      "title": "ETS2: amendments tabled in committee",
+      "count": 1,
+      "push": true
+    },
+    {
+      "id": "ets-review:ep:2025-0380-NMSR-256951-2026-03-05",
+      "fileId": "ets-review",
+      "date": "2026-03-05",
+      "source": "ep",
+      "proc": "2025-0380",
+      "part": "ets2",
+      "kind": "people",
+      "title": "ETS2: shadow rapporteur recorded",
+      "personId": "256951",
+      "group": "ESN",
+      "push": false
+    },
+    {
+      "id": "ets-review:ep:2025-0380-NMSR-197572-2026-03-03",
+      "fileId": "ets-review",
+      "date": "2026-03-03",
+      "source": "ep",
+      "proc": "2025-0380",
+      "part": "ets2",
+      "kind": "people",
+      "title": "ETS2: shadow rapporteur recorded",
+      "personId": "197572",
+      "group": "ECR",
+      "push": false
+    },
+    {
+      "id": "ets-review:ep:2025-0380-NMSR-256805-2026-03-03",
+      "fileId": "ets-review",
+      "date": "2026-03-03",
+      "source": "ep",
+      "proc": "2025-0380",
+      "part": "ets2",
+      "kind": "people",
+      "title": "ETS2: shadow rapporteur recorded",
+      "personId": "256805",
+      "group": "The Left",
+      "push": false
+    },
+    {
+      "id": "ets-review:ep:2025-0380-NMSR-256843-2026-03-03",
+      "fileId": "ets-review",
+      "date": "2026-03-03",
+      "source": "ep",
+      "proc": "2025-0380",
+      "part": "ets2",
+      "kind": "people",
+      "title": "ETS2: shadow rapporteur recorded",
+      "personId": "256843",
+      "group": "PfE",
+      "push": false
+    },
+    {
+      "id": "ets-review:ep:2025-0380-NMSR-97236-2026-02-26",
+      "fileId": "ets-review",
+      "date": "2026-02-26",
+      "source": "ep",
+      "proc": "2025-0380",
+      "part": "ets2",
+      "kind": "people",
+      "title": "ETS2: shadow rapporteur recorded",
+      "personId": "97236",
+      "group": "Greens/EFA",
+      "push": false
+    },
+    {
+      "id": "ets-review:ep:2025-0380-NMSR-214839-2026-02-20",
+      "fileId": "ets-review",
+      "date": "2026-02-20",
+      "source": "ep",
+      "proc": "2025-0380",
+      "part": "ets2",
+      "kind": "people",
+      "title": "ETS2: shadow rapporteur recorded",
+      "personId": "214839",
+      "group": "Renew",
+      "push": false
+    },
+    {
+      "id": "ets-review:ep:ENVI-PR-781492-DEPOT-2026-02-10",
+      "fileId": "ets-review",
+      "date": "2026-02-10",
+      "source": "ep",
+      "proc": "2025-0380",
+      "part": "ets2",
+      "kind": "milestone",
+      "title": "ETS2: draft report tabled",
+      "push": true,
+      "ref": "ENVI-PR-781492"
+    },
+    {
+      "id": "ets-review:ep:2025-0380-NMSR-210480-2026-01-22",
+      "fileId": "ets-review",
+      "date": "2026-01-22",
+      "source": "ep",
+      "proc": "2025-0380",
+      "part": "ets2",
+      "kind": "people",
+      "title": "ETS2: shadow rapporteur recorded",
+      "personId": "210480",
+      "group": "S&D",
+      "push": false
+    },
+    {
+      "id": "ets-review:ep:2025-0380-NMCP-256847-ENVI-2025-12-18",
+      "fileId": "ets-review",
+      "date": "2025-12-18",
+      "source": "ep",
+      "proc": "2025-0380",
+      "part": "ets2",
+      "kind": "people",
+      "title": "ETS2: rapporteur named",
+      "personId": "256847",
+      "group": "EPP",
+      "committee": "ENVI",
+      "push": false
+    },
+    {
+      "id": "ets-review:ep:2025-0380-ANPRO-2025-12-15",
+      "fileId": "ets-review",
+      "date": "2025-12-15",
+      "source": "ep",
+      "proc": "2025-0380",
+      "part": "ets2",
+      "kind": "procedural",
+      "title": "ETS2: referred to committee",
       "push": false
     },
     {

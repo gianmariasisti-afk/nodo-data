@@ -1708,7 +1708,48 @@
     "era-act:stage:positions-in-preparation": true,
     "ets-review:next:2026-12-14:43a63c": true,
     "ets-review:next:2026-12-07:9e98e9": true,
-    "environmental-omnibus:ep:2025-0397:tabled:2026-12-04": true
+    "environmental-omnibus:ep:2025-0397:tabled:2026-12-04": true,
+    "organic-regulation:ep:2025-0417-DEC-DCPL-2026-11-24": true,
+    "organic-regulation:ep:MTG-PL-2026-11-24-PVCRE-ITM-6-7": true,
+    "organic-regulation:ep:tabled:2026-11-18": true,
+    "organic-regulation:ep:2025-0417-DEC-VOAGT-2026-11-04": true,
+    "organic-regulation:ep:2025-0417-MEET-TRI1-2026-10-20": true,
+    "organic-regulation:ep:2025-0417-DEC-PLEIN1-2026-09-16": true,
+    "organic-regulation:ep:tabled:2026-07-29": true,
+    "organic-regulation:ep:2025-0417-DEC-ADCP-2026-07-14": true,
+    "organic-regulation:ep:amendments:2026-03-26": true,
+    "organic-regulation:ep:2025-0417-NMCP-230085-AGRI-2026-03-17": true,
+    "organic-regulation:ep:2025-0417-NMSR-256886-2026-03-17": true,
+    "organic-regulation:ep:2025-0417-NMSR-256911-2026-03-17": true,
+    "organic-regulation:ep:2025-0417-NMSR-257046-2026-03-17": true,
+    "organic-regulation:ep:2025-0417-NMSR-96752-2026-03-17": true,
+    "organic-regulation:ep:2025-0417-NMSR-197552-2026-03-10": true,
+    "organic-regulation:ep:2025-0417-NMSR-257255-2026-03-10": true,
+    "organic-regulation:ep:2025-0417-NMSR-257298-2026-03-03": true,
+    "organic-regulation:ep:2025-0417-ANPRO-2026-01-27": true,
+    "ets-review:ep:2025-0380-PUB-2026-10-28": true,
+    "ets-review:ep:2025-0380-SIGN-2026-10-21": true,
+    "ets-review:ep:2025-0380-DEC-DCPL-2026-09-15": true,
+    "ets-review:ep:MTG-PL-2026-09-15-PVCRE-ITM-5-9": true,
+    "ets-review:ep:2025-0380:tabled:2026-09-09": true,
+    "ets-review:ep:2025-0380:tabled:2026-09-08": true,
+    "ets-review:ep:2025-0380-DEC-VOAGT-2026-07-06": true,
+    "ets-review:ep:2025-0380-MEET-TRI1-2026-06-10": true,
+    "ets-review:ep:2025-0380-DEC-DCPL-2026-04-29": true,
+    "ets-review:ep:2025-0380-DEC-REFBAK-2026-04-29": true,
+    "ets-review:ep:2025-0380:tabled:2026-04-17": true,
+    "ets-review:ep:2025-0380-DEC-ADCP-2026-04-15": true,
+    "ets-review:ep:2025-0380:amendments:2026-03-17": true,
+    "ets-review:ep:2025-0380-NMSR-256951-2026-03-05": true,
+    "ets-review:ep:2025-0380-NMSR-197572-2026-03-03": true,
+    "ets-review:ep:2025-0380-NMSR-256805-2026-03-03": true,
+    "ets-review:ep:2025-0380-NMSR-256843-2026-03-03": true,
+    "ets-review:ep:2025-0380-NMSR-97236-2026-02-26": true,
+    "ets-review:ep:2025-0380-NMSR-214839-2026-02-20": true,
+    "ets-review:ep:ENVI-PR-781492-DEPOT-2026-02-10": true,
+    "ets-review:ep:2025-0380-NMSR-210480-2026-01-22": true,
+    "ets-review:ep:2025-0380-NMCP-256847-ENVI-2025-12-18": true,
+    "ets-review:ep:2025-0380-ANPRO-2025-12-15": true
   },
   "seeded": {
     "mff-2028-2034": true,
@@ -1738,7 +1779,8 @@
     "eu-inc": true,
     "business-wallets": true,
     "fair-labour-mobility": true,
-    "environmental-omnibus": true
+    "environmental-omnibus": true,
+    "organic-regulation": true
   },
   "stages": {
     "mff-2028-2034": "council-negotiating-box",
@@ -1768,7 +1810,8 @@
     "eu-inc": "positions-in-preparation",
     "business-wallets": "trilogue",
     "fair-labour-mobility": "positions-in-preparation",
-    "environmental-omnibus": "positions-in-preparation"
+    "environmental-omnibus": "positions-in-preparation",
+    "organic-regulation": "trilogue"
   },
   "pushed": {
     "mff-2028-2034:next:2026-10-09:a6fbc3": true,
@@ -1893,6 +1936,8 @@
     "2025-0394": true,
     "2025-0395": true,
     "2025-0396": true,
-    "2025-0397": true
+    "2025-0397": true,
+    "2025-0417": true,
+    "2025-0380": true
   }
 }

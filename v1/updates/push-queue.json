@@ -1,14 +1,4 @@
 {
-  "generatedAt": "2026-12-05T00:00:00Z",
-  "events": [
-    {
-      "id": "era-act:stage:positions-in-preparation",
-      "fileId": "era-act",
-      "date": "2026-12-05",
-      "source": "nodo",
-      "kind": "milestone",
-      "title": "Stage change: pre proposal to positions in preparation",
-      "push": true
-    }
-  ]
+  "generatedAt": "2026-12-06T00:00:00Z",
+  "events": []
 }

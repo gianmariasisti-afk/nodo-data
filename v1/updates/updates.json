@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T00:00:00Z",
+  "generatedAt": "2026-12-06T00:00:00Z",
   "events": [
     {
       "id": "ai-act-implementation:next:2027-12-02:95a2f0",
@@ -567,6 +567,26 @@
       "push": false
     },
     {
+      "id": "organic-regulation:ep:2025-0417-DEC-DCPL-2026-11-24",
+      "fileId": "organic-regulation",
+      "date": "2026-11-24",
+      "source": "ep",
+      "proc": "2025-0417",
+      "kind": "milestone",
+      "title": "Parliament adopted its position",
+      "push": true
+    },
+    {
+      "id": "organic-regulation:ep:MTG-PL-2026-11-24-PVCRE-ITM-6-7",
+      "fileId": "organic-regulation",
+      "date": "2026-11-24",
+      "source": "ep",
+      "proc": "2025-0417",
+      "kind": "milestone",
+      "title": "Plenary vote",
+      "push": true
+    },
+    {
       "id": "biotech-act:ep:2025-0405:tabled:2026-11-23",
       "fileId": "biotech-act",
       "date": "2026-11-23",
@@ -770,6 +790,17 @@
       "kind": "procedural",
       "title": "ECF: report tabled for plenary",
       "count": 1,
+      "push": false
+    },
+    {
+      "id": "organic-regulation:ep:tabled:2026-11-18",
+      "fileId": "organic-regulation",
+      "date": "2026-11-18",
+      "source": "ep",
+      "proc": "2025-0417",
+      "kind": "procedural",
+      "title": "Report tabled for plenary",
+      "count": 4,
       "push": false
     },
     {
@@ -1375,6 +1406,16 @@
       "push": false
     },
     {
+      "id": "organic-regulation:ep:2025-0417-DEC-VOAGT-2026-11-04",
+      "fileId": "organic-regulation",
+      "date": "2026-11-04",
+      "source": "ep",
+      "proc": "2025-0417",
+      "kind": "milestone",
+      "title": "Committee endorsed the trilogue agreement",
+      "push": true
+    },
+    {
       "id": "public-procurement-act:ep:2026-0265-NMCP-208722-EMPL-2026-11-04",
       "fileId": "public-procurement-act",
       "date": "2026-11-04",
@@ -1523,6 +1564,17 @@
       "group": "EPP",
       "committee": "IMCO",
       "push": false
+    },
+    {
+      "id": "ets-review:ep:2025-0380-PUB-2026-10-28",
+      "fileId": "ets-review",
+      "date": "2026-10-28",
+      "source": "ep",
+      "proc": "2025-0380",
+      "part": "ets2",
+      "kind": "milestone",
+      "title": "ETS2: published in the Official Journal",
+      "push": true
     },
     {
       "id": "fair-labour-mobility:ep:2026-0272-NMSR-256890-2026-10-28",
@@ -1815,6 +1867,17 @@
       "part": "sfdr",
       "kind": "milestone",
       "title": "SFDR: trilogue",
+      "push": true
+    },
+    {
+      "id": "ets-review:ep:2025-0380-SIGN-2026-10-21",
+      "fileId": "ets-review",
+      "date": "2026-10-21",
+      "source": "ep",
+      "proc": "2025-0380",
+      "part": "ets2",
+      "kind": "milestone",
+      "title": "ETS2: act signed",
       "push": true
     },
     {
@@ -2118,6 +2181,16 @@
       "date": "2026-10-20",
       "source": "ep",
       "proc": "2025-0847",
+      "kind": "milestone",
+      "title": "Trilogue",
+      "push": true
+    },
+    {
+      "id": "organic-regulation:ep:2025-0417-MEET-TRI1-2026-10-20",
+      "fileId": "organic-regulation",
+      "date": "2026-10-20",
+      "source": "ep",
+      "proc": "2025-0417",
       "kind": "milestone",
       "title": "Trilogue",
       "push": true
@@ -3570,6 +3643,16 @@
       "push": true
     },
     {
+      "id": "organic-regulation:ep:2025-0417-DEC-PLEIN1-2026-09-16",
+      "fileId": "organic-regulation",
+      "date": "2026-09-16",
+      "source": "ep",
+      "proc": "2025-0417",
+      "kind": "milestone",
+      "title": "Trilogue mandate confirmed in plenary",
+      "push": true
+    },
+    {
       "id": "tech-sovereignty-package:ep:2026-0138-NMSR-183916-2026-09-16",
       "fileId": "tech-sovereignty-package",
       "date": "2026-09-16",
@@ -3593,6 +3676,17 @@
       "title": "INSPIRE: report tabled for plenary",
       "count": 1,
       "push": false
+    },
+    {
+      "id": "ets-review:ep:2025-0380-DEC-DCPL-2026-09-15",
+      "fileId": "ets-review",
+      "date": "2026-09-15",
+      "source": "ep",
+      "proc": "2025-0380",
+      "part": "ets2",
+      "kind": "milestone",
+      "title": "ETS2: parliament adopted its position",
+      "push": true
     },
     {
       "id": "ets-review:ep:2026-0211-NMSR-257086-2026-09-15",
@@ -3653,6 +3747,17 @@
       "part": "benchmarks",
       "kind": "milestone",
       "title": "Benchmarks: plenary vote",
+      "push": true
+    },
+    {
+      "id": "ets-review:ep:MTG-PL-2026-09-15-PVCRE-ITM-5-9",
+      "fileId": "ets-review",
+      "date": "2026-09-15",
+      "source": "ep",
+      "proc": "2025-0380",
+      "part": "ets2",
+      "kind": "milestone",
+      "title": "ETS2: plenary vote",
       "push": true
     },
     {
@@ -3917,6 +4022,18 @@
       "push": true
     },
     {
+      "id": "ets-review:ep:2025-0380:tabled:2026-09-09",
+      "fileId": "ets-review",
+      "date": "2026-09-09",
+      "source": "ep",
+      "proc": "2025-0380",
+      "part": "ets2",
+      "kind": "procedural",
+      "title": "ETS2: report tabled for plenary",
+      "count": 5,
+      "push": false
+    },
+    {
       "id": "ets-review:ep:2026-0210-NMSR-197820-2026-09-09",
       "fileId": "ets-review",
       "date": "2026-09-09",
@@ -4005,6 +4122,18 @@
       "title": "Chips Act 2.0: shadow rapporteur recorded",
       "personId": "257163",
       "group": "ECR",
+      "push": false
+    },
+    {
+      "id": "ets-review:ep:2025-0380:tabled:2026-09-08",
+      "fileId": "ets-review",
+      "date": "2026-09-08",
+      "source": "ep",
+      "proc": "2025-0380",
+      "part": "ets2",
+      "kind": "procedural",
+      "title": "ETS2: report tabled for plenary",
+      "count": 1,
       "push": false
     },
     {
