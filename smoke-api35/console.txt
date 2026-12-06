@@ -1,0 +1,10 @@
+12-06 07:54:24.971  2676  2676 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-06 07:54:24.972  2676  2676 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-06 07:54:24.972  2676  2676 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-06 07:54:24.973  2676  2676 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-06 07:54:24.975  2676  2676 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-06 07:54:31.996  2676  2676 I Capacitor/Console: File:  - Line 333 - Msg: undefined
+12-06 07:54:34.098  2676  2676 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-06 07:54:57.122  2676  2676 I Capacitor/Console: File:  - Line 333 - Msg: {"url":"eu.getnodo.app://auth?code=smoke"}
+12-06 07:54:57.141  2676  2676 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-06 07:54:57.145  2676  2676 I Capacitor/Console: File:  - Line 333 - Msg: undefined

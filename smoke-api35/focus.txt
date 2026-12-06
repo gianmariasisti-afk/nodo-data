@@ -1,0 +1,1 @@
+  mCurrentFocus=Window{d59285c u0 Application Not Responding: com.google.android.apps.nexuslauncher}

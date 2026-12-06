@@ -1,0 +1,1 @@
+  mCurrentFocus=Window{e80fef9 u0 eu.getnodo.app/eu.getnodo.app.MainActivity}
