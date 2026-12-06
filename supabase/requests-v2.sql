@@ -266,3 +266,11 @@ create or replace view public.request_emails_due with (security_invoker = true) 
   left join public.user_state s on s.user_id = r.user_id
   where r.status <> 'open' and r.email_ok and r.emailed_at is null;
 revoke all on public.request_emails_due from public, anon, authenticated;
+
+-- 6. Answer emails as Mail drafts (applied 6 Dec 2026 as migrations request_email_drafts, _fix, _capitalise).
+--    A scheduled task on Gianmaria's Mac (weekdays) reads request_email_drafts(), saves each row as a draft in
+--    Mail > Nodo (hello@getnodo.eu), then calls mark_request_emailed(ids). He sends the drafts himself.
+--    request_email_drafts() returns id, to_email, subject, body for answered requests with email_ok and no emailed_at;
+--    the body opens "Hi <First>," and names the file (short name and lede from files.json), the reason for covered
+--    and declined answers, the App Store link, and signs "Gianmaria / nodo · Untangle the EU".
+--    Both functions are service role only. Live definitions: select pg_get_functiondef('public.request_email_drafts()'::regprocedure);
