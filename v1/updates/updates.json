@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T00:00:00Z",
+  "generatedAt": "2026-12-07T00:00:00Z",
   "events": [
     {
       "id": "ai-act-implementation:next:2027-12-02:95a2f0",
@@ -4186,18 +4186,6 @@
       "title": "Directive: shadow rapporteur recorded",
       "personId": "214839",
       "group": "Renew",
-      "push": false
-    },
-    {
-      "id": "biotech-act:ep:opinions:2026-09-07",
-      "fileId": "biotech-act",
-      "date": "2026-09-07",
-      "source": "ep",
-      "proc": "2025-0406",
-      "part": "regulation",
-      "kind": "milestone",
-      "title": "Regulation: committee opinions adopted",
-      "count": 1,
       "push": false
     }
   ]

@@ -1,4 +1,55 @@
 {
-  "generatedAt": "2026-12-06T00:00:00Z",
-  "events": []
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "events": [
+    {
+      "id": "mff-2028-2034:next:2026-12-07:7cc675",
+      "fileId": "mff-2028-2034",
+      "date": "2026-12-07",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Council MFF working party (AHWP MFF)",
+      "push": true,
+      "pushOn": "2026-12-07"
+    },
+    {
+      "id": "digital-fairness-act:next:2026-12-07:64b73c",
+      "fileId": "digital-fairness-act",
+      "date": "2026-12-07",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Working Party on Consumer Protection and Information: Commission presentation and first exchange of views (docs 15798/26, 15810/26)",
+      "push": true,
+      "pushOn": "2026-12-07"
+    },
+    {
+      "id": "tech-sovereignty-package:next:2026-12-07:aa1f0c",
+      "fileId": "tech-sovereignty-package",
+      "date": "2026-12-07",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Industry working party, 7–8 December: Presidency compromise text on the Chips Act 2.0 (doc 16380/26)",
+      "push": true,
+      "pushOn": "2026-12-07"
+    },
+    {
+      "id": "ets-review:next:2026-12-07:9e98e9",
+      "fileId": "ets-review",
+      "date": "2026-12-07",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "ENVI committee vote on Peter Liese's report",
+      "push": true,
+      "pushOn": "2026-12-07"
+    },
+    {
+      "id": "fair-labour-mobility:next:2026-12-07:a81bf3",
+      "fileId": "fair-labour-mobility",
+      "date": "2026-12-07",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "EPSCO Council, 7–8 December: general approach on ESSPASS (doc 16106/26)",
+      "push": true,
+      "pushOn": "2026-12-07"
+    }
+  ]
 }

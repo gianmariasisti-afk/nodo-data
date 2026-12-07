@@ -1878,7 +1878,12 @@
     "business-wallets:next:2026-12-02:eac43d": true,
     "mff-2028-2034:next:2026-12-03:90fa68": true,
     "industrial-accelerator-act:next:2026-12-03:b40838": true,
-    "fair-labour-mobility:next:2026-12-04:fb112f": true
+    "fair-labour-mobility:next:2026-12-04:fb112f": true,
+    "mff-2028-2034:next:2026-12-07:7cc675": true,
+    "digital-fairness-act:next:2026-12-07:64b73c": true,
+    "tech-sovereignty-package:next:2026-12-07:aa1f0c": true,
+    "ets-review:next:2026-12-07:9e98e9": true,
+    "fair-labour-mobility:next:2026-12-07:a81bf3": true
   },
   "seededProcs": {
     "2025-0571": true,
