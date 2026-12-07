@@ -1,6 +1,6 @@
 {
  "task": "reference-refresh",
- "at": "2026-12-03T08:21:39.760Z",
+ "at": "2026-12-07T08:22:35.446Z",
  "result": "ok",
- "note": "Short run, 20 files: TEN-E deal 1-2 Dec, SFDR/PRIIPs deal 19 Nov, ENVI omnibus votes 1 Dec, 5 Council dates added (MFF ECF 8 Dec, SIU MISP 10 Dec, CAP 11 Dec, env omnibus plenary 14 Dec x2), 14 ledes rewritten; MEP diff refused (182 differences); freshness none"
+ "note": "Full run, 29 files: MEP lists unchanged (56 procedures); 10 dates added from Council notices and Observatory forecasts (DNA, co2 corporate fleets, biotech directive, ERA Act, CSA2, NIS2, public procurement, skills portability, grids permitting); 2 status updates; ledes confirmed; auto pages 245/245;"
 }
