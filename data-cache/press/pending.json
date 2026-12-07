@@ -13,7 +13,9 @@
    "people": [],
    "stage": false,
    "paywall": true
-  }
+  },
+  "missed": 1,
+  "lastMissed": "2026-12-07"
  },
  {
   "id": "747b591e64",
@@ -31,7 +33,9 @@
    ],
    "stage": false,
    "paywall": true
-  }
+  },
+  "missed": 1,
+  "lastMissed": "2026-12-07"
  },
  {
   "id": "dc4c4d26e7",
@@ -44,6 +48,56 @@
    "kind": "press",
    "text": "Agence Europe reports that at the Competitiveness Council of 3 December the Netherlands, Poland, Finland, Romania and Spain asked to restore chemicals to the act; the Presidency seeks a Council mandate on 9 December.",
    "url": "https://agenceurope.eu/en/bulletin/article/13996/4/industrial-accelerator-act-eu27-ministers-express-remaining-concerns-ahead-of-new-compromise-text",
+   "people": [],
+   "stage": false,
+   "paywall": true
+  },
+  "missed": 1,
+  "lastMissed": "2026-12-07"
+ },
+ {
+  "id": "bf29e0ff24",
+  "firstSeen": "2026-12-07",
+  "item": {
+   "file": "public-procurement-act",
+   "date": "2026-12-03",
+   "source": "Agence Europe",
+   "inst": "press",
+   "kind": "press",
+   "text": "Agence Europe reports that a majority of member states oppose a regulation governing public procurement in the EU.",
+   "url": "https://agenceurope.eu/en/bulletin/article/13996/7/majority-of-member-states-oppose-regulation-governing-public-procurement-in-eu",
+   "people": [],
+   "stage": false,
+   "paywall": true
+  }
+ },
+ {
+  "id": "5810ca6fd2",
+  "firstSeen": "2026-12-07",
+  "item": {
+   "file": "cybersecurity-act-2",
+   "date": "2026-12-03",
+   "source": "Agence Europe",
+   "inst": "press",
+   "kind": "press",
+   "text": "Agence Europe reports that a new compromise text on the Cybersecurity Act removes the list of high-risk countries and calls for a case-by-case assessment of suppliers.",
+   "url": "https://agenceurope.eu/en/bulletin/article/13996/5/cybersecurity-act-new-compromise-text-removes-list-of-high-risk-countries-and-calls-for-case-by-case-assessment-of-suppliers",
+   "people": [],
+   "stage": false,
+   "paywall": true
+  }
+ },
+ {
+  "id": "6521dc7f6c",
+  "firstSeen": "2026-12-07",
+  "item": {
+   "file": "ets-review",
+   "date": "2026-12-04",
+   "source": "Agence Europe",
+   "inst": "press",
+   "kind": "press",
+   "text": "Agence Europe reports that compromise amendments negotiated in Parliament on the ETS review increase allowances for sustainable fuels and include yachts.",
+   "url": "https://agenceurope.eu/en/bulletin/article/13997/11/ets-compromise-amendments-negotiated-in-european-parliament-increase-allowances-for-sustainable-fuels-and-include-yachts",
    "people": [],
    "stage": false,
    "paywall": true
