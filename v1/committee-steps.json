@@ -1,23 +1,41 @@
 {
- "generated": "2026-12-03T06:40:12Z",
+ "generated": "2026-12-07T06:39:16Z",
  "source": "European Parliament committees: draft agendas and draft reports (europarl.europa.eu), read by nodo",
- "fetched": "2026-12-03",
+ "fetched": "2026-12-07",
  "files": {
-  "environmental-omnibus": [
+  "biotech-act": [
    {
-    "date": "2026-12-03",
-    "what": "EPR packaging: JURI vote on its opinion",
+    "date": "2026-12-10",
+    "what": "Directive: ENVI report back on the trilogue negotiations",
+    "kind": "debate",
+    "committee": "ENVI",
+    "doc": "ENVI-OJ-2026-12-10-1",
+    "url": "https://www.europarl.europa.eu/doceo/document/ENVI-OJ-2026-12-10-1_EN.html",
+    "src": "ep-oj-ENVI-OJ-2026-12-10-1",
+    "item": 4,
+    "agendaItem": "Report on ongoing interinstitutional negotiations",
+    "time": "09.15",
+    "rapporteur": "Emma Ytterell • Reporting back to committee on the negotiations ) Amending Directives 2001/18/EC and 2010/53/EU as regar",
+    "procedure": "2025/0405(COD)",
+    "part": "directive"
+   }
+  ],
+  "cybersecurity-act-2": [
+   {
+    "date": "2026-12-10",
+    "what": "BUDG vote on its opinion",
     "kind": "opinion-vote",
-    "committee": "JURI",
-    "doc": "JURI-OJ-2026-12-03-1",
-    "url": "https://www.europarl.europa.eu/doceo/document/JURI-OJ-2026-12-03-1_EN.html",
-    "src": "ep-oj-JURI-OJ-2026-12-03-1",
-    "item": 15,
-    "agendaItem": "Suspending the application of the rules on the appointment of an authorised representative for extended producer responsibility for batteries and waste batterie",
-    "time": "11.45",
-    "procedure": "2025/0395(COD)",
-    "part": "epr-reg"
-   },
+    "committee": "BUDG",
+    "doc": "BUDG-OJ-2026-12-10-1",
+    "url": "https://www.europarl.europa.eu/doceo/document/BUDG-OJ-2026-12-10-1_EN.html",
+    "src": "ep-oj-BUDG-OJ-2026-12-10-1",
+    "item": 6,
+    "agendaItem": "European Union Agency for Cybersecurity (ENISA), the European cybersecurity certification framework, and ICT supply chain security and repealing Regulation (EU)",
+    "time": "10.00",
+    "procedure": "2026/0011(COD)"
+   }
+  ],
+  "environmental-omnibus": [
    {
     "date": "2026-12-07",
     "what": "EPR packaging: ENVI report back on the trilogue negotiations",
@@ -95,22 +113,6 @@
     "part": "maritime"
    }
   ],
-  "medical-devices": [
-   {
-    "date": "2026-12-03",
-    "what": "SANT vote on the draft report",
-    "kind": "vote",
-    "committee": "SANT",
-    "doc": "SANT-OJ-2026-12-03-1",
-    "url": "https://www.europarl.europa.eu/doceo/document/SANT-OJ-2026-12-03-1_EN.html",
-    "src": "ep-oj-SANT-OJ-2026-12-03-1",
-    "item": 8,
-    "agendaItem": "Amending Regulations (EU) 2017/745 and (EU) 2017/746 as regards simplifying and reducing the burden of the rules on medical devices and in vitro diagnostic medi",
-    "time": "09.00",
-    "rapporteur": "Oliver Schenk",
-    "procedure": "2025/0404(COD)"
-   }
-  ],
   "savings-investments-union": [
    {
     "date": "2026-12-07",
@@ -130,6 +132,20 @@
   "tech-sovereignty-package": [
    {
     "date": "2026-12-07",
+    "what": "Chips Act 2.0: JURI vote on its opinion",
+    "kind": "opinion-vote",
+    "committee": "JURI",
+    "doc": "JURI-OJ-2026-12-07-1",
+    "url": "https://www.europarl.europa.eu/doceo/document/JURI-OJ-2026-12-07-1_EN.html",
+    "src": "ep-oj-JURI-OJ-2026-12-07-1",
+    "item": 14,
+    "agendaItem": "Chips Act 2.0",
+    "time": "17.15",
+    "procedure": "2026/0139(COD)",
+    "part": "chips-act-2"
+   },
+   {
+    "date": "2026-12-07",
     "what": "CADA: LIBE considers the draft opinion",
     "kind": "consideration",
     "committee": "LIBE",
@@ -139,6 +155,20 @@
     "item": 9,
     "agendaItem": "Cloud and AI Development Act",
     "time": "17.45",
+    "procedure": "2026/0138(COD)",
+    "part": "cada"
+   },
+   {
+    "date": "2026-12-10",
+    "what": "CADA: JURI vote on its opinion",
+    "kind": "opinion-vote",
+    "committee": "JURI",
+    "doc": "JURI-OJ-2026-12-10-1",
+    "url": "https://www.europarl.europa.eu/doceo/document/JURI-OJ-2026-12-10-1_EN.html",
+    "src": "ep-oj-JURI-OJ-2026-12-10-1",
+    "item": 12,
+    "agendaItem": "Cloud and AI Development Act",
+    "time": "11.00",
     "procedure": "2026/0138(COD)",
     "part": "cada"
    },

@@ -1,16 +1,17 @@
 {
- "run": "2026-12-03T06:40:12Z",
+ "run": "2026-12-07T06:39:16Z",
  "changed": true,
- "fetched": "2026-12-03",
- "agendas": 22,
- "drafts": 34,
+ "fetched": "2026-12-07",
+ "agendas": 20,
+ "drafts": 29,
  "files": {
+  "cybersecurity-act-2": 1,
   "savings-investments-union": 1,
-  "environmental-omnibus": 3,
+  "environmental-omnibus": 2,
   "ets-review": 3,
-  "tech-sovereignty-package": 4,
-  "medical-devices": 1
+  "biotech-act": 1,
+  "tech-sovereignty-package": 6
  },
- "steps": 12,
+ "steps": 14,
  "errors": []
 }
