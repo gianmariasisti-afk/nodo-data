@@ -378,5 +378,23 @@
     "check": "verified on two runs"
    }
   ]
+ },
+ {
+  "at": "2026-12-07T04:42:18.057Z",
+  "source": "commission",
+  "changes": [
+   {
+    "type": "added",
+    "commissioner": "wopke-hoekstra",
+    "name": "James Holtum",
+    "role": "POLICY ASSISTANT"
+   },
+   {
+    "type": "removed",
+    "commissioner": "wopke-hoekstra",
+    "name": "Gráinne Delaney",
+    "role": "Policy Assistant"
+   }
+  ]
  }
 ]

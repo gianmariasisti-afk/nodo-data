@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-07T04:27:42.474Z",
+ "generated": "2026-12-07T04:42:18.744Z",
  "files": {
   "meps": {
    "path": "meps.json",
@@ -11,8 +11,8 @@
   "commission": {
    "path": "commission.json",
    "description": "European Commission: College, cabinets, portfolios",
-   "bytes": 1728434,
-   "sha256": "8e833506880218d2ce6b821e7170dda2d32e9a3d9fb618afaa3ae307640d553e"
+   "bytes": 1726081,
+   "sha256": "2383f62fe61ca08eb2c23c45822e18ed4a8d6a2595abe0c9139016b59bf5d72d"
   },
   "calendar": {
    "path": "calendar.json",
