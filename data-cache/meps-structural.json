@@ -1,0 +1,40 @@
+{
+ "at": "2026-12-07",
+ "changes": [
+  {
+   "type": "left",
+   "id": "197430",
+   "name": "Engin EROGLU",
+   "country": "DE",
+   "group": "Renew"
+  },
+  {
+   "type": "left",
+   "id": "197557",
+   "name": "Christophe GRUDLER",
+   "country": "FR",
+   "group": "Renew"
+  },
+  {
+   "type": "left",
+   "id": "197445",
+   "name": "Moritz KÖRNER",
+   "country": "DE",
+   "group": "Renew"
+  },
+  {
+   "type": "left",
+   "id": "124700",
+   "name": "Jana TOOM",
+   "country": "EE",
+   "group": "Renew"
+  },
+  {
+   "type": "left",
+   "id": "214839",
+   "name": "Emma YTTERELL",
+   "country": "SE",
+   "group": "Renew"
+  }
+ ]
+}

@@ -1,16 +1,173 @@
 {
- "run": "2026-12-04T05:11:25.359Z",
- "checked": "2026-12-04",
- "api": 720,
+ "run": "2026-12-07T05:11:13.184Z",
+ "checked": "2026-12-07",
+ "api": 715,
  "nodo": 720,
  "failed": [],
- "auto": [],
- "structural": [],
+ "auto": [
+  {
+   "id": "197443",
+   "name": "Andreas GLÜCK",
+   "changes": {
+    "committees": {
+     "from": [
+      "ENVI Member",
+      "SANT Substitute",
+      "ITRE Substitute"
+     ],
+     "to": [
+      "SANT Substitute",
+      "ITRE Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "197447",
+   "name": "Irena JOVEVA",
+   "changes": {
+    "delegations": {
+     "from": [
+      "D-RS Substitute",
+      "DAFR Substitute",
+      "DACP Substitute",
+      "DPAL Member",
+      "DSEE Substitute"
+     ],
+     "to": [
+      "DAFR Substitute",
+      "DACP Substitute",
+      "DPAL Member",
+      "DSEE Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "197624",
+   "name": "Ivars IJABS",
+   "changes": {
+    "delegations": {
+     "from": [
+      "DMED Member",
+      "D-IL Member",
+      "DSCA Substitute"
+     ],
+     "to": [
+      "D-IL Member",
+      "DSCA Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "220801",
+   "name": "Sophie WILMÈS",
+   "changes": {
+    "committees": {
+     "from": [
+      "LIBE Member",
+      "ITRE Substitute"
+     ],
+     "to": [
+      "ITRE Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "257003",
+   "name": "Jeannette BALJEU",
+   "changes": {
+    "committees": {
+     "from": [
+      "TRAN Substitute",
+      "IMCO Member",
+      "ENVI Substitute",
+      "ECON Substitute"
+     ],
+     "to": [
+      "TRAN Substitute",
+      "ENVI Substitute",
+      "ECON Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "257050",
+   "name": "António TÂNGER CORRÊA",
+   "changes": {
+    "homepage": {
+     "from": "",
+     "to": "https://antoniotangercorrea.eu/"
+    }
+   }
+  },
+  {
+   "id": "257301",
+   "name": "Cynthia NÍ MHURCHÚ",
+   "changes": {
+    "delegations": {
+     "from": [
+      "D-CA Member",
+      "D-IR Substitute",
+      "DAFR Substitute",
+      "DCAB Substitute",
+      "DACP Substitute"
+     ],
+     "to": [
+      "D-CA Member",
+      "DAFR Substitute",
+      "DCAB Substitute",
+      "DACP Substitute"
+     ]
+    }
+   }
+  }
+ ],
+ "structural": [
+  {
+   "type": "left",
+   "id": "197430",
+   "name": "Engin EROGLU",
+   "country": "DE",
+   "group": "Renew"
+  },
+  {
+   "type": "left",
+   "id": "197557",
+   "name": "Christophe GRUDLER",
+   "country": "FR",
+   "group": "Renew"
+  },
+  {
+   "type": "left",
+   "id": "197445",
+   "name": "Moritz KÖRNER",
+   "country": "DE",
+   "group": "Renew"
+  },
+  {
+   "type": "left",
+   "id": "124700",
+   "name": "Jana TOOM",
+   "country": "EE",
+   "group": "Renew"
+  },
+  {
+   "type": "left",
+   "id": "214839",
+   "name": "Emma YTTERELL",
+   "country": "SE",
+   "group": "Renew"
+  }
+ ],
  "summary": {
-  "auto": 0,
-  "structural": 0,
+  "auto": 7,
+  "structural": 5,
   "failed": 0,
   "notListed": 0,
-  "changed": false
+  "changed": true
  }
 }
