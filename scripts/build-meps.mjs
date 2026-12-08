@@ -73,9 +73,20 @@ export const isCurrent = (m, day) => { const p = m.memberDuring || {}; return (!
 /* Does the MEP's own record show a seat in Parliament today? A MEMBER_PARLIAMENT mandate that has started and not ended.
    Used before calling someone a departure: the show-current list has twice dropped a sitting MEP for one run
    (Pilar del Castillo Vera, 1 and 3 Dec 2026). null when the record could not be read. */
+/* Is the MEP still sitting, by their own record? Look only at the latest Parliament term in the record (org/ep-N).
+   If the record has a MEMBER_PARLIAMENT mandate for that term, the mandate decides (Ytterell, 3 Dec 2026: mandate
+   ended, a real departure). Many records carry no mandate entry for the current term, only the institution
+   membership (role MEMBER on org/ep-10); then that membership decides. Treating those as departures flagged four
+   sitting Renew MEPs (Eroglu, Grudler, Körner, Toom) on 7-8 Dec 2026, issue #112. */
 export function stillSitting(detail, day) {
   if (!detail) return null;
-  return arr(detail.hasMembership).some((m) => last(m.role) === "MEMBER_PARLIAMENT" && isCurrent(m, day));
+  const ms = arr(detail.hasMembership);
+  const termOf = (m) => { const t = /^ep-(\d+)$/.exec(last(m.organization)); return t ? Number(t[1]) : 0; };
+  const term = Math.max(0, ...ms.map(termOf));
+  if (!term) return false;
+  const inTerm = ms.filter((m) => termOf(m) === term);
+  const mandates = inTerm.filter((m) => last(m.role) === "MEMBER_PARLIAMENT");
+  return (mandates.length ? mandates : inTerm).some((m) => isCurrent(m, day));
 }
 export const kindOf = (cls) => {
   const c = last(cls);

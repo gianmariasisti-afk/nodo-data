@@ -91,6 +91,11 @@ test('a departure needs an ended mandate in the MEP\'s own record', async () => 
   const DAYX = '2026-12-03';
   assert.equal(stillSitting({ hasMembership: [seat('2024-07-16')] }, DAYX), true, 'open mandate: still sitting (del Castillo, 3 Dec)');
   assert.equal(stillSitting({ hasMembership: [seat('2024-07-16', '2026-11-30')] }, DAYX), false, 'ended mandate: a real departure');
-  assert.equal(stillSitting({ hasMembership: [seat('2019-07-02', '2024-07-15'), { role: 'def/ep-roles/MEMBER', organization: 'org/ep-10', memberDuring: { startDate: '2024-07-16' } }] }, DAYX), false, 'only MEMBER_PARLIAMENT counts as a seat');
+  const inst = (org, startDate, endDate) => ({ role: 'def/ep-roles/MEMBER', organization: org, membershipClassification: 'def/ep-entities/EU_INSTITUTION', memberDuring: { startDate, ...(endDate ? { endDate } : {}) } });
+  const old = { role: 'def/ep-roles/MEMBER_PARLIAMENT', organization: 'org/ep-9', memberDuring: { startDate: '2019-07-02', endDate: '2024-07-15' } };
+  assert.equal(stillSitting({ hasMembership: [old, inst('org/ep-10', '2024-07-16')] }, DAYX), true, 'no mandate entry for this term, open institution membership: still sitting (Eroglu, Grudler, Körner, Toom, 8 Dec)');
+  assert.equal(stillSitting({ hasMembership: [seat('2024-07-16', '2026-12-03'), inst('org/ep-10', '2024-07-16', '2026-12-03')] }, '2026-12-08'), false, 'mandate and membership ended: a real departure (Ytterell, 3 Dec)');
+  assert.equal(stillSitting({ hasMembership: [seat('2024-07-16', '2026-12-03'), inst('org/ep-10', '2024-07-16')] }, '2026-12-08'), false, 'an ended mandate for the term wins over the institution membership');
+  assert.equal(stillSitting({ hasMembership: [old] }, DAYX), false, 'only an earlier term: not sitting');
   assert.equal(stillSitting(undefined, DAYX), null, 'unreadable record: no decision');
 });
