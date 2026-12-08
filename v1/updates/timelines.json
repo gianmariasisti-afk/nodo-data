@@ -8113,6 +8113,16 @@
   ],
   "digital-networks-act": [
     {
+      "id": "digital-networks-act:next:2026-12-10:61753e",
+      "fileId": "digital-networks-act",
+      "date": "2026-12-10",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Telecoms working party (attachés): second Presidency compromise text on Part IV, radio spectrum and numbering (ST 16669/26)",
+      "push": true,
+      "pushOn": "2026-12-10"
+    },
+    {
       "id": "digital-networks-act:ep:amendments:2026-11-26",
       "fileId": "digital-networks-act",
       "date": "2026-11-26",
@@ -8409,6 +8419,18 @@
     }
   ],
   "tech-sovereignty-package": [
+    {
+      "id": "tech-sovereignty-package:ep:opinions:2026-12-07",
+      "fileId": "tech-sovereignty-package",
+      "date": "2026-12-07",
+      "source": "ep",
+      "proc": "2026-0139",
+      "part": "chips-act-2",
+      "kind": "milestone",
+      "title": "Chips Act 2.0: committee opinions adopted",
+      "count": 1,
+      "push": false
+    },
     {
       "id": "tech-sovereignty-package:next:2026-12-07:aa1f0c",
       "fileId": "tech-sovereignty-package",
@@ -9675,6 +9697,16 @@
     }
   ],
   "grids-package": [
+    {
+      "id": "grids-package:next:2027-02-15:09b9c6",
+      "fileId": "grids-package",
+      "date": "2027-02-15",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Permitting: plenary vote on the provisional agreement (indicative date in the Observatory)",
+      "push": true,
+      "pushOn": "2027-02-15"
+    },
     {
       "id": "grids-package:ep:2025-0399-MEET-TRI1-2026-12-01",
       "fileId": "grids-package",
@@ -11029,6 +11061,16 @@
       "pushOn": "2026-12-14"
     },
     {
+      "id": "co2-cars:next:2026-12-08:7c289d",
+      "fileId": "co2-cars",
+      "date": "2026-12-08",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Working Party on Land Transport: revised Presidency compromise on clean corporate vehicles (ST 15535/1/26 REV 1)",
+      "push": true,
+      "pushOn": "2026-12-08"
+    },
+    {
       "id": "co2-cars:ep:2025-0421:tabled:2026-11-23",
       "fileId": "co2-cars",
       "date": "2026-11-23",
@@ -11971,6 +12013,16 @@
       "title": "Regulation: plenary vote (indicative date in the Observatory)",
       "push": true,
       "pushOn": "2027-01-18"
+    },
+    {
+      "id": "biotech-act:next:2026-12-10:377d4a",
+      "fileId": "biotech-act",
+      "date": "2026-12-10",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Working Party on Pharmaceuticals and Medical Devices: Presidency update on negotiations and exchange of views on Parliament's position on the directive (doc 16619/26)",
+      "push": true,
+      "pushOn": "2026-12-10"
     },
     {
       "id": "biotech-act:ep:2025-0405-DEC-DCPL-2026-11-25",
@@ -13337,6 +13389,16 @@
   ],
   "era-act": [
     {
+      "id": "era-act:next:2026-12-10:5033b5",
+      "fileId": "era-act",
+      "date": "2026-12-10",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Research Working Party: Commission presentation of the ERA Act and the revision of the students and researchers directive (doc 16804/26)",
+      "push": true,
+      "pushOn": "2026-12-10"
+    },
+    {
       "id": "era-act:stage:positions-in-preparation",
       "fileId": "era-act",
       "date": "2026-12-05",
@@ -14398,6 +14460,39 @@
       "title": "Environment Council: general approach on the ETS directive and the maritime MRV regulation (doc 16375/26)",
       "push": true,
       "pushOn": "2026-12-11"
+    },
+    {
+      "id": "ets-review:ep:2026-0210-DEC-ADCP-2026-12-07",
+      "fileId": "ets-review",
+      "date": "2026-12-07",
+      "source": "ep",
+      "proc": "2026-0210",
+      "part": "maritime",
+      "kind": "milestone",
+      "title": "Maritime MRV: report adopted in committee",
+      "push": true
+    },
+    {
+      "id": "ets-review:ep:2026-0211-DEC-VOAGT-2026-12-07",
+      "fileId": "ets-review",
+      "date": "2026-12-07",
+      "source": "ep",
+      "proc": "2026-0211",
+      "part": "benchmarks",
+      "kind": "milestone",
+      "title": "Benchmarks: committee endorsed the trilogue agreement",
+      "push": true
+    },
+    {
+      "id": "ets-review:ep:2026-0212-DEC-ADCP-2026-12-07",
+      "fileId": "ets-review",
+      "date": "2026-12-07",
+      "source": "ep",
+      "proc": "2026-0212",
+      "part": "directive",
+      "kind": "milestone",
+      "title": "Directive: report adopted in committee",
+      "push": true
     },
     {
       "id": "ets-review:next:2026-12-07:9e98e9",
@@ -15624,6 +15719,39 @@
       "pushOn": "2026-12-10"
     },
     {
+      "id": "savings-investments-union:ep:2025-0381-DEC-ADCP-2026-12-07",
+      "fileId": "savings-investments-union",
+      "date": "2026-12-07",
+      "source": "ep",
+      "proc": "2025-0381",
+      "part": "settlement",
+      "kind": "milestone",
+      "title": "Settlement finality: report adopted in committee",
+      "push": true
+    },
+    {
+      "id": "savings-investments-union:ep:2025-0382-DEC-ADCP-2026-12-07",
+      "fileId": "savings-investments-union",
+      "date": "2026-12-07",
+      "source": "ep",
+      "proc": "2025-0382",
+      "part": "market-2",
+      "kind": "milestone",
+      "title": "Market directive: report adopted in committee",
+      "push": true
+    },
+    {
+      "id": "savings-investments-union:ep:2025-0383-DEC-ADCP-2026-12-07",
+      "fileId": "savings-investments-union",
+      "date": "2026-12-07",
+      "source": "ep",
+      "proc": "2025-0383",
+      "part": "market",
+      "kind": "milestone",
+      "title": "Market integration: report adopted in committee",
+      "push": true
+    },
+    {
       "id": "savings-investments-union:ep:2025-0362-DEC-PLEIN1-2026-11-25",
       "fileId": "savings-investments-union",
       "date": "2026-11-25",
@@ -15814,18 +15942,6 @@
       "push": true
     },
     {
-      "id": "savings-investments-union:ep:2025-0382:amendments:2026-07-27",
-      "fileId": "savings-investments-union",
-      "date": "2026-07-27",
-      "source": "ep",
-      "proc": "2025-0382",
-      "part": "market-2",
-      "kind": "milestone",
-      "title": "Market directive: amendments tabled in committee",
-      "count": 2,
-      "push": true
-    },
-    {
       "id": "savings-investments-union:ep:ECON-PR-790827-DEPOT-2026-07-23",
       "fileId": "savings-investments-union",
       "date": "2026-07-23",
@@ -15836,18 +15952,6 @@
       "title": "PEPP: draft report tabled",
       "push": true,
       "ref": "ECON-PR-790827"
-    },
-    {
-      "id": "savings-investments-union:ep:2025-0381:amendments:2026-07-20",
-      "fileId": "savings-investments-union",
-      "date": "2026-07-20",
-      "source": "ep",
-      "proc": "2025-0381",
-      "part": "settlement",
-      "kind": "milestone",
-      "title": "Settlement finality: amendments tabled in committee",
-      "count": 1,
-      "push": true
     },
     {
       "id": "savings-investments-union:ep:2025-0362:opinions:2026-07-15",
@@ -16777,6 +16881,26 @@
   ],
   "cybersecurity-act-2": [
     {
+      "id": "cybersecurity-act-2:next:2027-03-08:aeaa28",
+      "fileId": "cybersecurity-act-2",
+      "date": "2027-03-08",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "NIS2: plenary vote (indicative date in the Observatory)",
+      "push": true,
+      "pushOn": "2027-03-08"
+    },
+    {
+      "id": "cybersecurity-act-2:next:2026-12-07:011963",
+      "fileId": "cybersecurity-act-2",
+      "date": "2026-12-07",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Horizontal Working Party on Cyber Issues: discussion of Titles II, III and IV of the Cybersecurity Act 2 (doc 16558/26)",
+      "push": true,
+      "pushOn": "2026-12-07"
+    },
+    {
       "id": "cybersecurity-act-2:ep:2026-0012:opinions:2026-11-10",
       "fileId": "cybersecurity-act-2",
       "date": "2026-11-10",
@@ -17230,6 +17354,65 @@
   ],
   "public-procurement-act": [
     {
+      "id": "public-procurement-act:next:2026-12-09:d7f8b1",
+      "fileId": "public-procurement-act",
+      "date": "2026-12-09",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Working Party on Competitiveness and Growth (Public Procurement), 9–10 December: continued examination of the proposal (ST 12969/26)",
+      "push": true,
+      "pushOn": "2026-12-09"
+    },
+    {
+      "id": "public-procurement-act:ep:2026-0265-NMCP-197870-EMPL-2026-12-07",
+      "fileId": "public-procurement-act",
+      "date": "2026-12-07",
+      "source": "ep",
+      "proc": "2026-0265",
+      "kind": "people",
+      "title": "Opinion rapporteur named",
+      "personId": "197870",
+      "group": "Greens/EFA",
+      "committee": "EMPL",
+      "push": false
+    },
+    {
+      "id": "public-procurement-act:ep:2026-0265-NMSR-257143-2026-12-02",
+      "fileId": "public-procurement-act",
+      "date": "2026-12-02",
+      "source": "ep",
+      "proc": "2026-0265",
+      "kind": "people",
+      "title": "Opinion shadow rapporteur recorded",
+      "personId": "257143",
+      "group": "ECR",
+      "push": false
+    },
+    {
+      "id": "public-procurement-act:ep:2026-0265-NMSR-256981-2026-12-01",
+      "fileId": "public-procurement-act",
+      "date": "2026-12-01",
+      "source": "ep",
+      "proc": "2026-0265",
+      "kind": "people",
+      "title": "Opinion shadow rapporteur recorded",
+      "personId": "256981",
+      "group": "PfE",
+      "push": false
+    },
+    {
+      "id": "public-procurement-act:ep:2026-0265-NMSR-257028-2026-11-26",
+      "fileId": "public-procurement-act",
+      "date": "2026-11-26",
+      "source": "ep",
+      "proc": "2026-0265",
+      "kind": "people",
+      "title": "Opinion shadow rapporteur recorded",
+      "personId": "257028",
+      "group": "EPP",
+      "push": false
+    },
+    {
       "id": "public-procurement-act:ep:2026-0265-NMSR-261797-2026-11-25",
       "fileId": "public-procurement-act",
       "date": "2026-11-25",
@@ -17239,6 +17422,30 @@
       "title": "Opinion shadow rapporteur recorded",
       "personId": "261797",
       "group": "PfE",
+      "push": false
+    },
+    {
+      "id": "public-procurement-act:ep:2026-0265-NMSR-197460-2026-11-23",
+      "fileId": "public-procurement-act",
+      "date": "2026-11-23",
+      "source": "ep",
+      "proc": "2026-0265",
+      "kind": "people",
+      "title": "Opinion shadow rapporteur recorded",
+      "personId": "197460",
+      "group": "Greens/EFA",
+      "push": false
+    },
+    {
+      "id": "public-procurement-act:ep:2026-0265-NMSR-256807-2026-11-23",
+      "fileId": "public-procurement-act",
+      "date": "2026-11-23",
+      "source": "ep",
+      "proc": "2026-0265",
+      "kind": "people",
+      "title": "Opinion shadow rapporteur recorded",
+      "personId": "256807",
+      "group": "Renew",
       "push": false
     },
     {
@@ -17327,19 +17534,6 @@
       "push": false
     },
     {
-      "id": "public-procurement-act:ep:2026-0265-NMCP-208722-EMPL-2026-11-04",
-      "fileId": "public-procurement-act",
-      "date": "2026-11-04",
-      "source": "ep",
-      "proc": "2026-0265",
-      "kind": "people",
-      "title": "Opinion rapporteur named",
-      "personId": "208722",
-      "group": "Greens/EFA",
-      "committee": "EMPL",
-      "push": false
-    },
-    {
       "id": "public-procurement-act:ep:2026-0265-NMSR-236050-2026-11-04",
       "fileId": "public-procurement-act",
       "date": "2026-11-04",
@@ -17385,18 +17579,6 @@
       "title": "Opinion shadow rapporteur recorded",
       "personId": "124700",
       "group": "Renew",
-      "push": false
-    },
-    {
-      "id": "public-procurement-act:ep:2026-0265-NMSR-257143-2026-10-20",
-      "fileId": "public-procurement-act",
-      "date": "2026-10-20",
-      "source": "ep",
-      "proc": "2026-0265",
-      "kind": "people",
-      "title": "Opinion shadow rapporteur recorded",
-      "personId": "257143",
-      "group": "ECR",
       "push": false
     },
     {
@@ -17458,6 +17640,19 @@
       "title": "Opinion shadow rapporteur recorded",
       "personId": "119435",
       "group": "EPP",
+      "push": false
+    },
+    {
+      "id": "public-procurement-act:ep:2026-0265-NMCP-257115-JURI-2026-10-08",
+      "fileId": "public-procurement-act",
+      "date": "2026-10-08",
+      "source": "ep",
+      "proc": "2026-0265",
+      "kind": "people",
+      "title": "Opinion rapporteur named",
+      "personId": "257115",
+      "group": "ECR",
+      "committee": "JURI",
       "push": false
     },
     {
@@ -18164,6 +18359,16 @@
   ],
   "fair-labour-mobility": [
     {
+      "id": "fair-labour-mobility:next:2026-12-07:437ce1",
+      "fileId": "fair-labour-mobility",
+      "date": "2026-12-07",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Education Committee: Presidency compromise text and discussion paper on the Skills Portability Act (doc 15360/26)",
+      "push": true,
+      "pushOn": "2026-12-07"
+    },
+    {
       "id": "fair-labour-mobility:next:2026-12-07:a81bf3",
       "fileId": "fair-labour-mobility",
       "date": "2026-12-07",
@@ -18174,14 +18379,57 @@
       "pushOn": "2026-12-07"
     },
     {
-      "id": "fair-labour-mobility:next:2026-12-04:fb112f",
+      "id": "fair-labour-mobility:ep:2026-0273-NMCP-198073-IMCO-2026-12-03",
       "fileId": "fair-labour-mobility",
-      "date": "2026-12-04",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Working Party on Social Questions: Presidency compromise text on the ELA revision (ST 16060/26)",
-      "push": true,
-      "pushOn": "2026-12-04"
+      "date": "2026-12-03",
+      "source": "ep",
+      "proc": "2026-0273",
+      "part": "qualifications",
+      "kind": "people",
+      "title": "Qualifications: rapporteur named",
+      "personId": "198073",
+      "group": "Renew",
+      "committee": "IMCO",
+      "push": false
+    },
+    {
+      "id": "fair-labour-mobility:ep:2026-0274-NMSR-197795-2026-12-01",
+      "fileId": "fair-labour-mobility",
+      "date": "2026-12-01",
+      "source": "ep",
+      "proc": "2026-0274",
+      "part": "skills",
+      "kind": "people",
+      "title": "Skills Portability: opinion shadow rapporteur recorded",
+      "personId": "197795",
+      "group": "The Left",
+      "push": false
+    },
+    {
+      "id": "fair-labour-mobility:ep:2026-0274-NMSR-256859-2026-11-26",
+      "fileId": "fair-labour-mobility",
+      "date": "2026-11-26",
+      "source": "ep",
+      "proc": "2026-0274",
+      "part": "skills",
+      "kind": "people",
+      "title": "Skills Portability: opinion shadow rapporteur recorded",
+      "personId": "256859",
+      "group": "PfE",
+      "push": false
+    },
+    {
+      "id": "fair-labour-mobility:ep:2026-0273-NMSR-202073-2026-11-18",
+      "fileId": "fair-labour-mobility",
+      "date": "2026-11-18",
+      "source": "ep",
+      "proc": "2026-0273",
+      "part": "qualifications",
+      "kind": "people",
+      "title": "Qualifications: shadow rapporteur recorded",
+      "personId": "202073",
+      "group": "S&D",
+      "push": false
     },
     {
       "id": "fair-labour-mobility:ep:2026-0274-NMCP-202073-IMCO-2026-11-18",
@@ -18195,6 +18443,19 @@
       "personId": "202073",
       "group": "S&D",
       "committee": "IMCO",
+      "push": false
+    },
+    {
+      "id": "fair-labour-mobility:ep:2026-0273-NMSR-256831-2026-11-17",
+      "fileId": "fair-labour-mobility",
+      "date": "2026-11-17",
+      "source": "ep",
+      "proc": "2026-0273",
+      "part": "qualifications",
+      "kind": "people",
+      "title": "Qualifications: shadow rapporteur recorded",
+      "personId": "256831",
+      "group": "EPP",
       "push": false
     },
     {
@@ -18223,6 +18484,19 @@
       "personId": "197589",
       "group": "Renew",
       "committee": "CULT",
+      "push": false
+    },
+    {
+      "id": "fair-labour-mobility:ep:2026-0274-NMSR-256874-2026-11-09",
+      "fileId": "fair-labour-mobility",
+      "date": "2026-11-09",
+      "source": "ep",
+      "proc": "2026-0274",
+      "part": "skills",
+      "kind": "people",
+      "title": "Skills Portability: shadow rapporteur recorded",
+      "personId": "256874",
+      "group": "PfE",
       "push": false
     },
     {
@@ -18685,6 +18959,29 @@
       "pushOn": "2026-12-14"
     },
     {
+      "id": "environmental-omnibus:ep:2025-0395-DEC-VOAGT-2026-12-07",
+      "fileId": "environmental-omnibus",
+      "date": "2026-12-07",
+      "source": "ep",
+      "proc": "2025-0395",
+      "part": "epr-reg",
+      "kind": "milestone",
+      "title": "EPR packaging: committee endorsed the trilogue agreement",
+      "push": true
+    },
+    {
+      "id": "environmental-omnibus:ep:2025-0394:tabled:2026-12-06",
+      "fileId": "environmental-omnibus",
+      "date": "2026-12-06",
+      "source": "ep",
+      "proc": "2025-0394",
+      "part": "env-directive",
+      "kind": "procedural",
+      "title": "Directive: report tabled for plenary",
+      "count": 1,
+      "push": false
+    },
+    {
       "id": "environmental-omnibus:ep:2025-0397:tabled:2026-12-04",
       "fileId": "environmental-omnibus",
       "date": "2026-12-04",
@@ -18717,6 +19014,17 @@
       "part": "env-directive",
       "kind": "milestone",
       "title": "Directive: report adopted in committee",
+      "push": true
+    },
+    {
+      "id": "environmental-omnibus:ep:2025-0395-MEET-TRI1-2026-12-01",
+      "fileId": "environmental-omnibus",
+      "date": "2026-12-01",
+      "source": "ep",
+      "proc": "2025-0395",
+      "part": "epr-reg",
+      "kind": "milestone",
+      "title": "EPR packaging: trilogue",
       "push": true
     },
     {
