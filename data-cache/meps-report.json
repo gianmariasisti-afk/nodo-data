@@ -1,5 +1,5 @@
 {
- "run": "2026-12-08T05:11:19.668Z",
+ "run": "2026-12-08T20:03:44.435Z",
  "checked": "2026-12-08",
  "api": 715,
  "nodo": 720,
@@ -8,45 +8,39 @@
  "structural": [
   {
    "type": "left",
-   "id": "197430",
-   "name": "Engin EROGLU",
-   "country": "DE",
-   "group": "Renew"
-  },
-  {
-   "type": "left",
-   "id": "197557",
-   "name": "Christophe GRUDLER",
-   "country": "FR",
-   "group": "Renew"
-  },
-  {
-   "type": "left",
-   "id": "197445",
-   "name": "Moritz KÖRNER",
-   "country": "DE",
-   "group": "Renew"
-  },
-  {
-   "type": "left",
-   "id": "124700",
-   "name": "Jana TOOM",
-   "country": "EE",
-   "group": "Renew"
-  },
-  {
-   "type": "left",
    "id": "214839",
    "name": "Emma YTTERELL",
    "country": "SE",
    "group": "Renew"
   }
  ],
+ "notListed": [
+  {
+   "id": "197430",
+   "name": "Engin EROGLU",
+   "reason": "mandate still running in the MEP's own record"
+  },
+  {
+   "id": "197557",
+   "name": "Christophe GRUDLER",
+   "reason": "mandate still running in the MEP's own record"
+  },
+  {
+   "id": "197445",
+   "name": "Moritz KÖRNER",
+   "reason": "mandate still running in the MEP's own record"
+  },
+  {
+   "id": "124700",
+   "name": "Jana TOOM",
+   "reason": "mandate still running in the MEP's own record"
+  }
+ ],
  "summary": {
   "auto": 0,
-  "structural": 5,
+  "structural": 1,
   "failed": 0,
-  "notListed": 0,
+  "notListed": 4,
   "changed": false
  }
 }
