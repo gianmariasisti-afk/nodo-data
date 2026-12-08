@@ -6653,14 +6653,6 @@
      "part": "directive"
     },
     {
-     "id": "214839",
-     "role": "shadow",
-     "committee": "ENVI",
-     "basis": "ep-open-data",
-     "ref": "2026/0212(COD)",
-     "part": "directive"
-    },
-    {
      "id": "197449",
      "role": "shadow",
      "committee": "ENVI",
@@ -6733,14 +6725,6 @@
      "part": "benchmarks"
     },
     {
-     "id": "214839",
-     "role": "shadow",
-     "committee": "ENVI",
-     "basis": "ep-procedure-file",
-     "ref": "2026/0211(COD)",
-     "part": "benchmarks"
-    },
-    {
      "id": "197449",
      "role": "shadow",
      "committee": "ENVI",
@@ -6790,14 +6774,6 @@
     },
     {
      "id": "197820",
-     "role": "shadow",
-     "committee": "ENVI",
-     "basis": "ep-procedure-file",
-     "ref": "2026/0210(COD)",
-     "part": "maritime"
-    },
-    {
-     "id": "214839",
      "role": "shadow",
      "committee": "ENVI",
      "basis": "ep-procedure-file",
@@ -6862,14 +6838,6 @@
     },
     {
      "id": "197572",
-     "role": "shadow",
-     "committee": "ENVI",
-     "basis": "ep-procedure-file",
-     "ref": "2025/0380(COD)",
-     "part": "ets2"
-    },
-    {
-     "id": "214839",
      "role": "shadow",
      "committee": "ENVI",
      "basis": "ep-procedure-file",
@@ -8828,14 +8796,6 @@
    },
    "meps": [
     {
-     "id": "214839",
-     "role": "rapporteur",
-     "committee": "ENVI",
-     "basis": "ep-open-data",
-     "ref": "2025/0391(COD)",
-     "part": "assessments"
-    },
-    {
      "id": "197839",
      "role": "shadow",
      "committee": "ENVI",
@@ -8890,14 +8850,6 @@
      "basis": "ep-open-data",
      "ref": "2025/0391(COD)",
      "part": "assessments"
-    },
-    {
-     "id": "214839",
-     "role": "rapporteur",
-     "committee": "ENVI",
-     "basis": "ep-procedure-file",
-     "ref": "2025/0393(COD)",
-     "part": "inspire"
     },
     {
      "id": "197839",

@@ -41,8 +41,8 @@
   "files": {
    "path": "files.json",
    "description": "Legislative files linked to MEPs, Commissioners, cabinet members and Council configurations",
-   "bytes": 286080,
-   "sha256": "5945e0f87062e94072e1e524e5b9f62ae0c52c42dc71baacd5b4d1f0965379c1"
+   "bytes": 285049,
+   "sha256": "bdc2a47a970f8ed9cf18eb9591fdd898def2da83d3962c090d1be74d1d1064af"
   },
   "updates": {
    "path": "updates/updates.json",
@@ -71,8 +71,8 @@
   "auto": {
    "path": "auto-files.json",
    "description": "Auto pages: codecision files nodo does not follow, read weekly from the Legislative Observatory (shape of files.json entries, auto: true)",
-   "bytes": 543254,
-   "sha256": "9065c6cb5afdcf8e7506cbee343747c07fb7bf700ba07e63a65ba926a6a9ebfe"
+   "bytes": 542119,
+   "sha256": "d574badf4fd60afd2e90c6ea3aef406107bed6bac423751c75a8635b700d18d0"
   },
   "searchTerms": {
    "path": "search-terms.json",
@@ -95,8 +95,8 @@
   "offices": {
    "path": "offices.json",
    "description": "MEP offices (Brussels, Strasbourg) and accredited assistants, names only, from the MEP pages",
-   "bytes": 244370,
-   "sha256": "e069ec3354ce3d59df4330601154ef0e097a31a9536f133b0a866f77433fab29"
+   "bytes": 244358,
+   "sha256": "8de8c779c553c7848e26b8d0e682211822a4075ac46ed1129b425ebc5ef98a1c"
   }
  }
 }
