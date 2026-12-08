@@ -1,5 +1,5 @@
 {
- "run": "2026-12-07T04:41:18.573Z",
+ "run": "2026-12-08T04:41:14.180Z",
  "college": {
   "found": 26,
   "added": [],
@@ -87,12 +87,8 @@
    "url": "https://commission.europa.eu/about/organisation/college-commissioners/wopke-hoekstra/wopke-hoekstras-team_en",
    "parsed": 17,
    "existing": 17,
-   "added": [
-    "James Holtum"
-   ],
-   "removed": [
-    "Gráinne Delaney"
-   ]
+   "added": [],
+   "removed": []
   },
   "andrius-kubilius": {
    "url": "https://commission.europa.eu/about/organisation/college-commissioners/andrius-kubilius/andrius-kubiliuss-team_en",
@@ -201,8 +197,10 @@
   }
  },
  "autonomy": {
-  "applied": true,
-  "waits": [],
+  "applied": false,
+  "waits": [
+   "nothing to apply"
+  ],
   "confirming": 0,
   "decision": false
  },
@@ -212,7 +210,7 @@
  "summary": {
   "auto": 0,
   "structural": 0,
-  "autoApplied": 2,
+  "autoApplied": 0,
   "failed": 0,
   "unchecked": []
  }
