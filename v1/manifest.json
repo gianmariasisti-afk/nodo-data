@@ -5,8 +5,8 @@
   "meps": {
    "path": "meps.json",
    "description": "Members of the European Parliament: name, group, country, committees, contacts",
-   "bytes": 3694023,
-   "sha256": "489f2ef9787592fa275baad3ae9bed3e24d51fd21ec8ed9e40121786ecff161c"
+   "bytes": 3688564,
+   "sha256": "2a7ec15978b1967f771cbd7c7af0225788a7063fad5346d60df2da181b76fa0d"
   },
   "commission": {
    "path": "commission.json",
