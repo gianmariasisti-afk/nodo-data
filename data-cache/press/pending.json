@@ -1,103 +1,68 @@
 [
  {
-  "id": "36c5078b71",
-  "firstSeen": "2026-12-04",
-  "item": {
-   "file": "mff-2028-2034",
-   "date": "2026-12-03",
-   "source": "Agence Europe",
-   "inst": "press",
-   "kind": "press",
-   "text": "Agence Europe reports that António Costa may present a new draft negotiating box on 11 December, with a special Coreper considered for 12 December, ahead of the European Council of 17 and 18 December.",
-   "url": "https://agenceurope.eu/en/bulletin/article/13996/20/mff-2028-2034-antonio-costa-considers-presenting-new-draft-compromise-on-friday-11-december",
-   "people": [],
-   "stage": false,
-   "paywall": true
-  },
-  "missed": 1,
-  "lastMissed": "2026-12-07"
- },
- {
-  "id": "747b591e64",
-  "firstSeen": "2026-12-04",
-  "item": {
-   "file": "mff-2028-2034",
-   "date": "2026-12-03",
-   "source": "Agence Europe",
-   "inst": "press",
-   "kind": "press",
-   "text": "Agence Europe reports that in BUDG on 3 December co-rapporteur Siegfried Mureşan and the Commission called for interest on Ukraine loans, estimated at about €55 billion over seven years, to be financed above the MFF ceilings.",
-   "url": "https://agenceurope.eu/en/bulletin/article/13996/19/mff-2028-2034-commission-and-european-parliament-want-interest-costs-on-ukraine-support-financed-above-ceilings",
-   "people": [
-    "ep:124802"
-   ],
-   "stage": false,
-   "paywall": true
-  },
-  "missed": 1,
-  "lastMissed": "2026-12-07"
- },
- {
-  "id": "dc4c4d26e7",
-  "firstSeen": "2026-12-04",
-  "item": {
-   "file": "industrial-accelerator-act",
-   "date": "2026-12-03",
-   "source": "Agence Europe",
-   "inst": "press",
-   "kind": "press",
-   "text": "Agence Europe reports that at the Competitiveness Council of 3 December the Netherlands, Poland, Finland, Romania and Spain asked to restore chemicals to the act; the Presidency seeks a Council mandate on 9 December.",
-   "url": "https://agenceurope.eu/en/bulletin/article/13996/4/industrial-accelerator-act-eu27-ministers-express-remaining-concerns-ahead-of-new-compromise-text",
-   "people": [],
-   "stage": false,
-   "paywall": true
-  },
-  "missed": 1,
-  "lastMissed": "2026-12-07"
- },
- {
-  "id": "bf29e0ff24",
-  "firstSeen": "2026-12-07",
-  "item": {
-   "file": "public-procurement-act",
-   "date": "2026-12-03",
-   "source": "Agence Europe",
-   "inst": "press",
-   "kind": "press",
-   "text": "Agence Europe reports that a majority of member states oppose a regulation governing public procurement in the EU.",
-   "url": "https://agenceurope.eu/en/bulletin/article/13996/7/majority-of-member-states-oppose-regulation-governing-public-procurement-in-eu",
-   "people": [],
-   "stage": false,
-   "paywall": true
-  }
- },
- {
-  "id": "5810ca6fd2",
-  "firstSeen": "2026-12-07",
-  "item": {
-   "file": "cybersecurity-act-2",
-   "date": "2026-12-03",
-   "source": "Agence Europe",
-   "inst": "press",
-   "kind": "press",
-   "text": "Agence Europe reports that a new compromise text on the Cybersecurity Act removes the list of high-risk countries and calls for a case-by-case assessment of suppliers.",
-   "url": "https://agenceurope.eu/en/bulletin/article/13996/5/cybersecurity-act-new-compromise-text-removes-list-of-high-risk-countries-and-calls-for-case-by-case-assessment-of-suppliers",
-   "people": [],
-   "stage": false,
-   "paywall": true
-  }
- },
- {
-  "id": "6521dc7f6c",
-  "firstSeen": "2026-12-07",
+  "id": "cea46c73e8",
+  "firstSeen": "2026-12-08",
   "item": {
    "file": "ets-review",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
+   "source": "European Parliament press release",
+   "inst": "ep",
+   "kind": "institutional",
+   "text": "The Environment Committee adopted Parliament's draft position on the ETS review on 7 December by 54 votes to 31 with 2 abstentions, raising the share of revenues earmarked for decarbonisation to 75%. Plenary is to vote in December.",
+   "url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49239/meps-reshape-commission-plan-for-eu-carbon-market-after-2030",
+   "people": [
+    "ep:1927"
+   ],
+   "stage": true,
+   "paywall": false
+  }
+ },
+ {
+  "id": "23b008f55e",
+  "firstSeen": "2026-12-08",
+  "item": {
+   "file": "savings-investments-union",
+   "date": "2026-12-07",
    "source": "Agence Europe",
    "inst": "press",
    "kind": "press",
-   "text": "Agence Europe reports that compromise amendments negotiated in Parliament on the ETS review increase allowances for sustainable fuels and include yachts.",
-   "url": "https://agenceurope.eu/en/bulletin/article/13997/11/ets-compromise-amendments-negotiated-in-european-parliament-increase-allowances-for-sustainable-fuels-and-include-yachts",
+   "text": "Agence Europe reports that ECON approved the market integration and supervision reports and negotiating mandates on 7 December: Markus Ferber's regulation and Eero Heinäluoma's directive by 38 votes to 8.",
+   "url": "https://agenceurope.eu/en/bulletin/article/13998/3/misp-meps-confirm-support-in-committee-for-more-integrated-supervision-of-eu-financial-markets",
+   "people": [
+    "ep:1917",
+    "ep:197800"
+   ],
+   "stage": true,
+   "paywall": true
+  }
+ },
+ {
+  "id": "e37eb6eab2",
+  "firstSeen": "2026-12-08",
+  "item": {
+   "file": "fair-labour-mobility",
+   "date": "2026-12-07",
+   "source": "Agence Europe",
+   "inst": "press",
+   "kind": "press",
+   "text": "Agence Europe reports that employment ministers adopted the Council's negotiating mandate on ESSPASS on 7 December, extending the deadline for digital EHIC and PD A1 documents from 12 to 24 months.",
+   "url": "https://agenceurope.eu/en/bulletin/article/13998/7/european-social-security-pass-and-public-employment-services-eu-council-adopts-negotiating-mandates",
+   "people": [],
+   "stage": true,
+   "paywall": true
+  }
+ },
+ {
+  "id": "3814a9faec",
+  "firstSeen": "2026-12-08",
+  "item": {
+   "file": "industrial-accelerator-act",
+   "date": "2026-12-07",
+   "source": "Agence Europe",
+   "inst": "press",
+   "kind": "press",
+   "text": "Agence Europe reports that the Presidency's compromise of 5 December limits the automotive origin scope to battery electric, off-vehicle charging hybrid and fuel-cell vehicles and keeps chemicals out; ambassadors take it on 9 December.",
+   "url": "https://agenceurope.eu/en/bulletin/article/13998/12/industrial-acceleration-with-a-revised-geographical-scope-for-automotive-sector-dublin-hopes-to-secure-eu-councils-agreement",
    "people": [],
    "stage": false,
    "paywall": true

@@ -396,5 +396,53 @@
     "role": "Policy Assistant"
    }
   ]
+ },
+ {
+  "at": "2026-12-08T08:57:41.913Z",
+  "source": "press",
+  "changes": [
+   {
+    "type": "published",
+    "name": "mff-2028-2034: Agence Europe 2026-12-03",
+    "url": "https://agenceurope.eu/en/bulletin/article/13996/20/mff-2028-2034-antonio-costa-considers-presenting-new-draft-compromise-on-friday-11-december",
+    "check": "verified on two runs"
+   },
+   {
+    "type": "published",
+    "name": "mff-2028-2034: Agence Europe 2026-12-03",
+    "url": "https://agenceurope.eu/en/bulletin/article/13996/19/mff-2028-2034-commission-and-european-parliament-want-interest-costs-on-ukraine-support-financed-above-ceilings",
+    "check": "verified on two runs"
+   },
+   {
+    "type": "published",
+    "name": "industrial-accelerator-act: Agence Europe 2026-12-03",
+    "url": "https://agenceurope.eu/en/bulletin/article/13996/4/industrial-accelerator-act-eu27-ministers-express-remaining-concerns-ahead-of-new-compromise-text",
+    "check": "verified on two runs"
+   },
+   {
+    "type": "published",
+    "name": "public-procurement-act: Agence Europe 2026-12-03",
+    "url": "https://agenceurope.eu/en/bulletin/article/13996/7/majority-of-member-states-oppose-regulation-governing-public-procurement-in-eu",
+    "check": "verified on two runs"
+   },
+   {
+    "type": "published",
+    "name": "cybersecurity-act-2: Agence Europe 2026-12-03",
+    "url": "https://agenceurope.eu/en/bulletin/article/13996/5/cybersecurity-act-new-compromise-text-removes-list-of-high-risk-countries-and-calls-for-case-by-case-assessment-of-suppliers",
+    "check": "verified on two runs"
+   },
+   {
+    "type": "published",
+    "name": "ets-review: Agence Europe 2026-12-04",
+    "url": "https://agenceurope.eu/en/bulletin/article/13997/11/ets-compromise-amendments-negotiated-in-european-parliament-increase-allowances-for-sustainable-fuels-and-include-yachts",
+    "check": "verified on two runs"
+   },
+   {
+    "type": "published",
+    "name": "environmental-omnibus: Agence Europe 2026-12-07",
+    "url": "https://agenceurope.eu/en/bulletin/article/13998/19/agreement-between-european-parliament-and-eu-council-on-environmental-spatial-data-rules",
+    "check": "second source"
+   }
+  ]
  }
 ]
