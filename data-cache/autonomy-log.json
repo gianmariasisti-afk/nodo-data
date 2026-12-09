@@ -444,5 +444,17 @@
     "check": "second source"
    }
   ]
+ },
+ {
+  "at": "2026-12-09T04:42:17.078Z",
+  "source": "commission",
+  "changes": [
+   {
+    "type": "added",
+    "commissioner": "kaja-kallas",
+    "name": "Vera Krzeminski",
+    "role": "MEMBER"
+   }
+  ]
  }
 ]
