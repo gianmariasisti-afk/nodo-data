@@ -1,12 +1,21 @@
 {
- "at": "2026-12-08",
+ "at": "2026-12-09",
  "changes": [
   {
-   "type": "left",
-   "id": "214839",
-   "name": "Emma YTTERELL",
-   "country": "SE",
-   "group": "Renew"
+   "type": "all-committees-gone",
+   "from": [
+    "ENVI",
+    "SANT"
+   ],
+   "id": "256851",
+   "name": "Ondřej DOSTÁL"
+  },
+  {
+   "type": "group",
+   "from": "NI",
+   "to": "ESN",
+   "id": "256851",
+   "name": "Ondřej DOSTÁL"
   }
  ]
 }
