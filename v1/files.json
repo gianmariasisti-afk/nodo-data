@@ -6558,9 +6558,9 @@
   },
   {
    "added": "2026-11-26",
-   "checked": "2026-12-07",
+   "checked": "2026-12-09",
    "asOf": "2026-11-26",
-   "ledeChecked": "2026-12-07",
+   "ledeChecked": "2026-12-09",
    "caveats": [
     "Rapporteurs, shadows and opinion rapporteurs come from the Parliament's open data (checked 26 November 2026).",
     "The PfE shadow on the ENVI report is not listed in the Parliament's open data yet.",
@@ -6573,24 +6573,27 @@
    "area": "energy",
    "procedure": "2026/0212(COD)",
    "stage": "positions-in-preparation",
-   "lede": "ENVI votes on Peter Liese's compromise on 7 December, ministers aim for a general approach on 11 December, and the plenary vote is pencilled in for 14 December.",
-   "status": "The Commission proposed the review on 17 July 2026 (COM(2026)616): a directive on the EU ETS and the market stability reserve, plus two companion regulations on 2026–2030 heat and fuel benchmarks and on maritime monitoring and reporting. The 2027 work programme lists it among the priority pending proposals. In the Council, Coreper prepares a general approach on the directive and the maritime regulation for the Environment Council of 11 December (doc 16375/26). In Parliament, ENVI leads with Peter Liese (EPP) as rapporteur; his draft report was tabled on 15 September and amendments in October, BUDG adopted its opinion on 19 November and TRAN on 23 November, ITRE decided not to give an opinion. ENVI negotiators of the EPP, Renew, S&D, Greens/EFA and The Left reached a compromise on 2 December; the ENVI vote is on 7 December and the Observatory gives 14 December as the indicative plenary date. ETS2, the separate carbon market for buildings, road transport and additional sectors, starts in 2028, with early auctions from 2027; its market stability reserve was strengthened by Decision (EU) 2026/2402 (rapporteur Danuše Nerudová, EPP), adopted on 21 October and published on 28 October 2026. The ETS review proposal leaves ETS2 out of its scope.",
+   "lede": "ENVI adopted Peter Liese's report on 7 December (54 to 31, 2 abstentions), ministers aim for a general approach on 11 December, and the plenary debates the file on 15 December, with the vote at the same session.",
+   "status": "The Commission proposed the review on 17 July 2026 (COM(2026)616): a directive on the EU ETS and the market stability reserve, plus two companion regulations on 2026–2030 heat and fuel benchmarks and on maritime monitoring and reporting. The 2027 work programme lists it among the priority pending proposals. In Parliament, ENVI leads with Peter Liese (EPP) as rapporteur. His draft report was tabled on 15 September and amendments in October; BUDG adopted its opinion on 19 November and TRAN on 23 November. ITRE was asked for an opinion and published a draft, but no adopted ITRE opinion appears in the Parliament's procedure data. EPP, Renew, S&D, Greens/EFA and The Left negotiators agreed a compromise on 2 December, and ENVI adopted the report on the directive on 7 December by 54 votes to 31 with 2 abstentions; the same day it adopted Liese's report on maritime monitoring and reporting, tabled for plenary on 8 December. The ENVI position earmarks 75% of ETS revenues for decarbonisation and brings carbon removals and waste incineration into the system earlier than the Commission proposed. Both reports are on the December plenary agenda: debate on 15 December and vote at the same 14–17 December session, with plenary amendments due by 11 December at noon. Liese expects further amendments in plenary. In the Council, the Environment Council of 11 December aims for a general approach on the directive and the maritime regulation (doc 16375/26); leaders want the revision completed by the first quarter of 2027. ETS2, the separate carbon market for buildings, road transport and additional sectors, starts in 2028, with early auctions from 2027; its market stability reserve was strengthened by Decision (EU) 2026/2402 (rapporteur Danuše Nerudová, EPP), adopted on 21 October and published on 28 October 2026. The ETS review proposal leaves ETS2 out of its scope.",
    "next": [
     {
-     "date": "2026-12-07",
-     "what": "ENVI committee vote on Peter Liese's report",
-     "src": "agenceurope-13995-4",
-     "part": "directive"
+     "date": "2026-12-11",
+     "what": "Deadline for plenary amendments to both Liese reports (12:00)",
+     "src": "ep-deadlines-dec-2026"
     },
     {
      "date": "2026-12-11",
      "what": "Environment Council: general approach on the ETS directive and the maritime MRV regulation (doc 16375/26)",
-     "src": "council-cm-5176"
+     "src": "council-cm-5171"
     },
     {
-     "date": "2026-12-14",
-     "what": "Plenary vote (indicative date in the Observatory)",
-     "src": "oeil-2026-0212-cod",
+     "date": "2026-12-15",
+     "what": "Plenary debate on the ETS directive and the maritime MRV report",
+     "src": "ep-plenary-agenda-2026-12-15"
+    },
+    {
+     "date": null,
+     "what": "Plenary vote on Parliament's first-reading position at the 14–17 December session (day not yet on the agenda)",
      "part": "directive"
     }
    ],
@@ -6625,7 +6628,7 @@
     "lead": [
      "ENVI"
     ],
-    "note": "ENVI leads; ITRE, TRAN and BUDG give opinions. People on the directive are on 2026/0212(COD); people on ETS2 worked on the market stability reserve decision, 2025/0380(COD), now adopted."
+    "note": "ENVI leads; TRAN and BUDG adopted opinions in November. ITRE was asked for an opinion, but no adopted ITRE opinion appears in the Parliament's procedure data. People on the directive are on 2026/0212(COD); people on ETS2 worked on the market stability reserve decision, 2025/0380(COD), now adopted."
    },
    "meps": [
     {
@@ -6954,6 +6957,41 @@
      "id": "clima-20260611",
      "title": "Commission: agreement on key safeguards for the new emissions trading system for buildings and road transport (11 Jun 2026)",
      "url": "https://climate.ec.europa.eu/news-other-reads/news/commission-welcomes-agreement-key-safeguards-new-emissions-trading-system-buildings-and-road-2026-06-11_en"
+    },
+    {
+     "id": "council-cm-5171",
+     "title": "Council: notice of meeting CM 5171/26, Environment Council, 11 December 2026",
+     "url": "https://data.consilium.europa.eu/doc/document/CM-5171-2026-INIT/en/pdf"
+    },
+    {
+     "id": "agenceurope-13999-6",
+     "title": "Agence Europe: ENVI approves ETS and MRV regulations (8 Dec 2026)",
+     "url": "https://agenceurope.eu/en/bulletin/article/13999/6/european-parliaments-environment-committee-approves-ets-and-mrv-regulations-negotiations-continue-ahead-of-plenary-vote"
+    },
+    {
+     "id": "ep-plenary-agenda-2026-12-15",
+     "title": "European Parliament: plenary agendas (draft agenda, 14–17 December 2026)",
+     "url": "https://www.europarl.europa.eu/plenary/en/agendas.html"
+    },
+    {
+     "id": "ep-deadlines-dec-2026",
+     "title": "European Parliament: deadlines for the Strasbourg session of 14–17 December 2026",
+     "url": "https://www.europarl.europa.eu/sedcms/documents/PRIORITY_INFO/1819/Deadlines_reports_December_STR_07.12.2026_EN.pdf"
+    },
+    {
+     "id": "ep-open-data-2026-0210",
+     "title": "European Parliament Open Data: procedure 2026/0210(COD)",
+     "url": "https://data.europarl.europa.eu/api/v2/procedures/2026-0210"
+    },
+    {
+     "id": "euobserver-253239",
+     "title": "EUobserver: MEPs back EU carbon market overhaul but warn the deal is not perfect",
+     "url": "https://euobserver.com/253239/meps-back-eu-carbon-market-overhaul-but-warn-deal-is-not-perfect-and-further-amendments-are-likely/"
+    },
+    {
+     "id": "council-13435-26",
+     "title": "Council: Presidency note 13435/26 for the Environment Council of 12 October 2026 (Q1 2027 completion goal)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-13435-2026-INIT/en/pdf"
     }
    ]
   },
