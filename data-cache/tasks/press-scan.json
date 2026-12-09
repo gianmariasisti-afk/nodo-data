@@ -1,6 +1,6 @@
 {
  "task": "press-scan",
- "at": "2026-12-08T08:57:53.924Z",
- "result": "ok",
- "note": "7 published, 4 waiting for a second look, 0 dropped"
+ "at": "2026-12-09T08:54:24.219Z",
+ "result": "failed",
+ "note": "0 published, 6 waiting for a second look, 0 dropped; page reading was blocked this run, so the 4 second looks were missed and new items came from Agence Europe headlines only"
 }
