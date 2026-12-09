@@ -15,7 +15,9 @@
    ],
    "stage": true,
    "paywall": false
-  }
+  },
+  "missed": 1,
+  "lastMissed": "2026-12-09"
  },
  {
   "id": "23b008f55e",
@@ -34,7 +36,9 @@
    ],
    "stage": true,
    "paywall": true
-  }
+  },
+  "missed": 1,
+  "lastMissed": "2026-12-09"
  },
  {
   "id": "e37eb6eab2",
@@ -50,7 +54,9 @@
    "people": [],
    "stage": true,
    "paywall": true
-  }
+  },
+  "missed": 1,
+  "lastMissed": "2026-12-09"
  },
  {
   "id": "3814a9faec",
@@ -63,6 +69,40 @@
    "kind": "press",
    "text": "Agence Europe reports that the Presidency's compromise of 5 December limits the automotive origin scope to battery electric, off-vehicle charging hybrid and fuel-cell vehicles and keeps chemicals out; ambassadors take it on 9 December.",
    "url": "https://agenceurope.eu/en/bulletin/article/13998/12/industrial-acceleration-with-a-revised-geographical-scope-for-automotive-sector-dublin-hopes-to-secure-eu-councils-agreement",
+   "people": [],
+   "stage": false,
+   "paywall": true
+  },
+  "missed": 1,
+  "lastMissed": "2026-12-09"
+ },
+ {
+  "id": "4f07344ff4",
+  "firstSeen": "2026-12-09",
+  "item": {
+   "file": "industrial-accelerator-act",
+   "date": "2026-12-08",
+   "source": "Agence Europe",
+   "inst": "press",
+   "kind": "press",
+   "text": "Agence Europe reports that, following an agreement between the rapporteurs, MEPs could vote on Parliament's negotiating mandate on the Industrial Accelerator Act on 14 December.",
+   "url": "https://agenceurope.eu/en/bulletin/article/13999/8/industrial-acceleration-following-agreement-between-rapporteurs-meps-could-vote-on-negotiating-mandate-on-14-december",
+   "people": [],
+   "stage": false,
+   "paywall": true
+  }
+ },
+ {
+  "id": "8659813b67",
+  "firstSeen": "2026-12-09",
+  "item": {
+   "file": "mff-2028-2034",
+   "date": "2026-12-08",
+   "source": "Agence Europe",
+   "inst": "press",
+   "kind": "press",
+   "text": "Agence Europe reports that António Costa looks set to drop the own resource based on carbon emissions trading in the MFF 2028–2034 negotiations.",
+   "url": "https://agenceurope.eu/en/bulletin/article/13999/22/mff-2028-2034-antonio-costa-looks-set-to-drop-own-resource-based-on-carbon-emissions-trading",
    "people": [],
    "stage": false,
    "paywall": true
