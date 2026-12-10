@@ -1,22 +1,744 @@
 {
- "run": "2026-12-09T05:11:22.310Z",
- "checked": "2026-12-09",
- "api": 715,
+ "run": "2026-12-10T05:11:15.062Z",
+ "checked": "2026-12-10",
+ "api": 696,
  "nodo": 719,
  "failed": [],
  "auto": [
   {
-   "id": "256851",
-   "name": "Ondřej DOSTÁL",
+   "id": "107212",
+   "name": "Andrey NOVAKOV",
+   "changes": {
+    "committees": {
+     "from": [
+      "REGI Member",
+      "SEDE Member",
+      "TRAN Substitute",
+      "ECON Member"
+     ],
+     "to": [
+      "REGI Member",
+      "SEDE Member",
+      "TRAN Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "28400",
+   "name": "Francisco José MILLÁN MON",
+   "changes": {
+    "committees": {
+     "from": [
+      "AFET Member",
+      "PECH Member"
+     ],
+     "to": [
+      "PECH Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "96811",
+   "name": "Rosa ESTARÀS FERRAGUT",
    "changes": {
     "delegations": {
      "from": [
-      "D-RU Member",
-      "D-CN Substitute",
-      "DARP Substitute",
-      "DASE Member"
+      "DASE Member",
+      "DAND Member",
+      "DMAG Substitute",
+      "DKOR Substitute"
      ],
-     "to": []
+     "to": [
+      "DASE Member",
+      "DAND Member",
+      "DMAG Substitute",
+      "DLAT Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "99878",
+   "name": "Waldemar BUDA",
+   "changes": {
+    "delegations": {
+     "from": [
+      "DMER Member",
+      "DARP Substitute"
+     ],
+     "to": [
+      "DARP Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "124784",
+   "name": "Dan NICA",
+   "changes": {
+    "committees": {
+     "from": [
+      "ITRE Member",
+      "ENVI Substitute"
+     ],
+     "to": [
+      "ENVI Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "125042",
+   "name": "Javi LÓPEZ",
+   "changes": {
+    "delegations": {
+     "from": [
+      "D-CN Substitute",
+      "DLAT Member",
+      "D-MX Member"
+     ],
+     "to": [
+      "D-CN Substitute",
+      "DLAT Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "127766",
+   "name": "Jussi SARAMO",
+   "changes": {
+    "committees": {
+     "from": [
+      "FISC Member",
+      "ECON Member",
+      "ITRE Member",
+      "BUDG Member"
+     ],
+     "to": [
+      "FISC Member",
+      "ECON Member",
+      "BUDG Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "130881",
+   "name": "Mieke ANDRIESE",
+   "changes": {
+    "delegations": {
+     "from": [
+      "D-US Member",
+      "DASE Substitute"
+     ],
+     "to": [
+      "D-US Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "197392",
+   "name": "Evin INCIR",
+   "changes": {
+    "delegations": {
+     "from": [
+      "DLAT Member",
+      "D-IQ Vice Chair",
+      "DCAS Substitute"
+     ],
+     "to": [
+      "DLAT Member",
+      "DCAS Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "197400",
+   "name": "Abir AL-SAHLANI",
+   "changes": {
+    "delegations": {
+     "from": [
+      "DARP Vice Chair",
+      "D-IQ Member",
+      "D-ZA Substitute"
+     ],
+     "to": [
+      "DARP Vice Chair",
+      "D-ZA Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "197405",
+   "name": "Jörgen WARBORN",
+   "changes": {
+    "committees": {
+     "from": [
+      "ITRE Substitute",
+      "EMPL Substitute",
+      "JURI Substitute",
+      "INTA Member"
+     ],
+     "to": [
+      "ITRE Substitute",
+      "EMPL Substitute",
+      "JURI Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "197421",
+   "name": "Isabel WISELER-LIMA",
+   "changes": {
+    "committees": {
+     "from": [
+      "DROI Member",
+      "AFET Substitute",
+      "SEDE Substitute",
+      "LIBE Member"
+     ],
+     "to": [
+      "DROI Member",
+      "AFET Substitute",
+      "LIBE Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "197426",
+   "name": "Sven SIMON",
+   "changes": {
+    "delegations": {
+     "from": [
+      "DAFR Substitute",
+      "DACP Vice Chair",
+      "DCAS Member",
+      "DPAC Vice Chair"
+     ],
+     "to": [
+      "DAFR Substitute",
+      "DACP Vice Chair",
+      "DPAC Vice Chair"
+     ]
+    }
+   }
+  },
+  {
+   "id": "197443",
+   "name": "Andreas GLÜCK",
+   "changes": {
+    "committees": {
+     "from": [
+      "SANT Substitute",
+      "ITRE Substitute"
+     ],
+     "to": [
+      "SANT Substitute",
+      "ITRE Substitute",
+      "ENVI Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "197444",
+   "name": "Svenja HAHN",
+   "changes": {
+    "committees": {
+     "from": [
+      "INTA Member",
+      "IMCO Member"
+     ],
+     "to": [
+      "INTA Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "197447",
+   "name": "Irena JOVEVA",
+   "changes": {
+    "delegations": {
+     "from": [
+      "DAFR Substitute",
+      "DACP Substitute",
+      "DPAL Member",
+      "DSEE Substitute"
+     ],
+     "to": [
+      "DAFR Substitute",
+      "DACP Substitute",
+      "DSEE Substitute",
+      "D-RS Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "197469",
+   "name": "Assita KANKO",
+   "changes": {
+    "committees": {
+     "from": [
+      "SEDE Substitute",
+      "LIBE Member",
+      "FEMM Member",
+      "EUDS Member"
+     ],
+     "to": [
+      "LIBE Member",
+      "FEMM Member",
+      "EUDS Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "197572",
+   "name": "Anna ZALEWSKA",
+   "changes": {
+    "committees": {
+     "from": [
+      "ENVI Member",
+      "ITRE Member"
+     ],
+     "to": [
+      "ENVI Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "197624",
+   "name": "Ivars IJABS",
+   "changes": {
+    "delegations": {
+     "from": [
+      "D-IL Member",
+      "DSCA Substitute"
+     ],
+     "to": [
+      "D-IL Member",
+      "DSCA Substitute",
+      "DMED Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "197679",
+   "name": "Isabel BENJUMEA BENJUMEA",
+   "changes": {
+    "delegations": {
+     "from": [
+      "D-UK Member",
+      "DLAT Substitute"
+     ],
+     "to": [
+      "DLAT Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "197684",
+   "name": "Pernando BARRENA ARZA",
+   "changes": {
+    "delegations": {
+     "from": [
+      "DPAP Member",
+      "D-MX Substitute",
+      "DLAT Member",
+      "D-UK Substitute"
+     ],
+     "to": [
+      "DPAP Member",
+      "D-MX Substitute",
+      "DLAT Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "197719",
+   "name": "Cristina MAESTRE",
+   "changes": {
+    "committees": {
+     "from": [
+      "INTA Substitute",
+      "AGRI Member"
+     ],
+     "to": [
+      "INTA Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "197831",
+   "name": "Hermann TERTSCH",
+   "changes": {
+    "committees": {
+     "from": [
+      "INTA Substitute",
+      "EUDS Substitute",
+      "DEVE Substitute",
+      "AFET Member"
+     ],
+     "to": [
+      "INTA Substitute",
+      "DEVE Substitute",
+      "AFET Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "210480",
+   "name": "Marta TEMIDO",
+   "changes": {
+    "committees": {
+     "from": [
+      "SANT Substitute",
+      "DROI Vice Chair",
+      "ENVI Member",
+      "AFET Member",
+      "AGRI Substitute"
+     ],
+     "to": [
+      "SANT Substitute",
+      "DROI Vice Chair",
+      "AFET Member",
+      "AGRI Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "220801",
+   "name": "Sophie WILMÈS",
+   "changes": {
+    "committees": {
+     "from": [
+      "ITRE Substitute"
+     ],
+     "to": [
+      "ITRE Substitute",
+      "LIBE Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "229839",
+   "name": "René REPASI",
+   "changes": {
+    "committees": {
+     "from": [
+      "FISC Substitute",
+      "ITRE Substitute",
+      "JURI Member",
+      "ECON Member"
+     ],
+     "to": [
+      "FISC Substitute",
+      "ITRE Substitute",
+      "ECON Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "249603",
+   "name": "Martine KEMP",
+   "changes": {
+    "committees": {
+     "from": [
+      "TRAN Member",
+      "ENVI Substitute",
+      "EMPL Member",
+      "INTA Member",
+      "ECON Member"
+     ],
+     "to": [
+      "TRAN Member",
+      "ENVI Substitute",
+      "INTA Member",
+      "ECON Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "256806",
+   "name": "Sebastian TYNKKYNEN",
+   "changes": {
+    "delegations": {
+     "from": [
+      "D-ZA Member",
+      "DAFR Member",
+      "DACP Member"
+     ],
+     "to": [
+      "D-ZA Member",
+      "DAFR Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "256813",
+   "name": "Vladimir PREBILIČ",
+   "changes": {
+    "committees": {
+     "from": [
+      "ECON Substitute",
+      "AFET Substitute",
+      "REGI Member"
+     ],
+     "to": [
+      "ECON Substitute",
+      "AFET Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "256841",
+   "name": "Helmut BRANDSTÄTTER",
+   "changes": {
+    "delegations": {
+     "from": [
+      "D-UA Vice Chair",
+      "DEPA Member",
+      "D-AL Member",
+      "DSEE Member",
+      "D-RS Member"
+     ],
+     "to": [
+      "D-UA Vice Chair",
+      "DEPA Member",
+      "DSEE Member",
+      "D-RS Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "256857",
+   "name": "Viktória FERENC",
+   "changes": {
+    "delegations": {
+     "from": [
+      "DEPA Member",
+      "DLAT Substitute",
+      "D-UA Member"
+     ],
+     "to": [
+      "DEPA Member",
+      "DLAT Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "256860",
+   "name": "András LÁSZLÓ",
+   "changes": {
+    "delegations": {
+     "from": [
+      "DKOR Substitute",
+      "D-CN Member"
+     ],
+     "to": [
+      "DKOR Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "256861",
+   "name": "Kinga KOLLÁR",
+   "changes": {
+    "committees": {
+     "from": [
+      "CONT Member",
+      "ECON Member",
+      "BUDG Substitute",
+      "FISC Substitute"
+     ],
+     "to": [
+      "ECON Member",
+      "BUDG Substitute",
+      "FISC Substitute"
+     ]
+    },
+    "delegations": {
+     "from": [
+      "D-CN Member",
+      "D-RS Substitute"
+     ],
+     "to": [
+      "D-RS Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "256874",
+   "name": "Mélanie DISDIER",
+   "changes": {
+    "delegations": {
+     "from": [
+      "D-IN Substitute",
+      "DMAS Member",
+      "D-AL Substitute"
+     ],
+     "to": [
+      "DMAS Member",
+      "D-AL Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "256882",
+   "name": "Julie RECHAGNEUX",
+   "changes": {
+    "delegations": {
+     "from": [
+      "D-US Substitute",
+      "DLAT Member",
+      "DCAM Member"
+     ],
+     "to": [
+      "D-US Substitute",
+      "DCAM Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "256891",
+   "name": "Benoit CASSART",
+   "changes": {
+    "committees": {
+     "from": [
+      "INTA Member",
+      "TRAN Member",
+      "AGRI Substitute"
+     ],
+     "to": [
+      "INTA Member",
+      "AGRI Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "256896",
+   "name": "Angéline FURET",
+   "changes": {
+    "committees": {
+     "from": [
+      "EMPL Substitute",
+      "BUDG Member"
+     ],
+     "to": [
+      "EMPL Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "256901",
+   "name": "Jean-Marc GERMAIN",
+   "changes": {
+    "committees": {
+     "from": [
+      "TRAN Substitute",
+      "BUDG Member",
+      "INTA Member"
+     ],
+     "to": [
+      "TRAN Substitute",
+      "INTA Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "256928",
+   "name": "Petr BYSTRON",
+   "changes": {
+    "delegations": {
+     "from": [
+      "D-TR Member",
+      "DCAS Member",
+      "D-US Substitute"
+     ],
+     "to": [
+      "D-TR Member",
+      "DCAS Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "256941",
+   "name": "Alexander JUNGBLUTH",
+   "changes": {
+    "delegations": {
+     "from": [
+      "DMED Substitute",
+      "DMAS Member",
+      "D-JP Substitute"
+     ],
+     "to": [
+      "DMED Substitute",
+      "DMAS Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "256944",
+   "name": "Hans NEUHOFF",
+   "changes": {
+    "delegations": {
+     "from": [
+      "D-CN Member",
+      "D-UA Member"
+     ],
+     "to": [
+      "D-UA Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "256945",
+   "name": "Irmhild BOSSDORF",
+   "changes": {
+    "committees": {
+     "from": [
+      "REGI Member",
+      "FEMM Member",
+      "HOUS Member"
+     ],
+     "to": [
+      "REGI Member",
+      "FEMM Member"
+     ]
     }
    }
   },
@@ -27,14 +749,48 @@
     "delegations": {
      "from": [
       "D-JP Member",
-      "D-IL Substitute",
       "D-RU Substitute",
       "D-TR Substitute"
      ],
      "to": [
       "D-JP Member",
       "D-RU Substitute",
-      "D-TR Substitute"
+      "D-TR Substitute",
+      "D-IL Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "256950",
+   "name": "Dimitris TSIODRAS",
+   "changes": {
+    "delegations": {
+     "from": [
+      "D-IN Substitute",
+      "DARP Member",
+      "D-CN Member"
+     ],
+     "to": [
+      "D-IN Substitute",
+      "DARP Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "256952",
+   "name": "Nikos PAPPAS",
+   "changes": {
+    "committees": {
+     "from": [
+      "PETI Substitute",
+      "CULT Member",
+      "ITRE Member"
+     ],
+     "to": [
+      "PETI Substitute",
+      "ITRE Member"
      ]
     }
    }
@@ -45,19 +801,663 @@
    "changes": {
     "delegations": {
      "from": [
-      "D-JP Member",
       "D-CL Substitute",
       "DLAT Member"
      ],
      "to": [
       "D-CL Substitute",
+      "DLAT Member",
+      "D-JP Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "256965",
+   "name": "Kai TEGETHOFF",
+   "changes": {
+    "committees": {
+     "from": [
+      "TRAN Member",
+      "ENVI Substitute",
+      "BUDG Substitute",
+      "ECON Substitute"
+     ],
+     "to": [
+      "TRAN Member",
+      "ENVI Substitute",
+      "ECON Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "256966",
+   "name": "Michael VON DER SCHULENBURG",
+   "changes": {
+    "committees": {
+     "from": [
+      "AFET Substitute",
+      "SEDE Member"
+     ],
+     "to": [
+      "AFET Substitute"
+     ]
+    },
+    "delegations": {
+     "from": [
+      "D-RU Member",
+      "DANZ Member"
+     ],
+     "to": [
+      "DANZ Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "256968",
+   "name": "Ingeborg TER LAAK",
+   "changes": {
+    "delegations": {
+     "from": [
+      "D-US Substitute",
+      "DACP Vice Chair",
+      "DPAP Substitute",
+      "DAFR Vice Chair"
+     ],
+     "to": [
+      "D-US Substitute",
+      "DPAP Substitute",
+      "DAFR Vice Chair"
+     ]
+    }
+   }
+  },
+  {
+   "id": "256973",
+   "name": "Stefan KÖHLER",
+   "changes": {
+    "delegations": {
+     "from": [
+      "DMER Substitute",
+      "DCAR Chair",
+      "D-CA Member"
+     ],
+     "to": [
+      "DMER Substitute",
+      "D-CA Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "256974",
+   "name": "Verena MERTENS",
+   "changes": {
+    "delegations": {
+     "from": [
+      "D-CL Vice Chair",
       "DLAT Member"
+     ],
+     "to": [
+      "DLAT Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "256978",
+   "name": "Reinier VAN LANSCHOT",
+   "changes": {
+    "committees": {
+     "from": [
+      "AFCO Member",
+      "SEDE Member",
+      "IMCO Substitute"
+     ],
+     "to": [
+      "AFCO Member",
+      "IMCO Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "256981",
+   "name": "Ton DIEPEVEEN",
+   "changes": {
+    "delegations": {
+     "from": [
+      "D-UK Member",
+      "DCAS Substitute"
+     ],
+     "to": [
+      "DCAS Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "256983",
+   "name": "Jessika VAN LEEUWEN",
+   "changes": {
+    "delegations": {
+     "from": [
+      "DLAT Member",
+      "DMER Substitute"
+     ],
+     "to": [
+      "DMER Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "256993",
+   "name": "Leire PAJÍN",
+   "changes": {
+    "committees": {
+     "from": [
+      "JURI Substitute",
+      "DEVE Member",
+      "SANT Substitute",
+      "ENVI Substitute"
+     ],
+     "to": [
+      "DEVE Member",
+      "SANT Substitute",
+      "ENVI Substitute"
+     ]
+    },
+    "delegations": {
+     "from": [
+      "DAND Member",
+      "D-BR Substitute",
+      "DLAT Vice Chair"
+     ],
+     "to": [
+      "D-BR Substitute",
+      "DLAT Vice Chair"
+     ]
+    }
+   }
+  },
+  {
+   "id": "256996",
+   "name": "Sebastian KRUIS",
+   "changes": {
+    "committees": {
+     "from": [
+      "PETI Member",
+      "INTA Member",
+      "FEMM Member",
+      "IMCO Substitute"
+     ],
+     "to": [
+      "PETI Member",
+      "INTA Member",
+      "FEMM Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "257001",
+   "name": "Elena SANCHO MURILLO",
+   "changes": {
+    "delegations": {
+     "from": [
+      "DLAT Substitute",
+      "DMED Member",
+      "DPAL Substitute"
+     ],
+     "to": [
+      "DMED Member",
+      "DPAL Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "257003",
+   "name": "Jeannette BALJEU",
+   "changes": {
+    "committees": {
+     "from": [
+      "TRAN Substitute",
+      "ENVI Substitute",
+      "ECON Substitute"
+     ],
+     "to": [
+      "TRAN Substitute",
+      "ENVI Substitute",
+      "ECON Substitute",
+      "IMCO Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "257021",
+   "name": "Diego SOLIER",
+   "changes": {
+    "delegations": {
+     "from": [
+      "DAND Member",
+      "DASE Substitute"
+     ],
+     "to": [
+      "DASE Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "257023",
+   "name": "Per CLAUSEN",
+   "changes": {
+    "delegations": {
+     "from": [
+      "D-IR Substitute",
+      "DEPA Member",
+      "D-BY Member",
+      "D-TR Substitute",
+      "DSCA Substitute",
+      "DSEE Substitute"
+     ],
+     "to": [
+      "DEPA Member",
+      "D-BY Member",
+      "D-TR Substitute",
+      "DSCA Substitute",
+      "DSEE Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "257024",
+   "name": "Mireia BORRÁS PABÓN",
+   "changes": {
+    "delegations": {
+     "from": [
+      "DLAT Member",
+      "DMER Member"
+     ],
+     "to": [
+      "DLAT Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "257025",
+   "name": "Kristoffer STORM",
+   "changes": {
+    "committees": {
+     "from": [
+      "PECH Substitute",
+      "SANT Substitute",
+      "DEVE Member"
+     ],
+     "to": [
+      "PECH Substitute",
+      "SANT Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "257037",
+   "name": "Michał KOBOSKO",
+   "changes": {
+    "delegations": {
+     "from": [
+      "D-US Substitute",
+      "D-BY Vice Chair"
+     ],
+     "to": [
+      "D-US Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "257056",
+   "name": "Mariusz KAMIŃSKI",
+   "changes": {
+    "committees": {
+     "from": [
+      "DEVE Substitute",
+      "DROI Substitute",
+      "EUDS Substitute",
+      "LIBE Member"
+     ],
+     "to": [
+      "DROI Substitute",
+      "EUDS Substitute",
+      "LIBE Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "257060",
+   "name": "Arkadiusz MULARCZYK",
+   "changes": {
+    "committees": {
+     "from": [
+      "JURI Substitute",
+      "AFET Member",
+      "DROI Vice Chair"
+     ],
+     "to": [
+      "JURI Substitute",
+      "DROI Vice Chair"
+     ]
+    }
+   }
+  },
+  {
+   "id": "257065",
+   "name": "Sérgio HUMBERTO",
+   "changes": {
+    "delegations": {
+     "from": [
+      "DLAT Member",
+      "DACP Substitute",
+      "DAFR Substitute",
+      "D-MX Member"
+     ],
+     "to": [
+      "DACP Substitute",
+      "DAFR Substitute",
+      "D-MX Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "257078",
+   "name": "Paulo CUNHA",
+   "changes": {
+    "committees": {
+     "from": [
+      "PETI Substitute",
+      "ITRE Substitute",
+      "LIBE Member",
+      "CONT Substitute"
+     ],
+     "to": [
+      "ITRE Substitute",
+      "LIBE Member",
+      "CONT Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "257082",
+   "name": "Jagna MARCZUŁAJTIS-WALCZAK",
+   "changes": {
+    "committees": {
+     "from": [
+      "EMPL Vice Chair",
+      "FEMM Substitute",
+      "HOUS Member"
+     ],
+     "to": [
+      "FEMM Substitute",
+      "HOUS Member"
+     ]
+    },
+    "delegations": {
+     "from": [
+      "DACP Member",
+      "DPAC Member"
+     ],
+     "to": [
+      "DACP Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "257084",
+   "name": "Joanna SCHEURING-WIELGUS",
+   "changes": {
+    "committees": {
+     "from": [
+      "IMCO Substitute",
+      "HOUS Substitute",
+      "FEMM Member",
+      "CULT Member",
+      "PETI Substitute"
+     ],
+     "to": [
+      "IMCO Substitute",
+      "FEMM Member",
+      "CULT Member",
+      "PETI Substitute"
+     ]
+    },
+    "delegations": {
+     "from": [
+      "D-JP Substitute",
+      "D-TR Vice Chair"
+     ],
+     "to": [
+      "D-JP Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "257093",
+   "name": "Carlo CICCIOLI",
+   "changes": {
+    "delegations": {
+     "from": [
+      "D-ME Vice Chair",
+      "D-BR Substitute",
+      "DLAT Member"
+     ],
+     "to": [
+      "D-ME Vice Chair",
+      "D-BR Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "257099",
+   "name": "Francesco VENTOLA",
+   "changes": {
+    "delegations": {
+     "from": [
+      "DMED Member",
+      "DARP Substitute",
+      "DPAL Substitute"
+     ],
+     "to": [
+      "DMED Member",
+      "DARP Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "257118",
+   "name": "Luis-Vicențiu LAZARUS",
+   "changes": {
+    "committees": {
+     "from": [
+      "TRAN Member",
+      "AGRI Substitute"
+     ],
+     "to": [
+      "AGRI Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "257120",
+   "name": "Diana IOVANOVICI ŞOŞOACĂ",
+   "changes": {
+    "committees": {
+     "from": [
+      "FEMM Substitute",
+      "ITRE Member"
+     ],
+     "to": [
+      "FEMM Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "257121",
+   "name": "Matteo RICCI",
+   "changes": {
+    "delegations": {
+     "from": [
+      "D-CN Member"
+     ],
+     "to": []
+    }
+   }
+  },
+  {
+   "id": "257135",
+   "name": "Valentina PALMISANO",
+   "changes": {
+    "committees": {
+     "from": [
+      "SANT Member",
+      "PETI Member",
+      "REGI Member",
+      "ENVI Substitute"
+     ],
+     "to": [
+      "PETI Member",
+      "REGI Member",
+      "ENVI Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "257298",
+   "name": "Ciaran MULLOOLY",
+   "changes": {
+    "committees": {
+     "from": [
+      "AGRI Member",
+      "HOUS Vice Chair",
+      "REGI Member"
+     ],
+     "to": [
+      "AGRI Member",
+      "HOUS Vice Chair"
+     ]
+    }
+   }
+  },
+  {
+   "id": "257299",
+   "name": "Kathleen FUNCHION",
+   "changes": {
+    "delegations": {
+     "from": [
+      "D-UK Member",
+      "D-US Substitute"
+     ],
+     "to": [
+      "D-US Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "257301",
+   "name": "Cynthia NÍ MHURCHÚ",
+   "changes": {
+    "delegations": {
+     "from": [
+      "D-CA Member",
+      "DAFR Substitute",
+      "DCAB Substitute",
+      "DACP Substitute"
+     ],
+     "to": [
+      "D-CA Member",
+      "DAFR Substitute",
+      "DCAB Substitute",
+      "DACP Substitute",
+      "D-IR Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "257727",
+   "name": "Pierfrancesco MARAN",
+   "changes": {
+    "delegations": {
+     "from": [
+      "DSEE Member",
+      "DEPA Member",
+      "DSCA Substitute"
+     ],
+     "to": [
+      "DEPA Member",
+      "DSCA Substitute"
+     ]
+    }
+   }
+  },
+  {
+   "id": "262021",
+   "name": "Hanna GRONKIEWICZ-WALTZ",
+   "changes": {
+    "delegations": {
+     "from": [
+      "D-AL Member",
+      "D-TR Substitute"
+     ],
+     "to": [
+      "D-AL Member"
+     ]
+    }
+   }
+  },
+  {
+   "id": "278406",
+   "name": "Norbert HERHAMMER",
+   "changes": {
+    "committees": {
+     "from": [
+      "EMPL Substitute",
+      "PETI Member"
+     ],
+     "to": [
+      "EMPL Substitute"
      ]
     }
    }
   }
  ],
  "structural": [
+  {
+   "type": "all-committees-gone",
+   "from": [
+    "AFCO"
+   ],
+   "id": "197516",
+   "name": "Patryk JAKI"
+  },
   {
    "type": "all-committees-gone",
    "from": [
@@ -77,31 +1477,126 @@
  ],
  "notListed": [
   {
-   "id": "197430",
-   "name": "Engin EROGLU",
+   "id": "197498",
+   "name": "Robert BIEDROŃ",
    "reason": "mandate still running in the MEP's own record"
   },
   {
-   "id": "197557",
-   "name": "Christophe GRUDLER",
+   "id": "197449",
+   "name": "Michael BLOSS",
    "reason": "mandate still running in the MEP's own record"
   },
   {
-   "id": "197445",
-   "name": "Moritz KÖRNER",
+   "id": "197501",
+   "name": "Joachim Stanisław BRUDZIŃSKI",
    "reason": "mandate still running in the MEP's own record"
   },
   {
-   "id": "124700",
-   "name": "Jana TOOM",
+   "id": "197649",
+   "name": "Gheorghe FALCĂ",
+   "reason": "mandate still running in the MEP's own record"
+  },
+  {
+   "id": "198490",
+   "name": "Emmanouil FRAGKOS",
+   "reason": "mandate still running in the MEP's own record"
+  },
+  {
+   "id": "191693",
+   "name": "Elsi KATAINEN",
+   "reason": "mandate still running in the MEP's own record"
+  },
+  {
+   "id": "38511",
+   "name": "Georg MAYER",
+   "reason": "mandate still running in the MEP's own record"
+  },
+  {
+   "id": "197841",
+   "name": "Liudas MAŽYLIS",
+   "reason": "mandate still running in the MEP's own record"
+  },
+  {
+   "id": "197662",
+   "name": "Vangelis MEIMARAKIS",
+   "reason": "mandate still running in the MEP's own record"
+  },
+  {
+   "id": "2152",
+   "name": "Leoluca ORLANDO",
+   "reason": "mandate still running in the MEP's own record"
+  },
+  {
+   "id": "197466",
+   "name": "Jutta PAULUS",
+   "reason": "mandate still running in the MEP's own record"
+  },
+  {
+   "id": "197738",
+   "name": "Lídia PEREIRA",
+   "reason": "mandate still running in the MEP's own record"
+  },
+  {
+   "id": "197573",
+   "name": "Kira Marie PETER-HANSEN",
+   "reason": "mandate still running in the MEP's own record"
+  },
+  {
+   "id": "125670",
+   "name": "Massimiliano SALINI",
+   "reason": "mandate still running in the MEP's own record"
+  },
+  {
+   "id": "197670",
+   "name": "Andreas SCHIEDER",
+   "reason": "mandate still running in the MEP's own record"
+  },
+  {
+   "id": "197825",
+   "name": "Raffaele STANCANELLI",
+   "reason": "mandate still running in the MEP's own record"
+  },
+  {
+   "id": "58766",
+   "name": "Nicolae ȘTEFĂNUȚĂ",
+   "reason": "mandate still running in the MEP's own record"
+  },
+  {
+   "id": "197672",
+   "name": "Eugen TOMAC",
+   "reason": "mandate still running in the MEP's own record"
+  },
+  {
+   "id": "125104",
+   "name": "Romana TOMC",
+   "reason": "mandate still running in the MEP's own record"
+  },
+  {
+   "id": "197763",
+   "name": "Milan UHRÍK",
+   "reason": "mandate still running in the MEP's own record"
+  },
+  {
+   "id": "197810",
+   "name": "Nils UŠAKOVS",
+   "reason": "mandate still running in the MEP's own record"
+  },
+  {
+   "id": "197537",
+   "name": "Alexandr VONDRA",
+   "reason": "mandate still running in the MEP's own record"
+  },
+  {
+   "id": "185619",
+   "name": "Tiemo WÖLKEN",
    "reason": "mandate still running in the MEP's own record"
   }
  ],
  "summary": {
-  "auto": 3,
-  "structural": 2,
+  "auto": 81,
+  "structural": 3,
   "failed": 0,
-  "notListed": 4,
+  "notListed": 23,
   "changed": true
  }
 }

@@ -1,6 +1,14 @@
 {
- "at": "2026-12-09",
+ "at": "2026-12-10",
  "changes": [
+  {
+   "type": "all-committees-gone",
+   "from": [
+    "AFCO"
+   ],
+   "id": "197516",
+   "name": "Patryk JAKI"
+  },
   {
    "type": "all-committees-gone",
    "from": [
