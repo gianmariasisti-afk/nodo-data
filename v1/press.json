@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T08:57:46.155Z",
+ "generated": "2026-12-10T08:51:54.057Z",
  "windowDays": 30,
  "maxPerFile": 3,
  "files": {
@@ -260,6 +260,21 @@
     "added": "2026-12-03"
    }
   ],
+  "fair-labour-mobility": [
+   {
+    "id": "e37eb6eab2",
+    "date": "2026-12-07",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports that employment ministers adopted the Council's negotiating mandate on ESSPASS on 7 December, extending the deadline for digital EHIC and PD A1 documents from 12 to 24 months.",
+    "url": "https://agenceurope.eu/en/bulletin/article/13998/7/european-social-security-pass-and-public-employment-services-eu-council-adopts-negotiating-mandates",
+    "people": [],
+    "stage": true,
+    "paywall": true,
+    "added": "2026-12-10"
+   }
+  ],
   "food-feed-omnibus": [
    {
     "id": "35c8cf73e1",
@@ -319,6 +334,32 @@
    }
   ],
   "industrial-accelerator-act": [
+   {
+    "id": "4f07344ff4",
+    "date": "2026-12-08",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports that, following an agreement between the rapporteurs, MEPs could vote on Parliament's negotiating mandate on the Industrial Accelerator Act on 14 December.",
+    "url": "https://agenceurope.eu/en/bulletin/article/13999/8/industrial-acceleration-following-agreement-between-rapporteurs-meps-could-vote-on-negotiating-mandate-on-14-december",
+    "people": [],
+    "stage": false,
+    "paywall": true,
+    "added": "2026-12-10"
+   },
+   {
+    "id": "3814a9faec",
+    "date": "2026-12-07",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports that the Presidency's compromise of 5 December limits the automotive origin scope to battery electric, off-vehicle charging hybrid and fuel-cell vehicles and keeps chemicals out; ambassadors take it on 9 December.",
+    "url": "https://agenceurope.eu/en/bulletin/article/13998/12/industrial-acceleration-with-a-revised-geographical-scope-for-automotive-sector-dublin-hopes-to-secure-eu-councils-agreement",
+    "people": [],
+    "stage": false,
+    "paywall": true,
+    "added": "2026-12-10"
+   },
    {
     "id": "dc4c4d26e7",
     "date": "2026-12-03",
@@ -451,6 +492,19 @@
    }
   ],
   "mff-2028-2034": [
+   {
+    "id": "8659813b67",
+    "date": "2026-12-08",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports that António Costa looks set to drop the own resource based on carbon emissions trading in the MFF 2028–2034 negotiations.",
+    "url": "https://agenceurope.eu/en/bulletin/article/13999/22/mff-2028-2034-antonio-costa-looks-set-to-drop-own-resource-based-on-carbon-emissions-trading",
+    "people": [],
+    "stage": false,
+    "paywall": true,
+    "added": "2026-12-10"
+   },
    {
     "id": "36c5078b71",
     "date": "2026-12-03",
@@ -709,6 +763,22 @@
    }
   ],
   "savings-investments-union": [
+   {
+    "id": "23b008f55e",
+    "date": "2026-12-07",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports that ECON approved the market integration and supervision reports and negotiating mandates on 7 December: Markus Ferber's regulation and Eero Heinäluoma's directive by 38 votes to 8.",
+    "url": "https://agenceurope.eu/en/bulletin/article/13998/3/misp-meps-confirm-support-in-committee-for-more-integrated-supervision-of-eu-financial-markets",
+    "people": [
+     "ep:1917",
+     "ep:197800"
+    ],
+    "stage": true,
+    "paywall": true,
+    "added": "2026-12-10"
+   },
    {
     "id": "a731778550",
     "date": "2026-11-19",

@@ -1,108 +1,95 @@
 [
  {
-  "id": "cea46c73e8",
-  "firstSeen": "2026-12-08",
-  "item": {
-   "file": "ets-review",
-   "date": "2026-12-07",
-   "source": "European Parliament press release",
-   "inst": "ep",
-   "kind": "institutional",
-   "text": "The Environment Committee adopted Parliament's draft position on the ETS review on 7 December by 54 votes to 31 with 2 abstentions, raising the share of revenues earmarked for decarbonisation to 75%. Plenary is to vote in December.",
-   "url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49239/meps-reshape-commission-plan-for-eu-carbon-market-after-2030",
-   "people": [
-    "ep:1927"
-   ],
-   "stage": true,
-   "paywall": false
-  },
-  "missed": 1,
-  "lastMissed": "2026-12-09"
- },
- {
-  "id": "23b008f55e",
-  "firstSeen": "2026-12-08",
-  "item": {
-   "file": "savings-investments-union",
-   "date": "2026-12-07",
-   "source": "Agence Europe",
-   "inst": "press",
-   "kind": "press",
-   "text": "Agence Europe reports that ECON approved the market integration and supervision reports and negotiating mandates on 7 December: Markus Ferber's regulation and Eero Heinäluoma's directive by 38 votes to 8.",
-   "url": "https://agenceurope.eu/en/bulletin/article/13998/3/misp-meps-confirm-support-in-committee-for-more-integrated-supervision-of-eu-financial-markets",
-   "people": [
-    "ep:1917",
-    "ep:197800"
-   ],
-   "stage": true,
-   "paywall": true
-  },
-  "missed": 1,
-  "lastMissed": "2026-12-09"
- },
- {
-  "id": "e37eb6eab2",
-  "firstSeen": "2026-12-08",
-  "item": {
-   "file": "fair-labour-mobility",
-   "date": "2026-12-07",
-   "source": "Agence Europe",
-   "inst": "press",
-   "kind": "press",
-   "text": "Agence Europe reports that employment ministers adopted the Council's negotiating mandate on ESSPASS on 7 December, extending the deadline for digital EHIC and PD A1 documents from 12 to 24 months.",
-   "url": "https://agenceurope.eu/en/bulletin/article/13998/7/european-social-security-pass-and-public-employment-services-eu-council-adopts-negotiating-mandates",
-   "people": [],
-   "stage": true,
-   "paywall": true
-  },
-  "missed": 1,
-  "lastMissed": "2026-12-09"
- },
- {
-  "id": "3814a9faec",
-  "firstSeen": "2026-12-08",
+  "id": "a0367efb2e",
+  "firstSeen": "2026-12-10",
   "item": {
    "file": "industrial-accelerator-act",
-   "date": "2026-12-07",
+   "date": "2026-12-09",
    "source": "Agence Europe",
    "inst": "press",
    "kind": "press",
-   "text": "Agence Europe reports that the Presidency's compromise of 5 December limits the automotive origin scope to battery electric, off-vehicle charging hybrid and fuel-cell vehicles and keeps chemicals out; ambassadors take it on 9 December.",
-   "url": "https://agenceurope.eu/en/bulletin/article/13998/12/industrial-acceleration-with-a-revised-geographical-scope-for-automotive-sector-dublin-hopes-to-secure-eu-councils-agreement",
-   "people": [],
-   "stage": false,
-   "paywall": true
-  },
-  "missed": 1,
-  "lastMissed": "2026-12-09"
- },
- {
-  "id": "4f07344ff4",
-  "firstSeen": "2026-12-09",
-  "item": {
-   "file": "industrial-accelerator-act",
-   "date": "2026-12-08",
-   "source": "Agence Europe",
-   "inst": "press",
-   "kind": "press",
-   "text": "Agence Europe reports that, following an agreement between the rapporteurs, MEPs could vote on Parliament's negotiating mandate on the Industrial Accelerator Act on 14 December.",
-   "url": "https://agenceurope.eu/en/bulletin/article/13999/8/industrial-acceleration-following-agreement-between-rapporteurs-meps-could-vote-on-negotiating-mandate-on-14-december",
+   "text": "Agence Europe reports that Coreper failed on 9 December to agree a negotiating mandate on the Industrial Accelerator Act, with France finding the automotive scope too broad. Ambassadors are to try again on 16 December.",
+   "url": "https://agenceurope.eu/en/bulletin/article/14000/9/industrial-accelerator-act-eu27-to-try-again-on-16-december-to-agree-on-negotiating-mandate",
    "people": [],
    "stage": false,
    "paywall": true
   }
  },
  {
-  "id": "8659813b67",
-  "firstSeen": "2026-12-09",
+  "id": "7908a0cf8f",
+  "firstSeen": "2026-12-10",
   "item": {
    "file": "mff-2028-2034",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "source": "Agence Europe",
    "inst": "press",
    "kind": "press",
-   "text": "Agence Europe reports that António Costa looks set to drop the own resource based on carbon emissions trading in the MFF 2028–2034 negotiations.",
-   "url": "https://agenceurope.eu/en/bulletin/article/13999/22/mff-2028-2034-antonio-costa-looks-set-to-drop-own-resource-based-on-carbon-emissions-trading",
+   "text": "Agence Europe reports that António Costa is to present his negotiating box on 11 December, with cuts that could rise from €204 billion to €225 billion in current prices, ahead of the 17–18 December summit.",
+   "url": "https://agenceurope.eu/en/bulletin/article/14000/17/mff-2028-2034-as-antonio-costas-new-proposal-takes-shape-some-countries-doubt-frances-willingness-to-compromise",
+   "people": [],
+   "stage": false,
+   "paywall": true
+  }
+ },
+ {
+  "id": "66458405a2",
+  "firstSeen": "2026-12-10",
+  "item": {
+   "file": "ets-review",
+   "date": "2026-12-09",
+   "source": "Agence Europe",
+   "inst": "press",
+   "kind": "press",
+   "text": "Agence Europe reports, citing two parliamentary sources, that the plenary vote on the ETS revision planned for the 14–17 December session will be postponed to January or February 2027. This is not officially confirmed.",
+   "url": "https://agenceurope.eu/en/bulletin/article/14000/23/ets-revision-plenary-session-vote-postponed-until-2027-according-to-several-sources",
+   "people": [],
+   "stage": false,
+   "paywall": true
+  }
+ },
+ {
+  "id": "a408646ed0",
+  "firstSeen": "2026-12-10",
+  "item": {
+   "file": "digital-networks-act",
+   "date": "2026-12-09",
+   "source": "Agence Europe",
+   "inst": "press",
+   "kind": "press",
+   "text": "Agence Europe reports that the Irish Presidency's partial compromise of 4 December on radio spectrum reduces the Commission's role and sets a minimum licence duration of 20 years.",
+   "url": "https://agenceurope.eu/en/bulletin/article/14000/13/dna-irish-presidencys-partial-compromise-reduces-commissions-role-in-radio-spectrum-management",
+   "people": [],
+   "stage": false,
+   "paywall": true
+  }
+ },
+ {
+  "id": "20b853872f",
+  "firstSeen": "2026-12-10",
+  "item": {
+   "file": "digital-euro",
+   "date": "2026-12-09",
+   "source": "Agence Europe",
+   "inst": "press",
+   "kind": "press",
+   "text": "Agence Europe reports that Christine Lagarde said on 9 December that digital euro holdings would be capped at around €3,000, while Parliament and Council negotiators disagree on who sets the limit.",
+   "url": "https://agenceurope.eu/en/bulletin/article/14000/33/digital-euro-holdings-capped-at-around-eur3000-christine-lagarde-says-amid-european-parliament-eu-council-negotiations",
+   "people": [],
+   "stage": false,
+   "paywall": true
+  }
+ },
+ {
+  "id": "09bdea68ef",
+  "firstSeen": "2026-12-10",
+  "item": {
+   "file": "savings-investments-union",
+   "date": "2026-12-09",
+   "source": "Agence Europe",
+   "inst": "press",
+   "kind": "press",
+   "text": "Agence Europe reports that Parliament and Council held the first trilogue on the IORP II revision on 8 December. The next political trilogue is expected in early 2027 under the Lithuanian Presidency.",
+   "url": "https://agenceurope.eu/en/bulletin/article/14000/27/european-parliament-and-eu-council-negotiations-begin-on-iorp-ii-directive-revision-governing-institutions-for-occupational-retirement-provision",
    "people": [],
    "stage": false,
    "paywall": true

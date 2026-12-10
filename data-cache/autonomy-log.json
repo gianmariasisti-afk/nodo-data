@@ -456,5 +456,47 @@
     "role": "MEMBER"
    }
   ]
+ },
+ {
+  "at": "2026-12-10T08:51:50.628Z",
+  "source": "press",
+  "changes": [
+   {
+    "type": "published",
+    "name": "savings-investments-union: Agence Europe 2026-12-07",
+    "url": "https://agenceurope.eu/en/bulletin/article/13998/3/misp-meps-confirm-support-in-committee-for-more-integrated-supervision-of-eu-financial-markets",
+    "check": "verified on two runs"
+   },
+   {
+    "type": "published",
+    "name": "fair-labour-mobility: Agence Europe 2026-12-07",
+    "url": "https://agenceurope.eu/en/bulletin/article/13998/7/european-social-security-pass-and-public-employment-services-eu-council-adopts-negotiating-mandates",
+    "check": "verified on two runs"
+   },
+   {
+    "type": "published",
+    "name": "industrial-accelerator-act: Agence Europe 2026-12-07",
+    "url": "https://agenceurope.eu/en/bulletin/article/13998/12/industrial-acceleration-with-a-revised-geographical-scope-for-automotive-sector-dublin-hopes-to-secure-eu-councils-agreement",
+    "check": "verified on two runs"
+   },
+   {
+    "type": "published",
+    "name": "industrial-accelerator-act: Agence Europe 2026-12-08",
+    "url": "https://agenceurope.eu/en/bulletin/article/13999/8/industrial-acceleration-following-agreement-between-rapporteurs-meps-could-vote-on-negotiating-mandate-on-14-december",
+    "check": "verified on two runs"
+   },
+   {
+    "type": "published",
+    "name": "mff-2028-2034: Agence Europe 2026-12-08",
+    "url": "https://agenceurope.eu/en/bulletin/article/13999/22/mff-2028-2034-antonio-costa-looks-set-to-drop-own-resource-based-on-carbon-emissions-trading",
+    "check": "verified on two runs"
+   },
+   {
+    "type": "dropped",
+    "name": "ets-review: European Parliament press release (cea46c73e8)",
+    "url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49239/meps-reshape-commission-plan-for-eu-carbon-market-after-2030",
+    "check": "failed its second look"
+   }
+  ]
  }
 ]
