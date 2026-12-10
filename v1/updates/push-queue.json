@@ -1,47 +1,57 @@
 {
-  "generatedAt": "2026-12-09T00:00:00Z",
+  "generatedAt": "2026-12-10T00:00:00Z",
   "events": [
     {
-      "id": "industrial-accelerator-act:next:2026-12-09:c38c5d",
-      "fileId": "industrial-accelerator-act",
-      "date": "2026-12-09",
+      "id": "digital-networks-act:next:2026-12-10:61753e",
+      "fileId": "digital-networks-act",
+      "date": "2026-12-10",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "Coreper: the Presidency seeks a Council negotiating mandate (reported by Agence Europe)",
+      "title": "Telecoms working party (attachés): second Presidency compromise text on Part IV, radio spectrum and numbering (ST 16669/26)",
       "push": true,
-      "pushOn": "2026-12-09"
+      "pushOn": "2026-12-10"
     },
     {
-      "id": "biotech-act:ep:2025-0405-MEET-TRI1-2026-12-07",
-      "fileId": "biotech-act",
+      "id": "tech-sovereignty-package:ep:amendments:2026-12-07",
+      "fileId": "tech-sovereignty-package",
       "date": "2026-12-07",
       "source": "ep",
-      "proc": "2025-0405",
-      "part": "directive",
+      "proc": "2026-0139",
+      "part": "chips-act-2",
       "kind": "milestone",
-      "title": "Directive: trilogue",
+      "title": "Chips Act 2.0: amendments tabled in committee",
+      "count": 3,
       "push": true
     },
     {
-      "id": "savings-investments-union:ep:2025-0362-MEET-TRI1-2026-12-08",
-      "fileId": "savings-investments-union",
-      "date": "2026-12-08",
-      "source": "ep",
-      "proc": "2025-0362",
-      "part": "iorp",
-      "kind": "milestone",
-      "title": "IORP: trilogue",
-      "push": true
-    },
-    {
-      "id": "public-procurement-act:next:2026-12-09:d7f8b1",
-      "fileId": "public-procurement-act",
-      "date": "2026-12-09",
+      "id": "biotech-act:next:2026-12-10:377d4a",
+      "fileId": "biotech-act",
+      "date": "2026-12-10",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "Working Party on Competitiveness and Growth (Public Procurement), 9–10 December: continued examination of the proposal (ST 12969/26)",
+      "title": "Working Party on Pharmaceuticals and Medical Devices: Presidency update on negotiations and exchange of views on Parliament's position on the directive (doc 16619/26)",
       "push": true,
-      "pushOn": "2026-12-09"
+      "pushOn": "2026-12-10"
+    },
+    {
+      "id": "era-act:next:2026-12-10:5033b5",
+      "fileId": "era-act",
+      "date": "2026-12-10",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Research Working Party: Commission presentation of the ERA Act and the revision of the students and researchers directive (doc 16804/26)",
+      "push": true,
+      "pushOn": "2026-12-10"
+    },
+    {
+      "id": "savings-investments-union:next:2026-12-10:16172e",
+      "fileId": "savings-investments-union",
+      "date": "2026-12-10",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Council financial services attachés: market integration and supervision package (master regulation ST 16345/25 and master directive)",
+      "push": true,
+      "pushOn": "2026-12-10"
     }
   ]
 }

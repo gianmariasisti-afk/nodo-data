@@ -1793,7 +1793,12 @@
     "cybersecurity-act-2:ep:2026-0011-NMSR-88552-2026-12-04": true,
     "cybersecurity-act-2:ep:2026-0011-NMSR-257124-2026-11-04": true,
     "public-procurement-act:ep:2026-0265-NMCP-256906-AGRI-2026-12-03": true,
-    "fair-labour-mobility:ep:2026-0274-NMSR-257149-2026-12-07": true
+    "fair-labour-mobility:ep:2026-0274-NMSR-257149-2026-12-07": true,
+    "tech-sovereignty-package:ep:amendments:2026-12-07": true,
+    "ets-review:next:2026-12-15:d0e5df": true,
+    "ets-review:next:2026-12-11:a44f25": true,
+    "ets-review:ep:2026-0210:tabled:2026-12-08": true,
+    "environmental-omnibus:ep:2025-0395:tabled:2026-12-09": true
   },
   "seeded": {
     "mff-2028-2034": true,
@@ -1932,7 +1937,11 @@
     "co2-cars:next:2026-12-08:7c289d": true,
     "medical-devices:next:2026-12-08:ef802a": true,
     "industrial-accelerator-act:next:2026-12-09:c38c5d": true,
-    "public-procurement-act:next:2026-12-09:d7f8b1": true
+    "public-procurement-act:next:2026-12-09:d7f8b1": true,
+    "digital-networks-act:next:2026-12-10:61753e": true,
+    "biotech-act:next:2026-12-10:377d4a": true,
+    "era-act:next:2026-12-10:5033b5": true,
+    "savings-investments-union:next:2026-12-10:16172e": true
   },
   "seededProcs": {
     "2025-0571": true,

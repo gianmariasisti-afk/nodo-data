@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-10T06:38:47Z",
+ "generated": "2026-12-10T06:41:31.946Z",
  "files": {
   "meps": {
    "path": "meps.json",
@@ -41,14 +41,14 @@
   "files": {
    "path": "files.json",
    "description": "Legislative files linked to MEPs, Commissioners, cabinet members and Council configurations",
-   "bytes": 285049,
-   "sha256": "bdc2a47a970f8ed9cf18eb9591fdd898def2da83d3962c090d1be74d1d1064af"
+   "bytes": 287782,
+   "sha256": "e548646d636280ab0a3d32562c3f4d8826feee8da878996cde625785052bbb37"
   },
   "updates": {
    "path": "updates/updates.json",
    "description": "Update stream for priority files: EP procedure events, Council dates, stage changes (also timelines.json and push-queue.json in the same folder)",
-   "bytes": 130720,
-   "sha256": "ed868deda8834668c10e426b19c8c2dc032d13d38b084017e40544054c385b4a"
+   "bytes": 127872,
+   "sha256": "35f764494aa955c6a664f25b39a1ec61a26eb9796fae79770eb727f35cf0402f"
   },
   "minutes": {
    "path": "minutes.json",

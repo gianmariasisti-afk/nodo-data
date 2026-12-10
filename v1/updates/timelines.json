@@ -1090,7 +1090,6 @@
       "kind": "people",
       "title": "ECF: opinion shadow rapporteur recorded",
       "personId": "257063",
-      "group": "The Left",
       "push": false
     },
     {
@@ -1151,7 +1150,6 @@
       "kind": "people",
       "title": "ECF: opinion shadow rapporteur recorded",
       "personId": "96810",
-      "group": "ECR",
       "push": false
     },
     {
@@ -5208,7 +5206,6 @@
       "kind": "people",
       "title": "ECF: opinion rapporteur named",
       "personId": "96810",
-      "group": "ECR",
       "committee": "AGRI",
       "push": false
     },
@@ -6598,7 +6595,6 @@
       "kind": "people",
       "title": "Opinion shadow rapporteur recorded",
       "personId": "256859",
-      "group": "PfE",
       "push": false
     },
     {
@@ -6789,7 +6785,6 @@
       "kind": "people",
       "title": "Horizon Europe: opinion shadow rapporteur recorded",
       "personId": "256859",
-      "group": "PfE",
       "push": false
     },
     {
@@ -7080,7 +7075,6 @@
       "kind": "people",
       "title": "Erasmus+: shadow rapporteur recorded",
       "personId": "256859",
-      "group": "PfE",
       "push": false
     },
     {
@@ -7700,7 +7694,7 @@
       "proc": "2026-0068",
       "kind": "milestone",
       "title": "Amendments tabled in committee",
-      "count": 18,
+      "count": 13,
       "push": true
     },
     {
@@ -7711,7 +7705,7 @@
       "proc": "2026-0068",
       "kind": "milestone",
       "title": "Amendments tabled in committee",
-      "count": 3,
+      "count": 2,
       "push": true
     },
     {
@@ -8420,6 +8414,18 @@
   ],
   "tech-sovereignty-package": [
     {
+      "id": "tech-sovereignty-package:ep:amendments:2026-12-07",
+      "fileId": "tech-sovereignty-package",
+      "date": "2026-12-07",
+      "source": "ep",
+      "proc": "2026-0139",
+      "part": "chips-act-2",
+      "kind": "milestone",
+      "title": "Chips Act 2.0: amendments tabled in committee",
+      "count": 3,
+      "push": true
+    },
+    {
       "id": "tech-sovereignty-package:ep:opinions:2026-12-07",
       "fileId": "tech-sovereignty-package",
       "date": "2026-12-07",
@@ -8659,6 +8665,7 @@
       "kind": "people",
       "title": "CADA: opinion shadow rapporteur recorded",
       "personId": "197842",
+      "group": "ECR",
       "push": false
     },
     {
@@ -10633,7 +10640,6 @@
       "kind": "people",
       "title": "Opinion shadow rapporteur recorded",
       "personId": "111412",
-      "group": "Greens/EFA",
       "push": false
     },
     {
@@ -11341,7 +11347,6 @@
       "kind": "people",
       "title": "Clean corporate vehicles: shadow rapporteur recorded",
       "personId": "96810",
-      "group": "ECR",
       "push": false
     },
     {
@@ -12392,7 +12397,6 @@
       "kind": "people",
       "title": "Regulation: opinion shadow rapporteur recorded",
       "personId": "197525",
-      "group": "EPP",
       "push": false
     },
     {
@@ -13129,7 +13133,6 @@
       "kind": "people",
       "title": "Shadow rapporteur recorded",
       "personId": "96810",
-      "group": "ECR",
       "push": false
     },
     {
@@ -13141,7 +13144,6 @@
       "kind": "people",
       "title": "Shadow rapporteur recorded",
       "personId": "96810",
-      "group": "ECR",
       "push": false
     },
     {
@@ -13783,7 +13785,6 @@
       "kind": "people",
       "title": "Opinion shadow rapporteur recorded",
       "personId": "256859",
-      "group": "PfE",
       "push": false
     },
     {
@@ -14284,7 +14285,6 @@
       "kind": "people",
       "title": "Shadow rapporteur recorded",
       "personId": "96810",
-      "group": "ECR",
       "push": false
     },
     {
@@ -14515,14 +14515,14 @@
   ],
   "ets-review": [
     {
-      "id": "ets-review:next:2026-12-14:43a63c",
+      "id": "ets-review:next:2026-12-15:d0e5df",
       "fileId": "ets-review",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "Plenary vote (indicative date in the Observatory)",
+      "title": "Plenary debate on the ETS directive and the maritime MRV report",
       "push": true,
-      "pushOn": "2026-12-14"
+      "pushOn": "2026-12-15"
     },
     {
       "id": "ets-review:next:2026-12-11:a41f18",
@@ -14533,6 +14533,28 @@
       "title": "Environment Council: general approach on the ETS directive and the maritime MRV regulation (doc 16375/26)",
       "push": true,
       "pushOn": "2026-12-11"
+    },
+    {
+      "id": "ets-review:next:2026-12-11:a44f25",
+      "fileId": "ets-review",
+      "date": "2026-12-11",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Deadline for plenary amendments to both Liese reports (12:00)",
+      "push": true,
+      "pushOn": "2026-12-11"
+    },
+    {
+      "id": "ets-review:ep:2026-0210:tabled:2026-12-08",
+      "fileId": "ets-review",
+      "date": "2026-12-08",
+      "source": "ep",
+      "proc": "2026-0210",
+      "part": "maritime",
+      "kind": "procedural",
+      "title": "Maritime MRV: report tabled for plenary",
+      "count": 1,
+      "push": false
     },
     {
       "id": "ets-review:ep:2026-0211:tabled:2026-12-08",
@@ -14578,16 +14600,6 @@
       "kind": "milestone",
       "title": "Directive: report adopted in committee",
       "push": true
-    },
-    {
-      "id": "ets-review:next:2026-12-07:9e98e9",
-      "fileId": "ets-review",
-      "date": "2026-12-07",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "ENVI committee vote on Peter Liese's report",
-      "push": true,
-      "pushOn": "2026-12-07"
     },
     {
       "id": "ets-review:ep:2026-0210:opinions:2026-11-23",
@@ -17510,6 +17522,19 @@
       "pushOn": "2026-12-09"
     },
     {
+      "id": "public-procurement-act:ep:2026-0265-NMCP-197870-EMPL-2026-12-07",
+      "fileId": "public-procurement-act",
+      "date": "2026-12-07",
+      "source": "ep",
+      "proc": "2026-0265",
+      "kind": "people",
+      "title": "Opinion rapporteur named",
+      "personId": "197870",
+      "group": "Greens/EFA",
+      "committee": "EMPL",
+      "push": false
+    },
+    {
       "id": "public-procurement-act:ep:2026-0265-NMCP-256906-AGRI-2026-12-03",
       "fileId": "public-procurement-act",
       "date": "2026-12-03",
@@ -17677,19 +17702,6 @@
       "title": "Opinion shadow rapporteur recorded",
       "personId": "257070",
       "group": "ESN",
-      "push": false
-    },
-    {
-      "id": "public-procurement-act:ep:2026-0265-NMCP-208722-EMPL-2026-11-04",
-      "fileId": "public-procurement-act",
-      "date": "2026-11-04",
-      "source": "ep",
-      "proc": "2026-0265",
-      "kind": "people",
-      "title": "Opinion rapporteur named",
-      "personId": "208722",
-      "group": "Greens/EFA",
-      "committee": "EMPL",
       "push": false
     },
     {
@@ -17899,6 +17911,7 @@
       "kind": "people",
       "title": "Opinion shadow rapporteur recorded",
       "personId": "197842",
+      "group": "ECR",
       "push": false
     },
     {
@@ -18587,7 +18600,6 @@
       "kind": "people",
       "title": "Skills Portability: opinion shadow rapporteur recorded",
       "personId": "256859",
-      "group": "PfE",
       "push": false
     },
     {
@@ -19129,6 +19141,18 @@
       "title": "Batteries: plenary vote (indicative date in the Observatory)",
       "push": true,
       "pushOn": "2026-12-14"
+    },
+    {
+      "id": "environmental-omnibus:ep:2025-0395:tabled:2026-12-09",
+      "fileId": "environmental-omnibus",
+      "date": "2026-12-09",
+      "source": "ep",
+      "proc": "2025-0395",
+      "part": "epr-reg",
+      "kind": "procedural",
+      "title": "EPR packaging: report tabled for plenary",
+      "count": 1,
+      "push": false
     },
     {
       "id": "environmental-omnibus:ep:2025-0395-DEC-VOAGT-2026-12-07",
@@ -19767,7 +19791,6 @@
       "kind": "people",
       "title": "Directive: opinion shadow rapporteur recorded",
       "personId": "111412",
-      "group": "Greens/EFA",
       "push": false
     },
     {
