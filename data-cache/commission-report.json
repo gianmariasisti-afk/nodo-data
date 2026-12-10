@@ -1,5 +1,5 @@
 {
- "run": "2026-12-09T04:41:14.715Z",
+ "run": "2026-12-10T04:41:18.172Z",
  "college": {
   "found": 26,
   "added": [],
@@ -37,10 +37,8 @@
   "kaja-kallas": {
    "url": "https://commission.europa.eu/about/organisation/college-commissioners/kaja-kallas/kaja-kallass-team_en",
    "parsed": 22,
-   "existing": 21,
-   "added": [
-    "Vera Krzeminski"
-   ],
+   "existing": 22,
+   "added": [],
    "removed": []
   },
   "roxana-minzatu": {
@@ -199,8 +197,10 @@
   }
  },
  "autonomy": {
-  "applied": true,
-  "waits": [],
+  "applied": false,
+  "waits": [
+   "nothing to apply"
+  ],
   "confirming": 0,
   "decision": false
  },
@@ -210,7 +210,7 @@
  "summary": {
   "auto": 0,
   "structural": 0,
-  "autoApplied": 1,
+  "autoApplied": 0,
   "failed": 0,
   "unchecked": []
  }
