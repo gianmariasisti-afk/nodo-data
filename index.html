@@ -6735,7 +6735,7 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
       const L = i.labels || [];
       if (L.includes("agenda")) return;
       if (L.includes("structural") && /changes to review/i.test(i.title)) out.push({ tone: "review", ic: "user", t: i.title.replace(/\/cabinets/, " cabinets"),
-        s: "Waiting since " + adDay(i.createdAt) + ". Senior roles and large batches always wait for you; merging the review branch accepts them.", href: i.url, cta: "Open the review on GitHub" });
+        s: "Waiting since " + adDay(i.createdAt) + ". Senior roles and large batches always wait for you. Merge the pull request to accept them.", href: "https://github.com/gianmariasisti-afk/nodo-data/pulls?q=is%3Apr+is%3Aopen+head%3Areview%2F" + (/commission/i.test(i.title) ? "commission" : "meps"), cta: "Open the pull request to merge" });
       else out.push({ tone: "bad", ic: "warn", t: i.title, s: "Open since " + adDay(i.createdAt) + ".", href: i.url, cta: "Open on GitHub" });
     });
     (s.workflows || []).forEach((w) => {
@@ -6745,7 +6745,7 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
     const f = s.freshness || {};
     AD_FRESH.forEach(([k, n, label, wd]) => { const v = f[k] || (k === "commissionChecked" ? f.commission : null); const a = wd ? adWorkAge(v) : adAge(v); if (a != null && a > n) out.push({ tone: "warn", ic: "cal", t: label + " is " + adPl(a, wd ? "working day" : "day") + " old", s: "Expected within " + adPl(n, wd ? "working day" : "day") + ". Last " + (wd ? "check " : "update ") + adDay(v) + "." }); });
     (s.files || []).forEach((x) => {
-      if (x.past) out.push({ tone: "warn", ic: "files", t: x.short + ": " + (x.past === 1 ? "a next step is" : x.past + " next steps are") + " in the past", s: "The app hides past dates. The Monday refresh replaces them; status checked " + adDay(x.checked) + "." });
+      if (x.past && adWorkAge(x.checked) > 1) out.push({ tone: "warn", ic: "files", t: x.short + ": " + (x.past === 1 ? "a next step is" : x.past + " next steps are") + " in the past", s: "The app hides past dates. The weekday refresh (10:37) should have replaced them; status checked " + adDay(x.checked) + "." });
       if (x.checkedDays > 8) out.push({ tone: "warn", ic: "files", t: x.short + ": status not checked for " + adPl(x.checkedDays, "day"), s: "Last checked " + adDay(x.checked) + "." });
     });
     const r = s.reference || {}, p = r.presidency, pr = r.permrepsExtra;
@@ -6775,7 +6775,7 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
       fromWf("Update plenary agenda", "Plenary agenda", "Twice a day"),
       fromWf("Update MEP activity", "MEP activity", (c.activityFiles || 0) + " feeds, " + (c.questionFiles || 0).toLocaleString("en-GB") + " questions"),
       fromWf("Update file stream", "News on the files", "Daily"),
-      { ...fromDate(f.filesAsOf, 8, "Files status", "Mondays · " + adPl(files.length, "file")), st: maxChecked > 8 ? "warn" : adAge(f.filesAsOf) > 8 ? "warn" : "ok" },
+      { ...fromDate(f.filesAsOf, 8, "Files status", "Weekdays · " + adPl(files.length, "file")), st: maxChecked > 8 ? "warn" : adAge(f.filesAsOf) > 8 ? "warn" : "ok" },
       fromDate(f.calendar, 45, "Parliament calendar", "When the Parliament publishes"),
       fromWf("Validate data", "Data validation", "On every data push"),
     ].filter(Boolean);

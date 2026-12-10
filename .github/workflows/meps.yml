@@ -14,6 +14,7 @@ on:
 permissions:
   contents: write
   issues: write
+  pull-requests: write
 
 concurrency:
   group: meps
@@ -97,7 +98,12 @@ jobs:
               :c.type==="mass-change"?`- **${c.count} records changed at once**, held for review (committee reshuffle?)`:`- ${c.type}: ${c.name||""}`;
             console.log(`Checked ${s.at} against the Parliament’s open data. Seat, party and contact changes are already live.\n\nThese wait for your decision:\n\n${s.changes.map(line).join("\n")}\n\nMerge branch \`review/meps\` to accept them (it is rebuilt from main on every run).`);
           ' > issue.md
-          if [ -n "$N" ]; then gh issue edit "$N" --body-file issue.md; else gh issue create --title "$T" --label meps --label structural --body-file issue.md; fi
+          if [ -n "$N" ]; then gh issue edit "$N" --body-file issue.md; else N=$(gh issue create --title "$T" --label meps --label structural --body-file issue.md | grep -o '[0-9]*$'); fi
+          # A pull request from the review branch: the GitHub app merges it with one tap, and merging closes the issue.
+          PRN=$(gh pr list --head "$B" --state open --json number --jq '.[0].number' || true)
+          { echo "**Merge this pull request to accept the changes below.** Merging closes #$N."; echo; cat issue.md; } > pr.md
+          if [ -n "$PRN" ]; then gh pr edit "$PRN" --body-file pr.md || true
+          else gh pr create --head "$B" --base main --title "$T" --body-file pr.md || echo "::warning::No pull request opened. In Settings > Actions > General, tick 'Allow GitHub Actions to create and approve pull requests'."; fi
       - name: Close the failure issue when the build recovered
         if: success()
         env:

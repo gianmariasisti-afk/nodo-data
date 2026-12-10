@@ -13,6 +13,7 @@ on:
 permissions:
   contents: write
   issues: write
+  pull-requests: write
 
 concurrency:
   group: commission
@@ -93,7 +94,12 @@ jobs:
           git add v1/commission.json v1/manifest.json && git commit -q -m "Proposed Commission and cabinet changes $(date -u +%F)" && git push -q -f origin "$B"
           WHY=$(node -e 'const r=JSON.parse(require("fs").readFileSync(process.env.RUNNER_TEMP+"/out/commission-report.json","utf8"));process.stdout.write(((r.autonomy||{}).waits||[]).map(x=>"- "+x).join("\n"))' 2>/dev/null || true)
           { echo "Small changes (phones, responsibilities) are already on main. These need a decision."; echo; echo "Why they were not applied automatically:"; echo "$WHY"; echo; echo "The proposal is on branch \`$B\` (rebuilt from main on every run); merge it to accept."; echo; echo '```json'; head -c 6000 "$RUNNER_TEMP/out/commission-structural.json"; echo '```'; } > issue.md
-          if [ -n "$N" ]; then gh issue edit "$N" --body-file issue.md; else gh issue create --title "$T" --label commission --label structural --body-file issue.md; fi
+          if [ -n "$N" ]; then gh issue edit "$N" --body-file issue.md; else N=$(gh issue create --title "$T" --label commission --label structural --body-file issue.md | grep -o '[0-9]*$'); fi
+          # A pull request from the review branch: the GitHub app merges it with one tap, and merging closes the issue.
+          PRN=$(gh pr list --head "$B" --state open --json number --jq '.[0].number' || true)
+          { echo "**Merge this pull request to accept the changes below.** Merging closes #$N."; echo; cat issue.md; } > pr.md
+          if [ -n "$PRN" ]; then gh pr edit "$PRN" --body-file pr.md || true
+          else gh pr create --head "$B" --base main --title "$T" --body-file pr.md || echo "::warning::No pull request opened. In Settings > Actions > General, tick 'Allow GitHub Actions to create and approve pull requests'."; fi
       - name: Close the failure issue when the build recovered
         if: success()
         env:
