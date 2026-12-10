@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-07T06:39:16Z",
+ "generated": "2026-12-10T06:38:47Z",
  "source": "European Parliament committees: draft agendas and draft reports (europarl.europa.eu), read by nodo",
- "fetched": "2026-12-07",
+ "fetched": "2026-12-10",
  "files": {
   "biotech-act": [
    {
@@ -20,6 +20,22 @@
     "part": "directive"
    }
   ],
+  "business-wallets": [
+   {
+    "date": "2026-12-14",
+    "what": "ITRE report back on the trilogue negotiations",
+    "kind": "debate",
+    "committee": "ITRE",
+    "doc": "ITRE-OJ-2026-12-14-1",
+    "url": "https://www.europarl.europa.eu/doceo/document/ITRE-OJ-2026-12-14-1_EN.html",
+    "src": "ep-oj-ITRE-OJ-2026-12-14-1",
+    "item": 7,
+    "agendaItem": "Establishment of European Business Wallets",
+    "time": "19.00",
+    "rapporteur": "Eero Heinäluoma",
+    "procedure": "2025/0358(COD)"
+   }
+  ],
   "cybersecurity-act-2": [
    {
     "date": "2026-12-10",
@@ -29,135 +45,91 @@
     "doc": "BUDG-OJ-2026-12-10-1",
     "url": "https://www.europarl.europa.eu/doceo/document/BUDG-OJ-2026-12-10-1_EN.html",
     "src": "ep-oj-BUDG-OJ-2026-12-10-1",
-    "item": 6,
+    "item": 7,
     "agendaItem": "European Union Agency for Cybersecurity (ENISA), the European cybersecurity certification framework, and ICT supply chain security and repealing Regulation (EU)",
     "time": "10.00",
     "procedure": "2026/0011(COD)"
    }
   ],
-  "environmental-omnibus": [
+  "grids-package": [
    {
-    "date": "2026-12-07",
-    "what": "EPR packaging: ENVI report back on the trilogue negotiations",
-    "kind": "debate",
-    "committee": "ENVI",
-    "doc": "ENVI-OJ-2026-12-07-1",
-    "url": "https://www.europarl.europa.eu/doceo/document/ENVI-OJ-2026-12-07-1_EN.html",
-    "src": "ep-oj-ENVI-OJ-2026-12-07-1",
-    "item": 3,
-    "agendaItem": "Report on ongoing interinstitutional negotiations",
-    "time": "19.00",
-    "rapporteur": "Mohammed Chahim",
-    "procedure": "2025/0395(COD)",
-    "part": "epr-reg"
-   },
-   {
-    "date": "2026-12-07",
-    "what": "EPR packaging: ENVI vote on the provisional agreement",
+    "date": "2026-12-14",
+    "what": "Permitting: ITRE vote on the provisional agreement",
     "kind": "deal-vote",
-    "committee": "ENVI",
-    "doc": "ENVI-OJ-2026-12-07-1",
-    "url": "https://www.europarl.europa.eu/doceo/document/ENVI-OJ-2026-12-07-1_EN.html",
-    "src": "ep-oj-ENVI-OJ-2026-12-07-1",
-    "item": 5,
-    "agendaItem": "Suspending the application of the rules on the appointment of an authorised representative for extended producer responsibility for batteries and waste batterie",
-    "time": "19.00",
-    "rapporteur": "Ingeborg Ter Laak",
-    "procedure": "2025/0395(COD)",
-    "part": "epr-reg"
-   }
-  ],
-  "ets-review": [
-   {
-    "date": "2026-12-07",
-    "what": "Benchmarks: ENVI vote on the provisional agreement",
-    "kind": "deal-vote",
-    "committee": "ENVI",
-    "doc": "ENVI-OJ-2026-12-07-1",
-    "url": "https://www.europarl.europa.eu/doceo/document/ENVI-OJ-2026-12-07-1_EN.html",
-    "src": "ep-oj-ENVI-OJ-2026-12-07-1",
+    "committee": "ITRE",
+    "doc": "ITRE-OJ-2026-12-14-1",
+    "url": "https://www.europarl.europa.eu/doceo/document/ITRE-OJ-2026-12-14-1_EN.html",
+    "src": "ep-oj-ITRE-OJ-2026-12-14-1",
     "item": 4,
-    "agendaItem": "EU Emissions Trading System: heat and fuel benchmark values for 2026–2030",
+    "agendaItem": "Amending Directives (EU) 2018/2001, (EU) 2019/944, (EU) 2024/1788 as regards acceleration of permit-granting procedures",
     "time": "19.00",
-    "rapporteur": "Adam Jarubas AG – PE798.526v01-00 LA – GEDA/A/006868",
-    "procedure": "2026/0211(COD)",
-    "part": "benchmarks"
+    "rapporteur": "Niels Fuglsang",
+    "procedure": "2025/0400(COD)",
+    "part": "permitting"
    },
    {
-    "date": "2026-12-07",
-    "what": "ENVI vote on the draft report",
-    "kind": "vote",
-    "committee": "ENVI",
-    "doc": "ENVI-OJ-2026-12-07-1",
-    "url": "https://www.europarl.europa.eu/doceo/document/ENVI-OJ-2026-12-07-1_EN.html",
-    "src": "ep-oj-ENVI-OJ-2026-12-07-1",
+    "date": "2026-12-14",
+    "what": "TEN-E: ITRE report back on the trilogue negotiations",
+    "kind": "debate",
+    "committee": "ITRE",
+    "doc": "ITRE-OJ-2026-12-14-1",
+    "url": "https://www.europarl.europa.eu/doceo/document/ITRE-OJ-2026-12-14-1_EN.html",
+    "src": "ep-oj-ITRE-OJ-2026-12-14-1",
     "item": 6,
-    "agendaItem": "EU Emissions Trading System and market stability reserve: competitiveness and cost-effective decarbonisation",
+    "agendaItem": "Guidelines for trans-European energy infrastructure, amending Regulations (EU) 2019/942, (EU) 2019/943 and (EU) 2024/1789 and repealing Regulation (EU) 2022/869",
     "time": "19.00",
-    "rapporteur": "Peter Liese",
-    "procedure": "2026/0212(COD)"
-   },
-   {
-    "date": "2026-12-07",
-    "what": "Maritime MRV: ENVI vote on the draft report",
-    "kind": "vote",
-    "committee": "ENVI",
-    "doc": "ENVI-OJ-2026-12-07-1",
-    "url": "https://www.europarl.europa.eu/doceo/document/ENVI-OJ-2026-12-07-1_EN.html",
-    "src": "ep-oj-ENVI-OJ-2026-12-07-1",
-    "item": 7,
-    "agendaItem": "Maritime transport: monitoring, reporting and verification and alignment with revisions of the EU Emissions Trading System",
-    "time": "19.00",
-    "rapporteur": "Peter Liese",
-    "procedure": "2026/0210(COD)",
-    "part": "maritime"
+    "rapporteur": "Tsvetelina Penkova",
+    "procedure": "2025/0399(COD)",
+    "part": "ten-e"
    }
   ],
-  "savings-investments-union": [
+  "industrial-accelerator-act": [
    {
-    "date": "2026-12-07",
-    "what": "ECON vote on opening trilogue negotiations",
+    "date": "2026-12-14",
+    "what": "INTA–ITRE vote on opening trilogue negotiations",
     "kind": "mandate-vote",
-    "committee": "ECON",
-    "doc": "ECON-OJ-2026-12-07-1",
-    "url": "https://www.europarl.europa.eu/doceo/document/ECON-OJ-2026-12-07-1_EN.html",
-    "src": "ep-oj-ECON-OJ-2026-12-07-1",
-    "item": 6,
-    "agendaItem": "Market Integration Supervision Package",
+    "committee": "INTA–ITRE",
+    "doc": "CJ80-OJ-2026-12-14-1",
+    "url": "https://www.europarl.europa.eu/doceo/document/CJ80-OJ-2026-12-14-1_EN.html",
+    "src": "ep-oj-CJ80-OJ-2026-12-14-1",
+    "item": 4,
+    "agendaItem": "Establishing a framework of measures for the acceleration of industrial capacity and decarbonisation in strategic sectors and amending Regulations (EU) 2018/172",
     "time": "19.15",
-    "rapporteur": "Markus Ferber",
-    "procedure": "2025/0381(COD)"
+    "rapporteur": "Anna Cavazzini Christophe Grudler Pierre Jouvet",
+    "procedure": "2026/0068(COD)"
+   }
+  ],
+  "mff-2028-2034": [
+   {
+    "date": "2026-12-14",
+    "what": "Performance: BUDG–CONT vote on opening trilogue negotiations",
+    "kind": "mandate-vote",
+    "committee": "BUDG–CONT",
+    "doc": "CJ13-OJ-2026-12-14-1",
+    "url": "https://www.europarl.europa.eu/doceo/document/CJ13-OJ-2026-12-14-1_EN.html",
+    "src": "ep-oj-CJ13-OJ-2026-12-14-1",
+    "item": 4,
+    "agendaItem": "Establishing a budget expenditure tracking and performance framework and other horizontal rules for the Union programmes and activities",
+    "time": "20.00",
+    "rapporteur": "Jean-Marc Germain Niclas Herbst",
+    "procedure": "2025/0545(COD)",
+    "part": "performance"
+   }
+  ],
+  "public-procurement-act": [
+   {
+    "date": "2027-01-13",
+    "what": "EMPL deadline for amendments to the draft opinion",
+    "kind": "deadline",
+    "committee": "EMPL",
+    "doc": "EMPL-PA-798505",
+    "url": "https://www.europarl.europa.eu/doceo/document/EMPL-PA-798505_EN.html",
+    "src": "ep-draft-EMPL-PA-798505",
+    "rapporteur": "Kim Van Sparrentak",
+    "procedure": "2026/0265(COD)"
    }
   ],
   "tech-sovereignty-package": [
-   {
-    "date": "2026-12-07",
-    "what": "Chips Act 2.0: JURI vote on its opinion",
-    "kind": "opinion-vote",
-    "committee": "JURI",
-    "doc": "JURI-OJ-2026-12-07-1",
-    "url": "https://www.europarl.europa.eu/doceo/document/JURI-OJ-2026-12-07-1_EN.html",
-    "src": "ep-oj-JURI-OJ-2026-12-07-1",
-    "item": 14,
-    "agendaItem": "Chips Act 2.0",
-    "time": "17.15",
-    "procedure": "2026/0139(COD)",
-    "part": "chips-act-2"
-   },
-   {
-    "date": "2026-12-07",
-    "what": "CADA: LIBE considers the draft opinion",
-    "kind": "consideration",
-    "committee": "LIBE",
-    "doc": "LIBE-OJ-2026-12-07-1",
-    "url": "https://www.europarl.europa.eu/doceo/document/LIBE-OJ-2026-12-07-1_EN.html",
-    "src": "ep-oj-LIBE-OJ-2026-12-07-1",
-    "item": 9,
-    "agendaItem": "Cloud and AI Development Act",
-    "time": "17.45",
-    "procedure": "2026/0138(COD)",
-    "part": "cada"
-   },
    {
     "date": "2026-12-10",
     "what": "CADA: JURI vote on its opinion",

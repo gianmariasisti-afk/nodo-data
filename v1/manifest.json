@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-10T06:37:34Z",
+ "generated": "2026-12-10T06:38:47Z",
  "files": {
   "meps": {
    "path": "meps.json",
@@ -89,8 +89,8 @@
   "committeeSteps": {
    "path": "committee-steps.json",
    "description": "Dated committee steps ahead on nodo's files, from the committees' draft agendas and draft reports",
-   "bytes": 7564,
-   "sha256": "c066d0521ed5fc3d29483678dcb26c541973241ffff7428d3459bd494337a761"
+   "bytes": 6772,
+   "sha256": "3abea7ee925f6d5f6950729b296dfa798ff93ad7bb9d13189f2171e30a292b64"
   },
   "offices": {
    "path": "offices.json",

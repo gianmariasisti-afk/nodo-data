@@ -1,17 +1,19 @@
 {
- "run": "2026-12-07T06:39:16Z",
+ "run": "2026-12-10T06:38:47Z",
  "changed": true,
- "fetched": "2026-12-07",
- "agendas": 20,
- "drafts": 29,
+ "fetched": "2026-12-10",
+ "agendas": 16,
+ "drafts": 26,
  "files": {
   "cybersecurity-act-2": 1,
-  "savings-investments-union": 1,
-  "environmental-omnibus": 2,
-  "ets-review": 3,
+  "mff-2028-2034": 1,
+  "industrial-accelerator-act": 1,
   "biotech-act": 1,
-  "tech-sovereignty-package": 6
+  "grids-package": 2,
+  "business-wallets": 1,
+  "tech-sovereignty-package": 4,
+  "public-procurement-act": 1
  },
- "steps": 14,
+ "steps": 12,
  "errors": []
 }
