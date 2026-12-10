@@ -2,7 +2,8 @@ name: Update MEP directory
 
 # Refreshes v1/meps.json from the EP Open Data Portal (scripts/build-meps.mjs).
 # Seat, party and contact changes go straight to main. Arrivals, departures and group changes go to the
-# rolling branch review/meps with one open issue; merging that branch accepts them.
+# rolling branch review/meps with one open issue and a pull request; merging accepts them. Since 10 Dec 2026 a change
+# an earlier day's run already saw goes live by itself (two-run rule in scripts/build-meps.mjs).
 
 on:
   workflow_dispatch:
@@ -44,7 +45,7 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           rm -rf "$RUNNER_TEMP/out"; mkdir -p "$RUNNER_TEMP/out"
           cp v1/meps.json "$RUNNER_TEMP/out/meps.json" 2>/dev/null || true
-          for f in meps-report.json meps-structural.json meps-proposed.json; do [ -f "data-cache/$f" ] && cp "data-cache/$f" "$RUNNER_TEMP/out/$f"; done
+          for f in meps-report.json meps-structural.json meps-proposed.json meps-pending.json; do [ -f "data-cache/$f" ] && cp "data-cache/$f" "$RUNNER_TEMP/out/$f"; done
           node -e 'const f=require("fs");let m={};try{m=JSON.parse(f.readFileSync("v1/manifest.json","utf8"))}catch{};f.writeFileSync(process.env.RUNNER_TEMP+"/out/entry.json",JSON.stringify((m.files&&m.files.meps)||null))'
           for i in 1 2 3 4; do
             git fetch -q origin main
@@ -58,6 +59,7 @@ jobs:
               [ -f "$RUNNER_TEMP/out/meps-structural.json" ] && cp "$RUNNER_TEMP/out/meps-structural.json" data-cache/
             fi
             cp "$RUNNER_TEMP/out/meps-report.json" data-cache/ 2>/dev/null || true
+            [ -z "$REPORT_ONLY" ] && cp "$RUNNER_TEMP/out/meps-pending.json" data-cache/ 2>/dev/null || true
             # Light copies without inline photos, and the portraits as files (the preview loads these first).
             node scripts/split-portraits.mjs
             node scripts/validate-data.mjs 2>&1 | tee -a build.log; [ "${PIPESTATUS[0]}" -eq 0 ] || { echo "Validation failed: nothing pushed"; exit 1; }
@@ -96,7 +98,7 @@ jobs:
               :c.type==="group"?`- **Group change:** ${c.name}: ${c.from} → ${c.to}`
               :c.type==="all-committees-gone"?`- **All committee seats gone:** ${c.name} (was ${c.from.join(", ")}). Check before accepting.`
               :c.type==="mass-change"?`- **${c.count} records changed at once**, held for review (committee reshuffle?)`:`- ${c.type}: ${c.name||""}`;
-            console.log(`Checked ${s.at} against the Parliament’s open data. Seat, party and contact changes are already live.\n\nThese wait for your decision:\n\n${s.changes.map(line).join("\n")}\n\nMerge branch \`review/meps\` to accept them (it is rebuilt from main on every run).`);
+            console.log(`Checked ${s.at} against the Parliament’s open data. Seat, party and contact changes are already live.\n\nThese are new today. Each goes live by itself if the next weekday run sees it again (two-run rule); merge now to accept them today. To stop one, ask Claude before the next run.\n\n${s.changes.map(line).join("\n")}\n\nMass changes and more than 10 confirmed at once always wait for your merge.`);
           ' > issue.md
           if [ -n "$N" ]; then gh issue edit "$N" --body-file issue.md; else N=$(gh issue create --title "$T" --label meps --label structural --body-file issue.md | grep -o '[0-9]*$'); fi
           # A pull request from the review branch: the GitHub app merges it with one tap, and merging closes the issue.

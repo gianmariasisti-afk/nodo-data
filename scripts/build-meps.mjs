@@ -8,6 +8,9 @@
      mandate ended; an MEP missing from show-current but still sitting is kept and noted in report.notListed), a change of political group, or a member losing every
      committee seat at once. They go to data-cache/meps-structural.json, with the full proposal in data-cache/meps-proposed.json,
      for the workflow to put on a review branch.
+   - two-run rule (approved by Gianmaria, 10 Dec 2026): an arrival, departure, group change or loss of every committee seat
+     goes live without review when the run of an earlier day already saw the same change (data-cache/meps-pending.json keeps
+     what each run saw first). A mass change, or more than CONFIRM_LIMIT changes confirmed at once, still waits for review.
    data-cache/meps-report.json records what the run checked, so the health status knows the directory was verified today.
    Photos, `hi` and socials of existing MEPs are never touched. A new MEP arrives without a photo (the EP photo server blocks
    runners); a session with a browser adds it.
@@ -28,6 +31,7 @@ const REPORT_ONLY = process.env.REPORT_ONLY === "1";
 const MEPS_JSON = process.env.MEPS_JSON || path.join(ROOT, "v1", "meps.json");
 const CACHE = process.env.OUT_DIR || path.join(ROOT, "data-cache");
 const MANIFEST = path.join(path.dirname(MEPS_JSON), "manifest.json");
+export const CONFIRM_LIMIT = 10;
 
 /* Kept although the API does not list them, by decision. */
 export const NOT_IN_API = {
@@ -159,6 +163,22 @@ export function compare(prev, cur, detail, st) {
   return { next, proposed, auto, structural };
 }
 
+/* Two-run rule. key() names a change precisely, so a different group the next day counts as a new change.
+   Returns the changes seen on an earlier day (confirmed), the rest (waiting), and the ledger to keep for the next run. */
+export const changeKey = (c) => c.type === "group" ? `group:${c.id}:${c.to}` : `${c.type}:${c.id}`;
+export function confirmTwice(changes, ledger, day, limit = CONFIRM_LIMIT) {
+  const seen = (ledger && ledger.seen) || {}, next = {}, confirmed = [], waiting = [];
+  for (const c of changes) {
+    if (c.type === "mass-change") { waiting.push(c); continue; }
+    const k = changeKey(c), first = seen[k] && seen[k] < day ? seen[k] : null;
+    next[k] = seen[k] || day;
+    (first ? confirmed : waiting).push(first ? { ...c, firstSeen: first } : c);
+  }
+  if (confirmed.length > limit || changes.some((c) => c.type === "mass-change")) return { confirmed: [], waiting: changes, ledger: { day, seen: next }, held: confirmed.length };
+  for (const c of confirmed) delete next[changeKey(c)];
+  return { confirmed, waiting, ledger: { day, seen: next }, held: 0 };
+}
+
 /* ---------- run ---------- */
 async function main() {
   const file = await readJson(MEPS_JSON, null);
@@ -225,15 +245,27 @@ async function main() {
      list instead of landing at the end (27 Oct 2026). The app sorts the same way. */
   const order = file.meps.map((m) => String(m.id));
   const build = (map, withNew) => { const ids = [...order.filter((id) => map.has(id)), ...(withNew ? [...map.keys()].filter((id) => !byId.has(id)) : [])]; const meps = ids.map((id) => map.get(id)).sort(byName); return { ...file, generated: new Date().toISOString(), count: meps.length, meps }; };
-  const next = build(nextById, false);
-  const changed = JSON.stringify(next.meps) !== JSON.stringify(file.meps);
-  report.summary = { auto: report.auto.length, structural: report.structural.length, failed: failures, notListed: (report.notListed || []).length, changed };
+  /* Two-run rule: changes an earlier run already saw go live now. */
+  const pendingFile = path.join(CACHE, "meps-pending.json");
+  const two = confirmTwice(report.structural, await readJson(pendingFile, null), day);
+  for (const c of two.confirmed) {
+    if (c.type === "arrived") nextById.set(c.id, proposedById.get(c.id));
+    else if (c.type === "left") { nextById.delete(c.id); proposedById.delete(c.id); }
+    else if (c.type === "group") nextById.set(c.id, { ...nextById.get(c.id), group: c.to });
+    else if (c.type === "all-committees-gone") nextById.set(c.id, { ...nextById.get(c.id), committees: proposedById.get(c.id).committees });
+  }
+  report.confirmed = two.confirmed; report.structural = two.waiting;
+  if (two.held) report.confirmHeld = `${two.held} changes confirmed at once (limit ${CONFIRM_LIMIT}): all held for review`;
+  const next2 = build(nextById, true);
+  const changed2 = JSON.stringify(next2.meps) !== JSON.stringify(file.meps);
+  report.summary = { auto: report.auto.length, confirmed: two.confirmed.length, structural: report.structural.length, failed: failures, notListed: (report.notListed || []).length, changed: changed2 };
   report.auto = report.auto.slice(0, 120);
   await fs.mkdir(CACHE, { recursive: true });
   await fs.writeFile(path.join(CACHE, "meps-report.json"), JSON.stringify(report, null, 1) + "\n");
   if (!REPORT_ONLY) {
-    if (changed && autoCount <= 150) {
-      const buf = Buffer.from(JSON.stringify(next));
+    await fs.writeFile(pendingFile, JSON.stringify(two.ledger, null, 1) + "\n");
+    if (changed2 && autoCount <= 150) {
+      const buf = Buffer.from(JSON.stringify(next2));
       await fs.writeFile(MEPS_JSON, buf);
       const man = await readJson(MANIFEST, null);
       if (man && man.files && man.files.meps) { man.files.meps = { ...man.files.meps, bytes: buf.length, sha256: sha(buf) }; man.generated = new Date().toISOString(); await fs.writeFile(MANIFEST, JSON.stringify(man, null, 1) + "\n"); }
@@ -246,7 +278,7 @@ async function main() {
       await fs.writeFile(proposedFile, JSON.stringify(build(proposedById, true)));
     } else { await fs.rm(structuralFile, { force: true }); await fs.rm(proposedFile, { force: true }); }
   }
-  console.log(JSON.stringify({ api: current.length, nodo: file.meps.length, ...report.summary, structural: report.structural.map((s) => `${s.type} ${s.name || ""}`) }, null, 1));
+  console.log(JSON.stringify({ api: current.length, nodo: file.meps.length, ...report.summary, confirmed: two.confirmed.map((s) => `${s.type} ${s.name || ""} (first seen ${s.firstSeen})`), structural: report.structural.map((s) => `${s.type} ${s.name || ""}`) }, null, 1));
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main().catch((e) => { console.error(e.message || e); process.exit(1); });

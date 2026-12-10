@@ -99,3 +99,38 @@ test('a departure needs an ended mandate in the MEP\'s own record', async () => 
   assert.equal(stillSitting({ hasMembership: [old] }, DAYX), false, 'only an earlier term: not sitting');
   assert.equal(stillSitting(undefined, DAYX), null, 'unreadable record: no decision');
 });
+
+test('two-run rule: a change seen on an earlier day goes live, a new one waits', async () => {
+  const { confirmTwice, changeKey } = await import('../../scripts/build-meps.mjs');
+  const g = { type: 'group', id: '1', name: 'A', from: 'NI', to: 'ESN' }, l = { type: 'left', id: '2', name: 'B' };
+  const day1 = confirmTwice([g, l], null, '2026-12-09');
+  assert.equal(day1.confirmed.length, 0);
+  assert.equal(day1.waiting.length, 2);
+  const day2 = confirmTwice([g, l], day1.ledger, '2026-12-10');
+  assert.deepEqual(day2.confirmed.map((c) => c.id), ['1', '2']);
+  assert.equal(day2.confirmed[0].firstSeen, '2026-12-09');
+  assert.equal(day2.waiting.length, 0);
+  assert.deepEqual(day2.ledger.seen, {});
+  // a second run the same day confirms nothing
+  assert.equal(confirmTwice([g], day1.ledger, '2026-12-09').confirmed.length, 0);
+  // a different group the next day is a new change
+  const other = confirmTwice([{ ...g, to: 'PfE' }], day1.ledger, '2026-12-10');
+  assert.equal(other.confirmed.length, 0);
+  assert.ok(other.ledger.seen[changeKey({ ...g, to: 'PfE' })]);
+  // a change that disappears drops out of the ledger
+  assert.equal(Object.keys(confirmTwice([], day1.ledger, '2026-12-10').ledger.seen).length, 0);
+});
+
+test('two-run rule: mass changes and large batches still wait for review', async () => {
+  const { confirmTwice } = await import('../../scripts/build-meps.mjs');
+  const many = Array.from({ length: 12 }, (_, i) => ({ type: 'left', id: String(i) }));
+  const d1 = confirmTwice(many, null, '2026-12-09');
+  const d2 = confirmTwice(many, d1.ledger, '2026-12-10', 10);
+  assert.equal(d2.confirmed.length, 0);
+  assert.equal(d2.waiting.length, 12);
+  assert.equal(d2.held, 12);
+  assert.equal(Object.keys(d2.ledger.seen).length, 12);
+  const mass = [{ type: 'mass-change', count: 200 }, { type: 'left', id: '1' }];
+  const m2 = confirmTwice(mass, confirmTwice(mass, null, '2026-12-09').ledger, '2026-12-10');
+  assert.equal(m2.confirmed.length, 0);
+});

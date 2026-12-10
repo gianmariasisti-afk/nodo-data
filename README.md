@@ -132,6 +132,7 @@ The Action "Update MEP directory" (`.github/workflows/meps.yml`, `scripts/build-
 
 - Committee and delegation seats and roles, national party, email, homepage and names go straight to main.
 - An MEP arriving or leaving, a change of political group, a member losing every committee seat at once, or more than 150 changed records in one run (a reshuffle) wait for review on the rolling branch `review/meps`, with one open issue labelled `meps`. Merging the branch accepts them; the branch and issue are rebuilt on every run and closed when nothing waits.
+- Two-run rule (10 Dec 2026): an arrival, departure, group change or loss of every committee seat goes live without review when an earlier day's run already saw the same change. `data-cache/meps-pending.json` keeps the day each change was first seen. Mass changes, and more than 10 changes confirmed in one run, still wait for review. The review branch also opens a pull request, which the GitHub app can merge.
 - Photos, `hi` and socials of existing MEPs are never touched. A new MEP arrives without a photo, because the EP photo server blocks GitHub runners; a session with a browser adds it.
 - `NOT_IN_API` in the script keeps records the API does not list by decision (Antoni Comín i Oliveres).
 - `data-cache/meps-report.json` records each check. Tests: `node --test tests/meps/meps.test.mjs`.
