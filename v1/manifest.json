@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-10T05:27:31.471Z",
+ "generated": "2026-12-10T06:37:34Z",
  "files": {
   "meps": {
    "path": "meps.json",
@@ -53,8 +53,8 @@
   "minutes": {
    "path": "minutes.json",
    "description": "Who spoke on nodo's files in Parliament committee meetings, from the committees' minutes",
-   "bytes": 62871,
-   "sha256": "5d71c9823d0957a5a1695b696d1eee7ae90918fbd373c922f15e5e11732d713e"
+   "bytes": 69239,
+   "sha256": "87263528204c9c0b43f79994a2ef785e3aca59b5155a64ffecc6b9d64bd919b8"
   },
   "press": {
    "path": "press.json",
