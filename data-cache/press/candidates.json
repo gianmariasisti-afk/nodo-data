@@ -1,7 +1,114 @@
 {
- "generated": "2026-12-10T05:23:15.439Z",
+ "generated": "2026-12-11T05:23:15.230Z",
  "windowDays": 30,
  "items": [
+  {
+   "title": "INTERVIEW: Key lawmaker’s telecom plan risks two-tier market, says MEP",
+   "url": "https://www.rapporteur.com/news/interview-key-lawmakers-telecom-plan-risks-two-tier-market-says-mep/",
+   "date": "2026-12-11",
+   "summary": "ECR’s shadow rapporteur for the Digital Networks Act says 5G rollouts must precede roaming reform",
+   "feed": "euractiv",
+   "source": "Euractiv",
+   "inst": "press",
+   "kind": "press",
+   "files": [
+    "digital-networks-act"
+   ],
+   "people": [],
+   "seen": "2026-12-11"
+  },
+  {
+   "title": "Military mobility rapporteur confident €16bn budget will hold in MFF",
+   "url": "https://www.rapporteur.com/news/military-mobility-rapporteur-confident-e16bn-budget-will-hold-in-mff/",
+   "date": "2026-12-11",
+   "summary": "The funding is earmarked under the Connecting Europe Facility",
+   "feed": "euractiv",
+   "source": "Euractiv",
+   "inst": "press",
+   "kind": "press",
+   "files": [
+    "mff-2028-2034",
+    "cef-2028-2034",
+    "military-mobility"
+   ],
+   "people": [],
+   "seen": "2026-12-11"
+  },
+  {
+   "title": "EU clinches ‘historic’ digital euro deal",
+   "url": "https://www.rapporteur.com/news/eu-clinches-historic-digital-euro-deal/",
+   "date": "2026-12-10",
+   "summary": "Digital currency would help reduce EU’s reliance on US payment infrastructure",
+   "feed": "euractiv",
+   "source": "Euractiv",
+   "inst": "press",
+   "kind": "press",
+   "files": [
+    "digital-euro"
+   ],
+   "people": [],
+   "seen": "2026-12-11"
+  },
+  {
+   "title": "EU negotiators agree on emergency mechanism for military mobility",
+   "url": "https://www.rapporteur.com/news/eu-negotiators-agree-on-emergency-mechanism-for-military-mobility/",
+   "date": "2026-12-10",
+   "summary": "The goal is to move military convoys quickly across the continent",
+   "feed": "euractiv",
+   "source": "Euractiv",
+   "inst": "press",
+   "kind": "press",
+   "files": [
+    "military-mobility"
+   ],
+   "people": [],
+   "seen": "2026-12-11"
+  },
+  {
+   "title": "Sánchez saves Christmas",
+   "url": "https://www.rapporteur.com/news/sanchez-saves-christmas/",
+   "date": "2026-12-10",
+   "summary": "Also, in tonight’s edition: Digital euro, neighbourly spats and Russian oil",
+   "feed": "euractiv",
+   "source": "Euractiv",
+   "inst": "press",
+   "kind": "press",
+   "files": [
+    "digital-euro"
+   ],
+   "people": [],
+   "seen": "2026-12-11"
+  },
+  {
+   "title": "Commission welcomes political agreement laying foundation for a digital euro while safeguarding the use of cash",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2481",
+   "date": "2026-12-09",
+   "summary": "European Commission Press release Brussels, 10 Dec 2026 The European Commission welcomes the political agreement reached today by the European Parliament and the Council on the establishment of a framework for a digital euro and on the legal tender of cash. These two legislative initiatives will strengthen the euro, Europe's single currency.",
+   "feed": "ec-presscorner",
+   "source": "Commission press release",
+   "inst": "commission",
+   "kind": "institutional",
+   "files": [
+    "digital-euro"
+   ],
+   "people": [],
+   "seen": "2026-12-11"
+  },
+  {
+   "title": "Landmark agreement on military mobility boosts EU defence readiness *",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2726",
+   "date": "2026-12-09",
+   "summary": "European Commission Press release Brussels, 10 Dec 2026 Europe's ability to deter aggression and respond to crises depends on timely and credible preparedness. The Commission welcomes today's political agreement by the European Parliament and the Council on the Military Mobility Regulation.",
+   "feed": "ec-presscorner",
+   "source": "Commission press release",
+   "inst": "commission",
+   "kind": "institutional",
+   "files": [
+    "military-mobility"
+   ],
+   "people": [],
+   "seen": "2026-12-11"
+  },
   {
    "title": "Belgium’s medicines chief wants new law to help implement EU pharma package [Partner Content]",
    "url": "https://www.rapporteur.com/interview/belgiums-medicines-chief-wants-new-law-to-help-implement-eu-pharma-package/",
@@ -21,7 +128,7 @@
    "title": "FIREPOWER: Military mobility deal in sight?",
    "url": "https://www.rapporteur.com/news/firepower-military-mobility-deal-in-sight/",
    "date": "2026-12-09",
-   "summary": "In today's edition: Also, Danish drones, UK procurement, Romanian air",
+   "summary": "In today's edition: Danish drones, UK procurement, Romanian air",
    "feed": "euractiv",
    "source": "Euractiv",
    "inst": "press",
