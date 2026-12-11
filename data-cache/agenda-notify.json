@@ -1,20 +1,15 @@
 {
- "latest": [],
+ "latest": [
+  {
+   "session": "2026-12-14",
+   "place": "SXB",
+   "stage": "final-draft",
+   "link": "https://www.europarl.europa.eu/plenary/en/agendas.html",
+   "at": "2026-12-11T17:17:27.594Z",
+   "items": 70
+  }
+ ],
  "log": [
-  {
-   "session": "2026-10-05",
-   "stage": "updated",
-   "link": "https://www.europarl.europa.eu/plenary/en/agendas.html",
-   "at": "2026-10-05T18:29:18.381Z",
-   "items": 56
-  },
-  {
-   "session": "2026-10-19",
-   "stage": "draft",
-   "link": "https://www.europarl.europa.eu/plenary/en/agendas.html",
-   "at": "2026-10-08T19:17:55.481Z",
-   "items": 11
-  },
   {
    "session": "2026-10-19",
    "place": "SXB",
@@ -94,6 +89,14 @@
    "link": "https://www.europarl.europa.eu/plenary/en/agendas.html",
    "at": "2026-11-26T13:18:38.421Z",
    "items": 11
+  },
+  {
+   "session": "2026-12-14",
+   "place": "SXB",
+   "stage": "final-draft",
+   "link": "https://www.europarl.europa.eu/plenary/en/agendas.html",
+   "at": "2026-12-11T17:17:27.594Z",
+   "items": 70
   }
  ]
 }

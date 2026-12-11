@@ -1,32 +1,31 @@
 {
- "run": "2026-12-11T13:17:51.025Z",
+ "run": "2026-12-11T17:17:22.312Z",
  "sessions": {
   "2026-12-14": {
    "days": {
     "2026-12-14": {
      "status": 200,
-     "activities": 4
+     "activities": 9
     },
     "2026-12-15": {
      "status": 200,
-     "activities": 30
+     "activities": 37
     },
     "2026-12-16": {
      "status": 200,
-     "activities": 18
+     "activities": 32
     },
     "2026-12-17": {
      "status": 200,
-     "activities": 13
+     "activities": 18
     }
    },
    "types": {
-    "def/ep-activities/MEETING_PART": 12,
-    "def/ep-activities/PLENARY_DEBATE": 20,
-    "def/ep-activities/PLENARY_VOTE": 33
+    "def/ep-activities/MEETING_PART": 27,
+    "def/ep-activities/PLENARY_DEBATE": 31,
+    "def/ep-activities/PLENARY_VOTE": 38
    },
-   "items": 55,
-   "unchanged": true
+   "items": 70
   }
  }
 }
