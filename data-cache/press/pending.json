@@ -13,7 +13,9 @@
    "people": [],
    "stage": false,
    "paywall": true
-  }
+  },
+  "missed": 1,
+  "lastMissed": "2026-12-11"
  },
  {
   "id": "7908a0cf8f",
@@ -29,7 +31,9 @@
    "people": [],
    "stage": false,
    "paywall": true
-  }
+  },
+  "missed": 1,
+  "lastMissed": "2026-12-11"
  },
  {
   "id": "66458405a2",
@@ -45,7 +49,9 @@
    "people": [],
    "stage": false,
    "paywall": true
-  }
+  },
+  "missed": 1,
+  "lastMissed": "2026-12-11"
  },
  {
   "id": "a408646ed0",
@@ -61,7 +67,9 @@
    "people": [],
    "stage": false,
    "paywall": true
-  }
+  },
+  "missed": 1,
+  "lastMissed": "2026-12-11"
  },
  {
   "id": "20b853872f",
@@ -77,7 +85,9 @@
    "people": [],
    "stage": false,
    "paywall": true
-  }
+  },
+  "missed": 1,
+  "lastMissed": "2026-12-11"
  },
  {
   "id": "09bdea68ef",
@@ -93,6 +103,72 @@
    "people": [],
    "stage": false,
    "paywall": true
+  },
+  "missed": 1,
+  "lastMissed": "2026-12-11"
+ },
+ {
+  "id": "4be25c3e6f",
+  "firstSeen": "2026-12-11",
+  "item": {
+   "file": "digital-euro",
+   "date": "2026-12-09",
+   "source": "Commission press release",
+   "inst": "commission",
+   "kind": "institutional",
+   "text": "The Commission welcomed the political agreement between Parliament and Council on the digital euro, which also safeguards the use of cash.",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2481",
+   "people": [],
+   "stage": true,
+   "paywall": false
+  }
+ },
+ {
+  "id": "19c3867268",
+  "firstSeen": "2026-12-11",
+  "item": {
+   "file": "military-mobility",
+   "date": "2026-12-09",
+   "source": "Commission press release",
+   "inst": "commission",
+   "kind": "institutional",
+   "text": "The Commission welcomed an agreement between Parliament and Council on the military mobility package.",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2726",
+   "people": [],
+   "stage": true,
+   "paywall": false
+  }
+ },
+ {
+  "id": "f30c327ff7",
+  "firstSeen": "2026-12-11",
+  "item": {
+   "file": "organic-regulation",
+   "date": "2026-12-10",
+   "source": "Council press release",
+   "inst": "council",
+   "kind": "institutional",
+   "text": "The Council adopted the updated organic farming rules, which simplify requirements for EU producers.",
+   "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/organic-farming-council-adopts-updated-rules-to-simplify-requirements-and-support-eu-producers/",
+   "people": [],
+   "stage": true,
+   "paywall": false
+  }
+ },
+ {
+  "id": "941555ef55",
+  "firstSeen": "2026-12-11",
+  "item": {
+   "file": "business-wallets",
+   "date": "2026-12-11",
+   "source": "Council press release",
+   "inst": "council",
+   "kind": "institutional",
+   "text": "Council and Parliament negotiators reached a deal on the European Business Wallets, digital tools to simplify interactions with public authorities.",
+   "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
+   "people": [],
+   "stage": true,
+   "paywall": false
   }
  }
 ]
