@@ -1,57 +1,55 @@
 {
-  "generatedAt": "2026-12-10T00:00:00Z",
+  "generatedAt": "2026-12-11T00:00:00Z",
   "events": [
     {
-      "id": "digital-networks-act:next:2026-12-10:61753e",
-      "fileId": "digital-networks-act",
-      "date": "2026-12-10",
+      "id": "mff-2028-2034:next:2026-12-11:88d30e",
+      "fileId": "mff-2028-2034",
+      "date": "2026-12-11",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "Telecoms working party (attachés): second Presidency compromise text on Part IV, radio spectrum and numbering (ST 16669/26)",
+      "title": "António Costa presents a revised negotiating box (reported by Agence Europe)",
       "push": true,
-      "pushOn": "2026-12-10"
+      "pushOn": "2026-12-11"
     },
     {
-      "id": "tech-sovereignty-package:ep:amendments:2026-12-07",
-      "fileId": "tech-sovereignty-package",
-      "date": "2026-12-07",
+      "id": "military-mobility:ep:2025-0847-MEET-TRI1-2026-12-09",
+      "fileId": "military-mobility",
+      "date": "2026-12-09",
       "source": "ep",
-      "proc": "2026-0139",
-      "part": "chips-act-2",
+      "proc": "2025-0847",
       "kind": "milestone",
-      "title": "Chips Act 2.0: amendments tabled in committee",
-      "count": 3,
+      "title": "Trilogue",
       "push": true
     },
     {
-      "id": "biotech-act:next:2026-12-10:377d4a",
-      "fileId": "biotech-act",
-      "date": "2026-12-10",
+      "id": "cap-2028-2034:next:2026-12-11:89db13",
+      "fileId": "cap-2028-2034",
+      "date": "2026-12-11",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "Working Party on Pharmaceuticals and Medical Devices: Presidency update on negotiations and exchange of views on Parliament's position on the directive (doc 16619/26)",
+      "title": "Council agricultural attachés: Presidency presentation and exchange of views on the CAP regulation (doc 16610/26)",
       "push": true,
-      "pushOn": "2026-12-10"
+      "pushOn": "2026-12-11"
     },
     {
-      "id": "era-act:next:2026-12-10:5033b5",
-      "fileId": "era-act",
-      "date": "2026-12-10",
+      "id": "ets-review:next:2026-12-11:a41f18",
+      "fileId": "ets-review",
+      "date": "2026-12-11",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "Research Working Party: Commission presentation of the ERA Act and the revision of the students and researchers directive (doc 16804/26)",
+      "title": "Environment Council: general approach on the ETS directive and the maritime MRV regulation (doc 16375/26)",
       "push": true,
-      "pushOn": "2026-12-10"
+      "pushOn": "2026-12-11"
     },
     {
-      "id": "savings-investments-union:next:2026-12-10:16172e",
-      "fileId": "savings-investments-union",
-      "date": "2026-12-10",
+      "id": "ets-review:next:2026-12-11:a44f25",
+      "fileId": "ets-review",
+      "date": "2026-12-11",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "Council financial services attachés: market integration and supervision package (master regulation ST 16345/25 and master directive)",
+      "title": "Deadline for plenary amendments to both Liese reports (12:00)",
       "push": true,
-      "pushOn": "2026-12-10"
+      "pushOn": "2026-12-11"
     }
   ]
 }

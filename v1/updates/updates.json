@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T00:00:00Z",
+  "generatedAt": "2026-12-11T00:00:00Z",
   "events": [
     {
       "id": "ai-act-implementation:next:2027-12-02:95a2f0",
@@ -22,16 +22,6 @@
       "pushOn": "2027-03-08"
     },
     {
-      "id": "grids-package:next:2027-02-15:09b9c6",
-      "fileId": "grids-package",
-      "date": "2027-02-15",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Permitting: plenary vote on the provisional agreement (indicative date in the Observatory)",
-      "push": true,
-      "pushOn": "2027-02-15"
-    },
-    {
       "id": "cap-2028-2034:next:2027-01-27:7e2fa2",
       "fileId": "cap-2028-2034",
       "date": "2027-01-27",
@@ -52,6 +42,16 @@
       "pushOn": "2027-01-18"
     },
     {
+      "id": "grids-package:next:2027-01-18:09b9c6",
+      "fileId": "grids-package",
+      "date": "2027-01-18",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Permitting: plenary vote on the provisional agreement (indicative date in the Observatory)",
+      "push": true,
+      "pushOn": "2027-01-18"
+    },
+    {
       "id": "mff-2028-2034:next:2026-12-17:6d6556",
       "fileId": "mff-2028-2034",
       "date": "2026-12-17",
@@ -60,6 +60,96 @@
       "title": "European Council, 17–18 December: leaders return to the MFF",
       "push": true,
       "pushOn": "2026-12-17"
+    },
+    {
+      "id": "environmental-omnibus:next:2026-12-16:db8b90",
+      "fileId": "environmental-omnibus",
+      "date": "2026-12-16",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Extended producer responsibility for packaging: plenary vote on the provisional agreement (draft agenda)",
+      "push": true,
+      "pushOn": "2026-12-16"
+    },
+    {
+      "id": "industrial-accelerator-act:next:2026-12-16:63d4af",
+      "fileId": "industrial-accelerator-act",
+      "date": "2026-12-16",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Coreper: second attempt at a Council negotiating mandate (reported by Agence Europe)",
+      "push": true,
+      "pushOn": "2026-12-16"
+    },
+    {
+      "id": "medical-devices:next:2026-12-16:7e9858",
+      "fileId": "medical-devices",
+      "date": "2026-12-16",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Plenary vote on the SANT report (draft agenda)",
+      "push": true,
+      "pushOn": "2026-12-16"
+    },
+    {
+      "id": "co2-cars:next:2026-12-15:16a21a",
+      "fileId": "co2-cars",
+      "date": "2026-12-15",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Plenary vote on the clean corporate vehicles report (A10-0316/2026) (draft agenda)",
+      "push": true,
+      "pushOn": "2026-12-15"
+    },
+    {
+      "id": "co2-cars:next:2026-12-15:f3c965",
+      "fileId": "co2-cars",
+      "date": "2026-12-15",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Plenary vote on the cars and vans report (A10-0315/2026), after a joint debate on the automotive package (draft agenda)",
+      "push": true,
+      "pushOn": "2026-12-15"
+    },
+    {
+      "id": "digital-networks-act:next:2026-12-15:e431d1",
+      "fileId": "digital-networks-act",
+      "date": "2026-12-15",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Telecoms working party (attachés): second Presidency compromise on Part IV, radio spectrum and numbering, continued with Articles 36–45 (ST 16669/26)",
+      "push": true,
+      "pushOn": "2026-12-15"
+    },
+    {
+      "id": "environmental-omnibus:next:2026-12-15:d4b3ca",
+      "fileId": "environmental-omnibus",
+      "date": "2026-12-15",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Environmental directive: plenary vote on the ENVI report (A10-0329/2026) (draft agenda)",
+      "push": true,
+      "pushOn": "2026-12-15"
+    },
+    {
+      "id": "environmental-omnibus:next:2026-12-15:fa9748",
+      "fileId": "environmental-omnibus",
+      "date": "2026-12-15",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Batteries: plenary vote on the ENVI report (A10-0327/2026) (draft agenda)",
+      "push": true,
+      "pushOn": "2026-12-15"
+    },
+    {
+      "id": "ets-review:next:2026-12-15:b21287",
+      "fileId": "ets-review",
+      "date": "2026-12-15",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Plenary vote on the provisional agreement on 2026–2030 heat and fuel benchmarks (A10-0276/2026)",
+      "push": true,
+      "pushOn": "2026-12-15"
     },
     {
       "id": "ets-review:next:2026-12-15:d0e5df",
@@ -72,42 +162,32 @@
       "pushOn": "2026-12-15"
     },
     {
-      "id": "co2-cars:next:2026-12-14:43a63c",
-      "fileId": "co2-cars",
+      "id": "mff-2028-2034:next:2026-12-15:a89a79",
+      "fileId": "mff-2028-2034",
+      "date": "2026-12-15",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "AHWP MFF (European Competitiveness Fund): preparing interinstitutional engagement on ECF Chapters IV, V and VI",
+      "push": true,
+      "pushOn": "2026-12-15"
+    },
+    {
+      "id": "cybersecurity-act-2:next:2026-12-14:bc1796",
+      "fileId": "cybersecurity-act-2",
       "date": "2026-12-14",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "Plenary vote (indicative date in the Observatory)",
+      "title": "Horizontal Working Party on Cyber Issues: Presidency progress note on the Cybersecurity Act 2 (doc 16452/26)",
       "push": true,
       "pushOn": "2026-12-14"
     },
     {
-      "id": "environmental-omnibus:next:2026-12-14:9c2c74",
-      "fileId": "environmental-omnibus",
+      "id": "tech-sovereignty-package:next:2026-12-14:109ad9",
+      "fileId": "tech-sovereignty-package",
       "date": "2026-12-14",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "Environmental directive: plenary vote (indicative date in the Observatory)",
-      "push": true,
-      "pushOn": "2026-12-14"
-    },
-    {
-      "id": "environmental-omnibus:next:2026-12-14:d6dd41",
-      "fileId": "environmental-omnibus",
-      "date": "2026-12-14",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Batteries: plenary vote (indicative date in the Observatory)",
-      "push": true,
-      "pushOn": "2026-12-14"
-    },
-    {
-      "id": "medical-devices:next:2026-12-14:bd7b11",
-      "fileId": "medical-devices",
-      "date": "2026-12-14",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Plenary vote on the SANT report (14–17 December session, draft agenda)",
+      "title": "Industry working party: Presidency compromise text on the Chips Act 2.0 (doc 16380/26)",
       "push": true,
       "pushOn": "2026-12-14"
     },
@@ -142,6 +222,16 @@
       "pushOn": "2026-12-11"
     },
     {
+      "id": "mff-2028-2034:next:2026-12-11:88d30e",
+      "fileId": "mff-2028-2034",
+      "date": "2026-12-11",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "António Costa presents a revised negotiating box (reported by Agence Europe)",
+      "push": true,
+      "pushOn": "2026-12-11"
+    },
+    {
       "id": "biotech-act:next:2026-12-10:377d4a",
       "fileId": "biotech-act",
       "date": "2026-12-10",
@@ -152,6 +242,41 @@
       "pushOn": "2026-12-10"
     },
     {
+      "id": "co2-cars:ep:2025-0421:tabled:2026-12-10",
+      "fileId": "co2-cars",
+      "date": "2026-12-10",
+      "source": "ep",
+      "proc": "2025-0421",
+      "part": "corporate-fleets",
+      "kind": "procedural",
+      "title": "Clean corporate vehicles: report tabled for plenary",
+      "count": 1,
+      "push": false
+    },
+    {
+      "id": "cybersecurity-act-2:ep:opinions:2026-12-10",
+      "fileId": "cybersecurity-act-2",
+      "date": "2026-12-10",
+      "source": "ep",
+      "proc": "2026-0011",
+      "part": "csa2",
+      "kind": "milestone",
+      "title": "CSA2: committee opinions adopted",
+      "count": 1,
+      "push": false
+    },
+    {
+      "id": "digital-networks-act:ep:opinions:2026-12-10",
+      "fileId": "digital-networks-act",
+      "date": "2026-12-10",
+      "source": "ep",
+      "proc": "2026-0013",
+      "kind": "milestone",
+      "title": "Committee opinions adopted",
+      "count": 1,
+      "push": false
+    },
+    {
       "id": "digital-networks-act:next:2026-12-10:61753e",
       "fileId": "digital-networks-act",
       "date": "2026-12-10",
@@ -160,6 +285,18 @@
       "title": "Telecoms working party (attachés): second Presidency compromise text on Part IV, radio spectrum and numbering (ST 16669/26)",
       "push": true,
       "pushOn": "2026-12-10"
+    },
+    {
+      "id": "environmental-omnibus:ep:2025-0397:tabled:2026-12-10",
+      "fileId": "environmental-omnibus",
+      "date": "2026-12-10",
+      "source": "ep",
+      "proc": "2025-0397",
+      "part": "batteries",
+      "kind": "procedural",
+      "title": "Batteries: report tabled for plenary",
+      "count": 1,
+      "push": false
     },
     {
       "id": "era-act:next:2026-12-10:5033b5",
@@ -182,6 +319,30 @@
       "pushOn": "2026-12-10"
     },
     {
+      "id": "co2-cars:ep:2025-0421:tabled:2026-12-09",
+      "fileId": "co2-cars",
+      "date": "2026-12-09",
+      "source": "ep",
+      "proc": "2025-0421",
+      "part": "corporate-fleets",
+      "kind": "procedural",
+      "title": "Clean corporate vehicles: report tabled for plenary",
+      "count": 11,
+      "push": false
+    },
+    {
+      "id": "co2-cars:ep:tabled:2026-12-09",
+      "fileId": "co2-cars",
+      "date": "2026-12-09",
+      "source": "ep",
+      "proc": "2025-0420",
+      "part": "light-duty",
+      "kind": "procedural",
+      "title": "Cars and vans: report tabled for plenary",
+      "count": 16,
+      "push": false
+    },
+    {
       "id": "environmental-omnibus:ep:2025-0395:tabled:2026-12-09",
       "fileId": "environmental-omnibus",
       "date": "2026-12-09",
@@ -190,38 +351,65 @@
       "part": "epr-reg",
       "kind": "procedural",
       "title": "EPR packaging: report tabled for plenary",
-      "count": 1,
+      "count": 2,
       "push": false
     },
     {
-      "id": "industrial-accelerator-act:next:2026-12-09:c38c5d",
-      "fileId": "industrial-accelerator-act",
+      "id": "medical-devices:ep:tabled:2026-12-09",
+      "fileId": "medical-devices",
       "date": "2026-12-09",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Coreper: the Presidency seeks a Council negotiating mandate (reported by Agence Europe)",
-      "push": true,
-      "pushOn": "2026-12-09"
+      "source": "ep",
+      "proc": "2025-0404",
+      "kind": "procedural",
+      "title": "Report tabled for plenary",
+      "count": 2,
+      "push": false
     },
     {
-      "id": "public-procurement-act:next:2026-12-09:d7f8b1",
-      "fileId": "public-procurement-act",
+      "id": "military-mobility:ep:2025-0847-MEET-TRI1-2026-12-09",
+      "fileId": "military-mobility",
       "date": "2026-12-09",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Working Party on Competitiveness and Growth (Public Procurement), 9–10 December: continued examination of the proposal (ST 12969/26)",
-      "push": true,
-      "pushOn": "2026-12-09"
+      "source": "ep",
+      "proc": "2025-0847",
+      "kind": "milestone",
+      "title": "Trilogue",
+      "push": true
     },
     {
-      "id": "co2-cars:next:2026-12-08:7c289d",
+      "id": "co2-cars:ep:tabled:2026-12-08",
       "fileId": "co2-cars",
       "date": "2026-12-08",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Working Party on Land Transport: revised Presidency compromise on clean corporate vehicles (ST 15535/1/26 REV 1)",
-      "push": true,
-      "pushOn": "2026-12-08"
+      "source": "ep",
+      "proc": "2025-0420",
+      "part": "light-duty",
+      "kind": "procedural",
+      "title": "Cars and vans: report tabled for plenary",
+      "count": 4,
+      "push": false
+    },
+    {
+      "id": "environmental-omnibus:ep:2025-0394:tabled:2026-12-08",
+      "fileId": "environmental-omnibus",
+      "date": "2026-12-08",
+      "source": "ep",
+      "proc": "2025-0394",
+      "part": "env-directive",
+      "kind": "procedural",
+      "title": "Directive: report tabled for plenary",
+      "count": 7,
+      "push": false
+    },
+    {
+      "id": "environmental-omnibus:ep:2025-0397:tabled:2026-12-08",
+      "fileId": "environmental-omnibus",
+      "date": "2026-12-08",
+      "source": "ep",
+      "proc": "2025-0397",
+      "part": "batteries",
+      "kind": "procedural",
+      "title": "Batteries: report tabled for plenary",
+      "count": 3,
+      "push": false
     },
     {
       "id": "ets-review:ep:2026-0210:tabled:2026-12-08",
@@ -248,26 +436,6 @@
       "push": false
     },
     {
-      "id": "medical-devices:next:2026-12-08:ef802a",
-      "fileId": "medical-devices",
-      "date": "2026-12-08",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "EPSCO (Health) Council: general approach on the Presidency compromise (doc 16416/26)",
-      "push": true,
-      "pushOn": "2026-12-08"
-    },
-    {
-      "id": "mff-2028-2034:next:2026-12-08:f0b397",
-      "fileId": "mff-2028-2034",
-      "date": "2026-12-08",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "AHWP MFF (European Competitiveness Fund): preparing interinstitutional engagement on ECF Chapters I, II, III and VIII",
-      "push": true,
-      "pushOn": "2026-12-08"
-    },
-    {
       "id": "savings-investments-union:ep:2025-0362-MEET-TRI1-2026-12-08",
       "fileId": "savings-investments-union",
       "date": "2026-12-08",
@@ -288,26 +456,6 @@
       "kind": "milestone",
       "title": "Directive: trilogue",
       "push": true
-    },
-    {
-      "id": "cybersecurity-act-2:next:2026-12-07:011963",
-      "fileId": "cybersecurity-act-2",
-      "date": "2026-12-07",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Horizontal Working Party on Cyber Issues: discussion of Titles II, III and IV of the Cybersecurity Act 2 (doc 16558/26)",
-      "push": true,
-      "pushOn": "2026-12-07"
-    },
-    {
-      "id": "digital-fairness-act:next:2026-12-07:64b73c",
-      "fileId": "digital-fairness-act",
-      "date": "2026-12-07",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Working Party on Consumer Protection and Information: Commission presentation and first exchange of views (docs 15798/26, 15810/26)",
-      "push": true,
-      "pushOn": "2026-12-07"
     },
     {
       "id": "environmental-omnibus:ep:2025-0395-DEC-VOAGT-2026-12-07",
@@ -354,6 +502,19 @@
       "push": true
     },
     {
+      "id": "ets-review:ep:2026-0212-NMSR-96711-2026-12-07",
+      "fileId": "ets-review",
+      "date": "2026-12-07",
+      "source": "ep",
+      "proc": "2026-0212",
+      "part": "directive",
+      "kind": "people",
+      "title": "Directive: shadow rapporteur recorded",
+      "personId": "96711",
+      "group": "Renew",
+      "push": false
+    },
+    {
       "id": "fair-labour-mobility:ep:2026-0274-NMSR-257149-2026-12-07",
       "fileId": "fair-labour-mobility",
       "date": "2026-12-07",
@@ -367,26 +528,6 @@
       "push": false
     },
     {
-      "id": "fair-labour-mobility:next:2026-12-07:437ce1",
-      "fileId": "fair-labour-mobility",
-      "date": "2026-12-07",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Education Committee: Presidency compromise text and discussion paper on the Skills Portability Act (doc 15360/26)",
-      "push": true,
-      "pushOn": "2026-12-07"
-    },
-    {
-      "id": "fair-labour-mobility:next:2026-12-07:a81bf3",
-      "fileId": "fair-labour-mobility",
-      "date": "2026-12-07",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "EPSCO Council, 7–8 December: general approach on ESSPASS (doc 16106/26)",
-      "push": true,
-      "pushOn": "2026-12-07"
-    },
-    {
       "id": "kids-act:ep:2026-0286-NMCP-220801-LIBE-2026-12-07",
       "fileId": "kids-act",
       "date": "2026-12-07",
@@ -398,16 +539,6 @@
       "group": "Renew",
       "committee": "LIBE",
       "push": false
-    },
-    {
-      "id": "mff-2028-2034:next:2026-12-07:7cc675",
-      "fileId": "mff-2028-2034",
-      "date": "2026-12-07",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Council MFF working party (AHWP MFF)",
-      "push": true,
-      "pushOn": "2026-12-07"
     },
     {
       "id": "public-procurement-act:ep:2026-0265-NMCP-197870-EMPL-2026-12-07",
@@ -478,16 +609,6 @@
       "title": "Chips Act 2.0: committee opinions adopted",
       "count": 1,
       "push": false
-    },
-    {
-      "id": "tech-sovereignty-package:next:2026-12-07:aa1f0c",
-      "fileId": "tech-sovereignty-package",
-      "date": "2026-12-07",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Industry working party, 7–8 December: Presidency compromise text on the Chips Act 2.0 (doc 16380/26)",
-      "push": true,
-      "pushOn": "2026-12-07"
     },
     {
       "id": "environmental-omnibus:ep:2025-0394:tabled:2026-12-06",
@@ -807,6 +928,7 @@
       "kind": "people",
       "title": "Skills Portability: opinion shadow rapporteur recorded",
       "personId": "256859",
+      "group": "PfE",
       "push": false
     },
     {
@@ -818,6 +940,7 @@
       "kind": "people",
       "title": "Opinion shadow rapporteur recorded",
       "personId": "256859",
+      "group": "PfE",
       "push": false
     },
     {
@@ -2811,7 +2934,7 @@
       "proc": "2026-0068",
       "kind": "milestone",
       "title": "Amendments tabled in committee",
-      "count": 13,
+      "count": 18,
       "push": true
     },
     {
@@ -3118,7 +3241,7 @@
       "proc": "2026-0068",
       "kind": "milestone",
       "title": "Amendments tabled in committee",
-      "count": 2,
+      "count": 3,
       "push": true
     },
     {
@@ -4347,54 +4470,6 @@
       "part": "chips-act-2",
       "kind": "procedural",
       "title": "Chips Act 2.0: referred to committee",
-      "push": false
-    },
-    {
-      "id": "ets-review:ep:2026-0212-NMSR-23816-2026-09-11",
-      "fileId": "ets-review",
-      "date": "2026-09-11",
-      "source": "ep",
-      "proc": "2026-0212",
-      "part": "directive",
-      "kind": "people",
-      "title": "Directive: opinion shadow rapporteur recorded",
-      "personId": "23816",
-      "group": "PfE",
-      "push": false
-    },
-    {
-      "id": "grids-package:ep:tabled:2026-09-11",
-      "fileId": "grids-package",
-      "date": "2026-09-11",
-      "source": "ep",
-      "proc": "2025-0399",
-      "part": "ten-e",
-      "kind": "procedural",
-      "title": "TEN-E: report tabled for plenary",
-      "count": 1,
-      "push": false
-    },
-    {
-      "id": "industrial-accelerator-act:ep:CJ80-PR-792067-DEPOT-2026-09-11",
-      "fileId": "industrial-accelerator-act",
-      "date": "2026-09-11",
-      "source": "ep",
-      "proc": "2026-0068",
-      "kind": "milestone",
-      "title": "Draft report tabled",
-      "push": true,
-      "ref": "CJ80-PR-792067"
-    },
-    {
-      "id": "medical-devices:ep:2025-0404-NMSR-58766-2026-09-11",
-      "fileId": "medical-devices",
-      "date": "2026-09-11",
-      "source": "ep",
-      "proc": "2025-0404",
-      "kind": "people",
-      "title": "Opinion shadow rapporteur recorded",
-      "personId": "58766",
-      "group": "Greens/EFA",
       "push": false
     }
   ]
