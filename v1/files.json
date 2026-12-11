@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-10T09:55:51Z",
- "asOf": "2026-12-10",
+ "generated": "2026-12-11T09:45:56Z",
+ "asOf": "2026-12-11",
  "source": "Parliament Open Data Portal (basis ep-open-data); Parliament Legislative Observatory procedure files (basis ep-procedure-file); press and Council documents (basis press); commission.json for commissioners and cabinets",
  "legend": {
   "roles": [
@@ -2200,13 +2200,8 @@
    "area": "digital",
    "procedure": "2026/0013(COD)",
    "stage": "positions-in-preparation",
-   "status": "Proposed 21 January 2026, the act replaces the EECC, the BEREC regulation and the Radio Spectrum Policy Programme and extends authorisation rules to cloud providers and CDNs. The Irish Presidency presented a progress report to telecoms ministers on 1 December, and its second compromise on Part IV, radio spectrum and numbering (doc 16669/26, dated 4 December), goes to the telecoms attachés on 10 and 15 December; Agence Europe reports that it reduces the Commission's role in spectrum management and sets a minimum duration of 20 years for individual rights of use. In Parliament, ITRE published its draft report on 20 October (PE791.994) and amendments were tabled on 26 November; no committee vote date is set, and the IMCO and LIBE draft opinions came out in June.",
+   "status": "Proposed 21 January 2026, the act replaces the EECC, the BEREC regulation and the Radio Spectrum Policy Programme and extends authorisation rules to cloud providers and CDNs. The Irish Presidency presented a progress report to telecoms ministers on 1 December, and its second compromise on Part IV, radio spectrum and numbering (doc 16669/26, dated 4 December), went to the telecoms attachés on 10 December and returns on 15 December for Articles 36–45; Agence Europe reports that it reduces the Commission's role in spectrum management and sets a minimum duration of 20 years for individual rights of use. In Parliament, ITRE published its draft report on 20 October (PE791.994) and amendments were tabled on 26 November; no committee vote date is set, and the IMCO and LIBE draft opinions came out in June.",
    "next": [
-    {
-     "date": "2026-12-10",
-     "what": "Telecoms working party (attachés): second Presidency compromise text on Part IV, radio spectrum and numbering (ST 16669/26)",
-     "src": "council-cm-5354"
-    },
     {
      "date": "2026-12-15",
      "what": "Telecoms working party (attachés): second Presidency compromise on Part IV, radio spectrum and numbering, continued with Articles 36–45 (ST 16669/26)",
@@ -2413,9 +2408,9 @@
      "url": "https://data.consilium.europa.eu/doc/document/CM-5388-2026-INIT/en/pdf"
     }
    ],
-   "checked": "2026-12-10",
-   "lede": "The Presidency's spectrum compromise of 4 December goes to Council attachés on 10 and 15 December; ITRE has no committee vote date.",
-   "ledeChecked": "2026-12-10"
+   "checked": "2026-12-11",
+   "lede": "The Presidency's second spectrum compromise of 4 December returns to Council attachés on 15 December; ITRE has no committee vote date.",
+   "ledeChecked": "2026-12-11"
   },
   {
    "id": "digital-fairness-act",
@@ -4555,15 +4550,9 @@
    "stage": "positions-in-preparation",
    "sector": "health",
    "lede": "Parliament voted the directive on 25 November and the Council has its position on it; the regulation is at its first Presidency compromise.",
-   "ledeChecked": "2026-12-10",
+   "ledeChecked": "2026-12-11",
    "status": "The Commission proposed the European Biotech Act on 16 December 2025: a regulation covering health biotechnology from funding and clinical trials to authorisation and manufacturing, with a directive on genetically modified micro-organisms and the processing of organs. The Council agreed its position on the directive at the Health Council on 16 June 2026 and held a policy debate on the regulation; the Presidency tabled its first compromise text on the regulation to the working party on 8 and 9 October. In Parliament, SANT and ITRE share the regulation (Vytenis Andriukaitis and Wouter Beke) and ENVI and SANT share the directive (Marta Temido and Adam Jarubas), which they voted on 10 November 2026; plenary voted the amended directive on 25 November, 351 to 176 with 132 abstentions. A Biotech Act II on the wider bioeconomy is in preparation.",
    "next": [
-    {
-     "date": "2026-12-10",
-     "what": "Working Party on Pharmaceuticals and Medical Devices: Presidency update on negotiations and exchange of views on Parliament's position on the directive (doc 16619/26)",
-     "src": "council-cm-5142",
-     "part": "directive"
-    },
     {
      "date": "2027-01-18",
      "what": "Regulation: plenary vote (indicative date in the Observatory)",
@@ -4955,7 +4944,7 @@
      "url": "https://data.consilium.europa.eu/doc/document/CM-5142-2026-INIT/en/pdf"
     }
    ],
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "asOf": "2026-10-21"
   },
   {
@@ -5374,14 +5363,9 @@
    "stage": "positions-in-preparation",
    "sector": "research",
    "lede": "The Commission proposed the ERA Act on 2 December; Parliament has not yet named a committee or rapporteur.",
-   "ledeChecked": "2026-12-10",
-   "status": "Commissioner Ekaterina Zaharieva presented the Commission's proposal for a regulation on the European Research Area on 2 December 2026. It would protect the freedom of scientific research, enforceable before national courts, ease researcher mobility and the recognition of doctorates, create a shared research data space, and require member states to plan research investment and reform, without a binding 3% of GDP spending target. It now goes to Parliament and the Council; Parliament has not yet referred it to a committee or named a rapporteur. Parliament set out its expectations in a resolution of 10 March 2026, adopted by 399 votes to 78 with 69 abstentions and tabled for ITRE by Eszter Lakos (EPP), Sofie Eriksson (S&D), Ivars Ijabs (Renew) and Ville Niinistö (Greens/EFA).",
+   "ledeChecked": "2026-12-11",
+   "status": "Commissioner Ekaterina Zaharieva presented the Commission's proposal for a regulation on the European Research Area on 2 December 2026. It would protect the freedom of scientific research, enforceable before national courts, ease researcher mobility and the recognition of doctorates, create a shared research data space, and require member states to plan research investment and reform, without a binding 3% of GDP spending target. The Commission presented it to the Council's Research Working Party on 10 December; Parliament has not yet referred it to a committee or named a rapporteur. Parliament set out its expectations in a resolution of 10 March 2026, adopted by 399 votes to 78 with 69 abstentions and tabled for ITRE by Eszter Lakos (EPP), Sofie Eriksson (S&D), Ivars Ijabs (Renew) and Ville Niinistö (Greens/EFA).",
    "next": [
-    {
-     "date": "2026-12-10",
-     "what": "Research Working Party: Commission presentation of the ERA Act and the revision of the students and researchers directive (doc 16804/26)",
-     "src": "council-cm-5351"
-    },
     {
      "date": null,
      "what": "Parliament: committee referral and rapporteur: not yet announced"
@@ -5502,7 +5486,7 @@
      "url": "https://data.consilium.europa.eu/doc/document/CM-5351-2026-INIT/en/pdf"
     }
    ],
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "asOf": "2026-10-21",
    "related": [
     {
@@ -7126,9 +7110,9 @@
   },
   {
    "added": "2026-11-26",
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "asOf": "2026-11-26",
-   "ledeChecked": "2026-12-10",
+   "ledeChecked": "2026-12-11",
    "caveats": [
     "Rapporteurs, shadows and opinion rapporteurs come from the Parliament's open data (checked 26 November 2026).",
     "People for the settlement finality, market directive and PEPP procedures are not listed yet."
@@ -7141,14 +7125,8 @@
    "procedure": "2025/0383(COD)",
    "stage": "trilogue",
    "lede": "ECON voted its market integration mandates on 7 December and IORP talks opened on 8 December; the SFDR deal of 19 November awaits endorsement.",
-   "status": "Three strands from the Commission's late-2025 proposals, all on the 2027 priority list. On market integration and supervision, ECON adopted Markus Ferber's report on the regulation and Eero Heinäluoma's on the directive by 38 votes to 8 on 7 December, and the settlement finality report by 40 to 3 with 2 abstentions, with a decision to open negotiations (Agence Europe; the Observatory lists the votes); Council financial services attachés take the package on 10 December. On supplementary pensions, plenary confirmed Damian Boeselager's IORP mandate on 25 November and the first trilogue met on 8 December; Agence Europe reports the next political trilogue in early 2027 under the Lithuanian Presidency. On sustainability disclosures, negotiators reached a provisional agreement on SFDR and PRIIPs on 19 November (rapporteur Gerben-Jan Gerbrandy), which still needs endorsement.",
+   "status": "Three strands from the Commission's late-2025 proposals, all on the 2027 priority list. On market integration and supervision, ECON adopted Markus Ferber's report on the regulation and Eero Heinäluoma's on the directive by 38 votes to 8 on 7 December, and the settlement finality report by 40 to 3 with 2 abstentions, with a decision to open negotiations (Agence Europe; the Observatory lists the votes); Council financial services attachés discussed the package on 10 December. On supplementary pensions, plenary confirmed Damian Boeselager's IORP mandate on 25 November and the first trilogue met on 8 December; Agence Europe reports the next political trilogue in early 2027 under the Lithuanian Presidency. On sustainability disclosures, negotiators reached a provisional agreement on SFDR and PRIIPs on 19 November (rapporteur Gerben-Jan Gerbrandy), which still needs endorsement.",
    "next": [
-    {
-     "date": "2026-12-10",
-     "what": "Council financial services attachés: market integration and supervision package (master regulation ST 16345/25 and master directive)",
-     "src": "council-cm-5297",
-     "part": "market"
-    },
     {
      "date": null,
      "what": "SFDR and PRIIPs: endorsement of the provisional agreement by Coreper, ECON and plenary; no dates set",
@@ -8397,9 +8375,9 @@
   },
   {
    "added": "2026-11-26",
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "asOf": "2026-11-26",
-   "ledeChecked": "2026-12-10",
+   "ledeChecked": "2026-12-11",
    "caveats": [
     "Rapporteurs, shadows and opinion rapporteurs come from the Parliament's open data (checked 26 November 2026)."
    ],
@@ -8410,13 +8388,13 @@
    "area": "digital",
    "procedure": "2025/0358(COD)",
    "stage": "trilogue",
-   "lede": "In trilogue since 14 October; Coreper prepared the next round on 2–4 December. Eero Heinäluoma (S&D) leads for Parliament.",
-   "status": "The Commission proposed the European Business Wallets regulation on 19 November 2025 (COM(2025)838): digital wallets for businesses and public bodies to identify themselves, sign and exchange documents across the EU. It is on the 2027 priority list. ITRE adopted the report by Eero Heinäluoma (S&D) on 10 September, with opinions from IMCO and JURI. Plenary confirmed the negotiating mandate on 7 October and the first trilogue took place on 14 October. Coreper prepared the next trilogue at its meeting of 2 and 4 December (doc 16098/26).",
+   "lede": "Council and Parliament negotiators reached a provisional deal on the Business Wallets regulation, announced on 11 December; endorsement comes next.",
+   "status": "The Commission proposed the European Business Wallets regulation on 19 November 2025 (COM(2025)838): digital wallets for companies and the self-employed to prove their identity, share certified information, sign and seal documents, exchange them through secure delivery and delegate powers to staff, built on the EU digital identity framework. ITRE adopted Eero Heinäluoma's (S&D) report on 10 September and plenary confirmed the mandate on 7 October; trilogues opened on 14 October. Council and Parliament negotiators reached a provisional agreement, announced by the Council on 11 December 2026, which sets common EU security and reliability requirements for wallet providers and lets users export their data to switch provider. The deal now needs endorsement by Coreper and by ITRE and plenary, then formal adoption after legal-linguistic revision; no dates are set.",
    "next": [
     {
      "date": null,
-     "what": "Next trilogue not yet announced",
-     "src": "oeil-2025-0358-cod"
+     "what": "Endorsement of the provisional agreement by Coreper, ITRE and plenary; no dates set",
+     "src": "council-pr-20261211-ebw"
     }
    ],
    "ep": {
@@ -8530,6 +8508,11 @@
      "id": "council-cm-5176",
      "title": "Council: notice of meeting CM 5176/26, Coreper I, 2 and 4 December 2026",
      "url": "https://data.consilium.europa.eu/doc/document/CM-5176-2026-INIT/en/pdf"
+    },
+    {
+     "id": "council-pr-20261211-ebw",
+     "title": "Council press release: European Business Wallets: Council and Parliament strike deal on digital tools to simplify interactions with public authorities (11 Dec 2026)",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/"
     }
    ]
   },

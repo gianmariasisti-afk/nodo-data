@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T09:17:35.527Z",
+ "generated": "2026-12-11T09:46:00.811Z",
  "files": {
   "meps": {
    "path": "meps.json",
@@ -41,8 +41,8 @@
   "files": {
    "path": "files.json",
    "description": "Legislative files linked to MEPs, Commissioners, cabinet members and Council configurations",
-   "bytes": 296019,
-   "sha256": "b5d886aada7415131e1cb1b9a66785c7b11456ecbd3cf067ad4e8dc6ac57387a"
+   "bytes": 296004,
+   "sha256": "f313d5843999fd49ac50146e512baf1b0e6980580f2207316fdb6b0afca67f83"
   },
   "updates": {
    "path": "updates/updates.json",
