@@ -1,7 +1,37 @@
 {
- "generated": "2026-12-11T05:23:15.230Z",
+ "generated": "2026-12-12T05:23:16.276Z",
  "windowDays": 30,
  "items": [
+  {
+   "title": "Commission welcomes political agreement on European Business Wallets",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2812",
+   "date": "2026-12-11",
+   "summary": "European Commission Press release Brussels, 11 Dec 2026 The European Commission welcomes the political agreement by the European Parliament and the Council on the European Business Wallets",
+   "feed": "ec-presscorner",
+   "source": "Commission press release",
+   "inst": "commission",
+   "kind": "institutional",
+   "files": [
+    "business-wallets"
+   ],
+   "people": [],
+   "seen": "2026-12-12"
+  },
+  {
+   "title": "FIREPOWER: The deserter among us",
+   "url": "https://www.rapporteur.com/news/firepower-the-deserter-among-us/",
+   "date": "2026-12-11",
+   "summary": "In today's edition: MFF delay, Mistral, defence innovation",
+   "feed": "euractiv",
+   "source": "Euractiv",
+   "inst": "press",
+   "kind": "press",
+   "files": [
+    "mff-2028-2034"
+   ],
+   "people": [],
+   "seen": "2026-12-12"
+  },
   {
    "title": "INTERVIEW: Key lawmaker’s telecom plan risks two-tier market, says MEP",
    "url": "https://www.rapporteur.com/news/interview-key-lawmakers-telecom-plan-risks-two-tier-market-says-mep/",
