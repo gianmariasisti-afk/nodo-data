@@ -2025,20 +2025,23 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
       <div class="ag-state"><i class="${ready ? "" : "off"}"></i><span>${esc(state)}</span></div></div>`;
   }
   let agDay = null;
+  /* A plenary week in the EP calendar opens its own session (12 Dec 2026); every other way in shows the next plenary. */
+  let agSel = null;
+  document.addEventListener("click", (e) => { if (e.target.closest('[data-view="agenda"]')) agSel = null; }, true);
   const agMeps = (it) => {
     const ms = (it.rapporteurs || []).map((id) => MEPS.find((m) => m.id === id)).filter(Boolean);
     if (!ms.length) return it.rapporteur ? `<span class="ag-sub">Rapporteur · ${esc(it.rapporteur)}</span>` : "";
     return `<span class="ag-sub">${ms.length > 1 ? "Rapporteurs" : "Rapporteur"}</span><span class="ag-meps">${ms.map((m) => `<button class="ag-mep" type="button" data-agmep="${esc(m.id)}" aria-label="${esc(m.name + ", " + m.group + ", open profile")}"><i style="background:${gc(m.group)}"></i>${esc(m.name)}</button>`).join("")}</span>`;
   };
   function renderAgenda() {
-    const today = new Date(), s = nextPlenary(today), body = $("agBody");
+    const today = new Date(), nx = nextPlenary(today), s = (agSel && CAL.sessions.map((x) => ({ ...x, a: fromIso(x.start), b: fromIso(x.end) })).find((x) => x.start === agSel)) || nx, body = $("agBody");
     if (!s) { body.innerHTML = `<p class="cap">No plenary session is scheduled.</p>`; $("agNote").textContent = ""; return; }
     const e = agEntry(s), ready = e.stage !== "none" && agHasItems(e), range = rangeTxt(s.a, s.b);
     $("agNote").textContent = `Source: European Parliament plenary agendas.${AG.checked ? " Checked " + AG.checked + "." : ""} Data: ${SRC.agenda === "host" ? "live from nodo-data" : "bundled copy"}.`;
     if (!ready) {
       const cur = Math.max(1, AG_STAGES.indexOf(e.stage)), steps = [["Draft agenda", "About one month before the session"], ["Final draft agenda", "The Thursday before the session"], ["Agenda", "First day of the session"], ["Daily updates", "From the second day of the session"]];
       body.innerHTML = `<div class="ag-meta"><span class="cap">${esc(PLACE[s.place])} · ${esc(range)}</span></div>
-        <section class="eu-hero ag-empty"><div class="eu-hero__eyebrow">Next plenary · ${esc(PLACE[s.place])}</div>
+        <section class="eu-hero ag-empty"><div class="eu-hero__eyebrow">${nx && s.start === nx.start ? "Next plenary" : "Plenary"} · ${esc(PLACE[s.place])}</div>
           <h2 class="eu-hero__title"><span>The agenda is</span> not here yet</h2>
           <p class="eu-hero__text">nodo has not picked up the agenda for this session. The Parliament publishes the final draft agenda on the Thursday before the session.</p></section>
         <section class="ag-steps"><h2>How the agenda comes together</h2>${steps.map(([t, d], i) => `<div class="ag-step${i + 1 < cur ? " done" : i + 1 === cur ? " cur" : ""}"><div class="ag-step__rail"><i></i>${i < steps.length - 1 ? "<u></u>" : ""}</div><div class="ag-step__body"><b>${t}</b><span>${d}</span></div></div>`).join("")}</section>`;
@@ -7194,13 +7197,19 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
           : `<div class="cl-mf cl-mf--flat">${head}</div>`}
         ${open ? `<div class="cl-wks">${weeks.map((w) => {
           const a = isoD(w), x = weekOf(w), n = isoD(addD(w, 6)) >= tIso ? nOf(w) : 0, cur = a === isoD(mon), isPast = isoD(addD(w, 6)) < tIso;
+          const ps = !isPast && CAL.sessions.find((s) => s.start >= a && s.start <= isoD(addD(w, 6)) && s.end >= tIso);
+          if (ps) return `<div class="cl-wr cl-wr--pl${cur ? " is-cur" : ""}">
+            <button class="cl-wr__m" type="button" data-agopen="${ps.start}" aria-label="${esc(rangeTxt(w, addD(w, 6)) + ", " + x.label + ": open the plenary agenda")}">
+            <span class="cl-wr__d">${esc(rangeTxt(w, addD(w, 6)))}</span><span class="cells">${x.days.map((d) => cellHtml(d, today)).join("")}</span>
+            <span class="cl-wr__l">${esc(x.label)}<small class="cl-wr__ag">See agenda</small></span></button>
+            ${n ? `<button class="cl-wr__n cl-cnt" type="button" data-clweek="${a}"><i class="cl-fol" aria-hidden="true"></i>${n}<span class="cl-sr"> steps on your files this week</span></button>` : ""}</div>`;
           return `<button class="cl-wr${cur ? " is-cur" : ""}${isPast ? " is-past" : ""}" type="button" data-clweek="${a}"${isPast ? " disabled" : ""}>
             <span class="cl-wr__d">${esc(rangeTxt(w, addD(w, 6)))}</span><span class="cells">${x.days.map((d) => cellHtml(d, today)).join("")}</span>
             <span class="cl-wr__l">${esc(x.label)}</span><span class="cl-cnt">${n ? `<i class="cl-fol" aria-hidden="true"></i>${n}<span class="cl-sr"> steps on your files</span>` : ""}</span></button>`;
         }).join("")}</div>` : ""}</div>`;
     }).join("");
     return `<section class="eu-hero cl-hero"><div class="eu-hero__eyebrow">This week · ${esc(fmtD(mon))} – ${esc(fmtD(addD(mon, 6)))}</div>
-        <h2 class="eu-hero__title">${heroTitle(wk)}</h2><p class="eu-hero__text cl-np"><i class="k-P" aria-hidden="true"></i>${esc(npTxt)}</p></section>
+        <h2 class="eu-hero__title">${heroTitle(wk)}</h2><p class="eu-hero__text cl-np"><i class="k-P" aria-hidden="true"></i><span>${esc(npTxt)}${np.t !== "No plenary scheduled" ? ` · <button class="linkbtn" type="button" data-view="agenda">See agenda</button>` : ""}</span></p></section>
       <div class="cl-mos">${rows}</div>
       <button class="cl-more" type="button" data-clearlier>${CL.earlier ? `Hide earlier months` : `Earlier in ${cy}`}</button>
       <div class="legend">${["P", "C", "G", "X"].map((k) => `<span><i class="k-${k}"></i>${esc(k === "P" ? "Plenary" : k === "G" ? "Political groups" : k === "X" ? "External activities" : KLABEL[k])}</span>`).join("")}
@@ -7238,6 +7247,10 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
     else if (b.hasAttribute("data-clfile")) { CL.file = b.dataset.clfile || null; CL.eOpen = !!CL.file; window.scrollTo(0, 0); refocus = CL.file ? null : "[data-clearl]"; }
     renderCal();
     if (refocus) { const n = document.querySelector("#vCal " + refocus); if (n) n.focus({ preventScroll: true }); }
+  });
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("#vCal [data-agopen]"); if (!b) return;
+    agSel = b.dataset.agopen; setView("agenda"); Track.log("view", { section: "cal-plenary-agenda" });
   });
   document.addEventListener("keydown", (e) => {
     const t = e.target.closest && e.target.closest("#vCal .fl-tab"); if (!t || (e.key !== "ArrowRight" && e.key !== "ArrowLeft")) return;
@@ -11346,6 +11359,10 @@ html:has(body.nx-on-home) { background: var(--ed-ground); }
 .cl-wr { display: grid; grid-template-columns: 76px auto minmax(0, 1fr) auto; gap: var(--space-3); align-items: center; width: 100%; min-height: 48px; padding: 8px 14px; border: 0; border-radius: var(--radius-md); background: var(--surface-sunken); color: var(--ink); font: inherit; text-align: left; cursor: pointer; scroll-margin-top: 88px; }
 .cl-wr.is-cur { background: var(--tint-butter); }
 .cl-wr.is-past { opacity: .6; cursor: default; }
+.cl-wr--pl { grid-template-columns: minmax(0, 1fr) auto; gap: 0; padding: 0; cursor: default; }
+.cl-wr__m { display: grid; grid-template-columns: 76px auto minmax(0, 1fr); gap: var(--space-3); align-items: center; min-height: 48px; padding: 8px 0 8px 14px; border: 0; border-radius: inherit; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.cl-wr__ag { display: block; margin-top: 2px; font-size: 12px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.cl-wr__n { align-self: stretch; min-height: 48px; padding: 8px 14px 8px var(--space-3); border: 0; border-radius: inherit; background: none; color: inherit; font: inherit; cursor: pointer; }
 .cl-wr .cells { grid-template-columns: repeat(7, 12px); gap: 3px; }
 .cl-wr .cells i { height: 22px; }
 .cl-wr__d { font-size: 13px; line-height: 16px; font-weight: 600; font-variant-numeric: tabular-nums; }
