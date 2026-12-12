@@ -1824,7 +1824,16 @@
     "environmental-omnibus:next:2026-12-15:fa9748": true,
     "environmental-omnibus:ep:2025-0397:tabled:2026-12-10": true,
     "environmental-omnibus:ep:2025-0394:tabled:2026-12-08": true,
-    "environmental-omnibus:ep:2025-0397:tabled:2026-12-08": true
+    "environmental-omnibus:ep:2025-0397:tabled:2026-12-08": true,
+    "co2-cars:ep:2025-0421:tabled:2026-12-11": true,
+    "co2-cars:ep:tabled:2026-12-11": true,
+    "digital-euro:ep:2023-0212-MEET-TRI1-2026-12-09": true,
+    "savings-investments-union:ep:2025-0381:tabled:2026-12-10": true,
+    "savings-investments-union:ep:2025-0382:tabled:2026-12-10": true,
+    "savings-investments-union:ep:tabled:2026-12-10": true,
+    "public-procurement-act:ep:2026-0265-NMSR-256993-2026-12-09": true,
+    "environmental-omnibus:ep:2025-0394:tabled:2026-12-11": true,
+    "environmental-omnibus:ep:2025-0397:tabled:2026-12-11": true
   },
   "seeded": {
     "mff-2028-2034": true,

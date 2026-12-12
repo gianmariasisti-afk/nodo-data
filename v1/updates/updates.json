@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T00:00:00Z",
+  "generatedAt": "2026-12-12T00:00:00Z",
   "events": [
     {
       "id": "ai-act-implementation:next:2027-12-02:95a2f0",
@@ -202,6 +202,54 @@
       "pushOn": "2026-12-11"
     },
     {
+      "id": "co2-cars:ep:2025-0421:tabled:2026-12-11",
+      "fileId": "co2-cars",
+      "date": "2026-12-11",
+      "source": "ep",
+      "proc": "2025-0421",
+      "part": "corporate-fleets",
+      "kind": "procedural",
+      "title": "Clean corporate vehicles: report tabled for plenary",
+      "count": 1,
+      "push": false
+    },
+    {
+      "id": "co2-cars:ep:tabled:2026-12-11",
+      "fileId": "co2-cars",
+      "date": "2026-12-11",
+      "source": "ep",
+      "proc": "2025-0420",
+      "part": "light-duty",
+      "kind": "procedural",
+      "title": "Cars and vans: report tabled for plenary",
+      "count": 1,
+      "push": false
+    },
+    {
+      "id": "environmental-omnibus:ep:2025-0394:tabled:2026-12-11",
+      "fileId": "environmental-omnibus",
+      "date": "2026-12-11",
+      "source": "ep",
+      "proc": "2025-0394",
+      "part": "env-directive",
+      "kind": "procedural",
+      "title": "Directive: report tabled for plenary",
+      "count": 1,
+      "push": false
+    },
+    {
+      "id": "environmental-omnibus:ep:2025-0397:tabled:2026-12-11",
+      "fileId": "environmental-omnibus",
+      "date": "2026-12-11",
+      "source": "ep",
+      "proc": "2025-0397",
+      "part": "batteries",
+      "kind": "procedural",
+      "title": "Batteries: report tabled for plenary",
+      "count": 1,
+      "push": false
+    },
+    {
       "id": "ets-review:next:2026-12-11:a41f18",
       "fileId": "ets-review",
       "date": "2026-12-11",
@@ -232,28 +280,6 @@
       "pushOn": "2026-12-11"
     },
     {
-      "id": "biotech-act:next:2026-12-10:377d4a",
-      "fileId": "biotech-act",
-      "date": "2026-12-10",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Working Party on Pharmaceuticals and Medical Devices: Presidency update on negotiations and exchange of views on Parliament's position on the directive (doc 16619/26)",
-      "push": true,
-      "pushOn": "2026-12-10"
-    },
-    {
-      "id": "co2-cars:ep:2025-0421:tabled:2026-12-10",
-      "fileId": "co2-cars",
-      "date": "2026-12-10",
-      "source": "ep",
-      "proc": "2025-0421",
-      "part": "corporate-fleets",
-      "kind": "procedural",
-      "title": "Clean corporate vehicles: report tabled for plenary",
-      "count": 1,
-      "push": false
-    },
-    {
       "id": "cybersecurity-act-2:ep:opinions:2026-12-10",
       "fileId": "cybersecurity-act-2",
       "date": "2026-12-10",
@@ -277,46 +303,40 @@
       "push": false
     },
     {
-      "id": "digital-networks-act:next:2026-12-10:61753e",
-      "fileId": "digital-networks-act",
-      "date": "2026-12-10",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Telecoms working party (attachés): second Presidency compromise text on Part IV, radio spectrum and numbering (ST 16669/26)",
-      "push": true,
-      "pushOn": "2026-12-10"
-    },
-    {
-      "id": "environmental-omnibus:ep:2025-0397:tabled:2026-12-10",
-      "fileId": "environmental-omnibus",
+      "id": "savings-investments-union:ep:2025-0381:tabled:2026-12-10",
+      "fileId": "savings-investments-union",
       "date": "2026-12-10",
       "source": "ep",
-      "proc": "2025-0397",
-      "part": "batteries",
+      "proc": "2025-0381",
+      "part": "settlement",
       "kind": "procedural",
-      "title": "Batteries: report tabled for plenary",
+      "title": "Settlement finality: report tabled for plenary",
       "count": 1,
       "push": false
     },
     {
-      "id": "era-act:next:2026-12-10:5033b5",
-      "fileId": "era-act",
-      "date": "2026-12-10",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Research Working Party: Commission presentation of the ERA Act and the revision of the students and researchers directive (doc 16804/26)",
-      "push": true,
-      "pushOn": "2026-12-10"
-    },
-    {
-      "id": "savings-investments-union:next:2026-12-10:16172e",
+      "id": "savings-investments-union:ep:2025-0382:tabled:2026-12-10",
       "fileId": "savings-investments-union",
       "date": "2026-12-10",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Council financial services attachés: market integration and supervision package (master regulation ST 16345/25 and master directive)",
-      "push": true,
-      "pushOn": "2026-12-10"
+      "source": "ep",
+      "proc": "2025-0382",
+      "part": "market-2",
+      "kind": "procedural",
+      "title": "Market directive: report tabled for plenary",
+      "count": 1,
+      "push": false
+    },
+    {
+      "id": "savings-investments-union:ep:tabled:2026-12-10",
+      "fileId": "savings-investments-union",
+      "date": "2026-12-10",
+      "source": "ep",
+      "proc": "2025-0383",
+      "part": "market",
+      "kind": "procedural",
+      "title": "Market integration: report tabled for plenary",
+      "count": 1,
+      "push": false
     },
     {
       "id": "co2-cars:ep:2025-0421:tabled:2026-12-09",
@@ -327,7 +347,7 @@
       "part": "corporate-fleets",
       "kind": "procedural",
       "title": "Clean corporate vehicles: report tabled for plenary",
-      "count": 11,
+      "count": 13,
       "push": false
     },
     {
@@ -339,8 +359,18 @@
       "part": "light-duty",
       "kind": "procedural",
       "title": "Cars and vans: report tabled for plenary",
-      "count": 16,
+      "count": 15,
       "push": false
+    },
+    {
+      "id": "digital-euro:ep:2023-0212-MEET-TRI1-2026-12-09",
+      "fileId": "digital-euro",
+      "date": "2026-12-09",
+      "source": "ep",
+      "proc": "2023-0212",
+      "kind": "milestone",
+      "title": "Trilogue",
+      "push": true
     },
     {
       "id": "environmental-omnibus:ep:2025-0395:tabled:2026-12-09",
@@ -362,7 +392,7 @@
       "proc": "2025-0404",
       "kind": "procedural",
       "title": "Report tabled for plenary",
-      "count": 2,
+      "count": 3,
       "push": false
     },
     {
@@ -374,6 +404,18 @@
       "kind": "milestone",
       "title": "Trilogue",
       "push": true
+    },
+    {
+      "id": "public-procurement-act:ep:2026-0265-NMSR-256993-2026-12-09",
+      "fileId": "public-procurement-act",
+      "date": "2026-12-09",
+      "source": "ep",
+      "proc": "2026-0265",
+      "kind": "people",
+      "title": "Opinion shadow rapporteur recorded",
+      "personId": "256993",
+      "group": "S&D",
+      "push": false
     },
     {
       "id": "co2-cars:ep:tabled:2026-12-08",
@@ -396,7 +438,7 @@
       "part": "env-directive",
       "kind": "procedural",
       "title": "Directive: report tabled for plenary",
-      "count": 7,
+      "count": 8,
       "push": false
     },
     {
@@ -408,7 +450,7 @@
       "part": "batteries",
       "kind": "procedural",
       "title": "Batteries: report tabled for plenary",
-      "count": 3,
+      "count": 4,
       "push": false
     },
     {

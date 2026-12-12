@@ -1,55 +1,15 @@
 {
-  "generatedAt": "2026-12-11T00:00:00Z",
+  "generatedAt": "2026-12-12T00:00:00Z",
   "events": [
     {
-      "id": "mff-2028-2034:next:2026-12-11:88d30e",
-      "fileId": "mff-2028-2034",
-      "date": "2026-12-11",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "António Costa presents a revised negotiating box (reported by Agence Europe)",
-      "push": true,
-      "pushOn": "2026-12-11"
-    },
-    {
-      "id": "military-mobility:ep:2025-0847-MEET-TRI1-2026-12-09",
-      "fileId": "military-mobility",
+      "id": "digital-euro:ep:2023-0212-MEET-TRI1-2026-12-09",
+      "fileId": "digital-euro",
       "date": "2026-12-09",
       "source": "ep",
-      "proc": "2025-0847",
+      "proc": "2023-0212",
       "kind": "milestone",
       "title": "Trilogue",
       "push": true
-    },
-    {
-      "id": "cap-2028-2034:next:2026-12-11:89db13",
-      "fileId": "cap-2028-2034",
-      "date": "2026-12-11",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Council agricultural attachés: Presidency presentation and exchange of views on the CAP regulation (doc 16610/26)",
-      "push": true,
-      "pushOn": "2026-12-11"
-    },
-    {
-      "id": "ets-review:next:2026-12-11:a41f18",
-      "fileId": "ets-review",
-      "date": "2026-12-11",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Environment Council: general approach on the ETS directive and the maritime MRV regulation (doc 16375/26)",
-      "push": true,
-      "pushOn": "2026-12-11"
-    },
-    {
-      "id": "ets-review:next:2026-12-11:a44f25",
-      "fileId": "ets-review",
-      "date": "2026-12-11",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Deadline for plenary amendments to both Liese reports (12:00)",
-      "push": true,
-      "pushOn": "2026-12-11"
     }
   ]
 }
