@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T00:00:00Z",
+  "generatedAt": "2026-12-13T00:00:00Z",
   "events": [
     {
       "id": "ai-act-implementation:next:2027-12-02:95a2f0",
@@ -438,7 +438,7 @@
       "part": "env-directive",
       "kind": "procedural",
       "title": "Directive: report tabled for plenary",
-      "count": 8,
+      "count": 9,
       "push": false
     },
     {
