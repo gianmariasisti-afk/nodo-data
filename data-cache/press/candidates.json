@@ -1,7 +1,22 @@
 {
- "generated": "2026-12-12T05:23:16.276Z",
+ "generated": "2026-12-13T05:23:15.878Z",
  "windowDays": 30,
  "items": [
+  {
+   "title": "ECONOMY BRIEF: Will ‘Made in Europe’ be made in China?",
+   "url": "https://www.rapporteur.com/news/economy-brief-will-made-in-europe-be-made-in-china/",
+   "date": "2026-12-12",
+   "summary": "French-led efforts to revitalise EU manufacturing risk worsening the bloc's industrial malaise",
+   "feed": "euractiv",
+   "source": "Euractiv",
+   "inst": "press",
+   "kind": "press",
+   "files": [
+    "industrial-accelerator-act"
+   ],
+   "people": [],
+   "seen": "2026-12-13"
+  },
   {
    "title": "Commission welcomes political agreement on European Business Wallets",
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2812",
