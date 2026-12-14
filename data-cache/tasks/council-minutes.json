@@ -1,6 +1,6 @@
 {
  "task": "council-minutes",
- "at": "2026-12-10T06:38:53.642Z",
- "result": "ok",
- "note": "council pushed (4 new lists), minutes pushed (8 new), committee steps pushed (12 steps)"
+ "at": "2026-12-14T06:48:38.781Z",
+ "result": "failed",
+ "note": "council failed: Cloudflare human-verification checkbox on consilium.europa.eu; minutes pushed (8 new), committee steps pushed (6 steps), offices pushed (719 MEPs)"
 }
