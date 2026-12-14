@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T08:51:54.057Z",
+ "generated": "2026-12-14T08:58:42.029Z",
  "windowDays": 30,
  "maxPerFile": 3,
  "files": {
@@ -492,6 +492,19 @@
    }
   ],
   "mff-2028-2034": [
+   {
+    "id": "466b15cef6",
+    "date": "2026-12-10",
+    "source": "EUobserver",
+    "inst": "press",
+    "kind": "press",
+    "text": "EUobserver reports that António Costa took the MFF talks off the December European Council agenda after Pedro Sánchez said his caretaker government could not legally commit to a deal. Leaders are to negotiate in the second half of January.",
+    "url": "https://euobserver.com/255168/crunch-eu-budget-talks-delayed-to-january-after-spains-outgoing-pm-sanchez-says-he-cant-legally-negotiate/",
+    "people": [],
+    "stage": false,
+    "paywall": true,
+    "added": "2026-12-14"
+   },
    {
     "id": "8659813b67",
     "date": "2026-12-08",

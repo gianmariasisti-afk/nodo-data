@@ -498,5 +498,53 @@
     "check": "failed its second look"
    }
   ]
+ },
+ {
+  "at": "2026-12-14T08:58:38.579Z",
+  "source": "press",
+  "changes": [
+   {
+    "type": "published",
+    "name": "mff-2028-2034: EUobserver 2026-12-10",
+    "url": "https://euobserver.com/255168/crunch-eu-budget-talks-delayed-to-january-after-spains-outgoing-pm-sanchez-says-he-cant-legally-negotiate/",
+    "check": "second source"
+   },
+   {
+    "type": "dropped",
+    "name": "industrial-accelerator-act: Agence Europe (a0367efb2e)",
+    "url": "https://agenceurope.eu/en/bulletin/article/14000/9/industrial-accelerator-act-eu27-to-try-again-on-16-december-to-agree-on-negotiating-mandate",
+    "check": "not submitted again by 2 later runs"
+   },
+   {
+    "type": "dropped",
+    "name": "mff-2028-2034: Agence Europe (7908a0cf8f)",
+    "url": "https://agenceurope.eu/en/bulletin/article/14000/17/mff-2028-2034-as-antonio-costas-new-proposal-takes-shape-some-countries-doubt-frances-willingness-to-compromise",
+    "check": "not submitted again by 2 later runs"
+   },
+   {
+    "type": "dropped",
+    "name": "ets-review: Agence Europe (66458405a2)",
+    "url": "https://agenceurope.eu/en/bulletin/article/14000/23/ets-revision-plenary-session-vote-postponed-until-2027-according-to-several-sources",
+    "check": "not submitted again by 2 later runs"
+   },
+   {
+    "type": "dropped",
+    "name": "digital-networks-act: Agence Europe (a408646ed0)",
+    "url": "https://agenceurope.eu/en/bulletin/article/14000/13/dna-irish-presidencys-partial-compromise-reduces-commissions-role-in-radio-spectrum-management",
+    "check": "not submitted again by 2 later runs"
+   },
+   {
+    "type": "dropped",
+    "name": "digital-euro: Agence Europe (20b853872f)",
+    "url": "https://agenceurope.eu/en/bulletin/article/14000/33/digital-euro-holdings-capped-at-around-eur3000-christine-lagarde-says-amid-european-parliament-eu-council-negotiations",
+    "check": "not submitted again by 2 later runs"
+   },
+   {
+    "type": "dropped",
+    "name": "savings-investments-union: Agence Europe (09bdea68ef)",
+    "url": "https://agenceurope.eu/en/bulletin/article/14000/27/european-parliament-and-eu-council-negotiations-begin-on-iorp-ii-directive-revision-governing-institutions-for-occupational-retirement-provision",
+    "check": "not submitted again by 2 later runs"
+   }
+  ]
  }
 ]
