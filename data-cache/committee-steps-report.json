@@ -1,19 +1,16 @@
 {
- "run": "2026-12-10T06:38:47Z",
+ "run": "2026-12-14T06:39:32Z",
  "changed": true,
- "fetched": "2026-12-10",
- "agendas": 16,
- "drafts": 26,
+ "fetched": "2026-12-14",
+ "agendas": 7,
+ "drafts": 15,
  "files": {
-  "cybersecurity-act-2": 1,
   "mff-2028-2034": 1,
   "industrial-accelerator-act": 1,
-  "biotech-act": 1,
   "grids-package": 2,
   "business-wallets": 1,
-  "tech-sovereignty-package": 4,
   "public-procurement-act": 1
  },
- "steps": 12,
+ "steps": 6,
  "errors": []
 }

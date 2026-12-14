@@ -1,25 +1,8 @@
 {
- "generated": "2026-12-10T06:38:47Z",
+ "generated": "2026-12-14T06:39:32Z",
  "source": "European Parliament committees: draft agendas and draft reports (europarl.europa.eu), read by nodo",
- "fetched": "2026-12-10",
+ "fetched": "2026-12-14",
  "files": {
-  "biotech-act": [
-   {
-    "date": "2026-12-10",
-    "what": "Directive: ENVI report back on the trilogue negotiations",
-    "kind": "debate",
-    "committee": "ENVI",
-    "doc": "ENVI-OJ-2026-12-10-1",
-    "url": "https://www.europarl.europa.eu/doceo/document/ENVI-OJ-2026-12-10-1_EN.html",
-    "src": "ep-oj-ENVI-OJ-2026-12-10-1",
-    "item": 4,
-    "agendaItem": "Report on ongoing interinstitutional negotiations",
-    "time": "09.15",
-    "rapporteur": "Emma Ytterell • Reporting back to committee on the negotiations ) Amending Directives 2001/18/EC and 2010/53/EU as regar",
-    "procedure": "2025/0405(COD)",
-    "part": "directive"
-   }
-  ],
   "business-wallets": [
    {
     "date": "2026-12-14",
@@ -34,21 +17,6 @@
     "time": "19.00",
     "rapporteur": "Eero Heinäluoma",
     "procedure": "2025/0358(COD)"
-   }
-  ],
-  "cybersecurity-act-2": [
-   {
-    "date": "2026-12-10",
-    "what": "BUDG vote on its opinion",
-    "kind": "opinion-vote",
-    "committee": "BUDG",
-    "doc": "BUDG-OJ-2026-12-10-1",
-    "url": "https://www.europarl.europa.eu/doceo/document/BUDG-OJ-2026-12-10-1_EN.html",
-    "src": "ep-oj-BUDG-OJ-2026-12-10-1",
-    "item": 7,
-    "agendaItem": "European Union Agency for Cybersecurity (ENISA), the European cybersecurity certification framework, and ICT supply chain security and repealing Regulation (EU)",
-    "time": "10.00",
-    "procedure": "2026/0011(COD)"
    }
   ],
   "grids-package": [
@@ -127,61 +95,6 @@
     "src": "ep-draft-EMPL-PA-798505",
     "rapporteur": "Kim Van Sparrentak",
     "procedure": "2026/0265(COD)"
-   }
-  ],
-  "tech-sovereignty-package": [
-   {
-    "date": "2026-12-10",
-    "what": "CADA: JURI vote on its opinion",
-    "kind": "opinion-vote",
-    "committee": "JURI",
-    "doc": "JURI-OJ-2026-12-10-1",
-    "url": "https://www.europarl.europa.eu/doceo/document/JURI-OJ-2026-12-10-1_EN.html",
-    "src": "ep-oj-JURI-OJ-2026-12-10-1",
-    "item": 12,
-    "agendaItem": "Cloud and AI Development Act",
-    "time": "11.00",
-    "procedure": "2026/0138(COD)",
-    "part": "cada"
-   },
-   {
-    "date": "2026-12-10",
-    "what": "CADA: ITRE–IMCO deadline for amendments to the draft report",
-    "kind": "deadline",
-    "committee": "ITRE–IMCO",
-    "doc": "CJ18-OJ-2026-12-01-1",
-    "url": "https://www.europarl.europa.eu/doceo/document/CJ18-OJ-2026-12-01-1_EN.html",
-    "src": "ep-oj-CJ18-OJ-2026-12-01-1",
-    "item": 3,
-    "agendaItem": "Cloud and AI Development Act",
-    "time": "12.00",
-    "rapporteur": "Diego Solier Reinier Van Lanschot",
-    "procedure": "2026/0138(COD)",
-    "part": "cada"
-   },
-   {
-    "date": "2026-12-10",
-    "what": "CADA: ITRE deadline for amendments to the draft report",
-    "kind": "deadline",
-    "committee": "ITRE",
-    "doc": "CJ18-PR-797430",
-    "url": "https://www.europarl.europa.eu/doceo/document/CJ18-PR-797430_EN.html",
-    "src": "ep-draft-CJ18-PR-797430",
-    "rapporteur": "Diego Solier, Reinier Van Lanschot",
-    "procedure": "2026/0138(COD)",
-    "part": "cada"
-   },
-   {
-    "date": "2026-12-11",
-    "what": "CADA: LIBE deadline for amendments to the draft opinion",
-    "kind": "deadline",
-    "committee": "LIBE",
-    "doc": "LIBE-PA-796307",
-    "url": "https://www.europarl.europa.eu/doceo/document/LIBE-PA-796307_EN.html",
-    "src": "ep-draft-LIBE-PA-796307",
-    "rapporteur": "Kristian Vigenin",
-    "procedure": "2026/0138(COD)",
-    "part": "cada"
    }
   ]
  }
