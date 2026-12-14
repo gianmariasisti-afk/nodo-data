@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T00:00:00Z",
+  "generatedAt": "2026-12-14T00:00:00Z",
   "events": [
     {
       "id": "ai-act-implementation:next:2027-12-02:95a2f0",
@@ -192,6 +192,18 @@
       "pushOn": "2026-12-14"
     },
     {
+      "id": "environmental-omnibus:ep:2025-0394:tabled:2026-12-13",
+      "fileId": "environmental-omnibus",
+      "date": "2026-12-13",
+      "source": "ep",
+      "proc": "2025-0394",
+      "part": "env-directive",
+      "kind": "procedural",
+      "title": "Directive: report tabled for plenary",
+      "count": 1,
+      "push": false
+    },
+    {
       "id": "cap-2028-2034:next:2026-12-11:89db13",
       "fileId": "cap-2028-2034",
       "date": "2026-12-11",
@@ -222,18 +234,6 @@
       "part": "light-duty",
       "kind": "procedural",
       "title": "Cars and vans: report tabled for plenary",
-      "count": 1,
-      "push": false
-    },
-    {
-      "id": "environmental-omnibus:ep:2025-0394:tabled:2026-12-11",
-      "fileId": "environmental-omnibus",
-      "date": "2026-12-11",
-      "source": "ep",
-      "proc": "2025-0394",
-      "part": "env-directive",
-      "kind": "procedural",
-      "title": "Directive: report tabled for plenary",
       "count": 1,
       "push": false
     },
@@ -4464,54 +4464,6 @@
       "title": "CADA: shadow rapporteur recorded",
       "personId": "28419",
       "group": "S&D",
-      "push": false
-    },
-    {
-      "id": "ets-review:ep:2026-0211-ANPRO-2026-09-14",
-      "fileId": "ets-review",
-      "date": "2026-09-14",
-      "source": "ep",
-      "proc": "2026-0211",
-      "part": "benchmarks",
-      "kind": "procedural",
-      "title": "Benchmarks: referred to committee",
-      "push": false
-    },
-    {
-      "id": "ets-review:ep:2026-0212-NMSR-220801-2026-09-14",
-      "fileId": "ets-review",
-      "date": "2026-09-14",
-      "source": "ep",
-      "proc": "2026-0212",
-      "part": "directive",
-      "kind": "people",
-      "title": "Directive: opinion shadow rapporteur recorded",
-      "personId": "220801",
-      "group": "Renew",
-      "push": false
-    },
-    {
-      "id": "ets-review:ep:2026-0212-NMSR-256885-2026-09-14",
-      "fileId": "ets-review",
-      "date": "2026-09-14",
-      "source": "ep",
-      "proc": "2026-0212",
-      "part": "directive",
-      "kind": "people",
-      "title": "Directive: opinion shadow rapporteur recorded",
-      "personId": "256885",
-      "group": "S&D",
-      "push": false
-    },
-    {
-      "id": "tech-sovereignty-package:ep:2026-0139-ANPRO-2026-09-14",
-      "fileId": "tech-sovereignty-package",
-      "date": "2026-09-14",
-      "source": "ep",
-      "proc": "2026-0139",
-      "part": "chips-act-2",
-      "kind": "procedural",
-      "title": "Chips Act 2.0: referred to committee",
       "push": false
     }
   ]

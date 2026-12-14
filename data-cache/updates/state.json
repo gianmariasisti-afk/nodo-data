@@ -1833,7 +1833,8 @@
     "savings-investments-union:ep:tabled:2026-12-10": true,
     "public-procurement-act:ep:2026-0265-NMSR-256993-2026-12-09": true,
     "environmental-omnibus:ep:2025-0394:tabled:2026-12-11": true,
-    "environmental-omnibus:ep:2025-0397:tabled:2026-12-11": true
+    "environmental-omnibus:ep:2025-0397:tabled:2026-12-11": true,
+    "environmental-omnibus:ep:2025-0394:tabled:2026-12-13": true
   },
   "seeded": {
     "mff-2028-2034": true,
@@ -1980,7 +1981,9 @@
     "mff-2028-2034:next:2026-12-11:88d30e": true,
     "cap-2028-2034:next:2026-12-11:89db13": true,
     "ets-review:next:2026-12-11:a41f18": true,
-    "ets-review:next:2026-12-11:a44f25": true
+    "ets-review:next:2026-12-11:a44f25": true,
+    "tech-sovereignty-package:next:2026-12-14:109ad9": true,
+    "cybersecurity-act-2:next:2026-12-14:bc1796": true
   },
   "seededProcs": {
     "2025-0571": true,

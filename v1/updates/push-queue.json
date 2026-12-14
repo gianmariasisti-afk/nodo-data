@@ -1,4 +1,25 @@
 {
-  "generatedAt": "2026-12-13T00:00:00Z",
-  "events": []
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "events": [
+    {
+      "id": "tech-sovereignty-package:next:2026-12-14:109ad9",
+      "fileId": "tech-sovereignty-package",
+      "date": "2026-12-14",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Industry working party: Presidency compromise text on the Chips Act 2.0 (doc 16380/26)",
+      "push": true,
+      "pushOn": "2026-12-14"
+    },
+    {
+      "id": "cybersecurity-act-2:next:2026-12-14:bc1796",
+      "fileId": "cybersecurity-act-2",
+      "date": "2026-12-14",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Horizontal Working Party on Cyber Issues: Presidency progress note on the Cybersecurity Act 2 (doc 16452/26)",
+      "push": true,
+      "pushOn": "2026-12-14"
+    }
+  ]
 }
