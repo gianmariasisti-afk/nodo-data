@@ -3,9 +3,9 @@
   {
    "session": "2026-12-14",
    "place": "SXB",
-   "stage": "final-draft",
+   "stage": "agenda",
    "link": "https://www.europarl.europa.eu/plenary/en/agendas.html",
-   "at": "2026-12-11T17:17:27.594Z",
+   "at": "2026-12-14T17:17:32.035Z",
    "items": 70
   }
  ],
@@ -96,6 +96,14 @@
    "stage": "final-draft",
    "link": "https://www.europarl.europa.eu/plenary/en/agendas.html",
    "at": "2026-12-11T17:17:27.594Z",
+   "items": 70
+  },
+  {
+   "session": "2026-12-14",
+   "place": "SXB",
+   "stage": "agenda",
+   "link": "https://www.europarl.europa.eu/plenary/en/agendas.html",
+   "at": "2026-12-14T17:17:32.035Z",
    "items": 70
   }
  ]

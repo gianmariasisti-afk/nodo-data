@@ -1885,17 +1885,17 @@
    }
   },
   "2026-12-14": {
-   "stage": "final-draft",
-   "updated": "2026-12-11",
+   "stage": "agenda",
+   "updated": "2026-12-14",
    "link": "https://www.europarl.europa.eu/plenary/en/agendas.html",
    "src": {
     "api": "foreseen-activities",
-    "sha256": "ff4e822a28fed38ad7b41144451b97fdb8b461fc05fb7f4dddbb41db24f3aed7"
+    "sha256": "9e22193f81a3a908e0a2e3597543c5e7221033343832645a155711331f9c781d"
    },
    "days": {
     "2026-12-14": [
      {
-      "time": "17:00–20:00",
+      "time": "17:00–21:00",
       "type": "debate",
       "title": "Resumption of session and order of business"
      },

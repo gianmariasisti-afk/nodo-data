@@ -1,5 +1,5 @@
 {
- "run": "2026-12-14T13:17:26.542Z",
+ "run": "2026-12-14T17:17:26.202Z",
  "sessions": {
   "2026-12-14": {
    "days": {
@@ -25,8 +25,7 @@
     "def/ep-activities/PLENARY_DEBATE": 31,
     "def/ep-activities/PLENARY_VOTE": 38
    },
-   "items": 70,
-   "unchanged": true
+   "items": 70
   }
  }
 }
