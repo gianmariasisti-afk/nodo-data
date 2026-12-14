@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-14T06:41:50.483Z",
+ "generated": "2026-12-14T06:48:33Z",
  "files": {
   "meps": {
    "path": "meps.json",
@@ -95,8 +95,8 @@
   "offices": {
    "path": "offices.json",
    "description": "MEP offices (Brussels, Strasbourg) and accredited assistants, names only, from the MEP pages",
-   "bytes": 244358,
-   "sha256": "8de8c779c553c7848e26b8d0e682211822a4075ac46ed1129b425ebc5ef98a1c"
+   "bytes": 244042,
+   "sha256": "d2a7763f6285ccbc812640d1aa15fae479268106e850b5219f5533a84c339f3d"
   }
  }
 }

@@ -1,10 +1,10 @@
 {
- "run": "2026-12-07T06:52:36Z",
+ "run": "2026-12-14T06:48:33Z",
  "changed": true,
- "fetched": "2026-12-07",
- "meps": 720,
- "withBrussels": 718,
- "withTeam": 663,
+ "fetched": "2026-12-14",
+ "meps": 719,
+ "withBrussels": 717,
+ "withTeam": 662,
  "withPool": 439,
  "errors": []
 }
