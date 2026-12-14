@@ -1,114 +1,67 @@
 {
- "run": "2026-12-11T05:11:14.618Z",
- "checked": "2026-12-11",
+ "run": "2026-12-14T05:11:23.583Z",
+ "checked": "2026-12-14",
  "api": 719,
  "nodo": 719,
  "failed": [],
  "auto": [
   {
-   "id": "111412",
-   "name": "Villy SØVNDAL",
-   "changes": {
-    "delegations": {
-     "from": [
-      "DEEA Member",
-      "D-UA Vice Chair",
-      "DEPA Substitute",
-      "D-IL Member",
-      "DPAL Member",
-      "D-RU Substitute"
-     ],
-     "to": [
-      "D-UA Vice Chair",
-      "DEPA Substitute",
-      "D-IL Member",
-      "DPAL Member",
-      "D-RU Substitute"
-     ]
-    }
-   }
-  },
-  {
-   "id": "197444",
-   "name": "Svenja HAHN",
+   "id": "197514",
+   "name": "Andrzej HALICKI",
    "changes": {
     "committees": {
      "from": [
-      "INTA Member"
+      "BUDG Member",
+      "AFET Substitute",
+      "DEVE Substitute"
      ],
      "to": [
-      "INTA Member",
-      "IMCO Member"
+      "BUDG Member",
+      "AFET Substitute"
      ]
     }
    }
   },
   {
-   "id": "197447",
-   "name": "Irena JOVEVA",
-   "changes": {
-    "delegations": {
-     "from": [
-      "DAFR Substitute",
-      "DACP Substitute",
-      "DSEE Substitute",
-      "D-RS Substitute"
-     ],
-     "to": [
-      "DAFR Substitute",
-      "DACP Substitute",
-      "DSEE Substitute",
-      "D-RS Substitute",
-      "DPAL Member"
-     ]
-    }
-   }
-  },
-  {
-   "id": "256891",
-   "name": "Benoit CASSART",
+   "id": "197525",
+   "name": "Ewa KOPACZ",
    "changes": {
     "committees": {
      "from": [
-      "INTA Member",
-      "AGRI Substitute"
+      "FEMM Member",
+      "SANT Substitute",
+      "ENVI Member"
      ],
      "to": [
-      "INTA Member",
-      "AGRI Substitute",
-      "TRAN Member"
+      "FEMM Member",
+      "SANT Substitute",
+      "ENVI Member",
+      "DEVE Substitute"
      ]
     }
    }
   },
   {
-   "id": "257007",
-   "name": "Erik KALIŇÁK",
-   "changes": {
-    "delegations": {
-     "from": [
-      "D-US Substitute",
-      "DLAT Substitute",
-      "DMER Member"
-     ],
-     "to": [
-      "D-US Substitute",
-      "DLAT Substitute"
-     ]
-    }
-   }
-  },
-  {
-   "id": "257120",
-   "name": "Diana IOVANOVICI ŞOŞOACĂ",
+   "id": "257082",
+   "name": "Jagna MARCZUŁAJTIS-WALCZAK",
    "changes": {
     "committees": {
      "from": [
-      "FEMM Substitute"
-     ],
-     "to": [
       "FEMM Substitute",
-      "ITRE Member"
+      "HOUS Member"
+     ],
+     "to": [
+      "HOUS Member",
+      "EMPL Vice Chair"
+     ]
+    },
+    "delegations": {
+     "from": [
+      "DACP Member"
+     ],
+     "to": [
+      "DACP Member",
+      "DPAC Member"
      ]
     }
    }
@@ -117,7 +70,7 @@
  "structural": [],
  "confirmed": [],
  "summary": {
-  "auto": 6,
+  "auto": 3,
   "confirmed": 0,
   "structural": 0,
   "failed": 0,
