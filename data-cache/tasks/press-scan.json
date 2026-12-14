@@ -1,6 +1,6 @@
 {
  "task": "press-scan",
- "at": "2026-12-11T08:57:09.930Z",
+ "at": "2026-12-14T08:58:55.549Z",
  "result": "ok",
- "note": "0 published, 10 waiting for a second look, 0 dropped; web pages could not be opened this run, 6 second looks not checked"
+ "note": "1 published, 5 waiting for a second look, 6 dropped (missed looks); web fetch blocked for pages not surfaced by search"
 }
