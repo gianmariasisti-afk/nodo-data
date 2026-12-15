@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T09:44:24Z",
- "asOf": "2026-12-14",
+ "generated": "2026-12-15T09:46:13Z",
+ "asOf": "2026-12-15",
  "source": "Parliament Open Data Portal (basis ep-open-data); Parliament Legislative Observatory procedure files (basis ep-procedure-file); press and Council documents (basis press); commission.json for commissioners and cabinets",
  "legend": {
   "roles": [
@@ -2597,18 +2597,18 @@
    "area": "digital",
    "procedure": null,
    "stage": "positions-in-preparation",
-   "status": "The Commission proposed both on 3 June 2026. In Parliament, ITRE rapporteur Oliver Schenk published the Chips Act 2.0 draft report on 9 November (amendments were due 2 December), and co-rapporteurs Diego Solier (ITRE) and Reinier van Lanschot (IMCO) published the CADA draft report on 17 November under the joint committee procedure (amendments closed on 10 December); both were considered in committee on 1 December and no committee vote date is set. In the Council, the telecoms working party took up the CADA text on Pillars 1 and 2 (doc 15830/26) on 24 November; telecoms ministers took a CADA progress report on 1 December, and the industry working party examined a new Chips Act 2.0 compromise (doc 16380/26) on 7 and 8 December and returns to it on 14 December, its last session under the Irish Presidency. The CADA aims to triple EU data-centre capacity within five to seven years; its framework to assess cloud and AI sovereignty is the most contested element.",
+   "status": "The Commission proposed both acts on 3 June 2026; in Parliament, ITRE rapporteur Oliver Schenk published the Chips Act 2.0 draft report on 9 November and co-rapporteurs Diego Solier (ITRE) and Reinier van Lanschot (IMCO) the CADA draft report on 17 November, amendments to both are closed and no committee vote date is set. In the Council, the second Chips Act 2.0 compromise (doc 16380/26) was on the industry working party's agenda on 7, 8 and 14 December, and telecoms ministers took a CADA progress report on 1 December. Agence Europe reports that the Chips Act 2.0 negotiating mandate will go to member states only under the Lithuanian Presidency, which starts on 1 January 2027. The CADA aims to triple EU data-centre capacity within five to seven years; its framework to assess cloud and AI sovereignty is the most contested element.",
    "next": [
-    {
-     "date": "2026-12-14",
-     "what": "Industry working party: Presidency compromise text on the Chips Act 2.0 (doc 16380/26)",
-     "src": "council-cm-5401",
-     "part": "chips-act-2"
-    },
     {
      "date": null,
      "what": "Parliament committee votes: no dates set yet",
      "src": "oeil-2026-0139-cod"
+    },
+    {
+     "date": null,
+     "what": "Council negotiating mandate on the Chips Act 2.0: expected under the Lithuanian Presidency (from 1 January 2027)",
+     "src": "agence-europe-13997",
+     "part": "chips-act-2"
     }
    ],
    "ep": {
@@ -2892,7 +2892,7 @@
     ]
    },
    "caveats": [
-    "Rapporteurs, shadows and opinion rapporteurs come from the Parliament's procedure files (rechecked each week). No S&D shadow is listed for the Chips Act 2.0 yet."
+    "Rapporteurs, shadows and opinion rapporteurs come from the Parliament's procedure files (rechecked each week)."
    ],
    "sources": [
     {
@@ -2984,11 +2984,16 @@
      "id": "council-cm-5401",
      "title": "Council: notice of meeting CM 5401/26, Working Party on Competitiveness and Growth (Industry) (Chips Act 2.0), 14 December 2026",
      "url": "https://data.consilium.europa.eu/doc/document/CM-5401-2026-INIT/en/pdf"
+    },
+    {
+     "id": "agence-europe-13997",
+     "title": "Agence Europe: Irish Presidency of EU Council continues to adjust Chips Act, 4 Dec 2026",
+     "url": "https://agenceurope.eu/en/bulletin/article/13997/16/irish-presidency-of-eu-council-continues-to-adjust-chips-act"
     }
    ],
-   "checked": "2026-12-14",
-   "lede": "The Council's industry working party examines the Chips Act 2.0 compromise on 14 December; CADA amendments in Parliament closed on 10 December.",
-   "ledeChecked": "2026-12-14"
+   "checked": "2026-12-15",
+   "lede": "The Chips Act 2.0 compromise was on a Council working party agenda on 14 December; Agence Europe reports the mandate will wait for the Lithuanian Presidency.",
+   "ledeChecked": "2026-12-15"
   },
   {
    "id": "ai-act-implementation",
@@ -7669,12 +7674,11 @@
   },
   {
    "added": "2026-11-26",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "asOf": "2026-11-26",
-   "ledeChecked": "2026-12-14",
+   "ledeChecked": "2026-12-15",
    "caveats": [
-    "Rapporteurs, shadows and opinion rapporteurs come from the Parliament's open data (checked 26 November 2026).",
-    "People on the NIS2 procedure are not listed yet."
+    "Rapporteurs, shadows and opinion rapporteurs come from the Parliament's open data (checked 26 November 2026)."
    ],
    "id": "cybersecurity-act-2",
    "short": "Cybersecurity Act 2",
@@ -7683,15 +7687,9 @@
    "area": "digital",
    "procedure": "2026/0011(COD)",
    "stage": "positions-in-preparation",
-   "lede": "ITRE rapporteur Markéta Gregorová has no committee vote date; the Council's cyber working party takes a Presidency progress note on 14 December.",
-   "status": "The Commission proposed the Cybersecurity Act 2 on 20 January 2026 (COM(2026)11), replacing the 2019 act: a new mandate for ENISA, changes to the European cybersecurity certification framework and rules on ICT supply chain security. A companion proposal aligns and simplifies the NIS2 Directive. In Parliament, ITRE leads with Markéta Gregorová (Greens/EFA) as rapporteur; her draft report was tabled on 18 September and amendments on 13 October. IMCO adopted its opinion, drafted by Maria Guzenina (S&D), on 10 November. In the Council, the Horizontal Working Party on Cyber Issues discussed Titles II to IV on 7 December and takes a Presidency progress note on 14 December.",
+   "lede": "The Council's cyber working party had the Presidency's progress note on its agenda on 14 December; in Parliament, ITRE has set no vote date.",
+   "status": "The Commission proposed the Cybersecurity Act 2 on 20 January 2026 (COM(2026)11), replacing the 2019 act: a new mandate for ENISA, changes to the European cybersecurity certification framework and rules on ICT supply chain security. A companion proposal aligns and simplifies the NIS2 Directive. In Parliament, ITRE leads with Markéta Gregorová (Greens/EFA) as rapporteur; her draft report was tabled on 18 September and amendments on 13 October, IMCO adopted its opinion, drafted by Maria Guzenina (S&D), on 10 November, and no ITRE vote date is set. In the Council, the Horizontal Working Party on Cyber Issues discussed Titles II to IV on 7 December and had a Presidency progress note (doc 16452/26) on its agenda on 14 December, with the handover to the Lithuanian Presidency.",
    "next": [
-    {
-     "date": "2026-12-14",
-     "what": "Horizontal Working Party on Cyber Issues: Presidency progress note on the Cybersecurity Act 2 (doc 16452/26)",
-     "src": "council-cm-5409",
-     "part": "csa2"
-    },
     {
      "date": "2027-03-08",
      "what": "NIS2: plenary vote (indicative date in the Observatory)",
@@ -7903,7 +7901,7 @@
     ],
     "configsBasis": "inferred",
     "presidency": "IE",
-    "note": "Telecoms Council formation; working party not confirmed."
+    "note": "Telecoms Council formation; the Horizontal Working Party on Cyber Issues handles the file (Council notices CM 5345/26 and CM 5409/26)."
    },
    "sources": [
     {
