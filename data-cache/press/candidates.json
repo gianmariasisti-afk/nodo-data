@@ -1,7 +1,37 @@
 {
- "generated": "2026-12-14T05:23:17.478Z",
+ "generated": "2026-12-15T05:23:14.243Z",
  "windowDays": 30,
  "items": [
+  {
+   "title": "Commission greenlights French kids social media ban",
+   "url": "https://www.rapporteur.com/news/commission-greenlights-french-kids-social-media-ban/",
+   "date": "2026-12-14",
+   "summary": "Decision on legal review comes as capitals are negotiating the EU Kids Act",
+   "feed": "euractiv",
+   "source": "Euractiv",
+   "inst": "press",
+   "kind": "press",
+   "files": [
+    "kids-act"
+   ],
+   "people": [],
+   "seen": "2026-12-15"
+  },
+  {
+   "title": "European Parliament agrees ‘Made in Europe’ rules",
+   "url": "https://www.rapporteur.com/news/european-parliament-agrees-made-in-europe-rules/",
+   "date": "2026-12-14",
+   "summary": "The UK, and even Japan and South Korea, could benefit from EU re-industrialisation policy",
+   "feed": "euractiv",
+   "source": "Euractiv",
+   "inst": "press",
+   "kind": "press",
+   "files": [
+    "industrial-accelerator-act"
+   ],
+   "people": [],
+   "seen": "2026-12-15"
+  },
   {
    "title": "‘Made in Europe’ rules face a moment of truth",
    "url": "https://www.rapporteur.com/news/made-in-europe-rules-face-a-moment-of-truth/",
@@ -16,6 +46,21 @@
    ],
    "people": [],
    "seen": "2026-12-14"
+  },
+  {
+   "title": "VOLTAGE: IAA tests Europe’s dealmaking machine",
+   "url": "https://www.rapporteur.com/news/voltage-iaa-tests-europes-dealmaking-machine/",
+   "date": "2026-12-14",
+   "summary": "In today's edition: ETS deadlock, Ukraine aid, shipbreaking",
+   "feed": "euractiv",
+   "source": "Euractiv",
+   "inst": "press",
+   "kind": "press",
+   "files": [
+    "industrial-accelerator-act"
+   ],
+   "people": [],
+   "seen": "2026-12-15"
   },
   {
    "title": "ECONOMY BRIEF: Will ‘Made in Europe’ be made in China?",
