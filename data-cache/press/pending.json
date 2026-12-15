@@ -1,77 +1,5 @@
 [
  {
-  "id": "4be25c3e6f",
-  "firstSeen": "2026-12-11",
-  "item": {
-   "file": "digital-euro",
-   "date": "2026-12-09",
-   "source": "Commission press release",
-   "inst": "commission",
-   "kind": "institutional",
-   "text": "The Commission welcomed the political agreement between Parliament and Council on the digital euro, which also safeguards the use of cash.",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2481",
-   "people": [],
-   "stage": true,
-   "paywall": false
-  },
-  "missed": 1,
-  "lastMissed": "2026-12-14"
- },
- {
-  "id": "19c3867268",
-  "firstSeen": "2026-12-11",
-  "item": {
-   "file": "military-mobility",
-   "date": "2026-12-09",
-   "source": "Commission press release",
-   "inst": "commission",
-   "kind": "institutional",
-   "text": "The Commission welcomed an agreement between Parliament and Council on the military mobility package.",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2726",
-   "people": [],
-   "stage": true,
-   "paywall": false
-  },
-  "missed": 1,
-  "lastMissed": "2026-12-14"
- },
- {
-  "id": "f30c327ff7",
-  "firstSeen": "2026-12-11",
-  "item": {
-   "file": "organic-regulation",
-   "date": "2026-12-10",
-   "source": "Council press release",
-   "inst": "council",
-   "kind": "institutional",
-   "text": "The Council adopted the updated organic farming rules, which simplify requirements for EU producers.",
-   "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/organic-farming-council-adopts-updated-rules-to-simplify-requirements-and-support-eu-producers/",
-   "people": [],
-   "stage": true,
-   "paywall": false
-  },
-  "missed": 1,
-  "lastMissed": "2026-12-14"
- },
- {
-  "id": "941555ef55",
-  "firstSeen": "2026-12-11",
-  "item": {
-   "file": "business-wallets",
-   "date": "2026-12-11",
-   "source": "Council press release",
-   "inst": "council",
-   "kind": "institutional",
-   "text": "Council and Parliament negotiators reached a deal on the European Business Wallets, digital tools to simplify interactions with public authorities.",
-   "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
-   "people": [],
-   "stage": true,
-   "paywall": false
-  },
-  "missed": 1,
-  "lastMissed": "2026-12-14"
- },
- {
   "id": "34f9d9a078",
   "firstSeen": "2026-12-14",
   "item": {
@@ -82,6 +10,72 @@
    "kind": "press",
    "text": "Il Sole 24 Ore reports that the chairs of Parliament's political groups decided to postpone the plenary vote on Parliament's ETS negotiating position until 2027. The EPP, S&D and Renew want to renegotiate parts of the text.",
    "url": "https://en.ilsole24ore.com/art/ets-postponed-until-2027-eu-parliament-vote-negotiating-position-AJ2H2wgC",
+   "people": [],
+   "stage": false,
+   "paywall": true
+  },
+  "missed": 1,
+  "lastMissed": "2026-12-15"
+ },
+ {
+  "id": "875d23ba0f",
+  "firstSeen": "2026-12-15",
+  "item": {
+   "file": "industrial-accelerator-act",
+   "date": "2026-12-14",
+   "source": "Agence Europe",
+   "inst": "press",
+   "kind": "press",
+   "text": "Agence Europe reports that the joint committee adopted the negotiating mandate by 114 votes to 52 with 6 abstentions. It can be challenged in plenary until 16 December, the day the Council seeks its own mandate.",
+   "url": "https://agenceurope.eu/en/bulletin/article/14003/12/industrial-accelerator-act-european-parliament-ready-to-negotiate-with-eu-council",
+   "people": [],
+   "stage": true,
+   "paywall": true
+  }
+ },
+ {
+  "id": "d9b3cc6b95",
+  "firstSeen": "2026-12-15",
+  "item": {
+   "file": "ets-review",
+   "date": "2026-12-14",
+   "source": "Agence Europe",
+   "inst": "press",
+   "kind": "press",
+   "text": "Agence Europe reports that a blocking minority of nine countries, including Italy and Poland, stopped the Council deal on the ETS. The Lithuanian Presidency is to draft a fifth compromise, with a first Coreper I meeting on 13 January 2027.",
+   "url": "https://agenceurope.eu/en/bulletin/article/14003/16/eu-member-states-fail-to-agree-on-revision-of-ets",
+   "people": [],
+   "stage": false,
+   "paywall": true
+  }
+ },
+ {
+  "id": "d39c7115d0",
+  "firstSeen": "2026-12-15",
+  "item": {
+   "file": "co2-cars",
+   "date": "2026-12-14",
+   "source": "Agence Europe",
+   "inst": "press",
+   "kind": "press",
+   "text": "Agence Europe reports that PfE and ECR tabled plenary amendments against the centre compromise on car emissions. For 2035, PfE proposes a 75% cut for cars and ECR 82.5%.",
+   "url": "https://agenceurope.eu/en/bulletin/article/14003/15/co2-emissions-from-light-duty-vehicles-ecr-and-pfe-groups-amendments-call-for-more-flexibility-for-manufacturers",
+   "people": [],
+   "stage": false,
+   "paywall": true
+  }
+ },
+ {
+  "id": "bf02f0fa9e",
+  "firstSeen": "2026-12-15",
+  "item": {
+   "file": "kids-act",
+   "date": "2026-12-14",
+   "source": "Agence Europe",
+   "inst": "press",
+   "kind": "press",
+   "text": "Agence Europe reports a split in Council over the KIDS Act's six-month implementation period. Czechia, Estonia, Spain and the Netherlands find it too short; Germany proposes three months, with 12 for online video games.",
+   "url": "https://agenceurope.eu/en/bulletin/article/14003/20/kids-act-implementation-period-ai-member-states-submit-comments-and-recommendations",
    "people": [],
    "stage": false,
    "paywall": true

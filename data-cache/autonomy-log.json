@@ -546,5 +546,47 @@
     "check": "not submitted again by 2 later runs"
    }
   ]
+ },
+ {
+  "at": "2026-12-15T09:00:11.244Z",
+  "source": "press",
+  "changes": [
+   {
+    "type": "published",
+    "name": "industrial-accelerator-act: Parliament press release 2026-12-14",
+    "url": "https://www.europarl.europa.eu/news/en/press-room/20261214IPR49398/industrial-accelerator-act-quotes-from-key-meps",
+    "check": "second source"
+   },
+   {
+    "type": "published",
+    "name": "ets-review: Council meeting page 2026-12-12",
+    "url": "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/",
+    "check": "institution's own page"
+   },
+   {
+    "type": "dropped",
+    "name": "digital-euro: Commission press release (4be25c3e6f)",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2481",
+    "check": "not submitted again by 2 later runs"
+   },
+   {
+    "type": "dropped",
+    "name": "military-mobility: Commission press release (19c3867268)",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2726",
+    "check": "not submitted again by 2 later runs"
+   },
+   {
+    "type": "dropped",
+    "name": "organic-regulation: Council press release (f30c327ff7)",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/organic-farming-council-adopts-updated-rules-to-simplify-requirements-and-support-eu-producers/",
+    "check": "not submitted again by 2 later runs"
+   },
+   {
+    "type": "dropped",
+    "name": "business-wallets: Council press release (941555ef55)",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
+    "check": "not submitted again by 2 later runs"
+   }
+  ]
  }
 ]

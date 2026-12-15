@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T08:58:42.029Z",
+ "generated": "2026-12-15T09:00:16.671Z",
  "windowDays": 30,
  "maxPerFile": 3,
  "files": {
@@ -193,6 +193,19 @@
   ],
   "ets-review": [
    {
+    "id": "7b55f9601e",
+    "date": "2026-12-12",
+    "source": "Council meeting page",
+    "inst": "council",
+    "kind": "institutional",
+    "text": "The Environment Council of 11 December ended without agreement on the revision of the EU ETS. Work in the Council will continue, with a view to an agreement at a later stage.",
+    "url": "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/",
+    "people": [],
+    "stage": false,
+    "paywall": false,
+    "added": "2026-12-15"
+   },
+   {
     "id": "6521dc7f6c",
     "date": "2026-12-04",
     "source": "Agence Europe",
@@ -334,6 +347,23 @@
    }
   ],
   "industrial-accelerator-act": [
+   {
+    "id": "b9329d42f2",
+    "date": "2026-12-14",
+    "source": "Parliament press release",
+    "inst": "ep",
+    "kind": "institutional",
+    "text": "Parliament's IMCO, INTA and ITRE committees approved their position on the Industrial Accelerator Act in a joint vote on 14 December. The rapporteurs are Pierre Jouvet, Christophe Grudler and Anna Cavazzini.",
+    "url": "https://www.europarl.europa.eu/news/en/press-room/20261214IPR49398/industrial-accelerator-act-quotes-from-key-meps",
+    "people": [
+     "ep:256898",
+     "ep:197557",
+     "ep:86793"
+    ],
+    "stage": true,
+    "paywall": false,
+    "added": "2026-12-15"
+   },
    {
     "id": "4f07344ff4",
     "date": "2026-12-08",
