@@ -1,80 +1,25 @@
 {
- "run": "2026-12-14T05:11:23.583Z",
- "checked": "2026-12-14",
- "api": 719,
+ "run": "2026-12-15T05:11:26.050Z",
+ "checked": "2026-12-15",
+ "api": 718,
  "nodo": 719,
  "failed": [],
- "auto": [
+ "auto": [],
+ "structural": [],
+ "notListed": [
   {
-   "id": "197514",
-   "name": "Andrzej HALICKI",
-   "changes": {
-    "committees": {
-     "from": [
-      "BUDG Member",
-      "AFET Substitute",
-      "DEVE Substitute"
-     ],
-     "to": [
-      "BUDG Member",
-      "AFET Substitute"
-     ]
-    }
-   }
-  },
-  {
-   "id": "197525",
-   "name": "Ewa KOPACZ",
-   "changes": {
-    "committees": {
-     "from": [
-      "FEMM Member",
-      "SANT Substitute",
-      "ENVI Member"
-     ],
-     "to": [
-      "FEMM Member",
-      "SANT Substitute",
-      "ENVI Member",
-      "DEVE Substitute"
-     ]
-    }
-   }
-  },
-  {
-   "id": "257082",
-   "name": "Jagna MARCZUŁAJTIS-WALCZAK",
-   "changes": {
-    "committees": {
-     "from": [
-      "FEMM Substitute",
-      "HOUS Member"
-     ],
-     "to": [
-      "HOUS Member",
-      "EMPL Vice Chair"
-     ]
-    },
-    "delegations": {
-     "from": [
-      "DACP Member"
-     ],
-     "to": [
-      "DACP Member",
-      "DPAC Member"
-     ]
-    }
-   }
+   "id": "23816",
+   "name": "András GYÜRK",
+   "reason": "mandate still running in the MEP's own record"
   }
  ],
- "structural": [],
  "confirmed": [],
  "summary": {
-  "auto": 3,
+  "auto": 0,
   "confirmed": 0,
   "structural": 0,
   "failed": 0,
-  "notListed": 0,
-  "changed": true
+  "notListed": 1,
+  "changed": false
  }
 }
