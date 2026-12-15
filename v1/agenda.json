@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14",
+ "checked": "2026-12-15",
  "source": "https://www.europarl.europa.eu/plenary/en/agendas.html",
  "sessions": {
   "2026-10-05": {
@@ -1885,12 +1885,12 @@
    }
   },
   "2026-12-14": {
-   "stage": "agenda",
-   "updated": "2026-12-14",
+   "stage": "updated",
+   "updated": "2026-12-15",
    "link": "https://www.europarl.europa.eu/plenary/en/agendas.html",
    "src": {
     "api": "foreseen-activities",
-    "sha256": "9e22193f81a3a908e0a2e3597543c5e7221033343832645a155711331f9c781d"
+    "sha256": "52cba6af37ece0b7ed5efcb15aea8dfc842133de68e2f9c871d5ef32beb80436"
    },
    "days": {
     "2026-12-14": [
@@ -1917,12 +1917,7 @@
       "sub": "2026/3021(RSP)"
      },
      {
-      "time": "18:45–20:00",
-      "type": "debate",
-      "title": "One-minute speeches (Rule 179)"
-     },
-     {
-      "time": "18:45–20:00",
+      "time": "18:45–19:30",
       "type": "debate",
       "title": "Combating the sexual abuse and sexual exploitation of children and child sexual abuse material (recast)",
       "sub": "C9-0028/2024 · A10-0097/2025 · ***I",
@@ -1931,6 +1926,23 @@
        "95074"
       ],
       "committee": "LIBE"
+     },
+     {
+      "time": "19:30–20:00",
+      "type": "debate",
+      "title": "EU support in solidarity with the victims of the recent explosion in Serbia",
+      "sub": "2026/3041(RSP)"
+     },
+     {
+      "time": "20:00–21:00",
+      "type": "debate",
+      "title": "The use of spyware by the Greek government, its consequences for the rule of law and the need for accountability following the court summons of the former aide to the Greek Prime Minister",
+      "sub": "2026/3042(RSP)"
+     },
+     {
+      "time": "20:00–21:00",
+      "type": "debate",
+      "title": "One-minute speeches (Rule 179)"
      }
     ],
     "2026-12-15": [
@@ -1972,6 +1984,17 @@
        "197697"
       ],
       "committee": "ECON"
+     },
+     {
+      "time": "12:30–13:30",
+      "type": "votes",
+      "title": "Request for the waiver of the immunity of Mariusz Kamiński",
+      "sub": "A10-0346/2026 · 2026/2051(IMM)",
+      "rapporteur": "Mario Furore",
+      "rapporteurs": [
+       "197795"
+      ],
+      "committee": "JURI"
      },
      {
       "time": "12:30–13:30",
@@ -2204,7 +2227,13 @@
       "committee": "SANT"
      },
      {
-      "time": "19:15–20:00",
+      "time": "20:00–21:00",
+      "type": "debate",
+      "title": "Protecting European Semiconductor Supply Chains from extraterritorial control in the light of the US MATCH and CROSSTALK Acts",
+      "sub": "2026/3043(RSP)"
+     },
+     {
+      "time": "20:00–21:00",
       "type": "debate",
       "title": "Explanations of votes"
      }
@@ -2213,7 +2242,7 @@
      {
       "time": "09:00–10:45",
       "type": "debate",
-      "title": "Preparation of the European Council meeting of 17-18 December 2026",
+      "title": "Preparation of the upcoming European Council meetings",
       "sub": "2026/2976(RSP)"
      },
      {
@@ -2335,6 +2364,12 @@
      {
       "time": "13:45–15:00",
       "type": "debate",
+      "title": "Safeguarding the European Child Guarantee in the next MFF",
+      "sub": "2026/2929(RSP)"
+     },
+     {
+      "time": "15:00–16:15",
+      "type": "debate",
       "title": "Future revision of the EPPO Regulation",
       "sub": "A10-0317/2026 · 2026/2125(INL)",
       "rapporteur": "Gilles Boyer, Raquel García Hermida-Van Der Walle",
@@ -2345,22 +2380,16 @@
       "committee": "CONT"
      },
      {
-      "time": "15:00–16:00",
+      "time": "16:15–17:15",
       "type": "debate",
       "title": "EU Space Act",
       "sub": "2026/3026(RSP)"
      },
      {
-      "time": "16:00–16:45",
+      "time": "17:15–18:00",
       "type": "debate",
       "title": "Robotics in Europe: from research and innovation to industrial deployment",
       "sub": "2026/2911(RSP)"
-     },
-     {
-      "time": "16:45–18:00",
-      "type": "debate",
-      "title": "Safeguarding the European Child Guarantee in the next MFF",
-      "sub": "2026/2929(RSP)"
      },
      {
       "time": "18:00–19:15",
