@@ -1890,7 +1890,7 @@
    "link": "https://www.europarl.europa.eu/plenary/en/agendas.html",
    "src": {
     "api": "foreseen-activities",
-    "sha256": "52cba6af37ece0b7ed5efcb15aea8dfc842133de68e2f9c871d5ef32beb80436"
+    "sha256": "346195f8a5437be3631bb35262aa42cfe7f80e641bdaf3767476fc36f55c3795"
    },
    "days": {
     "2026-12-14": [
@@ -2188,7 +2188,7 @@
       "committee": "INTA"
      },
      {
-      "time": "15:00–20:00",
+      "time": "15:00–21:00",
       "type": "debate",
       "title": "Scrutiny session - Presentation of the Circular Economy Act"
      },
