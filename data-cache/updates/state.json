@@ -1834,7 +1834,24 @@
     "public-procurement-act:ep:2026-0265-NMSR-256993-2026-12-09": true,
     "environmental-omnibus:ep:2025-0394:tabled:2026-12-11": true,
     "environmental-omnibus:ep:2025-0397:tabled:2026-12-11": true,
-    "environmental-omnibus:ep:2025-0394:tabled:2026-12-13": true
+    "environmental-omnibus:ep:2025-0394:tabled:2026-12-13": true,
+    "industrial-accelerator-act:ep:2026-0068-DEC-ADCP-2026-12-14": true,
+    "industrial-accelerator-act:ep:tabled:2026-12-14": true,
+    "grids-package:next:2027-03-08:cd783e": true,
+    "grids-package:ep:2025-0400-DEC-VOAGT-2026-12-14": true,
+    "co2-cars:ep:2025-0421:tabled:2026-12-14": true,
+    "co2-cars:ep:tabled:2026-12-14": true,
+    "medical-devices:next:2026-12-16:8b7295": true,
+    "medical-devices:next:2026-12-15:87d369": true,
+    "medical-devices:ep:tabled:2026-12-14": true,
+    "biotech-act:next:2027-03-08:4e1f33": true,
+    "savings-investments-union:next:2027-03-08:88b45c": true,
+    "business-wallets:ep:2025-0358-MEET-TRI1-2026-12-10": true,
+    "environmental-omnibus:next:2027-03-08:b39252": true,
+    "environmental-omnibus:next:2026-12-15:10e633": true,
+    "environmental-omnibus:next:2026-12-15:3bdf99": true,
+    "environmental-omnibus:next:2026-12-15:da24fb": true,
+    "environmental-omnibus:ep:2025-0397:tabled:2026-12-14": true
   },
   "seeded": {
     "mff-2028-2034": true,
@@ -1983,7 +2000,16 @@
     "ets-review:next:2026-12-11:a41f18": true,
     "ets-review:next:2026-12-11:a44f25": true,
     "tech-sovereignty-package:next:2026-12-14:109ad9": true,
-    "cybersecurity-act-2:next:2026-12-14:bc1796": true
+    "cybersecurity-act-2:next:2026-12-14:bc1796": true,
+    "mff-2028-2034:next:2026-12-15:a89a79": true,
+    "digital-networks-act:next:2026-12-15:e431d1": true,
+    "co2-cars:next:2026-12-15:16a21a": true,
+    "co2-cars:next:2026-12-15:f3c965": true,
+    "medical-devices:next:2026-12-15:87d369": true,
+    "ets-review:next:2026-12-15:b21287": true,
+    "environmental-omnibus:next:2026-12-15:10e633": true,
+    "environmental-omnibus:next:2026-12-15:3bdf99": true,
+    "environmental-omnibus:next:2026-12-15:da24fb": true
   },
   "seededProcs": {
     "2025-0571": true,
