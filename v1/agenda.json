@@ -1890,7 +1890,7 @@
    "link": "https://www.europarl.europa.eu/plenary/en/agendas.html",
    "src": {
     "api": "foreseen-activities",
-    "sha256": "346195f8a5437be3631bb35262aa42cfe7f80e641bdaf3767476fc36f55c3795"
+    "sha256": "0fadb2c2ceeb34f6967c6219f44338f1f2e18e1c65766609c80bd3e32d597231"
    },
    "days": {
     "2026-12-14": [
@@ -2169,7 +2169,7 @@
       "time": "13:30–15:00",
       "type": "debate",
       "title": "EU–Indonesia Comprehensive Economic Partnership Agreement",
-      "sub": "C10-0316/2026 · ***",
+      "sub": "C10-0316/2026 · A10-0350/2026 · ***",
       "rapporteur": "Iuliu Winkler",
       "rapporteurs": [
        "39725"
@@ -2180,7 +2180,7 @@
       "time": "13:30–15:00",
       "type": "debate",
       "title": "EU–Indonesia Investment Protection Agreement",
-      "sub": "C10-0315/2026 · ***",
+      "sub": "C10-0315/2026 · A10-0351/2026 · ***",
       "rapporteur": "Iuliu Winkler",
       "rapporteurs": [
        "39725"
@@ -2316,7 +2316,7 @@
       "time": "12:00–13:00",
       "type": "votes",
       "title": "EU–Indonesia Comprehensive Economic Partnership Agreement",
-      "sub": "C10-0316/2026 · ***",
+      "sub": "C10-0316/2026 · A10-0350/2026 · ***",
       "rapporteur": "Iuliu Winkler",
       "rapporteurs": [
        "39725"
@@ -2327,7 +2327,7 @@
       "time": "12:00–13:00",
       "type": "votes",
       "title": "EU–Indonesia Investment Protection Agreement",
-      "sub": "C10-0315/2026 · ***",
+      "sub": "C10-0315/2026 · A10-0351/2026 · ***",
       "rapporteur": "Iuliu Winkler",
       "rapporteurs": [
        "39725"
