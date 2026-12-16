@@ -1,6 +1,6 @@
 {
  "task": "council-minutes",
- "at": "2026-12-14T06:48:38.781Z",
+ "at": "2026-12-16T09:37:09.791Z",
  "result": "failed",
- "note": "council failed: Cloudflare human-verification checkbox on consilium.europa.eu; minutes pushed (8 new), committee steps pushed (6 steps), offices pushed (719 MEPs)"
+ "note": "council, minutes and committee steps not collected: run started in the cloud without the Mac's built-in browser; no data changed"
 }
