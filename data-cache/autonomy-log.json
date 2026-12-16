@@ -588,5 +588,77 @@
     "check": "not submitted again by 2 later runs"
    }
   ]
+ },
+ {
+  "at": "2026-12-16T08:56:41.813Z",
+  "source": "press",
+  "changes": [
+   {
+    "type": "published",
+    "name": "ets-review: Il Sole 24 Ore 2026-12-09",
+    "url": "https://en.ilsole24ore.com/art/ets-postponed-until-2027-eu-parliament-vote-negotiating-position-AJ2H2wgC",
+    "check": "verified on two runs"
+   },
+   {
+    "type": "published",
+    "name": "ets-review: Agence Europe 2026-12-14",
+    "url": "https://agenceurope.eu/en/bulletin/article/14003/16/eu-member-states-fail-to-agree-on-revision-of-ets",
+    "check": "verified on two runs"
+   },
+   {
+    "type": "published",
+    "name": "co2-cars: Agence Europe 2026-12-14",
+    "url": "https://agenceurope.eu/en/bulletin/article/14003/15/co2-emissions-from-light-duty-vehicles-ecr-and-pfe-groups-amendments-call-for-more-flexibility-for-manufacturers",
+    "check": "verified on two runs"
+   },
+   {
+    "type": "published",
+    "name": "kids-act: Agence Europe 2026-12-14",
+    "url": "https://agenceurope.eu/en/bulletin/article/14003/20/kids-act-implementation-period-ai-member-states-submit-comments-and-recommendations",
+    "check": "verified on two runs"
+   },
+   {
+    "type": "published",
+    "name": "co2-cars: Parliament press release 2026-12-15",
+    "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49328/revised-co2-emission-targets-and-more-incentives-for-cleaner-cars",
+    "check": "second source"
+   },
+   {
+    "type": "published",
+    "name": "co2-cars: Parliament press release 2026-12-15",
+    "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49329/corporate-cars-and-vans-increasing-the-share-of-clean-vehicles",
+    "check": "second source"
+   },
+   {
+    "type": "published",
+    "name": "environmental-omnibus: Parliament press release 2026-12-15",
+    "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49334/simplifying-obligations-on-packaging-waste-management-for-small-producers",
+    "check": "second source"
+   },
+   {
+    "type": "published",
+    "name": "industrial-accelerator-act: Parliament press release 2026-12-14",
+    "url": "https://www.europarl.europa.eu/news/en/press-room/20261214IPR49384/made-in-eu-meps-propose-changes-to-landmark-eu-industry-protection-law",
+    "check": "second source"
+   },
+   {
+    "type": "published",
+    "name": "savings-investments-union: Parliament press release 2026-12-14",
+    "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49326/opening-14-17-december-plenary-session",
+    "check": "institution's own page"
+   },
+   {
+    "type": "published",
+    "name": "grids-package: Council agenda (Coreper I) 2026-12-14",
+    "url": "https://data.consilium.europa.eu/doc/document/ST-17193-2026-INIT/en/pdf",
+    "check": "institution's own page"
+   },
+   {
+    "type": "dropped",
+    "name": "industrial-accelerator-act: Agence Europe (875d23ba0f)",
+    "url": "https://agenceurope.eu/en/bulletin/article/14003/12/industrial-accelerator-act-european-parliament-ready-to-negotiate-with-eu-council",
+    "check": "failed its second look"
+   }
+  ]
  }
 ]

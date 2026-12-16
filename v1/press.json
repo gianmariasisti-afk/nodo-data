@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T09:00:16.671Z",
+ "generated": "2026-12-16T08:56:41.932Z",
  "windowDays": 30,
  "maxPerFile": 3,
  "files": {
@@ -86,6 +86,52 @@
     "added": "2026-11-16"
    }
   ],
+  "co2-cars": [
+   {
+    "id": "a3227e833d",
+    "date": "2026-12-15",
+    "source": "Parliament press release",
+    "inst": "ep",
+    "kind": "institutional",
+    "text": "Parliament adopted its negotiating position on cars and vans on 15 December with 363 votes in favour. It lowers the 2035 CO2 cut from 100% to 95%, of which up to 7.5 points through credits for EU low-carbon steel.",
+    "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49328/revised-co2-emission-targets-and-more-incentives-for-cleaner-cars",
+    "people": [
+     "ep:125670"
+    ],
+    "stage": true,
+    "paywall": false,
+    "added": "2026-12-16"
+   },
+   {
+    "id": "aa22ccfa0f",
+    "date": "2026-12-15",
+    "source": "Parliament press release",
+    "inst": "ep",
+    "kind": "institutional",
+    "text": "Parliament adopted its position on corporate cars and vans on 15 December by 420 votes to 209 with 27 abstentions. It wants non-binding national targets for clean vehicles for 2030 and 2035.",
+    "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49329/corporate-cars-and-vans-increasing-the-share-of-clean-vehicles",
+    "people": [
+     "ep:185619",
+     "ep:256908"
+    ],
+    "stage": true,
+    "paywall": false,
+    "added": "2026-12-16"
+   },
+   {
+    "id": "d39c7115d0",
+    "date": "2026-12-14",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports that PfE and ECR tabled plenary amendments against the centre compromise on car emissions. For 2035, PfE proposes a 75% cut for cars and ECR 82.5%.",
+    "url": "https://agenceurope.eu/en/bulletin/article/14003/15/co2-emissions-from-light-duty-vehicles-ecr-and-pfe-groups-amendments-call-for-more-flexibility-for-manufacturers",
+    "people": [],
+    "stage": false,
+    "paywall": true,
+    "added": "2026-12-16"
+   }
+  ],
   "cybersecurity-act-2": [
    {
     "id": "5810ca6fd2",
@@ -163,6 +209,21 @@
   ],
   "environmental-omnibus": [
    {
+    "id": "7d94ea1e30",
+    "date": "2026-12-15",
+    "source": "Parliament press release",
+    "inst": "ep",
+    "kind": "institutional",
+    "text": "Parliament adopted the agreed text on packaging producer responsibility on 15 December. Small producers would no longer need an authorised representative in other member states. The Council must still adopt it.",
+    "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49334/simplifying-obligations-on-packaging-waste-management-for-small-producers",
+    "people": [
+     "ep:256968"
+    ],
+    "stage": true,
+    "paywall": false,
+    "added": "2026-12-16"
+   },
+   {
     "id": "5a26c37645",
     "date": "2026-12-07",
     "source": "Agence Europe",
@@ -193,6 +254,19 @@
   ],
   "ets-review": [
    {
+    "id": "d9b3cc6b95",
+    "date": "2026-12-14",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports that a blocking minority of nine countries, including Italy and Poland, stopped the Council deal on the ETS. The Lithuanian Presidency is to draft a fifth compromise, with a first Coreper I meeting on 13 January 2027.",
+    "url": "https://agenceurope.eu/en/bulletin/article/14003/16/eu-member-states-fail-to-agree-on-revision-of-ets",
+    "people": [],
+    "stage": false,
+    "paywall": true,
+    "added": "2026-12-16"
+   },
+   {
     "id": "7b55f9601e",
     "date": "2026-12-12",
     "source": "Council meeting page",
@@ -204,6 +278,19 @@
     "stage": false,
     "paywall": false,
     "added": "2026-12-15"
+   },
+   {
+    "id": "34f9d9a078",
+    "date": "2026-12-09",
+    "source": "Il Sole 24 Ore",
+    "inst": "press",
+    "kind": "press",
+    "text": "Il Sole 24 Ore reports that the chairs of Parliament's political groups decided to postpone the plenary vote on Parliament's ETS negotiating position until 2027. The EPP, S&D and Renew want to renegotiate parts of the text.",
+    "url": "https://en.ilsole24ore.com/art/ets-postponed-until-2027-eu-parliament-vote-negotiating-position-AJ2H2wgC",
+    "people": [],
+    "stage": false,
+    "paywall": true,
+    "added": "2026-12-16"
    },
    {
     "id": "6521dc7f6c",
@@ -307,6 +394,19 @@
   ],
   "grids-package": [
    {
+    "id": "0934dc403e",
+    "date": "2026-12-14",
+    "source": "Council agenda (Coreper I)",
+    "inst": "council",
+    "kind": "institutional",
+    "text": "The provisional agenda of Coreper I lists the final compromise text of the TEN-E regulation for 16 December, with a view to agreement.",
+    "url": "https://data.consilium.europa.eu/doc/document/ST-17193-2026-INIT/en/pdf",
+    "people": [],
+    "stage": false,
+    "paywall": false,
+    "added": "2026-12-16"
+   },
+   {
     "id": "23d82738ef",
     "date": "2026-12-02",
     "source": "Agence Europe",
@@ -347,6 +447,23 @@
    }
   ],
   "industrial-accelerator-act": [
+   {
+    "id": "839a84a502",
+    "date": "2026-12-14",
+    "source": "Parliament press release",
+    "inst": "ep",
+    "kind": "institutional",
+    "text": "The IMCO, INTA and ITRE committees backed opening talks with the Council by 114 votes to 52 with 6 abstentions on 14 December. Their text sets a 25% EU-origin and low-carbon threshold for steel in public tenders from 2029.",
+    "url": "https://www.europarl.europa.eu/news/en/press-room/20261214IPR49384/made-in-eu-meps-propose-changes-to-landmark-eu-industry-protection-law",
+    "people": [
+     "ep:86793",
+     "ep:197557",
+     "ep:256898"
+    ],
+    "stage": true,
+    "paywall": false,
+    "added": "2026-12-16"
+   },
    {
     "id": "b9329d42f2",
     "date": "2026-12-14",
@@ -490,6 +607,19 @@
    }
   ],
   "kids-act": [
+   {
+    "id": "bf02f0fa9e",
+    "date": "2026-12-14",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports a split in Council over the KIDS Act's six-month implementation period. Czechia, Estonia, Spain and the Netherlands find it too short; Germany proposes three months, with 12 for online video games.",
+    "url": "https://agenceurope.eu/en/bulletin/article/14003/20/kids-act-implementation-period-ai-member-states-submit-comments-and-recommendations",
+    "people": [],
+    "stage": false,
+    "paywall": true,
+    "added": "2026-12-16"
+   },
    {
     "id": "bf4c28f843",
     "date": "2026-11-13",
@@ -806,6 +936,23 @@
    }
   ],
   "savings-investments-union": [
+   {
+    "id": "b9ff654ffc",
+    "date": "2026-12-14",
+    "source": "Parliament press release",
+    "inst": "ep",
+    "kind": "institutional",
+    "text": "Parliament announced ECON's decisions to open talks with the Council on the market integration regulation and directive and on settlement finality. MEPs could request a plenary vote until midnight on 15 December.",
+    "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49326/opening-14-17-december-plenary-session",
+    "people": [
+     "ep:1917",
+     "ep:197800",
+     "ep:257094"
+    ],
+    "stage": false,
+    "paywall": false,
+    "added": "2026-12-16"
+   },
    {
     "id": "23b008f55e",
     "date": "2026-12-07",
