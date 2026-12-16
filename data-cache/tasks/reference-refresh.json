@@ -1,6 +1,6 @@
 {
  "task": "reference-refresh",
- "at": "2026-12-15T09:46:28.312Z",
+ "at": "2026-12-16T09:45:28.075Z",
  "result": "ok",
- "note": "catch-up run, 2 files gone through: Chips Act 2.0/CADA and Cybersecurity Act 2 (14 Dec working-party steps dropped, ledes and statuses rewritten, stale caveats dropped); MEP lists 4 differences, none applied (Ytterell 214839 not in meps.json; EMPL opinion on procurement needs a hand check); freshnes"
+ "note": "Catch-up run, 8 files: MFF, IAA, DNA, Grids, CO2 cars, Medical devices, ETS, Environmental omnibus. 15 Dec plenary votes and 17 Dec Coreper date added; 7 statuses, 6 ledes rewritten; MEP lists: 4 differences, none applied; freshness: none"
 }
