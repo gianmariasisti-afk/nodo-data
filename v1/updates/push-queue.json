@@ -1,126 +1,25 @@
 {
-  "generatedAt": "2026-12-15T00:00:00Z",
+  "generatedAt": "2026-12-16T00:00:00Z",
   "events": [
     {
-      "id": "mff-2028-2034:next:2026-12-15:a89a79",
-      "fileId": "mff-2028-2034",
-      "date": "2026-12-15",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "AHWP MFF (European Competitiveness Fund): preparing interinstitutional engagement on ECF Chapters IV, V and VI",
-      "push": true,
-      "pushOn": "2026-12-15"
-    },
-    {
-      "id": "industrial-accelerator-act:ep:2026-0068-DEC-ADCP-2026-12-14",
+      "id": "industrial-accelerator-act:next:2026-12-16:63d4af",
       "fileId": "industrial-accelerator-act",
-      "date": "2026-12-14",
-      "source": "ep",
-      "proc": "2026-0068",
-      "kind": "milestone",
-      "title": "Report adopted in committee",
-      "push": true
-    },
-    {
-      "id": "digital-networks-act:next:2026-12-15:e431d1",
-      "fileId": "digital-networks-act",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "Telecoms working party (attachés): second Presidency compromise on Part IV, radio spectrum and numbering, continued with Articles 36–45 (ST 16669/26)",
+      "title": "Coreper: second attempt at a Council negotiating mandate (reported by Agence Europe)",
       "push": true,
-      "pushOn": "2026-12-15"
+      "pushOn": "2026-12-16"
     },
     {
-      "id": "grids-package:ep:2025-0400-DEC-VOAGT-2026-12-14",
-      "fileId": "grids-package",
-      "date": "2026-12-14",
-      "source": "ep",
-      "proc": "2025-0400",
-      "part": "permitting",
-      "kind": "milestone",
-      "title": "Permitting: committee endorsed the trilogue agreement",
-      "push": true
-    },
-    {
-      "id": "co2-cars:next:2026-12-15:16a21a",
-      "fileId": "co2-cars",
-      "date": "2026-12-15",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Plenary vote on the clean corporate vehicles report (A10-0316/2026) (draft agenda)",
-      "push": true,
-      "pushOn": "2026-12-15"
-    },
-    {
-      "id": "co2-cars:next:2026-12-15:f3c965",
-      "fileId": "co2-cars",
-      "date": "2026-12-15",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Plenary vote on the cars and vans report (A10-0315/2026), after a joint debate on the automotive package (draft agenda)",
-      "push": true,
-      "pushOn": "2026-12-15"
-    },
-    {
-      "id": "medical-devices:next:2026-12-15:87d369",
+      "id": "medical-devices:next:2026-12-16:8b7295",
       "fileId": "medical-devices",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "Plenary debate on the SANT report (A10-0326/2026)",
+      "title": "Plenary vote on the SANT report (A10-0326/2026)",
       "push": true,
-      "pushOn": "2026-12-15"
-    },
-    {
-      "id": "ets-review:next:2026-12-15:b21287",
-      "fileId": "ets-review",
-      "date": "2026-12-15",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Plenary vote on the provisional agreement on 2026–2030 heat and fuel benchmarks (A10-0276/2026)",
-      "push": true,
-      "pushOn": "2026-12-15"
-    },
-    {
-      "id": "business-wallets:ep:2025-0358-MEET-TRI1-2026-12-10",
-      "fileId": "business-wallets",
-      "date": "2026-12-10",
-      "source": "ep",
-      "proc": "2025-0358",
-      "kind": "milestone",
-      "title": "Trilogue",
-      "push": true
-    },
-    {
-      "id": "environmental-omnibus:next:2026-12-15:10e633",
-      "fileId": "environmental-omnibus",
-      "date": "2026-12-15",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Batteries: plenary vote on the ENVI report (A10-0327/2026)",
-      "push": true,
-      "pushOn": "2026-12-15"
-    },
-    {
-      "id": "environmental-omnibus:next:2026-12-15:3bdf99",
-      "fileId": "environmental-omnibus",
-      "date": "2026-12-15",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Environmental directive: plenary vote on the ENVI report (A10-0329/2026)",
-      "push": true,
-      "pushOn": "2026-12-15"
-    },
-    {
-      "id": "environmental-omnibus:next:2026-12-15:da24fb",
-      "fileId": "environmental-omnibus",
-      "date": "2026-12-15",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Extended producer responsibility for batteries and packaging: plenary vote on the provisional agreement (A10-0266/2026)",
-      "push": true,
-      "pushOn": "2026-12-15"
+      "pushOn": "2026-12-16"
     }
   ]
 }

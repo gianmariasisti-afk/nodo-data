@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T00:00:00Z",
+  "generatedAt": "2026-12-16T00:00:00Z",
   "events": [
     {
       "id": "ai-act-implementation:next:2027-12-02:95a2f0",
@@ -172,6 +172,17 @@
       "pushOn": "2026-12-15"
     },
     {
+      "id": "medical-devices:ep:tabled:2026-12-15",
+      "fileId": "medical-devices",
+      "date": "2026-12-15",
+      "source": "ep",
+      "proc": "2025-0404",
+      "kind": "procedural",
+      "title": "Report tabled for plenary",
+      "count": 1,
+      "push": false
+    },
+    {
       "id": "medical-devices:next:2026-12-15:87d369",
       "fileId": "medical-devices",
       "date": "2026-12-15",
@@ -216,28 +227,6 @@
       "push": false
     },
     {
-      "id": "cybersecurity-act-2:next:2026-12-14:bc1796",
-      "fileId": "cybersecurity-act-2",
-      "date": "2026-12-14",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Horizontal Working Party on Cyber Issues: Presidency progress note on the Cybersecurity Act 2 (doc 16452/26)",
-      "push": true,
-      "pushOn": "2026-12-14"
-    },
-    {
-      "id": "environmental-omnibus:ep:2025-0397:tabled:2026-12-14",
-      "fileId": "environmental-omnibus",
-      "date": "2026-12-14",
-      "source": "ep",
-      "proc": "2025-0397",
-      "part": "batteries",
-      "kind": "procedural",
-      "title": "Batteries: report tabled for plenary",
-      "count": 1,
-      "push": false
-    },
-    {
       "id": "grids-package:ep:2025-0400-DEC-VOAGT-2026-12-14",
       "fileId": "grids-package",
       "date": "2026-12-14",
@@ -270,27 +259,6 @@
       "push": false
     },
     {
-      "id": "medical-devices:ep:tabled:2026-12-14",
-      "fileId": "medical-devices",
-      "date": "2026-12-14",
-      "source": "ep",
-      "proc": "2025-0404",
-      "kind": "procedural",
-      "title": "Report tabled for plenary",
-      "count": 1,
-      "push": false
-    },
-    {
-      "id": "tech-sovereignty-package:next:2026-12-14:109ad9",
-      "fileId": "tech-sovereignty-package",
-      "date": "2026-12-14",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Industry working party: Presidency compromise text on the Chips Act 2.0 (doc 16380/26)",
-      "push": true,
-      "pushOn": "2026-12-14"
-    },
-    {
       "id": "environmental-omnibus:ep:2025-0394:tabled:2026-12-11",
       "fileId": "environmental-omnibus",
       "date": "2026-12-11",
@@ -300,6 +268,18 @@
       "kind": "procedural",
       "title": "Directive: report tabled for plenary",
       "count": 1,
+      "push": false
+    },
+    {
+      "id": "public-procurement-act:ep:2026-0265-NMSR-197691-2026-12-11",
+      "fileId": "public-procurement-act",
+      "date": "2026-12-11",
+      "source": "ep",
+      "proc": "2026-0265",
+      "kind": "people",
+      "title": "Opinion shadow rapporteur recorded",
+      "personId": "197691",
+      "group": "PfE",
       "push": false
     },
     {
@@ -333,6 +313,30 @@
       "kind": "milestone",
       "title": "Committee opinions adopted",
       "count": 1,
+      "push": false
+    },
+    {
+      "id": "public-procurement-act:ep:2026-0265-NMSR-112747-2026-12-10",
+      "fileId": "public-procurement-act",
+      "date": "2026-12-10",
+      "source": "ep",
+      "proc": "2026-0265",
+      "kind": "people",
+      "title": "Opinion shadow rapporteur recorded",
+      "personId": "112747",
+      "group": "S&D",
+      "push": false
+    },
+    {
+      "id": "public-procurement-act:ep:2026-0265-NMSR-97236-2026-12-10",
+      "fileId": "public-procurement-act",
+      "date": "2026-12-10",
+      "source": "ep",
+      "proc": "2026-0265",
+      "kind": "people",
+      "title": "Opinion shadow rapporteur recorded",
+      "personId": "97236",
+      "group": "Greens/EFA",
       "push": false
     },
     {
@@ -483,7 +487,7 @@
       "part": "batteries",
       "kind": "procedural",
       "title": "Batteries: report tabled for plenary",
-      "count": 3,
+      "count": 4,
       "push": false
     },
     {
@@ -1029,6 +1033,18 @@
       "title": "Performance: amendments tabled in committee",
       "count": 4,
       "push": true
+    },
+    {
+      "id": "public-procurement-act:ep:2026-0265-NMSR-257020-2026-11-26",
+      "fileId": "public-procurement-act",
+      "date": "2026-11-26",
+      "source": "ep",
+      "proc": "2026-0265",
+      "kind": "people",
+      "title": "Opinion shadow rapporteur recorded",
+      "personId": "257020",
+      "group": "Renew",
+      "push": false
     },
     {
       "id": "public-procurement-act:ep:2026-0265-NMSR-257028-2026-11-26",
@@ -4317,66 +4333,6 @@
       "title": "Chips Act 2.0: opinion shadow rapporteur recorded",
       "personId": "256807",
       "group": "Renew",
-      "push": false
-    },
-    {
-      "id": "ets-review:ep:2026-0212-NMSR-197558-2026-09-16",
-      "fileId": "ets-review",
-      "date": "2026-09-16",
-      "source": "ep",
-      "proc": "2026-0212",
-      "part": "directive",
-      "kind": "people",
-      "title": "Directive: opinion shadow rapporteur recorded",
-      "personId": "197558",
-      "group": "Renew",
-      "push": false
-    },
-    {
-      "id": "ets-review:ep:2026-0212-NMSR-96675-2026-09-16",
-      "fileId": "ets-review",
-      "date": "2026-09-16",
-      "source": "ep",
-      "proc": "2026-0212",
-      "part": "directive",
-      "kind": "people",
-      "title": "Directive: opinion shadow rapporteur recorded",
-      "personId": "96675",
-      "group": "Greens/EFA",
-      "push": false
-    },
-    {
-      "id": "grids-package:ep:2025-0399-DEC-PLEIN1-2026-09-16",
-      "fileId": "grids-package",
-      "date": "2026-09-16",
-      "source": "ep",
-      "proc": "2025-0399",
-      "part": "ten-e",
-      "kind": "milestone",
-      "title": "TEN-E: trilogue mandate confirmed in plenary",
-      "push": true
-    },
-    {
-      "id": "organic-regulation:ep:2025-0417-DEC-PLEIN1-2026-09-16",
-      "fileId": "organic-regulation",
-      "date": "2026-09-16",
-      "source": "ep",
-      "proc": "2025-0417",
-      "kind": "milestone",
-      "title": "Trilogue mandate confirmed in plenary",
-      "push": true
-    },
-    {
-      "id": "tech-sovereignty-package:ep:2026-0138-NMSR-183916-2026-09-16",
-      "fileId": "tech-sovereignty-package",
-      "date": "2026-09-16",
-      "source": "ep",
-      "proc": "2026-0138",
-      "part": "cada",
-      "kind": "people",
-      "title": "CADA: shadow rapporteur recorded",
-      "personId": "183916",
-      "group": "Greens/EFA",
       "push": false
     }
   ]

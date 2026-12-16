@@ -1851,7 +1851,12 @@
     "environmental-omnibus:next:2026-12-15:10e633": true,
     "environmental-omnibus:next:2026-12-15:3bdf99": true,
     "environmental-omnibus:next:2026-12-15:da24fb": true,
-    "environmental-omnibus:ep:2025-0397:tabled:2026-12-14": true
+    "environmental-omnibus:ep:2025-0397:tabled:2026-12-14": true,
+    "medical-devices:ep:tabled:2026-12-15": true,
+    "public-procurement-act:ep:2026-0265-NMSR-197691-2026-12-11": true,
+    "public-procurement-act:ep:2026-0265-NMSR-112747-2026-12-10": true,
+    "public-procurement-act:ep:2026-0265-NMSR-97236-2026-12-10": true,
+    "public-procurement-act:ep:2026-0265-NMSR-257020-2026-11-26": true
   },
   "seeded": {
     "mff-2028-2034": true,
@@ -2009,7 +2014,9 @@
     "ets-review:next:2026-12-15:b21287": true,
     "environmental-omnibus:next:2026-12-15:10e633": true,
     "environmental-omnibus:next:2026-12-15:3bdf99": true,
-    "environmental-omnibus:next:2026-12-15:da24fb": true
+    "environmental-omnibus:next:2026-12-15:da24fb": true,
+    "industrial-accelerator-act:next:2026-12-16:63d4af": true,
+    "medical-devices:next:2026-12-16:8b7295": true
   },
   "seededProcs": {
     "2025-0571": true,

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-16T05:27:43.666Z",
+ "generated": "2026-12-16T06:41:31.382Z",
  "files": {
   "meps": {
    "path": "meps.json",
@@ -47,8 +47,8 @@
   "updates": {
    "path": "updates/updates.json",
    "description": "Update stream for priority files: EP procedure events, Council dates, stage changes (also timelines.json and push-queue.json in the same folder)",
-   "bytes": 126768,
-   "sha256": "b3c451ee490bbd123b7b1e88acf8ceabaed25e0704e2b681175a0cd541291b8d"
+   "bytes": 125379,
+   "sha256": "1f52c0d7b42f9eb598009947a49a6431b27fe60dcb386b62a670e40e8535b2df"
   },
   "minutes": {
    "path": "minutes.json",

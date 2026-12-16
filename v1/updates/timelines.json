@@ -8422,16 +8422,6 @@
   ],
   "tech-sovereignty-package": [
     {
-      "id": "tech-sovereignty-package:next:2026-12-14:109ad9",
-      "fileId": "tech-sovereignty-package",
-      "date": "2026-12-14",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Industry working party: Presidency compromise text on the Chips Act 2.0 (doc 16380/26)",
-      "push": true,
-      "pushOn": "2026-12-14"
-    },
-    {
       "id": "tech-sovereignty-package:ep:amendments:2026-12-07",
       "fileId": "tech-sovereignty-package",
       "date": "2026-12-07",
@@ -11831,6 +11821,17 @@
       "pushOn": "2026-12-16"
     },
     {
+      "id": "medical-devices:ep:tabled:2026-12-15",
+      "fileId": "medical-devices",
+      "date": "2026-12-15",
+      "source": "ep",
+      "proc": "2025-0404",
+      "kind": "procedural",
+      "title": "Report tabled for plenary",
+      "count": 1,
+      "push": false
+    },
+    {
       "id": "medical-devices:next:2026-12-15:87d369",
       "fileId": "medical-devices",
       "date": "2026-12-15",
@@ -11839,17 +11840,6 @@
       "title": "Plenary debate on the SANT report (A10-0326/2026)",
       "push": true,
       "pushOn": "2026-12-15"
-    },
-    {
-      "id": "medical-devices:ep:tabled:2026-12-14",
-      "fileId": "medical-devices",
-      "date": "2026-12-14",
-      "source": "ep",
-      "proc": "2025-0404",
-      "kind": "procedural",
-      "title": "Report tabled for plenary",
-      "count": 1,
-      "push": false
     },
     {
       "id": "medical-devices:ep:tabled:2026-12-09",
@@ -17147,16 +17137,6 @@
       "pushOn": "2027-03-08"
     },
     {
-      "id": "cybersecurity-act-2:next:2026-12-14:bc1796",
-      "fileId": "cybersecurity-act-2",
-      "date": "2026-12-14",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Horizontal Working Party on Cyber Issues: Presidency progress note on the Cybersecurity Act 2 (doc 16452/26)",
-      "push": true,
-      "pushOn": "2026-12-14"
-    },
-    {
       "id": "cybersecurity-act-2:ep:opinions:2026-12-10",
       "fileId": "cybersecurity-act-2",
       "date": "2026-12-10",
@@ -17648,6 +17628,42 @@
   ],
   "public-procurement-act": [
     {
+      "id": "public-procurement-act:ep:2026-0265-NMSR-197691-2026-12-11",
+      "fileId": "public-procurement-act",
+      "date": "2026-12-11",
+      "source": "ep",
+      "proc": "2026-0265",
+      "kind": "people",
+      "title": "Opinion shadow rapporteur recorded",
+      "personId": "197691",
+      "group": "PfE",
+      "push": false
+    },
+    {
+      "id": "public-procurement-act:ep:2026-0265-NMSR-112747-2026-12-10",
+      "fileId": "public-procurement-act",
+      "date": "2026-12-10",
+      "source": "ep",
+      "proc": "2026-0265",
+      "kind": "people",
+      "title": "Opinion shadow rapporteur recorded",
+      "personId": "112747",
+      "group": "S&D",
+      "push": false
+    },
+    {
+      "id": "public-procurement-act:ep:2026-0265-NMSR-97236-2026-12-10",
+      "fileId": "public-procurement-act",
+      "date": "2026-12-10",
+      "source": "ep",
+      "proc": "2026-0265",
+      "kind": "people",
+      "title": "Opinion shadow rapporteur recorded",
+      "personId": "97236",
+      "group": "Greens/EFA",
+      "push": false
+    },
+    {
       "id": "public-procurement-act:ep:2026-0265-NMSR-256993-2026-12-09",
       "fileId": "public-procurement-act",
       "date": "2026-12-09",
@@ -17707,6 +17723,18 @@
       "title": "Opinion shadow rapporteur recorded",
       "personId": "256981",
       "group": "PfE",
+      "push": false
+    },
+    {
+      "id": "public-procurement-act:ep:2026-0265-NMSR-257020-2026-11-26",
+      "fileId": "public-procurement-act",
+      "date": "2026-11-26",
+      "source": "ep",
+      "proc": "2026-0265",
+      "kind": "people",
+      "title": "Opinion shadow rapporteur recorded",
+      "personId": "257020",
+      "group": "Renew",
       "push": false
     },
     {
@@ -19292,18 +19320,6 @@
       "pushOn": "2026-12-15"
     },
     {
-      "id": "environmental-omnibus:ep:2025-0397:tabled:2026-12-14",
-      "fileId": "environmental-omnibus",
-      "date": "2026-12-14",
-      "source": "ep",
-      "proc": "2025-0397",
-      "part": "batteries",
-      "kind": "procedural",
-      "title": "Batteries: report tabled for plenary",
-      "count": 1,
-      "push": false
-    },
-    {
       "id": "environmental-omnibus:ep:2025-0394:tabled:2026-12-11",
       "fileId": "environmental-omnibus",
       "date": "2026-12-11",
@@ -19348,7 +19364,7 @@
       "part": "batteries",
       "kind": "procedural",
       "title": "Batteries: report tabled for plenary",
-      "count": 3,
+      "count": 4,
       "push": false
     },
     {
