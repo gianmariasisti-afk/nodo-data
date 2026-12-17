@@ -1,6 +1,6 @@
 {
  "task": "council-minutes",
- "at": "2026-12-16T09:37:09.791Z",
+ "at": "2026-12-17T06:42:41.232Z",
  "result": "failed",
- "note": "council, minutes and committee steps not collected: run started in the cloud without the Mac's built-in browser; no data changed"
+ "note": "council failed: HTTP 403 at the bot check on consilium.europa.eu; minutes pushed (6 new), committee steps pushed (6 steps)"
 }
