@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T00:00:00Z",
+  "generatedAt": "2026-12-17T00:00:00Z",
   "events": [
     {
       "id": "ai-act-implementation:next:2027-12-02:95a2f0",
@@ -10,6 +10,16 @@
       "title": "Annex III high-risk obligations apply",
       "push": true,
       "pushOn": "2027-12-02"
+    },
+    {
+      "id": "ets-review:next:2027-03-12:266173",
+      "fileId": "ets-review",
+      "date": "2027-03-12",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "ETS directive: next Environment Council after ministers failed to agree on 11 December (reported by Agence Europe)",
+      "push": true,
+      "pushOn": "2027-03-12"
     },
     {
       "id": "biotech-act:next:2027-03-08:4e1f33",
@@ -82,99 +92,49 @@
       "pushOn": "2027-01-18"
     },
     {
-      "id": "industrial-accelerator-act:next:2026-12-16:63d4af",
-      "fileId": "industrial-accelerator-act",
-      "date": "2026-12-16",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Coreper: second attempt at a Council negotiating mandate (reported by Agence Europe)",
-      "push": true,
-      "pushOn": "2026-12-16"
-    },
-    {
-      "id": "medical-devices:next:2026-12-16:8b7295",
-      "fileId": "medical-devices",
-      "date": "2026-12-16",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Plenary vote on the SANT report (A10-0326/2026)",
-      "push": true,
-      "pushOn": "2026-12-16"
-    },
-    {
-      "id": "co2-cars:next:2026-12-15:16a21a",
-      "fileId": "co2-cars",
-      "date": "2026-12-15",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Plenary vote on the clean corporate vehicles report (A10-0316/2026) (draft agenda)",
-      "push": true,
-      "pushOn": "2026-12-15"
-    },
-    {
-      "id": "co2-cars:next:2026-12-15:f3c965",
-      "fileId": "co2-cars",
-      "date": "2026-12-15",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Plenary vote on the cars and vans report (A10-0315/2026), after a joint debate on the automotive package (draft agenda)",
-      "push": true,
-      "pushOn": "2026-12-15"
-    },
-    {
-      "id": "digital-networks-act:next:2026-12-15:e431d1",
-      "fileId": "digital-networks-act",
-      "date": "2026-12-15",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Telecoms working party (attachés): second Presidency compromise on Part IV, radio spectrum and numbering, continued with Articles 36–45 (ST 16669/26)",
-      "push": true,
-      "pushOn": "2026-12-15"
-    },
-    {
-      "id": "environmental-omnibus:next:2026-12-15:10e633",
-      "fileId": "environmental-omnibus",
-      "date": "2026-12-15",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Batteries: plenary vote on the ENVI report (A10-0327/2026)",
-      "push": true,
-      "pushOn": "2026-12-15"
-    },
-    {
-      "id": "environmental-omnibus:next:2026-12-15:3bdf99",
-      "fileId": "environmental-omnibus",
-      "date": "2026-12-15",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Environmental directive: plenary vote on the ENVI report (A10-0329/2026)",
-      "push": true,
-      "pushOn": "2026-12-15"
-    },
-    {
-      "id": "environmental-omnibus:next:2026-12-15:da24fb",
-      "fileId": "environmental-omnibus",
-      "date": "2026-12-15",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Extended producer responsibility for batteries and packaging: plenary vote on the provisional agreement (A10-0266/2026)",
-      "push": true,
-      "pushOn": "2026-12-15"
-    },
-    {
-      "id": "ets-review:next:2026-12-15:b21287",
+      "id": "ets-review:next:2027-01-13:3fd58b",
       "fileId": "ets-review",
-      "date": "2026-12-15",
+      "date": "2027-01-13",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "Plenary vote on the provisional agreement on 2026–2030 heat and fuel benchmarks (A10-0276/2026)",
+      "title": "ETS directive: first Coreper I under the Lithuanian Presidency, which is to draft a fifth compromise (reported by Agence Europe)",
       "push": true,
-      "pushOn": "2026-12-15"
+      "pushOn": "2027-01-13"
     },
     {
-      "id": "medical-devices:ep:tabled:2026-12-15",
+      "id": "co2-cars:next:2026-12-17:0d27cd",
+      "fileId": "co2-cars",
+      "date": "2026-12-17",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Cars and vans: Coreper I, Council negotiating mandate, moved from 16 December (doc 17099/26)",
+      "push": true,
+      "pushOn": "2026-12-17"
+    },
+    {
+      "id": "industrial-accelerator-act:next:2026-12-17:d4b41c",
+      "fileId": "industrial-accelerator-act",
+      "date": "2026-12-17",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Coreper I: Council negotiating mandate, second attempt, moved from 16 December (doc 17079/26)",
+      "push": true,
+      "pushOn": "2026-12-17"
+    },
+    {
+      "id": "grids-package:next:2026-12-16:e4459d",
+      "fileId": "grids-package",
+      "date": "2026-12-16",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "TEN-E: Coreper I examines the final compromise text with a view to agreement (doc 16989/26)",
+      "push": true,
+      "pushOn": "2026-12-16"
+    },
+    {
+      "id": "medical-devices:ep:tabled:2026-12-16",
       "fileId": "medical-devices",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "source": "ep",
       "proc": "2025-0404",
       "kind": "procedural",
@@ -183,24 +143,189 @@
       "push": false
     },
     {
-      "id": "medical-devices:next:2026-12-15:87d369",
+      "id": "medical-devices:next:2026-12-16:312186",
       "fileId": "medical-devices",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "Plenary debate on the SANT report (A10-0326/2026)",
+      "title": "Plenary vote on the SANT report (A10-0326/2026), in the 12:00–13:00 voting session",
       "push": true,
-      "pushOn": "2026-12-15"
+      "pushOn": "2026-12-16"
     },
     {
-      "id": "mff-2028-2034:next:2026-12-15:a89a79",
-      "fileId": "mff-2028-2034",
+      "id": "organic-regulation:ep:2025-0417-SIGN-2026-12-16",
+      "fileId": "organic-regulation",
+      "date": "2026-12-16",
+      "source": "ep",
+      "proc": "2025-0417",
+      "kind": "milestone",
+      "title": "Act signed",
+      "push": true
+    },
+    {
+      "id": "savings-investments-union:ep:2025-0381-DEC-PLEIN1-2026-12-16",
+      "fileId": "savings-investments-union",
+      "date": "2026-12-16",
+      "source": "ep",
+      "proc": "2025-0381",
+      "part": "settlement",
+      "kind": "milestone",
+      "title": "Settlement finality: trilogue mandate confirmed in plenary",
+      "push": true
+    },
+    {
+      "id": "savings-investments-union:ep:2025-0382-DEC-PLEIN1-2026-12-16",
+      "fileId": "savings-investments-union",
+      "date": "2026-12-16",
+      "source": "ep",
+      "proc": "2025-0382",
+      "part": "market-2",
+      "kind": "milestone",
+      "title": "Market directive: trilogue mandate confirmed in plenary",
+      "push": true
+    },
+    {
+      "id": "savings-investments-union:ep:2025-0383-DEC-PLEIN1-2026-12-16",
+      "fileId": "savings-investments-union",
+      "date": "2026-12-16",
+      "source": "ep",
+      "proc": "2025-0383",
+      "part": "market",
+      "kind": "milestone",
+      "title": "Market integration: trilogue mandate confirmed in plenary",
+      "push": true
+    },
+    {
+      "id": "co2-cars:ep:2025-0420-DEC-DCPL-2026-12-15",
+      "fileId": "co2-cars",
       "date": "2026-12-15",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "AHWP MFF (European Competitiveness Fund): preparing interinstitutional engagement on ECF Chapters IV, V and VI",
-      "push": true,
-      "pushOn": "2026-12-15"
+      "source": "ep",
+      "proc": "2025-0420",
+      "part": "light-duty",
+      "kind": "procedural",
+      "title": "Cars and vans: plenary amendments",
+      "push": false
+    },
+    {
+      "id": "co2-cars:ep:2025-0420-DEC-REFBAK-2026-12-15",
+      "fileId": "co2-cars",
+      "date": "2026-12-15",
+      "source": "ep",
+      "proc": "2025-0420",
+      "part": "light-duty",
+      "kind": "milestone",
+      "title": "Cars and vans: trilogue mandate confirmed in plenary",
+      "push": true
+    },
+    {
+      "id": "co2-cars:ep:2025-0421-DEC-DCPL-2026-12-15",
+      "fileId": "co2-cars",
+      "date": "2026-12-15",
+      "source": "ep",
+      "proc": "2025-0421",
+      "part": "corporate-fleets",
+      "kind": "procedural",
+      "title": "Clean corporate vehicles: plenary amendments",
+      "push": false
+    },
+    {
+      "id": "co2-cars:ep:2025-0421-DEC-REFBAK-2026-12-15",
+      "fileId": "co2-cars",
+      "date": "2026-12-15",
+      "source": "ep",
+      "proc": "2025-0421",
+      "part": "corporate-fleets",
+      "kind": "milestone",
+      "title": "Clean corporate vehicles: trilogue mandate confirmed in plenary",
+      "push": true
+    },
+    {
+      "id": "environmental-omnibus:ep:2025-0394-DEC-DCPL-2026-12-15",
+      "fileId": "environmental-omnibus",
+      "date": "2026-12-15",
+      "source": "ep",
+      "proc": "2025-0394",
+      "part": "env-directive",
+      "kind": "procedural",
+      "title": "Directive: plenary amendments",
+      "push": false
+    },
+    {
+      "id": "environmental-omnibus:ep:2025-0394-DEC-REFBAK-2026-12-15",
+      "fileId": "environmental-omnibus",
+      "date": "2026-12-15",
+      "source": "ep",
+      "proc": "2025-0394",
+      "part": "env-directive",
+      "kind": "milestone",
+      "title": "Directive: trilogue mandate confirmed in plenary",
+      "push": true
+    },
+    {
+      "id": "environmental-omnibus:ep:2025-0395-DEC-DCPL-2026-12-15",
+      "fileId": "environmental-omnibus",
+      "date": "2026-12-15",
+      "source": "ep",
+      "proc": "2025-0395",
+      "part": "epr-reg",
+      "kind": "milestone",
+      "title": "EPR packaging: parliament adopted its position",
+      "push": true
+    },
+    {
+      "id": "environmental-omnibus:ep:2025-0397-DEC-DCPL-2026-12-15",
+      "fileId": "environmental-omnibus",
+      "date": "2026-12-15",
+      "source": "ep",
+      "proc": "2025-0397",
+      "part": "batteries",
+      "kind": "procedural",
+      "title": "Batteries: plenary amendments",
+      "push": false
+    },
+    {
+      "id": "environmental-omnibus:ep:2025-0397-DEC-REFBAK-2026-12-15",
+      "fileId": "environmental-omnibus",
+      "date": "2026-12-15",
+      "source": "ep",
+      "proc": "2025-0397",
+      "part": "batteries",
+      "kind": "milestone",
+      "title": "Batteries: trilogue mandate confirmed in plenary",
+      "push": true
+    },
+    {
+      "id": "environmental-omnibus:ep:MTG-PL-2026-12-15-PVCRE-ITM-9-15",
+      "fileId": "environmental-omnibus",
+      "date": "2026-12-15",
+      "source": "ep",
+      "proc": "2025-0395",
+      "part": "epr-reg",
+      "kind": "milestone",
+      "title": "EPR packaging: plenary vote",
+      "push": true
+    },
+    {
+      "id": "ets-review:ep:MTG-PL-2026-12-15-PVCRE-ITM-9-8",
+      "fileId": "ets-review",
+      "date": "2026-12-15",
+      "source": "ep",
+      "proc": "2026-0211",
+      "part": "benchmarks",
+      "kind": "milestone",
+      "title": "Benchmarks: plenary vote",
+      "push": true
+    },
+    {
+      "id": "medical-devices:ep:MTG-PL-2026-12-15-PVCRE-ITM-19",
+      "fileId": "medical-devices",
+      "date": "2026-12-15",
+      "source": "ep",
+      "proc": "2025-0404",
+      "kind": "milestone",
+      "title": "Plenary debate",
+      "push": false,
+      "ref": "A-10-2026-0326"
     },
     {
       "id": "co2-cars:ep:2025-0421:tabled:2026-12-14",
@@ -568,6 +693,19 @@
       "kind": "milestone",
       "title": "Benchmarks: committee endorsed the trilogue agreement",
       "push": true
+    },
+    {
+      "id": "ets-review:ep:2026-0211-NMSR-96711-2026-12-07",
+      "fileId": "ets-review",
+      "date": "2026-12-07",
+      "source": "ep",
+      "proc": "2026-0211",
+      "part": "benchmarks",
+      "kind": "people",
+      "title": "Benchmarks: shadow rapporteur recorded",
+      "personId": "96711",
+      "group": "Renew",
+      "push": false
     },
     {
       "id": "ets-review:ep:2026-0212-DEC-ADCP-2026-12-07",
@@ -950,6 +1088,18 @@
       "push": false
     },
     {
+      "id": "public-procurement-act:ep:2026-0265-NMSR-257057-2026-12-01",
+      "fileId": "public-procurement-act",
+      "date": "2026-12-01",
+      "source": "ep",
+      "proc": "2026-0265",
+      "kind": "people",
+      "title": "Opinion shadow rapporteur recorded",
+      "personId": "257057",
+      "group": "Renew",
+      "push": false
+    },
+    {
       "id": "grids-package:ep:2025-0399-NMSR-197802-2026-11-30",
       "fileId": "grids-package",
       "date": "2026-11-30",
@@ -1033,6 +1183,18 @@
       "title": "Performance: amendments tabled in committee",
       "count": 4,
       "push": true
+    },
+    {
+      "id": "public-procurement-act:ep:2026-0265-NMSR-236053-2026-11-26",
+      "fileId": "public-procurement-act",
+      "date": "2026-11-26",
+      "source": "ep",
+      "proc": "2026-0265",
+      "kind": "people",
+      "title": "Opinion shadow rapporteur recorded",
+      "personId": "236053",
+      "group": "The Left",
+      "push": false
     },
     {
       "id": "public-procurement-act:ep:2026-0265-NMSR-257020-2026-11-26",
@@ -1124,6 +1286,30 @@
       "kind": "milestone",
       "title": "Assessments: trilogue mandate confirmed in plenary",
       "push": true
+    },
+    {
+      "id": "food-feed-omnibus:ep:2025-0409-NMSR-96940-2026-11-25",
+      "fileId": "food-feed-omnibus",
+      "date": "2026-11-25",
+      "source": "ep",
+      "proc": "2025-0409",
+      "kind": "people",
+      "title": "Shadow rapporteur recorded",
+      "personId": "96940",
+      "group": "Renew",
+      "push": false
+    },
+    {
+      "id": "food-feed-omnibus:ep:2025-0410-NMSR-96940-2026-11-25",
+      "fileId": "food-feed-omnibus",
+      "date": "2026-11-25",
+      "source": "ep",
+      "proc": "2025-0410",
+      "kind": "people",
+      "title": "Shadow rapporteur recorded",
+      "personId": "96940",
+      "group": "Renew",
+      "push": false
     },
     {
       "id": "kids-act:ep:2026-0286-NMCP-257014-SANT-2026-11-25",
@@ -1320,6 +1506,18 @@
       "title": "Opinion shadow rapporteur recorded",
       "personId": "197460",
       "group": "Greens/EFA",
+      "push": false
+    },
+    {
+      "id": "public-procurement-act:ep:2026-0265-NMSR-197627-2026-11-23",
+      "fileId": "public-procurement-act",
+      "date": "2026-11-23",
+      "source": "ep",
+      "proc": "2026-0265",
+      "kind": "people",
+      "title": "Shadow rapporteur recorded",
+      "personId": "197627",
+      "group": "PfE",
       "push": false
     },
     {
@@ -4264,75 +4462,6 @@
       "title": "Chips Act 2.0: opinion shadow rapporteur recorded",
       "personId": "88882",
       "group": "S&D",
-      "push": false
-    },
-    {
-      "id": "ets-review:ep:2026-0210-ANPRO-2026-09-17",
-      "fileId": "ets-review",
-      "date": "2026-09-17",
-      "source": "ep",
-      "proc": "2026-0210",
-      "part": "maritime",
-      "kind": "procedural",
-      "title": "Maritime MRV: referred to committee",
-      "push": false
-    },
-    {
-      "id": "ets-review:ep:2026-0212-ANPRO-2026-09-17",
-      "fileId": "ets-review",
-      "date": "2026-09-17",
-      "source": "ep",
-      "proc": "2026-0212",
-      "part": "directive",
-      "kind": "procedural",
-      "title": "Directive: referred to committee",
-      "push": false
-    },
-    {
-      "id": "grids-package:ep:2026-0203-ANPRO-2026-09-17",
-      "fileId": "grids-package",
-      "date": "2026-09-17",
-      "source": "ep",
-      "proc": "2026-0203",
-      "part": "network-charges",
-      "kind": "procedural",
-      "title": "Network charges: referred to committee",
-      "push": false
-    },
-    {
-      "id": "mff-2028-2034:ep:2025-0545:opinions:2026-09-17",
-      "fileId": "mff-2028-2034",
-      "date": "2026-09-17",
-      "source": "ep",
-      "proc": "2025-0545",
-      "part": "performance",
-      "kind": "milestone",
-      "title": "Performance: committee opinions adopted",
-      "count": 1,
-      "push": false
-    },
-    {
-      "id": "tech-sovereignty-package:ep:2026-0138-ANPRO-2026-09-17",
-      "fileId": "tech-sovereignty-package",
-      "date": "2026-09-17",
-      "source": "ep",
-      "proc": "2026-0138",
-      "part": "cada",
-      "kind": "procedural",
-      "title": "CADA: referred to committee",
-      "push": false
-    },
-    {
-      "id": "tech-sovereignty-package:ep:2026-0139-NMSR-256807-2026-09-17",
-      "fileId": "tech-sovereignty-package",
-      "date": "2026-09-17",
-      "source": "ep",
-      "proc": "2026-0139",
-      "part": "chips-act-2",
-      "kind": "people",
-      "title": "Chips Act 2.0: opinion shadow rapporteur recorded",
-      "personId": "256807",
-      "group": "Renew",
       "push": false
     }
   ]

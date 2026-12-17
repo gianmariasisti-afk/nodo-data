@@ -1,25 +1,156 @@
 {
-  "generatedAt": "2026-12-16T00:00:00Z",
+  "generatedAt": "2026-12-17T00:00:00Z",
   "events": [
     {
-      "id": "industrial-accelerator-act:next:2026-12-16:63d4af",
+      "id": "industrial-accelerator-act:next:2026-12-17:d4b41c",
       "fileId": "industrial-accelerator-act",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "Coreper: second attempt at a Council negotiating mandate (reported by Agence Europe)",
+      "title": "Coreper I: Council negotiating mandate, second attempt, moved from 16 December (doc 17079/26)",
       "push": true,
-      "pushOn": "2026-12-16"
+      "pushOn": "2026-12-17"
     },
     {
-      "id": "medical-devices:next:2026-12-16:8b7295",
-      "fileId": "medical-devices",
-      "date": "2026-12-16",
+      "id": "co2-cars:next:2026-12-17:0d27cd",
+      "fileId": "co2-cars",
+      "date": "2026-12-17",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "Plenary vote on the SANT report (A10-0326/2026)",
+      "title": "Cars and vans: Coreper I, Council negotiating mandate, moved from 16 December (doc 17099/26)",
       "push": true,
-      "pushOn": "2026-12-16"
+      "pushOn": "2026-12-17"
+    },
+    {
+      "id": "co2-cars:ep:2025-0420-DEC-REFBAK-2026-12-15",
+      "fileId": "co2-cars",
+      "date": "2026-12-15",
+      "source": "ep",
+      "proc": "2025-0420",
+      "part": "light-duty",
+      "kind": "milestone",
+      "title": "Cars and vans: trilogue mandate confirmed in plenary",
+      "push": true
+    },
+    {
+      "id": "co2-cars:ep:2025-0421-DEC-REFBAK-2026-12-15",
+      "fileId": "co2-cars",
+      "date": "2026-12-15",
+      "source": "ep",
+      "proc": "2025-0421",
+      "part": "corporate-fleets",
+      "kind": "milestone",
+      "title": "Clean corporate vehicles: trilogue mandate confirmed in plenary",
+      "push": true
+    },
+    {
+      "id": "organic-regulation:ep:2025-0417-SIGN-2026-12-16",
+      "fileId": "organic-regulation",
+      "date": "2026-12-16",
+      "source": "ep",
+      "proc": "2025-0417",
+      "kind": "milestone",
+      "title": "Act signed",
+      "push": true
+    },
+    {
+      "id": "ets-review:ep:MTG-PL-2026-12-15-PVCRE-ITM-9-8",
+      "fileId": "ets-review",
+      "date": "2026-12-15",
+      "source": "ep",
+      "proc": "2026-0211",
+      "part": "benchmarks",
+      "kind": "milestone",
+      "title": "Benchmarks: plenary vote",
+      "push": true
+    },
+    {
+      "id": "ets-review:ep:2026-0211-DEC-DCPL-2026-09-15",
+      "fileId": "ets-review",
+      "date": "2026-09-15",
+      "source": "ep",
+      "proc": "2026-0211",
+      "part": "benchmarks",
+      "kind": "milestone",
+      "title": "Benchmarks: parliament adopted its position",
+      "push": true
+    },
+    {
+      "id": "savings-investments-union:ep:2025-0381-DEC-PLEIN1-2026-12-16",
+      "fileId": "savings-investments-union",
+      "date": "2026-12-16",
+      "source": "ep",
+      "proc": "2025-0381",
+      "part": "settlement",
+      "kind": "milestone",
+      "title": "Settlement finality: trilogue mandate confirmed in plenary",
+      "push": true
+    },
+    {
+      "id": "savings-investments-union:ep:2025-0382-DEC-PLEIN1-2026-12-16",
+      "fileId": "savings-investments-union",
+      "date": "2026-12-16",
+      "source": "ep",
+      "proc": "2025-0382",
+      "part": "market-2",
+      "kind": "milestone",
+      "title": "Market directive: trilogue mandate confirmed in plenary",
+      "push": true
+    },
+    {
+      "id": "savings-investments-union:ep:2025-0383-DEC-PLEIN1-2026-12-16",
+      "fileId": "savings-investments-union",
+      "date": "2026-12-16",
+      "source": "ep",
+      "proc": "2025-0383",
+      "part": "market",
+      "kind": "milestone",
+      "title": "Market integration: trilogue mandate confirmed in plenary",
+      "push": true
+    },
+    {
+      "id": "environmental-omnibus:ep:2025-0394-DEC-REFBAK-2026-12-15",
+      "fileId": "environmental-omnibus",
+      "date": "2026-12-15",
+      "source": "ep",
+      "proc": "2025-0394",
+      "part": "env-directive",
+      "kind": "milestone",
+      "title": "Directive: trilogue mandate confirmed in plenary",
+      "push": true
+    },
+    {
+      "id": "environmental-omnibus:ep:2025-0395-DEC-DCPL-2026-12-15",
+      "fileId": "environmental-omnibus",
+      "date": "2026-12-15",
+      "source": "ep",
+      "proc": "2025-0395",
+      "part": "epr-reg",
+      "kind": "milestone",
+      "title": "EPR packaging: parliament adopted its position",
+      "push": true
+    },
+    {
+      "id": "environmental-omnibus:ep:2025-0397-DEC-REFBAK-2026-12-15",
+      "fileId": "environmental-omnibus",
+      "date": "2026-12-15",
+      "source": "ep",
+      "proc": "2025-0397",
+      "part": "batteries",
+      "kind": "milestone",
+      "title": "Batteries: trilogue mandate confirmed in plenary",
+      "push": true
+    },
+    {
+      "id": "environmental-omnibus:ep:MTG-PL-2026-12-15-PVCRE-ITM-9-15",
+      "fileId": "environmental-omnibus",
+      "date": "2026-12-15",
+      "source": "ep",
+      "proc": "2025-0395",
+      "part": "epr-reg",
+      "kind": "milestone",
+      "title": "EPR packaging: plenary vote",
+      "push": true
     }
   ]
 }
