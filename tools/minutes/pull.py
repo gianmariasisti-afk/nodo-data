@@ -46,7 +46,7 @@ def mep_index(meps):
     full, tokens = {}, {}
     for m in meps:
         k = norm(f"{m.get('given', '')} {m.get('family', '')}")
-        full[k] = m["id"]
+        full.setdefault(k, m["id"])  # sitting MEPs come first and win over a former one of the same name
         tokens.setdefault(frozenset(k.split()), []).append(m["id"])
     def find(name):
         k = norm(name)
@@ -204,6 +204,8 @@ def main(argv):
     cache["listed"] = col.get("listed", [])
     files = load(os.path.join(ROOT, "v1", "files.json"))["files"]
     meps = load(os.path.join(ROOT, "v1", "meps.json"))["meps"]
+    # MEPs who left keep the interventions they made while in office
+    meps = meps + load(os.path.join(ROOT, "v1", "former-meps.json"), {"meps": []})["meps"]
     old = load(OUT, {})
     found_before = {(fid, sp["id"]): sp["found"] for fid, o in (old.get("files") or {}).items() for sp in o.get("speakers", []) if sp.get("found")}
     doc, unmatched = build(cache, files, meps, today, found_before)

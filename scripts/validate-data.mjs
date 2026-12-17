@@ -45,6 +45,15 @@ if (meps) {
   if (prev && prev.meps && list.length < prev.meps.length - 10) bad(`meps.json: dropped from ${prev.meps.length} to ${list.length} MEPs in one change`);
 }
 
+/* MEPs who left (optional file, built by scripts/reconcile-departures.mjs). Records of what happened (minutes, votes, press)
+   may name them; lists of who holds a role or an office today (files, auto pages, offices) may not. */
+const everIds = new Set(mepIds);
+if (fs.existsSync(path.join(V1, "former-meps.json"))) for (const m of (load("former-meps.json") || {}).meps || []) {
+  if (!/^\d+$/.test(m.id || "") || !m.name || !m.group || !ISO.test(String(m.removed))) bad(`former-meps.json: incomplete record ${m.id || "?"} ${m.name || ""}`);
+  if (mepIds.has(m.id)) bad(`former-meps.json: ${m.id} ${m.name} is also in meps.json`);
+  everIds.add(m.id);
+}
+
 /* Commission and cabinets */
 const ec = load("commission.json");
 const cabKeys = new Set(), comSlugs = new Set();
@@ -206,7 +215,7 @@ if (fs.existsSync(path.join(V1, "minutes.json"))) {
       if (!fileIds.has(fid)) bad(`minutes.json: unknown file ${fid}`);
       for (const m of o.meetings || []) if (!/^[A-Z0-9]{4}-PV-\d{4}-\d\d-\d\d-\d+$/.test(m.pv) || !ISO.test(m.date)) bad(`minutes.json ${fid}: bad meeting ${m.pv}`);
       for (const s of o.speakers || []) {
-        if (!mepIds.has(s.id)) bad(`minutes.json ${fid}: speaker ${s.id} is not in meps.json`);
+        if (!everIds.has(s.id)) bad(`minutes.json ${fid}: speaker ${s.id} is not in meps.json or former-meps.json`);
         if (!(s.n >= 1) || !(s.dates || []).length || !(s.dates || []).every((d) => ISO.test(d))) bad(`minutes.json ${fid}: speaker ${s.id} has no valid dates`);
       }
       for (const e of o.officials || []) if (!e.name || ![...(e.spoke || []), ...(e.present || [])].every((d) => ISO.test(d))) bad(`minutes.json ${fid}: bad official ${e.name || "?"}`);
@@ -267,7 +276,7 @@ if (fs.existsSync(path.join(V1, "press.json"))) {
       for (const x of xs) {
         if (!/^[0-9a-f]{10}$/.test(x.id || "") || ids.has(x.id)) bad(`press.json ${fid}: missing or duplicate id ${x.id}`);
         ids.add(x.id);
-        for (const p of checkItem({ ...x, file: fid }, { fileIds: known, mepIds })) bad(`press.json ${fid} ${x.id}: ${p}`);
+        for (const p of checkItem({ ...x, file: fid }, { fileIds: known, mepIds: everIds })) bad(`press.json ${fid} ${x.id}: ${p}`);
       }
     }
   }
@@ -343,7 +352,7 @@ if (fs.existsSync(path.join(V1, "committee-votes.json"))) {
     for (const e of xs) {
       if (!/^A-10-\d{4}-\d{4}$/.test(e.id) || !ISO.test(e.date) || !e.committee) bad(`committee-votes.json ${fid}: bad report ${e.id}`);
       const n = { f: 0, a: 0, x: 0 };
-      for (const [id, v] of Object.entries(e.votes || {})) { if (!mepIds.has(id)) bad(`committee-votes.json ${e.id}: voter ${id} is not in meps.json`); if (!(v in n)) bad(`committee-votes.json ${e.id}: vote "${v}"`); else n[v]++; }
+      for (const [id, v] of Object.entries(e.votes || {})) { if (!everIds.has(id)) bad(`committee-votes.json ${e.id}: voter ${id} is not in meps.json or former-meps.json`); if (!(v in n)) bad(`committee-votes.json ${e.id}: vote "${v}"`); else n[v]++; }
       const r = e.result || {};
       if (n.f !== r.for || n.a !== r.against || n.x !== r.abstention) bad(`committee-votes.json ${e.id}: names ${n.f}-${n.a}-${n.x} differ from the result ${r.for}-${r.against}-${r.abstention}`);
     }
