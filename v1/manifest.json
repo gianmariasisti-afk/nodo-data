@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-17T09:18:04.081Z",
+ "generated": "2026-12-17T09:36:25.995Z",
  "files": {
   "meps": {
    "path": "meps.json",
@@ -23,8 +23,8 @@
   "council": {
    "path": "council.json",
    "description": "Council of the EU: configurations, meetings, presidency rotation, voting weights",
-   "bytes": 82510,
-   "sha256": "0a410a8eb064c435f2605025945055af1078b8d85aed2bacbf6f90a2c49970ae"
+   "bytes": 82494,
+   "sha256": "e247ce35214e0e39122069702915becfacd109cd8988bbf7ae4172985c4a4890"
   },
   "agenda": {
    "path": "agenda.json",
