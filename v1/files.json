@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T09:45:20Z",
- "asOf": "2026-12-16",
+ "generated": "2026-12-17T09:50:56Z",
+ "asOf": "2026-12-17",
  "source": "Parliament Open Data Portal (basis ep-open-data); Parliament Legislative Observatory procedure files (basis ep-procedure-file); press and Council documents (basis press); commission.json for commissioners and cabinets",
  "legend": {
   "roles": [
@@ -74,18 +74,18 @@
     "2025/0571R(APP)"
    ],
    "stage": "council-negotiating-box",
-   "status": "António Costa tabled a negotiating box on 21 November 2026 at €1,582bn in commitments (2025 prices), €180.6bn below the Commission proposal, and the Special European Council of 26 November ended without agreement. On 10 December Costa postponed the leaders' MFF discussion, planned for 17–18 December, and the updated negotiating box to a meeting in the second half of January 2027, after Spanish Prime Minister Pedro Sánchez wrote that his caretaker government could not negotiate and commit to a deal; the December leaders' meeting is limited to 16 December. The MFF needs unanimity in Council and then Parliament's consent; co-rapporteur Siegfried Mureşan called the November box unacceptable to Parliament, and Agence Europe reports that Costa looks set to drop the own resource based on emissions trading. Plenary confirmed ITRE's mandate on the European Competitiveness Fund, a part of the package, on 25 November.",
+   "status": "António Costa tabled a negotiating box on 21 November 2026 at €1,582bn in commitments (2025 prices), €180.6bn below the Commission proposal, and the Special European Council of 26 November ended without agreement. Agence Europe reports that on 16 December Costa convened the leaders from 21 January 2027 to seek a deal, with a new box a few days before; he had postponed the December discussion after Spanish Prime Minister Pedro Sánchez wrote that his caretaker government could not commit to a deal. The MFF needs unanimity in Council and then Parliament's consent; co-rapporteur Siegfried Mureşan called the November box unacceptable to Parliament, and Agence Europe reports that Costa looks set to drop the own resource based on emissions trading. Plenary confirmed ITRE's mandate on the European Competitiveness Fund, a part of the package, on 25 November.",
    "next": [
+    {
+     "date": "2027-01-21",
+     "what": "Special European Council on the MFF starts, with a new negotiating box a few days before (reported by Agence Europe)",
+     "src": "agenceurope-14005-1-mff"
+    },
     {
      "date": null,
      "what": "Performance Regulation: plenary vote: the Observatory no longer gives an indicative date",
      "src": "oeil-2025-0545-cod",
      "part": "performance"
-    },
-    {
-     "date": null,
-     "what": "European Council: leaders take up the MFF in the second half of January 2027, with an updated negotiating box; date to be announced",
-     "src": "council-euco-20261210"
     }
    ],
    "ep": {
@@ -1504,9 +1504,14 @@
      "id": "agenceurope-14001-1-mff",
      "title": "Agence Europe: MFF 2028-2034, surprise postponement of 17 December European Council summit deepens uncertainty over budget timetable",
      "url": "https://agenceurope.eu/en/bulletin/article/14001/1/mff-2028-2034-surprise-postponement-of-17-december-european-council-summit-deepens-uncertainty-over-budget-timetable"
+    },
+    {
+     "id": "agenceurope-14005-1-mff",
+     "title": "Agence Europe, 17 December 2026: Special European 'budget' summit to start on Thursday 21 January",
+     "url": "https://agenceurope.eu/en/bulletin/article/14005/1/special-european-budget-summit-to-start-on-thursday-21-january"
     }
    ],
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "parts": [
     {
      "id": "ecf",
@@ -1548,8 +1553,8 @@
      "added": "2026-11-26"
     }
    ],
-   "lede": "Costa postponed the MFF talks and his updated box to a leaders' meeting in the second half of January 2027, after Sánchez said he could not commit.",
-   "ledeChecked": "2026-12-16"
+   "lede": "Costa convened EU leaders for 21 January 2027 to seek a unanimous MFF deal, Agence Europe reports, with a new negotiating box a few days before.",
+   "ledeChecked": "2026-12-17"
   },
   {
    "id": "digital-omnibus-data",
@@ -1831,17 +1836,17 @@
    "procedure": "2026/0068(COD)",
    "proposal": "COM(2026)100",
    "stage": "positions-in-preparation",
-   "status": "Parliament's IMCO, INTA and ITRE committees adopted their report on 14 December by 106 votes to 54 with 15 abstentions and backed opening talks with the Council by 114 to 52 with 6 abstentions; Agence Europe reports that ECR and The Left challenge the mandate, so plenary may vote on it on 16 or 17 December. Coreper takes up the Council mandate on 17 December, after Agence Europe reported a failed first attempt on 9 December because France finds the automotive origin scope too broad. The committees' text opens public tenders and support schemes automatically only to EU and EFTA companies, with an opt-in for other countries where the Commission proposed an opt-out. It sets a 25% Union-made and low-carbon threshold for steel, cement and aluminium from 2029 and lowers the foreign investment screening threshold from €100m to €70m.",
+   "status": "Parliament's IMCO, INTA and ITRE committees adopted their report on 14 December by 106 votes to 54 with 15 abstentions and backed opening talks by 114 to 52 with 6 abstentions; ECR and The Left challenged that decision, and plenary votes on it on 17 December at noon. Coreper takes up the Council mandate the same day at 14:30, after a first attempt on 9 December that Agence Europe reports failed. Agence Europe reports that the Irish Presidency's draft of 16 December limits the automotive origin lists to EFTA countries and the UK, leaving out Japan and South Korea as France asked. The committees' text is broader on cars, opens public tenders and support schemes automatically only to EU and EFTA companies, sets a 25% Union-made and low-carbon threshold for steel, cement and aluminium from 2029, and lowers the foreign investment screening threshold from €100m to €70m.",
    "next": [
     {
      "date": "2026-12-17",
-     "what": "Coreper I: Council negotiating mandate, second attempt, moved from 16 December (doc 17079/26)",
-     "src": "council-17193-rev1"
+     "what": "Plenary vote at noon on opening negotiations with the Council",
+     "src": "ep-today-20261217"
     },
     {
-     "date": null,
-     "what": "Plenary vote on the committees' negotiating mandate: possible on 16 or 17 December after objections by ECR and The Left, as reported by Agence Europe",
-     "src": "agenceurope-14004-5-iaa"
+     "date": "2026-12-17",
+     "what": "Coreper I at 14:30: Council negotiating mandate, second attempt (doc 17079/26)",
+     "src": "council-17193-rev2"
     }
    ],
    "ep": {
@@ -2194,11 +2199,26 @@
      "id": "agenceurope-14004-5-iaa",
      "title": "Agence Europe: plenary may have to confirm the negotiating mandate (15 Dec 2026)",
      "url": "https://agenceurope.eu/en/bulletin/article/14004/5/european-parliament-plenary-may-have-to-confirm-negotiating-mandate-on-industrial-accelerator-act"
+    },
+    {
+     "id": "council-17193-rev2",
+     "title": "Council: provisional agenda of Coreper I, 16, 17 and 21 December 2026 (17193/2/26 REV 2)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-17193-2026-REV-2/en/pdf"
+    },
+    {
+     "id": "ep-today-20261217",
+     "title": "European Parliament: EP Today, 17 December 2026",
+     "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49324/ep-today"
+    },
+    {
+     "id": "agenceurope-14005-6-iaa",
+     "title": "Agence Europe, 17 December 2026: Industrial Accelerator Act, Irish Presidency makes final adjustments to automotive section",
+     "url": "https://agenceurope.eu/en/bulletin/article/14005/6/industrial-accelerator-act-irish-presidency-of-eu-council-makes-final-adjustments-to-automotive-section-to-secure-mandate"
     }
    ],
-   "checked": "2026-12-16",
-   "lede": "Parliament's committees backed talks with the Council on 14 December, but ECR and The Left challenge the mandate; Coreper decides on its own on 17 December.",
-   "ledeChecked": "2026-12-16"
+   "checked": "2026-12-17",
+   "lede": "Both mandates are up on 17 December: plenary votes at noon on opening talks with the Council, and Coreper takes up the Council's own mandate at 14:30.",
+   "ledeChecked": "2026-12-17"
   },
   {
    "id": "digital-networks-act",
@@ -3286,16 +3306,10 @@
    "procedure": null,
    "stage": "trilogue",
    "sector": "energy",
-   "lede": "ITRE confirmed the permitting deal on 14 December, with plenary indicated for 18 January; Coreper takes up the TEN-E deal on 16 December.",
-   "ledeChecked": "2026-12-16",
-   "status": "Council and Parliament reached provisional agreements on the permitting directive on 18 November and on the TEN-E regulation overnight on 1–2 December. ITRE confirmed the permitting deal on 14 December, by 64 votes to 13 with 8 abstentions according to Agence Europe, and the Observatory indicates the plenary vote for 18 January 2027; Coreper has the TEN-E text on its agenda on 16 December, with ITRE and plenary to follow. Agence Europe reports that under the TEN-E deal grid operators put 10% of congestion income into congestion-reducing cross-border projects from 2028, rising to 30% by 2032, against the 25% the Commission proposed. The network charges proposal (COM(2026) 600) of 17 July 2026, with an indicative target of 46% electricity in final energy use by 2040, awaits a decision in ITRE.",
+   "lede": "Coreper approved the TEN-E deal on 16 December, Agence Europe reports; plenary votes are indicated for 18 January on permitting and 8 March on TEN-E.",
+   "ledeChecked": "2026-12-17",
+   "status": "Council and Parliament reached provisional agreements on the permitting directive on 18 November and on the TEN-E regulation overnight on 1–2 December. ITRE confirmed the permitting deal on 14 December, by 64 votes to 13 with 8 abstentions according to Agence Europe, and the Observatory indicates the plenary vote for 18 January 2027. Agence Europe reports that Coreper approved the TEN-E deal on 16 December; ITRE still has to vote, and the Observatory indicates plenary for 8 March 2027. Under the TEN-E deal, according to Agence Europe, grid operators put 10% of congestion income into congestion-reducing cross-border projects from 2028, rising to 30% by 2032, against the 25% the Commission proposed. The network charges proposal (COM(2026) 600) of 17 July 2026, with an indicative target of 46% electricity in final energy use by 2040, awaits a decision in ITRE.",
    "next": [
-    {
-     "date": "2026-12-16",
-     "what": "TEN-E: Coreper I examines the final compromise text with a view to agreement (doc 16989/26)",
-     "src": "council-17193-rev1",
-     "part": "ten-e"
-    },
     {
      "date": "2027-01-18",
      "what": "Permitting: plenary vote on the provisional agreement (indicative date in the Observatory)",
@@ -3317,7 +3331,7 @@
     {
      "date": null,
      "what": "TEN-E: ITRE vote on the provisional agreement before the plenary vote; no date set",
-     "src": "agenceurope-13995-tene",
+     "src": "agenceurope-14005-44-tene",
      "part": "ten-e"
     }
    ],
@@ -3682,9 +3696,14 @@
      "id": "agenceurope-14004-39-permitting",
      "title": "Agence Europe: MEPs confirm the agreement on faster permit-granting (15 Dec 2026)",
      "url": "https://agenceurope.eu/en/bulletin/article/14004/39/meps-confirm-agreement-with-eu-council-on-faster-permit-granting-procedures"
+    },
+    {
+     "id": "agenceurope-14005-44-tene",
+     "title": "Agence Europe, 17 December 2026: EU Council confirms agreement reached with European Parliament on 'TEN-E' regulation",
+     "url": "https://agenceurope.eu/en/bulletin/article/14005/44/eu-council-confirms-agreement-reached-with-european-parliament-on-ten-e-regulation"
     }
    ],
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "asOf": "2026-10-21"
   },
   {
@@ -3968,14 +3987,14 @@
    "procedure": "2025/0420(COD)",
    "stage": "positions-in-preparation",
    "sector": "transport",
-   "lede": "Parliament voted on 15 December to cut the 2035 target for cars from 100% to 95%; Coreper takes up the Council mandate on 17 December.",
-   "ledeChecked": "2026-12-16",
-   "status": "Parliament adopted its position on cars and vans on 15 December by 363 votes to 189 with 102 abstentions: the 2035 CO2 cut for cars falls from 100% to 95%, against the 90% the Commission proposed in December 2025, and vans go to 35% by 2030 and 80% by 2035. Up to 7.5 points of the 2035 targets can be met with credits for EU-made low-carbon steel, and vehicles running exclusively on eligible fuels count as zero-emission. Coreper takes up the Council's negotiating mandate on 17 December, and talks between the institutions follow. On corporate vehicles, Parliament voted on 15 December by 420 to 209 with 27 abstentions to replace the Commission's binding national targets with indicative ones for 2030 and 2035; the Council has no position yet.",
+   "lede": "Coreper takes up the Council mandate on 17 December, with biofuels added for Italy; Parliament voted on 15 December to cut the 2035 car target to 95%.",
+   "ledeChecked": "2026-12-17",
+   "status": "Parliament adopted its position on cars and vans on 15 December by 363 votes to 189 with 102 abstentions: the 2035 CO2 cut for cars falls from 100% to 95%, against the 90% the Commission proposed, and up to 7.5 points can be met with credits for EU-made low-carbon steel. Coreper takes up the Council's negotiating mandate on 17 December at 14:30. Agence Europe reports that the revised Irish Presidency text keeps the 90% target, adds biofuels to the eligible fuels as Italy asked, and caps steel and aluminium credits at 3% of the fleet target in 2030–2034. On corporate vehicles, Parliament voted on 15 December by 420 to 209 with 27 abstentions to replace the Commission's binding national targets with indicative ones for 2030 and 2035; the Council has no position yet.",
    "next": [
     {
      "date": "2026-12-17",
-     "what": "Cars and vans: Coreper I, Council negotiating mandate, moved from 16 December (doc 17099/26)",
-     "src": "council-17193-rev1",
+     "what": "Cars and vans: Coreper I at 14:30, Council negotiating mandate (doc 17099/26)",
+     "src": "council-17193-rev2",
      "part": "light-duty"
     },
     {
@@ -4321,9 +4340,19 @@
      "id": "agenceurope-14004-15-fleets",
      "title": "Agence Europe: Parliament adopts its mandate on corporate fleets (15 Dec 2026)",
      "url": "https://agenceurope.eu/en/bulletin/article/14004/15/european-parliament-adopts-negotiating-mandate-on-proposal-to-green-corporate-fleets"
+    },
+    {
+     "id": "council-17193-rev2",
+     "title": "Council: provisional agenda of Coreper I, 16, 17 and 21 December 2026 (17193/2/26 REV 2)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-17193-2026-REV-2/en/pdf"
+    },
+    {
+     "id": "agenceurope-14005-8-co2",
+     "title": "Agence Europe, 17 December 2026: Car CO2 emissions, the Irish proposal for an EU Council mandate includes Italy's request on biofuels",
+     "url": "https://agenceurope.eu/en/bulletin/article/14005/8/car-co2-emissions-the-irish-proposal-for-an-eu-council-mandate-includes-italys-request-on-biofuels"
     }
    ],
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "asOf": "2026-10-21",
    "parts": [
     {
@@ -4418,21 +4447,16 @@
    "kind": "regulation",
    "area": "health",
    "procedure": "2025/0404(COD)",
-   "stage": "positions-in-preparation",
+   "stage": "trilogue",
    "sector": "health",
-   "lede": "Agence Europe reports a Council position agreed on 8 December; Parliament votes on Oliver Schenk's report on 16 December, opening the way to trilogues.",
-   "ledeChecked": "2026-12-16",
-   "status": "The Commission proposed on 16 December 2025 to simplify the MDR and IVDR, with adapted pathways for breakthrough and orphan devices, more proportionate surveillance and changes to software classification. Agence Europe reports that health ministers adopted the Council's general approach on 8 December, under which certificates for high-risk devices stay valid for five years, followed by a one-off reassessment of technical documentation, and cyber incidents enter the vigilance system. In Parliament, SANT adopted Oliver Schenk's (EPP) report on 3 December by 28 votes to 3 with 6 abstentions, after BUDG and IMCO opinions in November, and plenary votes on it on 16 December, between 12:00 and 13:00. Trilogues can open once Parliament has its position.",
+   "lede": "Parliament adopted its position on 16 December by 492 votes to 42, Agence Europe reports; with the Council's of 8 December, trilogues can begin.",
+   "ledeChecked": "2026-12-17",
+   "status": "The Commission proposed on 16 December 2025 to simplify the MDR and IVDR, with adapted pathways for breakthrough and orphan devices, more proportionate surveillance and changes to software classification. Agence Europe reports that Parliament adopted its position, on Oliver Schenk's (EPP) report, on 16 December 2026 by 492 votes to 42 with 104 abstentions: it halves conformity assessment fees for micro and small enterprises developing orphan or paediatric devices and widens the clinical data that can be used. Trilogues with the Council can now begin; no date is set. Under the Council's general approach of 8 December, as reported by Agence Europe, certificates for high-risk devices stay valid for five years, followed by a one-off reassessment of technical documentation, and cyber incidents enter the vigilance system.",
    "next": [
     {
-     "date": "2026-12-16",
-     "what": "Plenary vote on the SANT report (A10-0326/2026), in the 12:00–13:00 voting session",
-     "src": "ep-week-ahead-51"
-    },
-    {
      "date": null,
-     "what": "Trilogues: start once Parliament has adopted its position; no date set",
-     "src": "agenceurope-13999-3"
+     "what": "First trilogue between Parliament and Council; no date set",
+     "src": "agenceurope-14005-26-mdr"
     }
    ],
    "ep": {
@@ -4600,9 +4624,14 @@
      "id": "ep-week-ahead-51",
      "title": "European Parliament: the week ahead, 14–20 December 2026",
      "url": "https://www.europarl.europa.eu/pdfs/news/expert/agenda_week_by_type/51-2026/51-2026_en.pdf"
+    },
+    {
+     "id": "agenceurope-14005-26-mdr",
+     "title": "Agence Europe, 17 December 2026: Medical devices, European Parliament adopts position on revision of regulations",
+     "url": "https://agenceurope.eu/en/bulletin/article/14005/26/medical-devices-and-in-vitro-diagnostic-medical-devices-european-parliament-adopts-position-on-revision-of-regulations"
     }
    ],
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "asOf": "2026-10-21"
   },
   {
@@ -5022,7 +5051,7 @@
    "stage": "trilogue",
    "sector": "finance",
    "lede": "Council and Parliament agreed the digital euro and cash package on 10 December; formal endorsement is next, and a pilot is expected in 2027.",
-   "ledeChecked": "2026-12-14",
+   "ledeChecked": "2026-12-17",
    "status": "Council and Parliament reached a political agreement on 10 December 2026 on the single currency package: the digital euro regulation, a regulation on its distribution by payment providers outside the euro area and a regulation safeguarding cash, which shops must accept with few exceptions. Businesses must accept the digital euro at physical points of sale 18 months after its first public introduction; basic services are free for consumers, and merchant and interchange fees are capped at a level based on comparable digital payments during a transition and on actual costs after it. The ECB sets holding limits within a ceiling the Council fixes by implementing decision on an ECB recommendation, revisable every two years, and decides the date of first issuance, with a pilot expected in 2027. The texts now need finalising and formal endorsement by the Council and Parliament (rapporteur Fernando Navarrete).",
    "next": [
     {
@@ -5193,7 +5222,7 @@
      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/"
     }
    ],
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "asOf": "2026-10-21"
   },
   {
@@ -5208,10 +5237,15 @@
    ],
    "stage": "positions-in-preparation",
    "sector": "agrifood",
-   "lede": "Council mandates done; ENVI-AGRI rapporteurs found no pesticide compromise on 23 November, and the committee vote slips to early 2027.",
-   "ledeChecked": "2026-12-14",
-   "status": "The Commission proposed the omnibus on 16 December 2025: a regulation amending ten acts on pesticides, residue levels, GMOs, feed and official controls, and a directive amending related directives. The Council agreed its position on the directive on 27 May 2026 and its mandate on the regulation on 30 September, and wants a provisional agreement by the end of 2026. In Parliament, a joint ENVI-AGRI committee leads with Michele Picaro (ECR, ENVI) and Herbert Dorfmann (EPP, AGRI); foodwatch criticised their draft report of 6 July for going further than the Commission on pesticide reviews. Agence Europe reports that the rapporteurs and shadows found no compromise on the pesticide rules on 23 November and meet again on 14 December, with a joint committee vote in January or February 2027.",
+   "lede": "Parliament's groups found no pesticide compromise on 14 December and meet again in the second half of January, Agence Europe reports; the Council is ready.",
+   "ledeChecked": "2026-12-17",
+   "status": "The Commission proposed the omnibus on 16 December 2025: a regulation amending ten acts on pesticides, residue levels, GMOs, feed and official controls, and a directive amending related directives. The Council agreed its position on the directive on 27 May 2026 and its mandate on the regulation on 30 September. In Parliament, a joint ENVI-AGRI committee leads with Michele Picaro (ECR, ENVI) and Herbert Dorfmann (EPP, AGRI); Agence Europe reports that their fifth meeting, on 14 December, settled only uncontroversial parts such as drones and feed additives, and that the groups meet again in the second half of January 2027. The fight is over residue levels and how long pesticides are approved: the rapporteurs now offer 20 years for a first approval and 35 for renewals, the Council wants 15 and 25, and S&D and Renew want 15 for some substances.",
    "next": [
+    {
+     "date": null,
+     "what": "Parliament's groups meet in the second half of January 2027 to seek a compromise on pesticides and residue levels (reported by Agence Europe)",
+     "src": "agenceurope-14005-9-pest"
+    },
     {
      "date": null,
      "what": "Joint ENVI-AGRI committee vote: January or February 2027 at the earliest (reported by Agence Europe); no date set",
@@ -5413,9 +5447,14 @@
      "id": "agenceurope-13989-pest",
      "title": "Agence Europe: MEPs vote on pesticide authorisation rules postponed until early 2027",
      "url": "https://agenceurope.eu/en/bulletin/article/13989/36/meps-vote-on-pesticide-authorisation-rules-postponed-until-early-2027"
+    },
+    {
+     "id": "agenceurope-14005-9-pest",
+     "title": "Agence Europe, 17 December 2026: In January 2027, MEPs will once again attempt to reach an agreement on pesticide authorizations",
+     "url": "https://agenceurope.eu/en/bulletin/article/14005/9/in-january-2027-meps-will-once-again-attempt-to-reach-an-agreement-on-pesticide-authorizations"
     }
    ],
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "asOf": "2026-10-21"
   },
   {
@@ -5578,13 +5617,18 @@
    "procedure": "2025/0847(COD)",
    "stage": "trilogue",
    "sector": "defence",
-   "lede": "Council and Parliament agreed the military mobility regulation on 10 December, with five-day transport permits; both must now endorse it.",
-   "ledeChecked": "2026-12-14",
-   "status": "Council and Parliament reached a provisional agreement on 10 December 2026, within the European Council's end-2026 deadline (co-rapporteurs Michał Szczerba and Roberts Zīle). Certain military transport permissions must be granted within five calendar days; the European Military Mobility Enhanced Response System (EMMERS) gives harmonised procedures, priority access to transport networks and EU-wide derogations for large-scale transport in exceptional circumstances, with member states keeping the final word on operations crossing their territory, and a Solidarity Pool lets them share transport and logistics capabilities. Member states may extend the framework to non-EU NATO allies and, under conditions, to Ukraine and Moldova, and a Military Mobility Digital Information System is due by the end of 2029. The deal now needs endorsement and formal adoption by the Council and Parliament.",
+   "lede": "The military mobility deal of 10 December goes to Coreper for confirmation on 21 December; SEDE, TRAN and plenary votes follow.",
+   "ledeChecked": "2026-12-17",
+   "status": "Council and Parliament reached a provisional agreement on 10 December 2026, within the European Council's end-2026 deadline (co-rapporteurs Michał Szczerba and Roberts Zīle). Certain military transport permissions must be granted within five calendar days; the European Military Mobility Enhanced Response System (EMMERS) gives harmonised procedures, priority access to transport networks and EU-wide derogations for large-scale transport in exceptional circumstances, with member states keeping the final word on operations crossing their territory, and a Solidarity Pool lets them share transport and logistics capabilities. Member states may extend the framework to non-EU NATO allies and, under conditions, to Ukraine and Moldova. Coreper is due to confirm the final compromise text on 21 December; SEDE and TRAN, then plenary, have still to vote, before formal adoption.",
    "next": [
     {
+     "date": "2026-12-21",
+     "what": "Coreper I: confirmation of the final compromise text, without discussion (doc 17259/26)",
+     "src": "council-17193-rev2"
+    },
+    {
      "date": null,
-     "what": "Endorsement of the provisional agreement by Coreper, SEDE and TRAN, then plenary and formal adoption; no dates set",
+     "what": "SEDE and TRAN vote on the provisional agreement, then plenary and formal adoption; no dates set",
      "src": "council-milmob-20261210"
     }
    ],
@@ -5796,9 +5840,14 @@
      "id": "council-milmob-20261210",
      "title": "Council: Military mobility, Council and Parliament strike a deal (10 Dec 2026)",
      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/military-mobility-council-and-parliament-strike-a-deal-on-fast-tracking-the-movement-of-troops-and-equipment-across-europe/"
+    },
+    {
+     "id": "council-17193-rev2",
+     "title": "Council: provisional agenda of Coreper I, 16, 17 and 21 December 2026 (17193/2/26 REV 2)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-17193-2026-REV-2/en/pdf"
     }
    ],
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "asOf": "2026-10-21"
   },
   {
@@ -6516,9 +6565,9 @@
   },
   {
    "added": "2026-12-05",
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "asOf": "2026-12-05",
-   "ledeChecked": "2026-12-14",
+   "ledeChecked": "2026-12-17",
    "id": "organic-regulation",
    "short": "Organic regulation",
    "title": "Organic production and labelling: targeted revision (imports, EU logo, certification)",
@@ -6527,12 +6576,13 @@
    "procedure": "2025/0417(COD)",
    "proposal": "COM(2025)780",
    "stage": "trilogue",
-   "lede": "The Council adopted the revised organic rules on 10 December, after Parliament's vote of 24 November; publication in the Official Journal is next.",
-   "status": "The Commission proposed it on 16 December 2025 to amend the organic regulation, (EU) 2018/848, after the Court of Justice ruled in October 2024 (Herbaria Kräuterparadies II) that imports recognised only under equivalence cannot carry the EU organic logo. The act keeps 'organic' terms for products from the 11 countries whose rules are recognised as equivalent, including Argentina, Canada, New Zealand and the United States, extends that recognition from 31 December 2026 to 31 December 2036, lets imports carry the EU logo only if they also meet the EU's additional production and control requirements, and eases rules for smaller operators. Plenary endorsed the deal on 24 November by 486 votes to 39 with 140 abstentions, and the Council adopted the act on 10 December, which completes the procedure. It enters into force after publication in the Official Journal.",
+   "lede": "The revised organic rules were signed on 16 December, after the Council adopted them on 10 December; publication in the Official Journal is next.",
+   "status": "The Commission proposed it on 16 December 2025 to amend the organic regulation, (EU) 2018/848, after the Court of Justice ruled in October 2024 (Herbaria Kräuterparadies II) that imports recognised only under equivalence cannot carry the EU organic logo. The act keeps 'organic' terms for products from the 11 countries whose rules are recognised as equivalent, including Argentina, Canada, New Zealand and the United States, extends that recognition from 31 December 2026 to 31 December 2036, lets imports carry the EU logo only if they also meet the EU's additional production and control requirements, and eases rules for smaller operators. Plenary endorsed the deal on 24 November by 486 votes to 39 with 140 abstentions, the Council adopted the act on 10 December, and it was signed on 16 December, which completes the procedure. It enters into force after publication in the Official Journal.",
    "next": [
     {
      "date": null,
-     "what": "Publication in the Official Journal"
+     "what": "Publication in the Official Journal",
+     "src": "oeil-2025-0417-cod"
     }
    ],
    "ep": {
@@ -6642,8 +6692,7 @@
     ]
    },
    "caveats": [
-    "Rapporteur and shadows come from the Parliament's procedure file.",
-    "The Council has not yet set a date for formal adoption."
+    "Rapporteur and shadows come from the Parliament's procedure file."
    ],
    "sources": [
     {
@@ -7182,12 +7231,11 @@
   },
   {
    "added": "2026-11-26",
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "asOf": "2026-11-26",
-   "ledeChecked": "2026-12-14",
+   "ledeChecked": "2026-12-17",
    "caveats": [
-    "Rapporteurs, shadows and opinion rapporteurs come from the Parliament's open data (checked 26 November 2026).",
-    "People for the settlement finality, market directive and PEPP procedures are not listed yet."
+    "Rapporteurs, shadows and opinion rapporteurs come from the Parliament's open data and procedure files (rechecked each week)."
    ],
    "id": "savings-investments-union",
    "short": "Savings and Investments Union",
@@ -7196,8 +7244,8 @@
    "area": "finance",
    "procedure": "2025/0383(COD)",
    "stage": "trilogue",
-   "lede": "ECON voted its market integration mandates on 7 December and IORP talks opened on 8 December; the SFDR deal of 19 November awaits endorsement.",
-   "status": "Three strands from the Commission's late-2025 proposals, all on the 2027 priority list. On market integration and supervision, ECON adopted Markus Ferber's report on the regulation and Eero Heinäluoma's on the directive by 38 votes to 8 on 7 December, and the settlement finality report by 40 to 3 with 2 abstentions, with a decision to open negotiations (Agence Europe; the Observatory lists the votes); Council financial services attachés discussed the package on 10 December. On supplementary pensions, plenary confirmed Damian Boeselager's IORP mandate on 25 November and the first trilogue met on 8 December; Agence Europe reports the next political trilogue in early 2027 under the Lithuanian Presidency. On sustainability disclosures, negotiators reached a provisional agreement on SFDR and PRIIPs on 19 November (rapporteur Gerben-Jan Gerbrandy), which still needs endorsement.",
+   "lede": "Plenary confirmed the market integration mandates on 16 December, opening the way to trilogues; Coreper backed the SFDR deal that day, Agence Europe reports.",
+   "status": "Plenary confirmed ECON's negotiating mandates on the market integration regulation (Markus Ferber), the directive (Eero Heinäluoma) and settlement finality (Giovanni Crosetto) on 16 December; the Council has had its general approach since 9 November, so trilogues can begin. On sustainability disclosures, Agence Europe reports that Coreper confirmed the final SFDR and PRIIPs compromise on 16 December; Parliament still has to vote (rapporteur Gerben-Jan Gerbrandy), with plenary indicated for 8 March 2027. On supplementary pensions, the first IORP trilogue met on 8 December (rapporteur Damian Boeselager), and Agence Europe reports the next political trilogue in early 2027 under the Lithuanian Presidency. On the pan-European pension product, the Council has had its mandate since 24 June, and ECON has yet to vote on its report.",
    "next": [
     {
      "date": "2027-03-08",
@@ -7207,13 +7255,13 @@
     },
     {
      "date": null,
-     "what": "SFDR and PRIIPs: endorsement of the provisional agreement by Coreper and ECON; no dates set",
-     "src": "council-sfdr-20261119",
+     "what": "SFDR and PRIIPs: ECON vote on the provisional agreement before plenary; no date set",
+     "src": "agenceurope-14005-46-sfdr",
      "part": "sfdr"
     },
     {
      "date": null,
-     "what": "Market integration: announcement in plenary of ECON's decision to enter negotiations; no date set",
+     "what": "Market integration: first trilogue, now that both mandates are in place; no date set",
      "src": "oeil-2025-0383-cod",
      "part": "market"
     },
@@ -7729,6 +7777,16 @@
      "id": "agenceurope-14000-27-iorp",
      "title": "Agence Europe: negotiations begin on IORP II revision (9 Dec 2026)",
      "url": "https://agenceurope.eu/en/bulletin/article/14000/27/european-parliament-and-eu-council-negotiations-begin-on-iorp-ii-directive-revision-governing-institutions-for-occupational-retirement-provision"
+    },
+    {
+     "id": "agenceurope-14005-46-sfdr",
+     "title": "Agence Europe, 17 December 2026: Member States approve compromise on sustainability criteria for financial products",
+     "url": "https://agenceurope.eu/en/bulletin/article/14005/46/member-states-approve-european-parliament-eu-council-compromise-on-sustainability-criteria-for-financial-products"
+    },
+    {
+     "id": "council-16311",
+     "title": "Council: state of play of financial services proposals, 11 December 2026 (16311/26)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-16311-2026-INIT/en/pdf"
     }
    ]
   },
@@ -8446,9 +8504,9 @@
   },
   {
    "added": "2026-11-26",
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "asOf": "2026-11-26",
-   "ledeChecked": "2026-12-14",
+   "ledeChecked": "2026-12-17",
    "caveats": [
     "Rapporteurs, shadows and opinion rapporteurs come from the Parliament's open data (checked 26 November 2026)."
    ],
@@ -8459,8 +8517,8 @@
    "area": "digital",
    "procedure": "2025/0358(COD)",
    "stage": "trilogue",
-   "lede": "Council and Parliament negotiators reached a provisional deal on the Business Wallets regulation, announced on 11 December; endorsement comes next.",
-   "status": "The Commission proposed the European Business Wallets regulation on 19 November 2025 (COM(2025)838): digital wallets for companies and the self-employed to prove their identity, share certified information, sign and seal documents, exchange them through secure delivery and delegate powers to staff, built on the EU digital identity framework. ITRE adopted Eero Heinäluoma's (S&D) report on 10 September and plenary confirmed the mandate on 7 October; trilogues opened on 14 October. Council and Parliament negotiators reached a provisional agreement, announced by the Council on 11 December 2026, which sets common EU security and reliability requirements for wallet providers and lets users export their data to switch provider. The deal now needs endorsement by Coreper and by ITRE and plenary, then formal adoption after legal-linguistic revision; no dates are set.",
+   "lede": "Negotiators reached a provisional deal on the Business Wallets regulation overnight on 10–11 December; Coreper, ITRE and plenary must now endorse it.",
+   "status": "The Commission proposed the European Business Wallets regulation on 19 November 2025 (COM(2025)838): digital wallets for companies and the self-employed to prove their identity, share certified information, sign and seal documents and delegate powers to staff. ITRE adopted Eero Heinäluoma's (S&D) report on 10 September and plenary confirmed the mandate on 7 October; trilogues opened on 14 October. Council and Parliament negotiators reached a provisional agreement, announced by the Council on 11 December 2026, which sets common EU security and reliability requirements for wallet providers and lets users export their data to switch provider. The Presidency's debriefing on the outcome was on Coreper's agenda on 16 December; the deal now needs endorsement by Coreper and by ITRE and plenary, then formal adoption after legal-linguistic revision; no dates are set.",
    "next": [
     {
      "date": null,
@@ -8584,17 +8642,21 @@
      "id": "council-pr-20261211-ebw",
      "title": "Council press release: European Business Wallets: Council and Parliament strike deal on digital tools to simplify interactions with public authorities (11 Dec 2026)",
      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/"
+    },
+    {
+     "id": "council-17193-rev2",
+     "title": "Council: provisional agenda of Coreper I, 16, 17 and 21 December 2026 (17193/2/26 REV 2)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-17193-2026-REV-2/en/pdf"
     }
    ]
   },
   {
    "added": "2026-11-26",
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "asOf": "2026-11-26",
-   "ledeChecked": "2026-12-14",
+   "ledeChecked": "2026-12-17",
    "caveats": [
-    "Rapporteurs, shadows and opinion rapporteurs come from the Parliament's open data (checked 26 November 2026).",
-    "People on the ELA, ESSPASS and qualifications procedures are not listed yet."
+    "Rapporteurs, shadows and opinion rapporteurs come from the Parliament's open data and procedure files (rechecked each week)."
    ],
    "id": "fair-labour-mobility",
    "short": "Fair labour mobility package",
@@ -8603,13 +8665,19 @@
    "area": "social",
    "procedure": "2026/0274(COD)",
    "stage": "positions-in-preparation",
-   "lede": "EUobserver reports that ministers agreed the Council's ESSPASS mandate on 7 December; in Parliament, EMPL has rapporteurs but no draft reports.",
-   "status": "The Commission proposed the fair labour mobility package on 15 September 2026: a Skills Portability Act, a revised mandate for the European Labour Authority, digital social security coordination through the European Social Security Pass (ESSPASS), digital recognition of professional qualifications and recognition of third-country nationals' qualifications, all on the 2027 priority list. EUobserver and Agence Europe report that employment ministers agreed the Council's negotiating mandate on ESSPASS on 7 December; it extends the deadline for digital EHIC and PD A1 documents from 12 to 24 months. The Council's Education Committee took a compromise text on the Skills Portability Act on 7 December, and the social questions working party examined an ELA compromise on 4 December. In Parliament, EMPL leads; Brigitte van den Berg (Renew) is rapporteur on the Skills Portability Act and Anna-Maja Henriksson (Renew) on digital recognition of qualifications in IMCO, and no draft report is out.",
+   "lede": "The Council agreed its mandate on the European Labour Authority on 16 December, after ESSPASS on 7 December; no EMPL draft report is out.",
+   "status": "The Commission proposed the package on 15 September 2026: a Skills Portability Act, a revised mandate for the European Labour Authority (ELA), the European Social Security Pass (ESSPASS), digital recognition of professional qualifications and recognition of third-country nationals' qualifications. Coreper agreed the Council's ELA mandate on 16 December: joint inspections stay voluntary for member states, and ELA support on third-country nationals is limited to labour mobility and social security cases within the EU. EUobserver and Agence Europe report that ministers agreed the ESSPASS mandate on 7 December, extending the deadline for digital EHIC and PD A1 documents from 12 to 24 months. Talks wait for Parliament, where EMPL's rapporteurs are Jeroen Lenaers (ELA), Marc Angel (ESSPASS) and Brigitte van den Berg (Skills Portability), and no draft report is out.",
    "next": [
     {
      "date": null,
      "what": "EMPL draft report on the Skills Portability Act: no date set yet",
      "src": "oeil-2026-0274-cod"
+    },
+    {
+     "date": null,
+     "what": "ELA: negotiations with the Council once Parliament has adopted its position; no date set",
+     "src": "council-pr-20261216-ela",
+     "part": "ela"
     }
    ],
    "parts": [
@@ -8975,6 +9043,16 @@
      "id": "agenceurope-13998-7",
      "title": "Agence Europe: ESSPASS, EU Council adopts negotiating mandates (7 Dec 2026)",
      "url": "https://agenceurope.eu/en/bulletin/article/13998/7/european-social-security-pass-and-public-employment-services-eu-council-adopts-negotiating-mandates"
+    },
+    {
+     "id": "council-pr-20261216-ela",
+     "title": "Council press release, 16 December 2026: Council agrees position on strengthening the European Labour Authority",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/fair-labour-mobility-council-agrees-position-on-strengthening-the-european-labour-authority/"
+    },
+    {
+     "id": "council-17320",
+     "title": "Council: mandate for negotiations on the European Labour Authority regulation, 16 December 2026 (17320/26)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-17320-2026-INIT/en/pdf"
     }
    ]
   },
