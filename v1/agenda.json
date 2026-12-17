@@ -1886,11 +1886,11 @@
   },
   "2026-12-14": {
    "stage": "updated",
-   "updated": "2026-12-15",
+   "updated": "2026-12-17",
    "link": "https://www.europarl.europa.eu/plenary/en/agendas.html",
    "src": {
     "api": "foreseen-activities",
-    "sha256": "0fadb2c2ceeb34f6967c6219f44338f1f2e18e1c65766609c80bd3e32d597231"
+    "sha256": "515358a6368792d24629872e8cf2392898ec1cc28aed384cc9fe4213f1e408d4"
    },
    "days": {
     "2026-12-14": [
@@ -2461,6 +2461,19 @@
       "type": "votes",
       "title": "Robotics in Europe: from research and innovation to industrial deployment",
       "sub": "2026/2911(RSP)"
+     },
+     {
+      "time": "12:00–14:00",
+      "type": "votes",
+      "title": "Acceleration of industrial capacity and decarbonisation in strategic sectors (Industrial Accelerator Act)",
+      "sub": "C10-0067/2026 · A10-0349/2026 · ***I",
+      "rapporteur": "Anna Cavazzini, Christophe Grudler, Pierre Jouvet",
+      "rapporteurs": [
+       "86793",
+       "197557",
+       "256898"
+      ],
+      "committee": "INTA"
      },
      {
       "time": "12:00–14:00",
