@@ -1,90 +1,39 @@
 {
- "generated": "2026-12-14T06:39:32Z",
+ "generated": "2026-12-17T06:42:32Z",
  "source": "European Parliament committees: draft agendas and draft reports (europarl.europa.eu), read by nodo",
- "fetched": "2026-12-14",
+ "fetched": "2026-12-17",
  "files": {
-  "business-wallets": [
-   {
-    "date": "2026-12-14",
-    "what": "ITRE report back on the trilogue negotiations",
-    "kind": "debate",
-    "committee": "ITRE",
-    "doc": "ITRE-OJ-2026-12-14-1",
-    "url": "https://www.europarl.europa.eu/doceo/document/ITRE-OJ-2026-12-14-1_EN.html",
-    "src": "ep-oj-ITRE-OJ-2026-12-14-1",
-    "item": 7,
-    "agendaItem": "Establishment of European Business Wallets",
-    "time": "19.00",
-    "rapporteur": "Eero Heinäluoma",
-    "procedure": "2025/0358(COD)"
-   }
-  ],
-  "grids-package": [
-   {
-    "date": "2026-12-14",
-    "what": "Permitting: ITRE vote on the provisional agreement",
-    "kind": "deal-vote",
-    "committee": "ITRE",
-    "doc": "ITRE-OJ-2026-12-14-1",
-    "url": "https://www.europarl.europa.eu/doceo/document/ITRE-OJ-2026-12-14-1_EN.html",
-    "src": "ep-oj-ITRE-OJ-2026-12-14-1",
-    "item": 4,
-    "agendaItem": "Amending Directives (EU) 2018/2001, (EU) 2019/944, (EU) 2024/1788 as regards acceleration of permit-granting procedures",
-    "time": "19.00",
-    "rapporteur": "Niels Fuglsang",
-    "procedure": "2025/0400(COD)",
-    "part": "permitting"
-   },
-   {
-    "date": "2026-12-14",
-    "what": "TEN-E: ITRE report back on the trilogue negotiations",
-    "kind": "debate",
-    "committee": "ITRE",
-    "doc": "ITRE-OJ-2026-12-14-1",
-    "url": "https://www.europarl.europa.eu/doceo/document/ITRE-OJ-2026-12-14-1_EN.html",
-    "src": "ep-oj-ITRE-OJ-2026-12-14-1",
-    "item": 6,
-    "agendaItem": "Guidelines for trans-European energy infrastructure, amending Regulations (EU) 2019/942, (EU) 2019/943 and (EU) 2024/1789 and repealing Regulation (EU) 2022/869",
-    "time": "19.00",
-    "rapporteur": "Tsvetelina Penkova",
-    "procedure": "2025/0399(COD)",
-    "part": "ten-e"
-   }
-  ],
-  "industrial-accelerator-act": [
-   {
-    "date": "2026-12-14",
-    "what": "INTA–ITRE vote on opening trilogue negotiations",
-    "kind": "mandate-vote",
-    "committee": "INTA–ITRE",
-    "doc": "CJ80-OJ-2026-12-14-1",
-    "url": "https://www.europarl.europa.eu/doceo/document/CJ80-OJ-2026-12-14-1_EN.html",
-    "src": "ep-oj-CJ80-OJ-2026-12-14-1",
-    "item": 4,
-    "agendaItem": "Establishing a framework of measures for the acceleration of industrial capacity and decarbonisation in strategic sectors and amending Regulations (EU) 2018/172",
-    "time": "19.15",
-    "rapporteur": "Anna Cavazzini Christophe Grudler Pierre Jouvet",
-    "procedure": "2026/0068(COD)"
-   }
-  ],
   "mff-2028-2034": [
    {
-    "date": "2026-12-14",
+    "date": "2026-12-17",
     "what": "Performance: BUDG–CONT vote on opening trilogue negotiations",
     "kind": "mandate-vote",
     "committee": "BUDG–CONT",
-    "doc": "CJ13-OJ-2026-12-14-1",
-    "url": "https://www.europarl.europa.eu/doceo/document/CJ13-OJ-2026-12-14-1_EN.html",
-    "src": "ep-oj-CJ13-OJ-2026-12-14-1",
+    "doc": "CJ13-OJ-2026-12-17-1",
+    "url": "https://www.europarl.europa.eu/doceo/document/CJ13-OJ-2026-12-17-1_EN.html",
+    "src": "ep-oj-CJ13-OJ-2026-12-17-1",
     "item": 4,
     "agendaItem": "Establishing a budget expenditure tracking and performance framework and other horizontal rules for the Union programmes and activities",
-    "time": "20.00",
+    "time": "09.15",
     "rapporteur": "Jean-Marc Germain Niclas Herbst",
     "procedure": "2025/0545(COD)",
     "part": "performance"
    }
   ],
   "public-procurement-act": [
+   {
+    "date": "2027-01-11",
+    "what": "EMPL considers the draft opinion",
+    "kind": "consideration",
+    "committee": "EMPL",
+    "doc": "EMPL-OJ-2027-01-11-1",
+    "url": "https://www.europarl.europa.eu/doceo/document/EMPL-OJ-2027-01-11-1_EN.html",
+    "src": "ep-oj-EMPL-OJ-2027-01-11-1",
+    "item": 5,
+    "agendaItem": "Public Procurement Act",
+    "time": "15.00",
+    "procedure": "2026/0265(COD)"
+   },
    {
     "date": "2027-01-13",
     "what": "EMPL deadline for amendments to the draft opinion",
@@ -95,6 +44,51 @@
     "src": "ep-draft-EMPL-PA-798505",
     "rapporteur": "Kim Van Sparrentak",
     "procedure": "2026/0265(COD)"
+   },
+   {
+    "date": "2027-01-25",
+    "what": "EMPL deadline for amendments to the draft opinion",
+    "kind": "deadline",
+    "committee": "EMPL",
+    "doc": "EMPL-OJ-2027-01-11-1",
+    "url": "https://www.europarl.europa.eu/doceo/document/EMPL-OJ-2027-01-11-1_EN.html",
+    "src": "ep-oj-EMPL-OJ-2027-01-11-1",
+    "item": 5,
+    "agendaItem": "Public Procurement Act",
+    "time": "12.00",
+    "procedure": "2026/0265(COD)"
+   }
+  ],
+  "savings-investments-union": [
+   {
+    "date": "2027-01-14",
+    "what": "PEPP: ECON vote on opening trilogue negotiations",
+    "kind": "mandate-vote",
+    "committee": "ECON",
+    "doc": "ECON-OJ-2027-01-14-2",
+    "url": "https://www.europarl.europa.eu/doceo/document/ECON-OJ-2027-01-14-2_EN.html",
+    "src": "ep-oj-ECON-OJ-2027-01-14-2",
+    "item": 8,
+    "agendaItem": "Amending Regulation (EU) 2019/1238 on a pan-European Personal Pension Product (PEPP)",
+    "time": "12.45",
+    "rapporteur": "Stéphanie Yon-Courtin",
+    "procedure": "2025/0363(COD)",
+    "part": "pepp"
+   },
+   {
+    "date": "2027-01-14",
+    "what": "SFDR: ECON vote on the provisional agreement",
+    "kind": "deal-vote",
+    "committee": "ECON",
+    "doc": "ECON-OJ-2027-01-14-2",
+    "url": "https://www.europarl.europa.eu/doceo/document/ECON-OJ-2027-01-14-2_EN.html",
+    "src": "ep-oj-ECON-OJ-2027-01-14-2",
+    "item": 7,
+    "agendaItem": "Amending Regulation (EU) 2019/2088 on sustainability-related disclosures in the financial services sector (SFDR), Regulation (EU) No 1286/2014 on key informatio",
+    "time": "12.45",
+    "rapporteur": "Gerben-Jan Gerbrandy",
+    "procedure": "2025/0361(COD)",
+    "part": "sfdr"
    }
   ]
  }
