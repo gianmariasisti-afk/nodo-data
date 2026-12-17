@@ -60,6 +60,8 @@ jobs:
             fi
             cp "$RUNNER_TEMP/out/meps-report.json" data-cache/ 2>/dev/null || true
             [ -z "$REPORT_ONLY" ] && cp "$RUNNER_TEMP/out/meps-pending.json" data-cache/ 2>/dev/null || true
+            # Someone left: keep them in former-meps.json, take them off today's role and office lists.
+            node scripts/reconcile-departures.mjs 2>&1 | tee -a build.log; [ "${PIPESTATUS[0]}" -eq 0 ] || exit 1
             # Light copies without inline photos, and the portraits as files (the preview loads these first).
             node scripts/split-portraits.mjs
             node scripts/validate-data.mjs 2>&1 | tee -a build.log; [ "${PIPESTATUS[0]}" -eq 0 ] || { echo "Validation failed: nothing pushed"; exit 1; }
@@ -90,7 +92,8 @@ jobs:
           git fetch -q origin main && git checkout -q -B "$B" origin/main
           cp "$RUNNER_TEMP/out/meps-proposed.json" v1/meps.json
           node -e 'const f=require("fs"),c=require("crypto");const b=f.readFileSync("v1/meps.json");const m=JSON.parse(f.readFileSync("v1/manifest.json","utf8"));m.files.meps={...m.files.meps,bytes:b.length,sha256:c.createHash("sha256").update(b).digest("hex")};f.writeFileSync("v1/manifest.json",JSON.stringify(m,null,1)+"\n")'
-          git add v1/meps.json v1/manifest.json && git commit -q -m "Proposed MEP directory changes $(date -u +%F)" && git push -q -f origin "$B"
+          node scripts/reconcile-departures.mjs
+          git add v1 && git commit -q -m "Proposed MEP directory changes $(date -u +%F)" && git push -q -f origin "$B"
           node -e '
             const s=JSON.parse(require("fs").readFileSync(process.env.RUNNER_TEMP+"/out/meps-structural.json","utf8"));
             const line=(c)=>c.type==="arrived"?`- **Arrived:** ${c.name} (${c.country}, ${c.group}${c.party?", "+c.party:""}). No photo yet.`
