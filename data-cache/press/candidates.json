@@ -1,7 +1,52 @@
 {
- "generated": "2026-12-16T05:23:19.767Z",
+ "generated": "2026-12-17T05:23:21.481Z",
  "windowDays": 30,
  "items": [
+  {
+   "title": "HARVEST: Looking eastwards",
+   "url": "https://www.rapporteur.com/news/harvest-looking-eastwards/",
+   "date": "2026-12-16",
+   "summary": "In today's edition: pesticide residues, livestock emissions, MFF",
+   "feed": "euractiv",
+   "source": "Euractiv",
+   "inst": "press",
+   "kind": "press",
+   "files": [
+    "mff-2028-2034"
+   ],
+   "people": [],
+   "seen": "2026-12-17"
+  },
+  {
+   "title": "Ireland has another stab at deal on ‘Made in Europe’ and car CO2 standards",
+   "url": "https://www.rapporteur.com/news/ireland-has-another-stab-at-deal-on-made-in-europe-and-car-co2-standards/",
+   "date": "2026-12-16",
+   "summary": "Paris, Berlin, and Rome get boxes ticked as outgoing EU Council presidency looks to close key industrial policy files",
+   "feed": "euractiv",
+   "source": "Euractiv",
+   "inst": "press",
+   "kind": "press",
+   "files": [
+    "industrial-accelerator-act"
+   ],
+   "people": [],
+   "seen": "2026-12-17"
+  },
+  {
+   "title": "THE HACK: Tense vote on EU watchdog role",
+   "url": "https://www.rapporteur.com/news/the-hack-tense-vote-on-eu-watchdog-role/",
+   "date": "2026-12-16",
+   "summary": "In today's edition: workplace AI, Kids Act, European spaceflight",
+   "feed": "euractiv",
+   "source": "Euractiv",
+   "inst": "press",
+   "kind": "press",
+   "files": [
+    "kids-act"
+   ],
+   "people": [],
+   "seen": "2026-12-17"
+  },
   {
    "title": "Delivery Hero’s journey from start-up to scale-up; what Europe needs to learn [Partner Content]",
    "url": "https://www.rapporteur.com/news/delivery-heros-journey-from-start-up-to-scale-up-what-europe-needs-to-learn/",
