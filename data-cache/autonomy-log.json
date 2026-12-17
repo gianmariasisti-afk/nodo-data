@@ -660,5 +660,47 @@
     "check": "failed its second look"
    }
   ]
+ },
+ {
+  "at": "2026-12-17T08:54:54.503Z",
+  "source": "press",
+  "changes": [
+   {
+    "type": "published",
+    "name": "industrial-accelerator-act: Agence Europe 2026-12-15",
+    "url": "https://agenceurope.eu/en/bulletin/article/14004/5/european-parliament-plenary-may-have-to-confirm-negotiating-mandate-on-industrial-accelerator-act",
+    "check": "verified on two runs"
+   },
+   {
+    "type": "published",
+    "name": "digital-networks-act: Agence Europe 2026-12-15",
+    "url": "https://agenceurope.eu/en/bulletin/article/14004/7/dna-new-partial-compromise-text-removes-all-reference-to-eu-authorisation-of-satellite-spectrum",
+    "check": "verified on two runs"
+   },
+   {
+    "type": "published",
+    "name": "environmental-omnibus: Agence Europe 2026-12-15",
+    "url": "https://agenceurope.eu/en/bulletin/article/14004/13/european-parliament-relaxes-rules-on-industrial-and-livestock-emissions",
+    "check": "verified on two runs"
+   },
+   {
+    "type": "published",
+    "name": "ets-review: Agence Europe 2026-12-15",
+    "url": "https://agenceurope.eu/en/bulletin/article/14004/17/european-parliament-confirms-agreement-with-eu-council-to-allocate-120-million-additional-free-ets-allowances-to-energy-intensive-industries",
+    "check": "verified on two runs"
+   },
+   {
+    "type": "published",
+    "name": "grids-package: Agence Europe 2026-12-15",
+    "url": "https://agenceurope.eu/en/bulletin/article/14004/39/meps-confirm-agreement-with-eu-council-on-faster-permit-granting-procedures",
+    "check": "verified on two runs"
+   },
+   {
+    "type": "published",
+    "name": "fair-labour-mobility: Council press release 2026-12-16",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/fair-labour-mobility-council-agrees-position-on-strengthening-the-european-labour-authority/",
+    "check": "second source"
+   }
+  ]
  }
 ]

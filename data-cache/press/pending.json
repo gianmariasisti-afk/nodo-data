@@ -1,87 +1,118 @@
 [
  {
-  "id": "442f2b2352",
-  "firstSeen": "2026-12-16",
+  "id": "de477b6896",
+  "firstSeen": "2026-12-17",
+  "item": {
+   "file": "mff-2028-2034",
+   "date": "2026-12-16",
+   "source": "Agence Europe",
+   "inst": "press",
+   "kind": "press",
+   "text": "Agence Europe reports that António Costa convened EU leaders for 21 January 2027 to seek a unanimous deal on the MFF 2028–2034. He is to present a new negotiating box a few days before the summit.",
+   "url": "https://agenceurope.eu/en/bulletin/article/14005/1/special-european-budget-summit-to-start-on-thursday-21-january",
+   "people": [],
+   "stage": false,
+   "paywall": true
+  }
+ },
+ {
+  "id": "6d0714e6c3",
+  "firstSeen": "2026-12-17",
   "item": {
    "file": "industrial-accelerator-act",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "source": "Agence Europe",
    "inst": "press",
    "kind": "press",
-   "text": "Agence Europe reports that ECR and The Left challenge the committees' negotiating mandate, so plenary may vote on it on 16 or 17 December. Member states are to consider the Council mandate on 17 December, a day later than planned.",
-   "url": "https://agenceurope.eu/en/bulletin/article/14004/5/european-parliament-plenary-may-have-to-confirm-negotiating-mandate-on-industrial-accelerator-act",
-   "people": [
-    "ep:257143"
-   ],
-   "stage": false,
-   "paywall": true
-  }
- },
- {
-  "id": "98752f2ecb",
-  "firstSeen": "2026-12-16",
-  "item": {
-   "file": "digital-networks-act",
-   "date": "2026-12-15",
-   "source": "Agence Europe",
-   "inst": "press",
-   "kind": "press",
-   "text": "Agence Europe reports that a partial Irish Presidency compromise of 10 December removes EU-level authorisation of satellite spectrum. The Commission would keep a narrower power to set conditions for specific bands.",
-   "url": "https://agenceurope.eu/en/bulletin/article/14004/7/dna-new-partial-compromise-text-removes-all-reference-to-eu-authorisation-of-satellite-spectrum",
+   "text": "Agence Europe reports that a 16 December Irish Presidency draft limits the automotive provisions to EFTA countries and the UK, leaving out Japan and South Korea. Member states are to discuss it on 17 December.",
+   "url": "https://agenceurope.eu/en/bulletin/article/14005/6/industrial-accelerator-act-irish-presidency-of-eu-council-makes-final-adjustments-to-automotive-section-to-secure-mandate",
    "people": [],
    "stage": false,
    "paywall": true
   }
  },
  {
-  "id": "c087a5fe5d",
-  "firstSeen": "2026-12-16",
+  "id": "5e86e32844",
+  "firstSeen": "2026-12-17",
   "item": {
-   "file": "environmental-omnibus",
-   "date": "2026-12-15",
+   "file": "co2-cars",
+   "date": "2026-12-16",
    "source": "Agence Europe",
    "inst": "press",
    "kind": "press",
-   "text": "Agence Europe reports that Parliament adopted its position on industrial and livestock emissions on 15 December, by 406 votes to 223 with 14 abstentions on the directive. A related regulation passed by 445 to 98 with 105 abstentions.",
-   "url": "https://agenceurope.eu/en/bulletin/article/14004/13/european-parliament-relaxes-rules-on-industrial-and-livestock-emissions",
+   "text": "Agence Europe reports that the revised Irish Presidency mandate on car emissions adds biofuels to the eligible fuels, as Italy asked, and caps low-carbon steel and aluminium credits at 3%. Coreper I is to take it up on 17 December.",
+   "url": "https://agenceurope.eu/en/bulletin/article/14005/8/car-co2-emissions-the-irish-proposal-for-an-eu-council-mandate-includes-italys-request-on-biofuels",
+   "people": [],
+   "stage": false,
+   "paywall": true
+  }
+ },
+ {
+  "id": "2f51b9f6aa",
+  "firstSeen": "2026-12-17",
+  "item": {
+   "file": "medical-devices",
+   "date": "2026-12-16",
+   "source": "Agence Europe",
+   "inst": "press",
+   "kind": "press",
+   "text": "Agence Europe reports that Parliament adopted its position on medical devices on 16 December by 492 votes to 42 with 104 abstentions. Negotiations with the Council can now begin.",
+   "url": "https://agenceurope.eu/en/bulletin/article/14005/26/medical-devices-and-in-vitro-diagnostic-medical-devices-european-parliament-adopts-position-on-revision-of-regulations",
    "people": [
-    "ep:197784"
+    "ep:256979"
    ],
    "stage": true,
    "paywall": true
   }
  },
  {
-  "id": "141377cca0",
-  "firstSeen": "2026-12-16",
-  "item": {
-   "file": "ets-review",
-   "date": "2026-12-15",
-   "source": "Agence Europe",
-   "inst": "press",
-   "kind": "press",
-   "text": "Agence Europe reports that Parliament confirmed the deal on 2026-2030 heat and fuel benchmarks on 15 December, by 531 votes to 94 with 27 abstentions. Energy-intensive industries get around 121 million extra free allowances.",
-   "url": "https://agenceurope.eu/en/bulletin/article/14004/17/european-parliament-confirms-agreement-with-eu-council-to-allocate-120-million-additional-free-ets-allowances-to-energy-intensive-industries",
-   "people": [],
-   "stage": true,
-   "paywall": true
-  }
- },
- {
-  "id": "1ade5db0a0",
-  "firstSeen": "2026-12-16",
+  "id": "9c4afc568e",
+  "firstSeen": "2026-12-17",
   "item": {
    "file": "grids-package",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "source": "Agence Europe",
    "inst": "press",
    "kind": "press",
-   "text": "Agence Europe reports that ITRE confirmed the provisional agreement on faster permitting on 14 December, by 64 votes to 13 with 8 abstentions. The plenary vote is provisionally set for 18 January 2027.",
-   "url": "https://agenceurope.eu/en/bulletin/article/14004/39/meps-confirm-agreement-with-eu-council-on-faster-permit-granting-procedures",
+   "text": "Agence Europe reports that Coreper I approved the provisional agreement on the TEN-E regulation on 16 December. ITRE and plenary votes are to follow in 2027, with no dates set yet.",
+   "url": "https://agenceurope.eu/en/bulletin/article/14005/44/eu-council-confirms-agreement-reached-with-european-parliament-on-ten-e-regulation",
+   "people": [],
+   "stage": false,
+   "paywall": true
+  }
+ },
+ {
+  "id": "b6977b4b0d",
+  "firstSeen": "2026-12-17",
+  "item": {
+   "file": "savings-investments-union",
+   "date": "2026-12-16",
+   "source": "Agence Europe",
+   "inst": "press",
+   "kind": "press",
+   "text": "Agence Europe reports that Coreper confirmed the final compromise on the SFDR revision on 16 December. Parliament and the Council must still formally adopt it.",
+   "url": "https://agenceurope.eu/en/bulletin/article/14005/46/member-states-approve-european-parliament-eu-council-compromise-on-sustainability-criteria-for-financial-products",
+   "people": [],
+   "stage": false,
+   "paywall": true
+  }
+ },
+ {
+  "id": "0986a5025d",
+  "firstSeen": "2026-12-17",
+  "item": {
+   "file": "food-feed-omnibus",
+   "date": "2026-12-16",
+   "source": "Agence Europe",
+   "inst": "press",
+   "kind": "press",
+   "text": "Agence Europe reports that Parliament's groups are to meet again in the second half of January 2027 on the food and feed omnibus. They still disagree on pesticide authorisations and maximum residue levels.",
+   "url": "https://agenceurope.eu/en/bulletin/article/14005/9/in-january-2027-meps-will-once-again-attempt-to-reach-an-agreement-on-pesticide-authorizations",
    "people": [
-    "ep:101585"
+    "ep:96787",
+    "ep:257150"
    ],
-   "stage": true,
+   "stage": false,
    "paywall": true
   }
  }

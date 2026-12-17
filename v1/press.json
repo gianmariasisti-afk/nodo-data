@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T08:56:41.932Z",
+ "generated": "2026-12-17T08:54:59.988Z",
  "windowDays": 30,
  "maxPerFile": 3,
  "files": {
@@ -164,6 +164,19 @@
   ],
   "digital-networks-act": [
    {
+    "id": "98752f2ecb",
+    "date": "2026-12-15",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports that a partial Irish Presidency compromise of 10 December removes EU-level authorisation of satellite spectrum. The Commission would keep a narrower power to set conditions for specific bands.",
+    "url": "https://agenceurope.eu/en/bulletin/article/14004/7/dna-new-partial-compromise-text-removes-all-reference-to-eu-authorisation-of-satellite-spectrum",
+    "people": [],
+    "stage": false,
+    "paywall": true,
+    "added": "2026-12-17"
+   },
+   {
     "id": "ba26170ad6",
     "date": "2026-10-26",
     "source": "MLex",
@@ -224,6 +237,21 @@
     "added": "2026-12-16"
    },
    {
+    "id": "c087a5fe5d",
+    "date": "2026-12-15",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports that Parliament adopted its position on industrial and livestock emissions on 15 December, by 406 votes to 223 with 14 abstentions on the directive. A related regulation passed by 445 to 98 with 105 abstentions.",
+    "url": "https://agenceurope.eu/en/bulletin/article/14004/13/european-parliament-relaxes-rules-on-industrial-and-livestock-emissions",
+    "people": [
+     "ep:197784"
+    ],
+    "stage": true,
+    "paywall": true,
+    "added": "2026-12-17"
+   },
+   {
     "id": "5a26c37645",
     "date": "2026-12-07",
     "source": "Agence Europe",
@@ -253,6 +281,19 @@
    }
   ],
   "ets-review": [
+   {
+    "id": "141377cca0",
+    "date": "2026-12-15",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports that Parliament confirmed the deal on 2026-2030 heat and fuel benchmarks on 15 December, by 531 votes to 94 with 27 abstentions. Energy-intensive industries get around 121 million extra free allowances.",
+    "url": "https://agenceurope.eu/en/bulletin/article/14004/17/european-parliament-confirms-agreement-with-eu-council-to-allocate-120-million-additional-free-ets-allowances-to-energy-intensive-industries",
+    "people": [],
+    "stage": true,
+    "paywall": true,
+    "added": "2026-12-17"
+   },
    {
     "id": "d9b3cc6b95",
     "date": "2026-12-14",
@@ -362,6 +403,19 @@
   ],
   "fair-labour-mobility": [
    {
+    "id": "e2e0d04edc",
+    "date": "2026-12-16",
+    "source": "Council press release",
+    "inst": "council",
+    "kind": "institutional",
+    "text": "Coreper agreed the Council's negotiating position on the European Labour Authority's revised mandate on 16 December. Joint inspections stay voluntary for member states, and talks start once Parliament has its position.",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/fair-labour-mobility-council-agrees-position-on-strengthening-the-european-labour-authority/",
+    "people": [],
+    "stage": true,
+    "paywall": false,
+    "added": "2026-12-17"
+   },
+   {
     "id": "e37eb6eab2",
     "date": "2026-12-07",
     "source": "Agence Europe",
@@ -393,6 +447,21 @@
    }
   ],
   "grids-package": [
+   {
+    "id": "1ade5db0a0",
+    "date": "2026-12-15",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports that ITRE confirmed the provisional agreement on faster permitting on 14 December, by 64 votes to 13 with 8 abstentions. The plenary vote is provisionally set for 18 January 2027.",
+    "url": "https://agenceurope.eu/en/bulletin/article/14004/39/meps-confirm-agreement-with-eu-council-on-faster-permit-granting-procedures",
+    "people": [
+     "ep:101585"
+    ],
+    "stage": true,
+    "paywall": true,
+    "added": "2026-12-17"
+   },
    {
     "id": "0934dc403e",
     "date": "2026-12-14",
@@ -447,6 +516,21 @@
    }
   ],
   "industrial-accelerator-act": [
+   {
+    "id": "442f2b2352",
+    "date": "2026-12-15",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports that ECR and The Left challenge the committees' negotiating mandate, so plenary may vote on it on 16 or 17 December. Member states are to consider the Council mandate on 17 December, a day later than planned.",
+    "url": "https://agenceurope.eu/en/bulletin/article/14004/5/european-parliament-plenary-may-have-to-confirm-negotiating-mandate-on-industrial-accelerator-act",
+    "people": [
+     "ep:257143"
+    ],
+    "stage": false,
+    "paywall": true,
+    "added": "2026-12-17"
+   },
    {
     "id": "839a84a502",
     "date": "2026-12-14",
