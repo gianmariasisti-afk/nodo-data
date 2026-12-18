@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:00:00Z",
+  "generatedAt": "2026-12-18T00:00:00Z",
   "events": [
     {
       "id": "ai-act-implementation:next:2027-12-02:95a2f0",
@@ -82,6 +82,16 @@
       "pushOn": "2027-01-27"
     },
     {
+      "id": "mff-2028-2034:next:2027-01-21:2e3f68",
+      "fileId": "mff-2028-2034",
+      "date": "2027-01-21",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Special European Council on the MFF starts, with a new negotiating box a few days before (reported by Agence Europe)",
+      "push": true,
+      "pushOn": "2027-01-21"
+    },
+    {
       "id": "grids-package:next:2027-01-18:09b9c6",
       "fileId": "grids-package",
       "date": "2027-01-18",
@@ -102,34 +112,94 @@
       "pushOn": "2027-01-13"
     },
     {
-      "id": "co2-cars:next:2026-12-17:0d27cd",
+      "id": "military-mobility:next:2026-12-21:c356fa",
+      "fileId": "military-mobility",
+      "date": "2026-12-21",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Coreper I: confirmation of the final compromise text, without discussion (doc 17259/26)",
+      "push": true,
+      "pushOn": "2026-12-21"
+    },
+    {
+      "id": "medical-devices:stage:trilogue",
+      "fileId": "medical-devices",
+      "date": "2026-12-18",
+      "source": "nodo",
+      "kind": "milestone",
+      "title": "Stage change: positions in preparation to trilogue",
+      "push": true
+    },
+    {
+      "id": "co2-cars:next:2026-12-17:685141",
       "fileId": "co2-cars",
       "date": "2026-12-17",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "Cars and vans: Coreper I, Council negotiating mandate, moved from 16 December (doc 17099/26)",
+      "title": "Cars and vans: Coreper I at 14:30, Council negotiating mandate (doc 17099/26)",
       "push": true,
       "pushOn": "2026-12-17"
     },
     {
-      "id": "industrial-accelerator-act:next:2026-12-17:d4b41c",
+      "id": "industrial-accelerator-act:ep:2026-0068-DEC-PLEIN1-2026-12-17",
+      "fileId": "industrial-accelerator-act",
+      "date": "2026-12-17",
+      "source": "ep",
+      "proc": "2026-0068",
+      "kind": "milestone",
+      "title": "Trilogue mandate confirmed in plenary",
+      "push": true
+    },
+    {
+      "id": "industrial-accelerator-act:next:2026-12-17:1a5777",
       "fileId": "industrial-accelerator-act",
       "date": "2026-12-17",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "Coreper I: Council negotiating mandate, second attempt, moved from 16 December (doc 17079/26)",
+      "title": "Coreper I at 14:30: Council negotiating mandate, second attempt (doc 17079/26)",
       "push": true,
       "pushOn": "2026-12-17"
     },
     {
-      "id": "grids-package:next:2026-12-16:e4459d",
-      "fileId": "grids-package",
-      "date": "2026-12-16",
+      "id": "industrial-accelerator-act:next:2026-12-17:81c719",
+      "fileId": "industrial-accelerator-act",
+      "date": "2026-12-17",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "TEN-E: Coreper I examines the final compromise text with a view to agreement (doc 16989/26)",
+      "title": "Plenary vote at noon on opening negotiations with the Council",
       "push": true,
-      "pushOn": "2026-12-16"
+      "pushOn": "2026-12-17"
+    },
+    {
+      "id": "mff-2028-2034:ep:2025-0545-DEC-ADCP-2026-12-17",
+      "fileId": "mff-2028-2034",
+      "date": "2026-12-17",
+      "source": "ep",
+      "proc": "2025-0545",
+      "part": "performance",
+      "kind": "milestone",
+      "title": "Performance: report adopted in committee",
+      "push": true
+    },
+    {
+      "id": "medical-devices:ep:2025-0404-DEC-DCPL-2026-12-16",
+      "fileId": "medical-devices",
+      "date": "2026-12-16",
+      "source": "ep",
+      "proc": "2025-0404",
+      "kind": "procedural",
+      "title": "Plenary amendments",
+      "push": false
+    },
+    {
+      "id": "medical-devices:ep:2025-0404-DEC-REFBAK-2026-12-16",
+      "fileId": "medical-devices",
+      "date": "2026-12-16",
+      "source": "ep",
+      "proc": "2025-0404",
+      "kind": "milestone",
+      "title": "Trilogue mandate confirmed in plenary",
+      "push": true
     },
     {
       "id": "medical-devices:ep:tabled:2026-12-16",
@@ -141,16 +211,6 @@
       "title": "Report tabled for plenary",
       "count": 1,
       "push": false
-    },
-    {
-      "id": "medical-devices:next:2026-12-16:312186",
-      "fileId": "medical-devices",
-      "date": "2026-12-16",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Plenary vote on the SANT report (A10-0326/2026), in the 12:00–13:00 voting session",
-      "push": true,
-      "pushOn": "2026-12-16"
     },
     {
       "id": "organic-regulation:ep:2025-0417-SIGN-2026-12-16",
@@ -1125,18 +1185,6 @@
       "push": false
     },
     {
-      "id": "mff-2028-2034:ep:2025-0545:amendments:2026-11-30",
-      "fileId": "mff-2028-2034",
-      "date": "2026-11-30",
-      "source": "ep",
-      "proc": "2025-0545",
-      "part": "performance",
-      "kind": "milestone",
-      "title": "Performance: amendments tabled in committee",
-      "count": 1,
-      "push": true
-    },
-    {
       "id": "digital-networks-act:ep:amendments:2026-11-26",
       "fileId": "digital-networks-act",
       "date": "2026-11-26",
@@ -1181,7 +1229,7 @@
       "part": "performance",
       "kind": "milestone",
       "title": "Performance: amendments tabled in committee",
-      "count": 4,
+      "count": 1,
       "push": true
     },
     {
@@ -1344,18 +1392,6 @@
       "part": "horizon",
       "kind": "milestone",
       "title": "Horizon Europe: trilogue mandate confirmed in plenary",
-      "push": true
-    },
-    {
-      "id": "mff-2028-2034:ep:2025-0545:amendments:2026-11-25",
-      "fileId": "mff-2028-2034",
-      "date": "2026-11-25",
-      "source": "ep",
-      "proc": "2025-0545",
-      "part": "performance",
-      "kind": "milestone",
-      "title": "Performance: amendments tabled in committee",
-      "count": 1,
       "push": true
     },
     {
@@ -2135,18 +2171,6 @@
       "push": true
     },
     {
-      "id": "mff-2028-2034:ep:2025-0545:amendments:2026-11-10",
-      "fileId": "mff-2028-2034",
-      "date": "2026-11-10",
-      "source": "ep",
-      "proc": "2025-0545",
-      "part": "performance",
-      "kind": "milestone",
-      "title": "Performance: amendments tabled in committee",
-      "count": 1,
-      "push": true
-    },
-    {
       "id": "mff-2028-2034:ep:2025-0555-DEC-ADCP-2026-11-10",
       "fileId": "mff-2028-2034",
       "date": "2026-11-10",
@@ -2424,7 +2448,7 @@
       "part": "performance",
       "kind": "milestone",
       "title": "Performance: amendments tabled in committee",
-      "count": 6,
+      "count": 4,
       "push": true
     },
     {
@@ -4398,70 +4422,6 @@
       "title": "CADA: shadow rapporteur recorded",
       "personId": "257057",
       "group": "Renew",
-      "push": false
-    },
-    {
-      "id": "cybersecurity-act-2:ep:ITRE-PR-792222-DEPOT-2026-09-18",
-      "fileId": "cybersecurity-act-2",
-      "date": "2026-09-18",
-      "source": "ep",
-      "proc": "2026-0011",
-      "part": "csa2",
-      "kind": "milestone",
-      "title": "CSA2: draft report tabled",
-      "push": true,
-      "ref": "ITRE-PR-792222"
-    },
-    {
-      "id": "ets-review:ep:2026-0210-NMSR-256833-2026-09-18",
-      "fileId": "ets-review",
-      "date": "2026-09-18",
-      "source": "ep",
-      "proc": "2026-0210",
-      "part": "maritime",
-      "kind": "people",
-      "title": "Maritime MRV: opinion shadow rapporteur recorded",
-      "personId": "256833",
-      "group": "Greens/EFA",
-      "push": false
-    },
-    {
-      "id": "ets-review:ep:2026-0212-NMSR-256833-2026-09-18",
-      "fileId": "ets-review",
-      "date": "2026-09-18",
-      "source": "ep",
-      "proc": "2026-0212",
-      "part": "directive",
-      "kind": "people",
-      "title": "Directive: opinion shadow rapporteur recorded",
-      "personId": "256833",
-      "group": "Greens/EFA",
-      "push": false
-    },
-    {
-      "id": "tech-sovereignty-package:ep:2026-0139-NMSR-237465-2026-09-18",
-      "fileId": "tech-sovereignty-package",
-      "date": "2026-09-18",
-      "source": "ep",
-      "proc": "2026-0139",
-      "part": "chips-act-2",
-      "kind": "people",
-      "title": "Chips Act 2.0: shadow rapporteur recorded",
-      "personId": "237465",
-      "group": "S&D",
-      "push": false
-    },
-    {
-      "id": "tech-sovereignty-package:ep:2026-0139-NMSR-88882-2026-09-18",
-      "fileId": "tech-sovereignty-package",
-      "date": "2026-09-18",
-      "source": "ep",
-      "proc": "2026-0139",
-      "part": "chips-act-2",
-      "kind": "people",
-      "title": "Chips Act 2.0: opinion shadow rapporteur recorded",
-      "personId": "88882",
-      "group": "S&D",
       "push": false
     }
   ]

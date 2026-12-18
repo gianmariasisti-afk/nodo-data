@@ -1886,7 +1886,17 @@
     "environmental-omnibus:ep:2025-0395-DEC-DCPL-2026-12-15": true,
     "environmental-omnibus:ep:2025-0397-DEC-DCPL-2026-12-15": true,
     "environmental-omnibus:ep:2025-0397-DEC-REFBAK-2026-12-15": true,
-    "environmental-omnibus:ep:MTG-PL-2026-12-15-PVCRE-ITM-9-15": true
+    "environmental-omnibus:ep:MTG-PL-2026-12-15-PVCRE-ITM-9-15": true,
+    "mff-2028-2034:next:2027-01-21:2e3f68": true,
+    "mff-2028-2034:ep:2025-0545-DEC-ADCP-2026-12-17": true,
+    "industrial-accelerator-act:ep:2026-0068-DEC-PLEIN1-2026-12-17": true,
+    "industrial-accelerator-act:next:2026-12-17:1a5777": true,
+    "industrial-accelerator-act:next:2026-12-17:81c719": true,
+    "co2-cars:next:2026-12-17:685141": true,
+    "medical-devices:stage:trilogue": true,
+    "medical-devices:ep:2025-0404-DEC-DCPL-2026-12-16": true,
+    "medical-devices:ep:2025-0404-DEC-REFBAK-2026-12-16": true,
+    "military-mobility:next:2026-12-21:c356fa": true
   },
   "seeded": {
     "mff-2028-2034": true,
@@ -1930,7 +1940,7 @@
     "grids-package": "trilogue",
     "co2-cars": "positions-in-preparation",
     "afir-review": "pre-proposal",
-    "medical-devices": "positions-in-preparation",
+    "medical-devices": "trilogue",
     "biotech-act": "positions-in-preparation",
     "digital-euro": "trilogue",
     "food-feed-omnibus": "positions-in-preparation",
