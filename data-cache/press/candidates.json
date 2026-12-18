@@ -1,7 +1,37 @@
 {
- "generated": "2026-12-17T05:23:21.481Z",
+ "generated": "2026-12-18T05:23:14.935Z",
  "windowDays": 30,
  "items": [
+  {
+   "title": "Council eyes time-out for online games industry under child safety law",
+   "url": "https://www.rapporteur.com/news/council-eyes-time-out-for-online-games-industry-under-child-safety-law/",
+   "date": "2026-12-18",
+   "summary": "Dublin's pushback also follows sectoral restrictions proposed in Digital Fairness Act",
+   "feed": "euractiv",
+   "source": "Euractiv",
+   "inst": "press",
+   "kind": "press",
+   "files": [
+    "digital-fairness-act"
+   ],
+   "people": [],
+   "seen": "2026-12-18"
+  },
+  {
+   "title": "Europe has the biotech ambition; 2027 must deliver the deal [Partner Content]",
+   "url": "https://www.rapporteur.com/news/europe-has-the-biotech-ambition-2027-must-deliver-the-deal/",
+   "date": "2026-12-17",
+   "summary": "Europe is strong at early-stage biotech science, but later-stage funding and launches drift to the US; the Biotech Act’s answer, a 12-month SPC extension for medicines trialled and made in the EU has divided health ministers - 2027 has to settle it",
+   "feed": "euractiv",
+   "source": "Euractiv",
+   "inst": "press",
+   "kind": "press",
+   "files": [
+    "biotech-act"
+   ],
+   "people": [],
+   "seen": "2026-12-18"
+  },
   {
    "title": "HARVEST: Looking eastwards",
    "url": "https://www.rapporteur.com/news/harvest-looking-eastwards/",
