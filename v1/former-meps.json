@@ -1,0 +1,15 @@
+{
+ "source": "MEPs removed from meps.json when they left Parliament; kept so past minutes and votes still name them",
+ "meps": [
+  {
+   "id": "23816",
+   "name": "András GYÜRK",
+   "given": "András",
+   "family": "Gyürk",
+   "country": "HU",
+   "group": "PfE",
+   "party": "Fidesz-KDNP",
+   "removed": "2026-12-18"
+  }
+ ]
+}

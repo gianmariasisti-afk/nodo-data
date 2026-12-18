@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated": "2026-12-18T05:18:06.846Z",
+ "generated": "2026-12-18T05:27:44.586Z",
  "files": {
   "meps": {
    "path": "meps.json",
    "description": "Members of the European Parliament: name, group, country, committees, contacts",
-   "bytes": 3688670,
-   "sha256": "a871f68150bc7076c2da2e4699f0a589b63ea5984ebccb529984575654ee70ce"
+   "bytes": 3683770,
+   "sha256": "85053c43e28785603f55821c073870918fc295e62d35da2a369bb41171d9ee6c"
   },
   "commission": {
    "path": "commission.json",
@@ -41,8 +41,8 @@
   "files": {
    "path": "files.json",
    "description": "Legislative files linked to MEPs, Commissioners, cabinet members and Council configurations",
-   "bytes": 305356,
-   "sha256": "ce9fb598183e4e66b2807d1fb70435eb3471da08f518028940066d0a2d67fa59"
+   "bytes": 305183,
+   "sha256": "48d98f512767cace74d8a4d8f973e021cd778abda0e23357a9ab5d7ffa7d0c7c"
   },
   "updates": {
    "path": "updates/updates.json",
@@ -71,8 +71,8 @@
   "auto": {
    "path": "auto-files.json",
    "description": "Auto pages: codecision files nodo does not follow, read weekly from the Legislative Observatory (shape of files.json entries, auto: true)",
-   "bytes": 547710,
-   "sha256": "e4de07eac88b2c6dd6e12d0fb69564d0d94134fe250071ea11847aea8ff4abca"
+   "bytes": 547301,
+   "sha256": "5be03e537e6b396ef0f9223e0892bd6f137cd56f7085d53c6bb14efcccb38e30"
   },
   "searchTerms": {
    "path": "search-terms.json",
@@ -95,8 +95,14 @@
   "offices": {
    "path": "offices.json",
    "description": "MEP offices (Brussels, Strasbourg) and accredited assistants, names only, from the MEP pages",
-   "bytes": 244042,
-   "sha256": "d2a7763f6285ccbc812640d1aa15fae479268106e850b5219f5533a84c339f3d"
+   "bytes": 244031,
+   "sha256": "2c0c5168ac398656f56eeb58e9af6945e652f800a5f375dcbf401478c01b92c0"
+  },
+  "former-meps": {
+   "path": "former-meps.json",
+   "description": "MEPs who left Parliament during the term, so past minutes and votes still name them",
+   "bytes": 328,
+   "sha256": "561ae8ec4bbbd0f15c9e9a2d5937c3e4aea2a8e13b1e6c42f4941b7fa1312151"
   }
  }
 }

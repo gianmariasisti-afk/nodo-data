@@ -1,12 +1,35 @@
 {
- "at": "2026-12-16",
+ "at": "2026-12-18",
  "changes": [
   {
-   "type": "left",
-   "id": "23816",
-   "name": "András GYÜRK",
-   "country": "HU",
-   "group": "PfE"
+   "type": "all-committees-gone",
+   "from": [
+    "AGRI",
+    "TRAN"
+   ],
+   "id": "257118",
+   "name": "Luis-Vicențiu LAZARUS"
+  },
+  {
+   "type": "group",
+   "from": "NI",
+   "to": "ESN",
+   "id": "257118",
+   "name": "Luis-Vicențiu LAZARUS"
+  },
+  {
+   "type": "arrived",
+   "id": "283380",
+   "name": "Svante LINUSSON",
+   "country": "SE",
+   "group": "Renew",
+   "party": "",
+   "committees": [
+    "ENVI Member",
+    "AGRI Substitute",
+    "ITRE Substitute"
+   ],
+   "note": "no photo yet"
   }
  ]
 }
