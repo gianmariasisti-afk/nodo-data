@@ -1,6 +1,6 @@
 {
  "task": "reference-refresh",
- "at": "2026-12-17T09:51:12.751Z",
+ "at": "2026-12-18T09:46:03.072Z",
  "result": "ok",
- "note": "Short run, 12 files: MFF summit 21 Jan, IAA plenary and Coreper votes 17 Dec, military mobility Coreper 21 Dec, medical devices to trilogue stage; 11 ledes rewritten; MEP lists: 4 differences, none applied; freshness: none"
+ "note": "Catch-up run: 3 files (industrial-accelerator-act, co2-cars, medical-devices). Plenary confirmed the IAA mandate; Coreper moved the IAA and CO2 cars mandates to 18 December. No MEP changes applied, 5 skipped. freshness.mjs lists none."
 }

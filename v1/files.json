@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17T09:50:56Z",
- "asOf": "2026-12-17",
+ "generated": "2026-12-18T09:45:55Z",
+ "asOf": "2026-12-18",
  "source": "Parliament Open Data Portal (basis ep-open-data); Parliament Legislative Observatory procedure files (basis ep-procedure-file); press and Council documents (basis press); commission.json for commissioners and cabinets",
  "legend": {
   "roles": [
@@ -1836,17 +1836,17 @@
    "procedure": "2026/0068(COD)",
    "proposal": "COM(2026)100",
    "stage": "positions-in-preparation",
-   "status": "Parliament's IMCO, INTA and ITRE committees adopted their report on 14 December by 106 votes to 54 with 15 abstentions and backed opening talks by 114 to 52 with 6 abstentions; ECR and The Left challenged that decision, and plenary votes on it on 17 December at noon. Coreper takes up the Council mandate the same day at 14:30, after a first attempt on 9 December that Agence Europe reports failed. Agence Europe reports that the Irish Presidency's draft of 16 December limits the automotive origin lists to EFTA countries and the UK, leaving out Japan and South Korea as France asked. The committees' text is broader on cars, opens public tenders and support schemes automatically only to EU and EFTA companies, sets a 25% Union-made and low-carbon threshold for steel, cement and aluminium from 2029, and lowers the foreign investment screening threshold from €100m to €70m.",
+   "status": "Plenary confirmed Parliament's negotiating mandate on 17 December by 318 votes to 185 with 20 abstentions, after ECR and The Left objected. Coreper did not settle the Council's mandate the same day and takes it up again on 18 December at 10:00; Handelsblatt reports that the \"Made in Europe\" quotas for state support in the car sector are still open. Agence Europe reports that the Irish Presidency's draft of 16 December limits the automotive origin lists to EFTA countries and the UK, leaving out Japan and South Korea as France asked. Parliament's text is broader on cars, opens public tenders and support schemes automatically only to EU and EFTA companies, sets a 25% Union-made and low-carbon threshold for steel, cement and aluminium from 2029, and lowers the foreign investment screening threshold from €100m to €70m.",
    "next": [
     {
-     "date": "2026-12-17",
-     "what": "Plenary vote at noon on opening negotiations with the Council",
-     "src": "ep-today-20261217"
+     "date": "2026-12-18",
+     "what": "Coreper I at 10:00: Council negotiating mandate, continued from 17 December (doc 17079/26)",
+     "src": "council-17193-rev3"
     },
     {
-     "date": "2026-12-17",
-     "what": "Coreper I at 14:30: Council negotiating mandate, second attempt (doc 17079/26)",
-     "src": "council-17193-rev2"
+     "date": null,
+     "what": "Negotiations between Parliament and Council, once the Council has its mandate; no date set",
+     "src": "ep-press-iaa-20261217"
     }
    ],
    "ep": {
@@ -2214,11 +2214,26 @@
      "id": "agenceurope-14005-6-iaa",
      "title": "Agence Europe, 17 December 2026: Industrial Accelerator Act, Irish Presidency makes final adjustments to automotive section",
      "url": "https://agenceurope.eu/en/bulletin/article/14005/6/industrial-accelerator-act-irish-presidency-of-eu-council-makes-final-adjustments-to-automotive-section-to-secure-mandate"
+    },
+    {
+     "id": "council-17193-rev3",
+     "title": "Council: provisional agenda of Coreper I, 16, 17, 18 and 21 December 2026 (17193/3/26 REV 3)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-17193-2026-REV-3/en/pdf"
+    },
+    {
+     "id": "handelsblatt-20261217-coreper",
+     "title": "Handelsblatt: EU member states postpone decision on the combustion engine phase-out (17 Dec 2026)",
+     "url": "https://www.handelsblatt.com/politik/deutschland/auto-eu-staaten-vertagen-entscheidung-zu-verbrenner-aus/100278773.html"
+    },
+    {
+     "id": "ep-press-iaa-20261217",
+     "title": "European Parliament press release: Made in Europe, MEPs ready to start negotiations (17 Dec 2026)",
+     "url": "https://www.europarl.europa.eu/news/en/press-room/20261216IPR49430/made-in-europe-meps-ready-to-start-negotiations"
     }
    ],
-   "checked": "2026-12-17",
-   "lede": "Both mandates are up on 17 December: plenary votes at noon on opening talks with the Council, and Coreper takes up the Council's own mandate at 14:30.",
-   "ledeChecked": "2026-12-17"
+   "checked": "2026-12-18",
+   "lede": "Plenary confirmed Parliament's mandate on 17 December by 318 votes to 185; Coreper resumes work on the Council's on 18 December after failing to agree.",
+   "ledeChecked": "2026-12-18"
   },
   {
    "id": "digital-networks-act",
@@ -3979,14 +3994,14 @@
    "procedure": "2025/0420(COD)",
    "stage": "positions-in-preparation",
    "sector": "transport",
-   "lede": "Coreper takes up the Council mandate on 17 December, with biofuels added for Italy; Parliament voted on 15 December to cut the 2035 car target to 95%.",
-   "ledeChecked": "2026-12-17",
-   "status": "Parliament adopted its position on cars and vans on 15 December by 363 votes to 189 with 102 abstentions: the 2035 CO2 cut for cars falls from 100% to 95%, against the 90% the Commission proposed, and up to 7.5 points can be met with credits for EU-made low-carbon steel. Coreper takes up the Council's negotiating mandate on 17 December at 14:30. Agence Europe reports that the revised Irish Presidency text keeps the 90% target, adds biofuels to the eligible fuels as Italy asked, and caps steel and aluminium credits at 3% of the fleet target in 2030–2034. On corporate vehicles, Parliament voted on 15 December by 420 to 209 with 27 abstentions to replace the Commission's binding national targets with indicative ones for 2030 and 2035; the Council has no position yet.",
+   "lede": "Member states postponed the Council mandate on 17 December and resume in Coreper on 18 December; Parliament voted on 15 December for a 95% cut in 2035.",
+   "ledeChecked": "2026-12-18",
+   "status": "Parliament adopted its position on cars and vans on 15 December by 363 votes to 189 with 102 abstentions: the 2035 CO2 cut for cars falls from 100% to 95%, against the Commission's 90%, with up to 7.5 points met by credits for EU-made low-carbon steel. Coreper did not agree the Council's mandate on 17 December and resumes on 18 December at 10:00; Handelsblatt reports that extra flexibilities on fleet limits are still open. Agence Europe reports that the Irish Presidency text keeps the 90% target, adds biofuels to the eligible fuels as Italy asked, and caps steel and aluminium credits at 3% of the fleet target in 2030–2034. On corporate vehicles, Parliament voted on 15 December by 420 to 209 with 27 abstentions for indicative national targets for 2030 and 2035 instead of binding ones; the Council has no position yet.",
    "next": [
     {
-     "date": "2026-12-17",
-     "what": "Cars and vans: Coreper I at 14:30, Council negotiating mandate (doc 17099/26)",
-     "src": "council-17193-rev2",
+     "date": "2026-12-18",
+     "what": "Cars and vans: Coreper I at 10:00, Council negotiating mandate, continued from 17 December (doc 17099/26)",
+     "src": "council-17193-rev3",
      "part": "light-duty"
     },
     {
@@ -4342,9 +4357,19 @@
      "id": "agenceurope-14005-8-co2",
      "title": "Agence Europe, 17 December 2026: Car CO2 emissions, the Irish proposal for an EU Council mandate includes Italy's request on biofuels",
      "url": "https://agenceurope.eu/en/bulletin/article/14005/8/car-co2-emissions-the-irish-proposal-for-an-eu-council-mandate-includes-italys-request-on-biofuels"
+    },
+    {
+     "id": "council-17193-rev3",
+     "title": "Council: provisional agenda of Coreper I, 16, 17, 18 and 21 December 2026 (17193/3/26 REV 3)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-17193-2026-REV-3/en/pdf"
+    },
+    {
+     "id": "handelsblatt-20261217-coreper",
+     "title": "Handelsblatt: EU member states postpone decision on the combustion engine phase-out (17 Dec 2026)",
+     "url": "https://www.handelsblatt.com/politik/deutschland/auto-eu-staaten-vertagen-entscheidung-zu-verbrenner-aus/100278773.html"
     }
    ],
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "asOf": "2026-10-21",
    "parts": [
     {
@@ -4442,7 +4467,7 @@
    "stage": "trilogue",
    "sector": "health",
    "lede": "Parliament adopted its position on 16 December by 492 votes to 42, Agence Europe reports; with the Council's of 8 December, trilogues can begin.",
-   "ledeChecked": "2026-12-17",
+   "ledeChecked": "2026-12-18",
    "status": "The Commission proposed on 16 December 2025 to simplify the MDR and IVDR, with adapted pathways for breakthrough and orphan devices, more proportionate surveillance and changes to software classification. Agence Europe reports that Parliament adopted its position, on Oliver Schenk's (EPP) report, on 16 December 2026 by 492 votes to 42 with 104 abstentions: it halves conformity assessment fees for micro and small enterprises developing orphan or paediatric devices and widens the clinical data that can be used. Trilogues with the Council can now begin; no date is set. Under the Council's general approach of 8 December, as reported by Agence Europe, certificates for high-risk devices stay valid for five years, followed by a one-off reassessment of technical documentation, and cyber incidents enter the vigilance system.",
    "next": [
     {
@@ -4623,7 +4648,7 @@
      "url": "https://agenceurope.eu/en/bulletin/article/14005/26/medical-devices-and-in-vitro-diagnostic-medical-devices-european-parliament-adopts-position-on-revision-of-regulations"
     }
    ],
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "asOf": "2026-10-21"
   },
   {
