@@ -702,5 +702,41 @@
     "check": "second source"
    }
   ]
+ },
+ {
+  "at": "2026-12-18T08:56:29.910Z",
+  "source": "press",
+  "changes": [
+   {
+    "type": "published",
+    "name": "co2-cars: Agence Europe 2026-12-16",
+    "url": "https://agenceurope.eu/en/bulletin/article/14005/8/car-co2-emissions-the-irish-proposal-for-an-eu-council-mandate-includes-italys-request-on-biofuels",
+    "check": "verified on two runs"
+   },
+   {
+    "type": "published",
+    "name": "grids-package: Agence Europe 2026-12-16",
+    "url": "https://agenceurope.eu/en/bulletin/article/14005/44/eu-council-confirms-agreement-reached-with-european-parliament-on-ten-e-regulation",
+    "check": "verified on two runs"
+   },
+   {
+    "type": "published",
+    "name": "savings-investments-union: Agence Europe 2026-12-16",
+    "url": "https://agenceurope.eu/en/bulletin/article/14005/46/member-states-approve-european-parliament-eu-council-compromise-on-sustainability-criteria-for-financial-products",
+    "check": "verified on two runs"
+   },
+   {
+    "type": "published",
+    "name": "food-feed-omnibus: Agence Europe 2026-12-16",
+    "url": "https://agenceurope.eu/en/bulletin/article/14005/9/in-january-2027-meps-will-once-again-attempt-to-reach-an-agreement-on-pesticide-authorizations",
+    "check": "verified on two runs"
+   },
+   {
+    "type": "published",
+    "name": "industrial-accelerator-act: Parliament press release 2026-12-17",
+    "url": "https://www.europarl.europa.eu/news/en/press-room/20261216IPR49430/made-in-europe-meps-ready-to-start-negotiations",
+    "check": "second source"
+   }
+  ]
  }
 ]

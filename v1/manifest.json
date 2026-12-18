@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-18T06:41:57.010Z",
+ "generated": "2026-12-18T08:56:34.417Z",
  "files": {
   "meps": {
    "path": "meps.json",
@@ -59,8 +59,8 @@
   "press": {
    "path": "press.json",
    "description": "Latest developments: dated press and institutional items on nodo's files, each with nodo's own takeaway and a link to the source",
-   "bytes": 46041,
-   "sha256": "445df6e04ddfed74e4047b5770189284fb70c65ad325e6b3d53836e24c081690"
+   "bytes": 49088,
+   "sha256": "0bd244f245af047a1edeff79a0f30f2cc0f0b78ff59ed1e0d02a0bc44b5eb70d"
   },
   "sources": {
    "path": "sources.json",

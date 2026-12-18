@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T08:54:59.988Z",
+ "generated": "2026-12-18T08:56:34.416Z",
  "windowDays": 30,
  "maxPerFile": 3,
  "files": {
@@ -87,6 +87,19 @@
    }
   ],
   "co2-cars": [
+   {
+    "id": "5e86e32844",
+    "date": "2026-12-16",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports that the revised Irish Presidency mandate on car emissions adds biofuels to the eligible fuels, as Italy asked, and caps low-carbon steel and aluminium credits at 3%. Coreper I is to take it up on 17 December.",
+    "url": "https://agenceurope.eu/en/bulletin/article/14005/8/car-co2-emissions-the-irish-proposal-for-an-eu-council-mandate-includes-italys-request-on-biofuels",
+    "people": [],
+    "stage": false,
+    "paywall": true,
+    "added": "2026-12-18"
+   },
    {
     "id": "a3227e833d",
     "date": "2026-12-15",
@@ -431,6 +444,22 @@
   ],
   "food-feed-omnibus": [
    {
+    "id": "0986a5025d",
+    "date": "2026-12-16",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports that Parliament's groups are to meet again in the second half of January 2027 on the food and feed omnibus. They still disagree on pesticide authorisations and maximum residue levels.",
+    "url": "https://agenceurope.eu/en/bulletin/article/14005/9/in-january-2027-meps-will-once-again-attempt-to-reach-an-agreement-on-pesticide-authorizations",
+    "people": [
+     "ep:96787",
+     "ep:257150"
+    ],
+    "stage": false,
+    "paywall": true,
+    "added": "2026-12-18"
+   },
+   {
     "id": "35c8cf73e1",
     "date": "2026-11-24",
     "source": "Agence Europe",
@@ -447,6 +476,19 @@
    }
   ],
   "grids-package": [
+   {
+    "id": "9c4afc568e",
+    "date": "2026-12-16",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports that Coreper I approved the provisional agreement on the TEN-E regulation on 16 December. ITRE and plenary votes are to follow in 2027, with no dates set yet.",
+    "url": "https://agenceurope.eu/en/bulletin/article/14005/44/eu-council-confirms-agreement-reached-with-european-parliament-on-ten-e-regulation",
+    "people": [],
+    "stage": false,
+    "paywall": true,
+    "added": "2026-12-18"
+   },
    {
     "id": "1ade5db0a0",
     "date": "2026-12-15",
@@ -516,6 +558,23 @@
    }
   ],
   "industrial-accelerator-act": [
+   {
+    "id": "17c6eb2868",
+    "date": "2026-12-17",
+    "source": "Parliament press release",
+    "inst": "ep",
+    "kind": "institutional",
+    "text": "Plenary confirmed the mandate on the Industrial Accelerator Act on 17 December by 318 votes to 185 with 20 abstentions, after ECR and The Left objected. Talks can start once the Council has its position.",
+    "url": "https://www.europarl.europa.eu/news/en/press-room/20261216IPR49430/made-in-europe-meps-ready-to-start-negotiations",
+    "people": [
+     "ep:86793",
+     "ep:197557",
+     "ep:256898"
+    ],
+    "stage": true,
+    "paywall": false,
+    "added": "2026-12-18"
+   },
    {
     "id": "442f2b2352",
     "date": "2026-12-15",
@@ -1020,6 +1079,19 @@
    }
   ],
   "savings-investments-union": [
+   {
+    "id": "b6977b4b0d",
+    "date": "2026-12-16",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports that Coreper confirmed the final compromise on the SFDR revision on 16 December. Parliament and the Council must still formally adopt it.",
+    "url": "https://agenceurope.eu/en/bulletin/article/14005/46/member-states-approve-european-parliament-eu-council-compromise-on-sustainability-criteria-for-financial-products",
+    "people": [],
+    "stage": false,
+    "paywall": true,
+    "added": "2026-12-18"
+   },
    {
     "id": "b9ff654ffc",
     "date": "2026-12-14",

@@ -13,7 +13,9 @@
    "people": [],
    "stage": false,
    "paywall": true
-  }
+  },
+  "missed": 1,
+  "lastMissed": "2026-12-18"
  },
  {
   "id": "6d0714e6c3",
@@ -29,23 +31,9 @@
    "people": [],
    "stage": false,
    "paywall": true
-  }
- },
- {
-  "id": "5e86e32844",
-  "firstSeen": "2026-12-17",
-  "item": {
-   "file": "co2-cars",
-   "date": "2026-12-16",
-   "source": "Agence Europe",
-   "inst": "press",
-   "kind": "press",
-   "text": "Agence Europe reports that the revised Irish Presidency mandate on car emissions adds biofuels to the eligible fuels, as Italy asked, and caps low-carbon steel and aluminium credits at 3%. Coreper I is to take it up on 17 December.",
-   "url": "https://agenceurope.eu/en/bulletin/article/14005/8/car-co2-emissions-the-irish-proposal-for-an-eu-council-mandate-includes-italys-request-on-biofuels",
-   "people": [],
-   "stage": false,
-   "paywall": true
-  }
+  },
+  "missed": 1,
+  "lastMissed": "2026-12-18"
  },
  {
   "id": "2f51b9f6aa",
@@ -63,57 +51,40 @@
    ],
    "stage": true,
    "paywall": true
-  }
+  },
+  "missed": 1,
+  "lastMissed": "2026-12-18"
  },
  {
-  "id": "9c4afc568e",
-  "firstSeen": "2026-12-17",
+  "id": "25a6330761",
+  "firstSeen": "2026-12-18",
   "item": {
-   "file": "grids-package",
-   "date": "2026-12-16",
-   "source": "Agence Europe",
+   "file": "co2-cars",
+   "date": "2026-12-17",
+   "source": "Handelsblatt",
    "inst": "press",
    "kind": "press",
-   "text": "Agence Europe reports that Coreper I approved the provisional agreement on the TEN-E regulation on 16 December. ITRE and plenary votes are to follow in 2027, with no dates set yet.",
-   "url": "https://agenceurope.eu/en/bulletin/article/14005/44/eu-council-confirms-agreement-reached-with-european-parliament-on-ten-e-regulation",
+   "url": "https://www.handelsblatt.com/politik/deutschland/auto-eu-staaten-vertagen-entscheidung-zu-verbrenner-aus/100278773.html",
    "people": [],
    "stage": false,
-   "paywall": true
+   "paywall": false,
+   "text": "Handelsblatt reports that member states again postponed a decision on new combustion cars after 2035 on 17 December. The Irish Presidency says most points are agreed; talks are to resume on 18 December."
   }
  },
  {
-  "id": "b6977b4b0d",
-  "firstSeen": "2026-12-17",
+  "id": "036cbec19e",
+  "firstSeen": "2026-12-18",
   "item": {
-   "file": "savings-investments-union",
-   "date": "2026-12-16",
-   "source": "Agence Europe",
+   "file": "industrial-accelerator-act",
+   "date": "2026-12-17",
+   "source": "Handelsblatt",
    "inst": "press",
    "kind": "press",
-   "text": "Agence Europe reports that Coreper confirmed the final compromise on the SFDR revision on 16 December. Parliament and the Council must still formally adopt it.",
-   "url": "https://agenceurope.eu/en/bulletin/article/14005/46/member-states-approve-european-parliament-eu-council-compromise-on-sustainability-criteria-for-financial-products",
+   "url": "https://www.handelsblatt.com/politik/deutschland/auto-eu-staaten-vertagen-entscheidung-zu-verbrenner-aus/100278773.html",
    "people": [],
    "stage": false,
-   "paywall": true
-  }
- },
- {
-  "id": "0986a5025d",
-  "firstSeen": "2026-12-17",
-  "item": {
-   "file": "food-feed-omnibus",
-   "date": "2026-12-16",
-   "source": "Agence Europe",
-   "inst": "press",
-   "kind": "press",
-   "text": "Agence Europe reports that Parliament's groups are to meet again in the second half of January 2027 on the food and feed omnibus. They still disagree on pesticide authorisations and maximum residue levels.",
-   "url": "https://agenceurope.eu/en/bulletin/article/14005/9/in-january-2027-meps-will-once-again-attempt-to-reach-an-agreement-on-pesticide-authorizations",
-   "people": [
-    "ep:96787",
-    "ep:257150"
-   ],
-   "stage": false,
-   "paywall": true
+   "paywall": false,
+   "text": "Handelsblatt reports that the Irish Presidency tabled new proposals on 17 December on Made in Europe quotas for state support in the car sector. Member states found no compromise and are to resume talks on 18 December."
   }
  }
 ]
