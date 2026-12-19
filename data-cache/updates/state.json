@@ -1896,7 +1896,13 @@
     "medical-devices:stage:trilogue": true,
     "medical-devices:ep:2025-0404-DEC-DCPL-2026-12-16": true,
     "medical-devices:ep:2025-0404-DEC-REFBAK-2026-12-16": true,
-    "military-mobility:next:2026-12-21:c356fa": true
+    "military-mobility:next:2026-12-21:c356fa": true,
+    "industrial-accelerator-act:next:2026-12-18:dfbe2f": true,
+    "co2-cars:next:2026-12-18:98af7e": true,
+    "savings-investments-union:ep:2025-0381-MEET-TRI1-2026-12-17": true,
+    "savings-investments-union:ep:2025-0382-MEET-TRI1-2026-12-17": true,
+    "savings-investments-union:ep:2025-0383-MEET-TRI1-2026-12-17": true,
+    "environmental-omnibus:ep:2025-0395-SIGN-2026-12-18": true
   },
   "seeded": {
     "mff-2028-2034": true,

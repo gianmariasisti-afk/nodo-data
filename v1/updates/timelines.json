@@ -7638,6 +7638,16 @@
   ],
   "industrial-accelerator-act": [
     {
+      "id": "industrial-accelerator-act:next:2026-12-18:dfbe2f",
+      "fileId": "industrial-accelerator-act",
+      "date": "2026-12-18",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Coreper I at 10:00: Council negotiating mandate, continued from 17 December (doc 17079/26)",
+      "push": true,
+      "pushOn": "2026-12-18"
+    },
+    {
       "id": "industrial-accelerator-act:ep:2026-0068-DEC-PLEIN1-2026-12-17",
       "fileId": "industrial-accelerator-act",
       "date": "2026-12-17",
@@ -7646,26 +7656,6 @@
       "kind": "milestone",
       "title": "Trilogue mandate confirmed in plenary",
       "push": true
-    },
-    {
-      "id": "industrial-accelerator-act:next:2026-12-17:1a5777",
-      "fileId": "industrial-accelerator-act",
-      "date": "2026-12-17",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Coreper I at 14:30: Council negotiating mandate, second attempt (doc 17079/26)",
-      "push": true,
-      "pushOn": "2026-12-17"
-    },
-    {
-      "id": "industrial-accelerator-act:next:2026-12-17:81c719",
-      "fileId": "industrial-accelerator-act",
-      "date": "2026-12-17",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Plenary vote at noon on opening negotiations with the Council",
-      "push": true,
-      "pushOn": "2026-12-17"
     },
     {
       "id": "industrial-accelerator-act:ep:2026-0068-DEC-ADCP-2026-12-14",
@@ -11062,14 +11052,14 @@
   ],
   "co2-cars": [
     {
-      "id": "co2-cars:next:2026-12-17:685141",
+      "id": "co2-cars:next:2026-12-18:98af7e",
       "fileId": "co2-cars",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "Cars and vans: Coreper I at 14:30, Council negotiating mandate (doc 17099/26)",
+      "title": "Cars and vans: Coreper I at 10:00, Council negotiating mandate, continued from 17 December (doc 17099/26)",
       "push": true,
-      "pushOn": "2026-12-17"
+      "pushOn": "2026-12-18"
     },
     {
       "id": "co2-cars:ep:2025-0420-DEC-DCPL-2026-12-15",
@@ -16009,6 +15999,39 @@
       "pushOn": "2027-03-08"
     },
     {
+      "id": "savings-investments-union:ep:2025-0381-MEET-TRI1-2026-12-17",
+      "fileId": "savings-investments-union",
+      "date": "2026-12-17",
+      "source": "ep",
+      "proc": "2025-0381",
+      "part": "settlement",
+      "kind": "milestone",
+      "title": "Settlement finality: trilogue",
+      "push": true
+    },
+    {
+      "id": "savings-investments-union:ep:2025-0382-MEET-TRI1-2026-12-17",
+      "fileId": "savings-investments-union",
+      "date": "2026-12-17",
+      "source": "ep",
+      "proc": "2025-0382",
+      "part": "market-2",
+      "kind": "milestone",
+      "title": "Market directive: trilogue",
+      "push": true
+    },
+    {
+      "id": "savings-investments-union:ep:2025-0383-MEET-TRI1-2026-12-17",
+      "fileId": "savings-investments-union",
+      "date": "2026-12-17",
+      "source": "ep",
+      "proc": "2025-0383",
+      "part": "market",
+      "kind": "milestone",
+      "title": "Market integration: trilogue",
+      "push": true
+    },
+    {
       "id": "savings-investments-union:ep:2025-0381-DEC-PLEIN1-2026-12-16",
       "fileId": "savings-investments-union",
       "date": "2026-12-16",
@@ -16298,6 +16321,18 @@
       "personId": "197439",
       "group": "Greens/EFA",
       "push": false
+    },
+    {
+      "id": "savings-investments-union:ep:amendments:2026-07-31",
+      "fileId": "savings-investments-union",
+      "date": "2026-07-31",
+      "source": "ep",
+      "proc": "2025-0383",
+      "part": "market",
+      "kind": "milestone",
+      "title": "Market integration: amendments tabled in committee",
+      "count": 5,
+      "push": true
     },
     {
       "id": "savings-investments-union:ep:2025-0382:amendments:2026-07-27",
@@ -19460,6 +19495,17 @@
       "title": "INSPIRE: plenary vote on the provisional agreement (indicative date in the Observatory)",
       "push": true,
       "pushOn": "2027-03-08"
+    },
+    {
+      "id": "environmental-omnibus:ep:2025-0395-SIGN-2026-12-18",
+      "fileId": "environmental-omnibus",
+      "date": "2026-12-18",
+      "source": "ep",
+      "proc": "2025-0395",
+      "part": "epr-reg",
+      "kind": "milestone",
+      "title": "EPR packaging: act signed",
+      "push": true
     },
     {
       "id": "environmental-omnibus:ep:2025-0394-DEC-DCPL-2026-12-15",

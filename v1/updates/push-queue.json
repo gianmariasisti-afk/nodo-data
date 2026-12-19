@@ -1,44 +1,48 @@
 {
-  "generatedAt": "2026-12-18T00:00:00Z",
+  "generatedAt": "2026-12-19T00:00:00Z",
   "events": [
     {
-      "id": "mff-2028-2034:ep:2025-0545-DEC-ADCP-2026-12-17",
-      "fileId": "mff-2028-2034",
+      "id": "savings-investments-union:ep:2025-0381-MEET-TRI1-2026-12-17",
+      "fileId": "savings-investments-union",
       "date": "2026-12-17",
       "source": "ep",
-      "proc": "2025-0545",
-      "part": "performance",
+      "proc": "2025-0381",
+      "part": "settlement",
       "kind": "milestone",
-      "title": "Performance: report adopted in committee",
+      "title": "Settlement finality: trilogue",
       "push": true
     },
     {
-      "id": "industrial-accelerator-act:ep:2026-0068-DEC-PLEIN1-2026-12-17",
-      "fileId": "industrial-accelerator-act",
+      "id": "savings-investments-union:ep:2025-0382-MEET-TRI1-2026-12-17",
+      "fileId": "savings-investments-union",
       "date": "2026-12-17",
       "source": "ep",
-      "proc": "2026-0068",
+      "proc": "2025-0382",
+      "part": "market-2",
       "kind": "milestone",
-      "title": "Trilogue mandate confirmed in plenary",
+      "title": "Market directive: trilogue",
       "push": true
     },
     {
-      "id": "medical-devices:stage:trilogue",
-      "fileId": "medical-devices",
+      "id": "savings-investments-union:ep:2025-0383-MEET-TRI1-2026-12-17",
+      "fileId": "savings-investments-union",
+      "date": "2026-12-17",
+      "source": "ep",
+      "proc": "2025-0383",
+      "part": "market",
+      "kind": "milestone",
+      "title": "Market integration: trilogue",
+      "push": true
+    },
+    {
+      "id": "environmental-omnibus:ep:2025-0395-SIGN-2026-12-18",
+      "fileId": "environmental-omnibus",
       "date": "2026-12-18",
-      "source": "nodo",
-      "kind": "milestone",
-      "title": "Stage change: positions in preparation to trilogue",
-      "push": true
-    },
-    {
-      "id": "medical-devices:ep:2025-0404-DEC-REFBAK-2026-12-16",
-      "fileId": "medical-devices",
-      "date": "2026-12-16",
       "source": "ep",
-      "proc": "2025-0404",
+      "proc": "2025-0395",
+      "part": "epr-reg",
       "kind": "milestone",
-      "title": "Trilogue mandate confirmed in plenary",
+      "title": "EPR packaging: act signed",
       "push": true
     }
   ]
