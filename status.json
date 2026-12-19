@@ -1,0 +1,564 @@
+{
+  "generated": "2026-12-19T06:42:16Z",
+  "manifestGenerated": "2026-12-19T06:41:46.881Z",
+  "counts": {
+    "activityFiles": 722,
+    "questionFiles": 11146
+  },
+  "freshness": {
+    "meps": "2026-12-18",
+    "mepsChecked": "2026-12-18",
+    "commission": "2026-12-09",
+    "commissionChecked": "2026-12-18",
+    "council": "2026-12-10",
+    "calendar": "2026-12-14",
+    "agendaChecked": "2026-12-18",
+    "activity": "2026-12-19",
+    "updates": "2026-12-19",
+    "filesAsOf": "2026-12-18"
+  },
+  "files": [
+    {
+      "id": "mff-2028-2034",
+      "short": "MFF 2028–2034",
+      "checked": "2026-12-17",
+      "checkedDays": 2,
+      "lastNext": "2027-01-21",
+      "upcoming": 1,
+      "past": 0
+    },
+    {
+      "id": "digital-omnibus-data",
+      "short": "Digital Omnibus (data)",
+      "checked": "2026-12-14",
+      "checkedDays": 5,
+      "lastNext": null,
+      "upcoming": 0,
+      "past": 0
+    },
+    {
+      "id": "industrial-accelerator-act",
+      "short": "Industrial Accelerator Act",
+      "checked": "2026-12-18",
+      "checkedDays": 1,
+      "lastNext": "2026-12-18",
+      "upcoming": 0,
+      "past": 1
+    },
+    {
+      "id": "digital-networks-act",
+      "short": "Digital Networks Act",
+      "checked": "2026-12-16",
+      "checkedDays": 3,
+      "lastNext": null,
+      "upcoming": 0,
+      "past": 0
+    },
+    {
+      "id": "digital-fairness-act",
+      "short": "Digital Fairness Act",
+      "checked": "2026-12-14",
+      "checkedDays": 5,
+      "lastNext": null,
+      "upcoming": 0,
+      "past": 0
+    },
+    {
+      "id": "tech-sovereignty-package",
+      "short": "Chips Act 2.0 and CADA",
+      "checked": "2026-12-15",
+      "checkedDays": 4,
+      "lastNext": null,
+      "upcoming": 0,
+      "past": 0
+    },
+    {
+      "id": "ai-act-implementation",
+      "short": "AI Act after the Omnibus",
+      "checked": "2026-12-14",
+      "checkedDays": 5,
+      "lastNext": "2027-12-02",
+      "upcoming": 1,
+      "past": 0
+    },
+    {
+      "id": "grids-package",
+      "short": "Grids Package",
+      "checked": "2026-12-17",
+      "checkedDays": 2,
+      "lastNext": "2027-03-08",
+      "upcoming": 2,
+      "past": 0
+    },
+    {
+      "id": "cef-2028-2034",
+      "short": "CEF 2028–2034",
+      "checked": "2026-12-14",
+      "checkedDays": 5,
+      "lastNext": null,
+      "upcoming": 0,
+      "past": 0
+    },
+    {
+      "id": "co2-cars",
+      "short": "CO2 standards for cars",
+      "checked": "2026-12-18",
+      "checkedDays": 1,
+      "lastNext": "2026-12-18",
+      "upcoming": 0,
+      "past": 1
+    },
+    {
+      "id": "afir-review",
+      "short": "AFIR review",
+      "checked": "2026-12-14",
+      "checkedDays": 5,
+      "lastNext": null,
+      "upcoming": 0,
+      "past": 0
+    },
+    {
+      "id": "medical-devices",
+      "short": "Medical devices revision",
+      "checked": "2026-12-18",
+      "checkedDays": 1,
+      "lastNext": null,
+      "upcoming": 0,
+      "past": 0
+    },
+    {
+      "id": "biotech-act",
+      "short": "Biotech Act I",
+      "checked": "2026-12-14",
+      "checkedDays": 5,
+      "lastNext": "2027-03-08",
+      "upcoming": 1,
+      "past": 0
+    },
+    {
+      "id": "digital-euro",
+      "short": "Digital euro",
+      "checked": "2026-12-17",
+      "checkedDays": 2,
+      "lastNext": null,
+      "upcoming": 0,
+      "past": 0
+    },
+    {
+      "id": "food-feed-omnibus",
+      "short": "Food and feed omnibus",
+      "checked": "2026-12-17",
+      "checkedDays": 2,
+      "lastNext": null,
+      "upcoming": 0,
+      "past": 0
+    },
+    {
+      "id": "era-act",
+      "short": "ERA Act",
+      "checked": "2026-12-14",
+      "checkedDays": 5,
+      "lastNext": null,
+      "upcoming": 0,
+      "past": 0
+    },
+    {
+      "id": "military-mobility",
+      "short": "Military mobility",
+      "checked": "2026-12-17",
+      "checkedDays": 2,
+      "lastNext": "2026-12-21",
+      "upcoming": 1,
+      "past": 0
+    },
+    {
+      "id": "kids-act",
+      "short": "EU KIDS Act",
+      "checked": "2026-12-14",
+      "checkedDays": 5,
+      "lastNext": null,
+      "upcoming": 0,
+      "past": 0
+    },
+    {
+      "id": "cap-2028-2034",
+      "short": "CAP 2028–2034",
+      "checked": "2026-12-14",
+      "checkedDays": 5,
+      "lastNext": "2027-01-27",
+      "upcoming": 1,
+      "past": 0
+    },
+    {
+      "id": "organic-regulation",
+      "short": "Organic regulation",
+      "checked": "2026-12-17",
+      "checkedDays": 2,
+      "lastNext": null,
+      "upcoming": 0,
+      "past": 0
+    },
+    {
+      "id": "ets-review",
+      "short": "ETS review and ETS2",
+      "checked": "2026-12-16",
+      "checkedDays": 3,
+      "lastNext": "2027-03-12",
+      "upcoming": 2,
+      "past": 0
+    },
+    {
+      "id": "savings-investments-union",
+      "short": "Savings and Investments Union",
+      "checked": "2026-12-17",
+      "checkedDays": 2,
+      "lastNext": "2027-03-08",
+      "upcoming": 1,
+      "past": 0
+    },
+    {
+      "id": "cybersecurity-act-2",
+      "short": "Cybersecurity Act 2",
+      "checked": "2026-12-15",
+      "checkedDays": 4,
+      "lastNext": "2027-03-08",
+      "upcoming": 1,
+      "past": 0
+    },
+    {
+      "id": "public-procurement-act",
+      "short": "Public Procurement Act",
+      "checked": "2026-12-14",
+      "checkedDays": 5,
+      "lastNext": null,
+      "upcoming": 0,
+      "past": 0
+    },
+    {
+      "id": "affordable-housing-act",
+      "short": "Affordable Housing Act",
+      "checked": "2026-12-14",
+      "checkedDays": 5,
+      "lastNext": null,
+      "upcoming": 0,
+      "past": 0
+    },
+    {
+      "id": "eu-inc",
+      "short": "EU Inc.",
+      "checked": "2026-12-14",
+      "checkedDays": 5,
+      "lastNext": null,
+      "upcoming": 0,
+      "past": 0
+    },
+    {
+      "id": "business-wallets",
+      "short": "European Business Wallets",
+      "checked": "2026-12-17",
+      "checkedDays": 2,
+      "lastNext": null,
+      "upcoming": 0,
+      "past": 0
+    },
+    {
+      "id": "fair-labour-mobility",
+      "short": "Fair labour mobility package",
+      "checked": "2026-12-17",
+      "checkedDays": 2,
+      "lastNext": null,
+      "upcoming": 0,
+      "past": 0
+    },
+    {
+      "id": "environmental-omnibus",
+      "short": "Environmental omnibus",
+      "checked": "2026-12-16",
+      "checkedDays": 3,
+      "lastNext": "2027-03-08",
+      "upcoming": 1,
+      "past": 0
+    }
+  ],
+  "reference": {
+    "calendar": {
+      "checked": "2026-12-14",
+      "checkedDays": 5,
+      "lastSession": "2027-12-13"
+    },
+    "presidency": {
+      "current": "IE",
+      "currentProfile": true,
+      "next": "LT",
+      "nextStarts": "2027-01-01",
+      "daysToHandover": 13,
+      "nextProfile": true
+    },
+    "permrepsExtra": {
+      "entries": 6,
+      "oldestCheck": "2026-11-23",
+      "oldestDays": 26
+    },
+    "tasks": [
+      {
+        "task": "reference-refresh",
+        "name": "nodo reference refresh (weekdays)",
+        "at": "2026-12-18T09:46:03.072Z",
+        "result": "ok",
+        "note": "Catch-up run: 3 files (industrial-accelerator-act, co2-cars, medical-devices). Plenary confirmed the IAA mandate; Coreper moved the IAA and CO2 cars mandates to 18 December. No MEP changes applied, 5 skipped. freshness.mjs lists none.",
+        "ageDays": 1,
+        "maxAgeDays": 4,
+        "late": false
+      },
+      {
+        "task": "press-scan",
+        "name": "nodo press scan (weekdays)",
+        "at": "2026-12-18T08:56:50.859Z",
+        "result": "ok",
+        "note": "5 published, 5 waiting for a second look, 0 dropped",
+        "ageDays": 1,
+        "maxAgeDays": 4,
+        "late": false
+      },
+      {
+        "task": "council-minutes",
+        "name": "nodo Council and minutes refresh",
+        "at": "2026-12-17T06:42:41.232Z",
+        "result": "failed",
+        "note": "council failed: HTTP 403 at the bot check on consilium.europa.eu; minutes pushed (6 new), committee steps pushed (6 steps)",
+        "ageDays": 2,
+        "maxAgeDays": 5,
+        "late": false
+      }
+    ],
+    "commission": {
+      "unchecked": []
+    },
+    "press": {
+      "files": 22,
+      "of": 29,
+      "newest": "2026-12-17",
+      "newestDays": 2
+    }
+  },
+  "summaries": [
+    {
+      "id": "industrial-accelerator-act",
+      "short": "Industrial Accelerator Act",
+      "ledeChecked": "2026-12-18",
+      "moving": false,
+      "reasons": [
+        "1 step in next now past (2026-12-18)"
+      ]
+    },
+    {
+      "id": "co2-cars",
+      "short": "CO2 standards for cars",
+      "ledeChecked": "2026-12-18",
+      "moving": false,
+      "reasons": [
+        "1 step in next now past (2026-12-18)"
+      ]
+    },
+    {
+      "id": "environmental-omnibus",
+      "short": "Environmental omnibus",
+      "ledeChecked": "2026-12-16",
+      "moving": false,
+      "reasons": [
+        "1 event after the check (newest 2026-12-18: EPR packaging: act signed)"
+      ]
+    }
+  ],
+  "autonomy": [
+    {
+      "at": "2026-12-14",
+      "source": "press",
+      "changes": [
+        "published: mff-2028-2034: EUobserver 2026-12-10",
+        "dropped: industrial-accelerator-act: Agence Europe (a0367efb2e)",
+        "dropped: mff-2028-2034: Agence Europe (7908a0cf8f)",
+        "dropped: ets-review: Agence Europe (66458405a2)",
+        "dropped: digital-networks-act: Agence Europe (a408646ed0)",
+        "dropped: digital-euro: Agence Europe (20b853872f)",
+        "dropped: savings-investments-union: Agence Europe (09bdea68ef)"
+      ]
+    },
+    {
+      "at": "2026-12-15",
+      "source": "press",
+      "changes": [
+        "published: industrial-accelerator-act: Parliament press release 2026-12-14",
+        "published: ets-review: Council meeting page 2026-12-12",
+        "dropped: digital-euro: Commission press release (4be25c3e6f)",
+        "dropped: military-mobility: Commission press release (19c3867268)",
+        "dropped: organic-regulation: Council press release (f30c327ff7)",
+        "dropped: business-wallets: Council press release (941555ef55)"
+      ]
+    },
+    {
+      "at": "2026-12-16",
+      "source": "press",
+      "changes": [
+        "published: ets-review: Il Sole 24 Ore 2026-12-09",
+        "published: ets-review: Agence Europe 2026-12-14",
+        "published: co2-cars: Agence Europe 2026-12-14",
+        "published: kids-act: Agence Europe 2026-12-14",
+        "published: co2-cars: Parliament press release 2026-12-15",
+        "published: co2-cars: Parliament press release 2026-12-15",
+        "published: environmental-omnibus: Parliament press release 2026-12-15",
+        "published: industrial-accelerator-act: Parliament press release 2026-12-14",
+        "published: savings-investments-union: Parliament press release 2026-12-14",
+        "published: grids-package: Council agenda (Coreper I) 2026-12-14",
+        "dropped: industrial-accelerator-act: Agence Europe (875d23ba0f)"
+      ]
+    },
+    {
+      "at": "2026-12-17",
+      "source": "press",
+      "changes": [
+        "published: industrial-accelerator-act: Agence Europe 2026-12-15",
+        "published: digital-networks-act: Agence Europe 2026-12-15",
+        "published: environmental-omnibus: Agence Europe 2026-12-15",
+        "published: ets-review: Agence Europe 2026-12-15",
+        "published: grids-package: Agence Europe 2026-12-15",
+        "published: fair-labour-mobility: Council press release 2026-12-16"
+      ]
+    },
+    {
+      "at": "2026-12-18",
+      "source": "press",
+      "changes": [
+        "published: co2-cars: Agence Europe 2026-12-16",
+        "published: grids-package: Agence Europe 2026-12-16",
+        "published: savings-investments-union: Agence Europe 2026-12-16",
+        "published: food-feed-omnibus: Agence Europe 2026-12-16",
+        "published: industrial-accelerator-act: Parliament press release 2026-12-17"
+      ]
+    }
+  ],
+  "manifestProblems": [],
+  "sizes": {
+    "largest": [
+      {
+        "bytes": 4943613,
+        "path": "data-cache/questions.json"
+      },
+      {
+        "bytes": 3683770,
+        "path": "v1/meps.json"
+      },
+      {
+        "bytes": 1726421,
+        "path": "v1/commission.json"
+      }
+    ]
+  },
+  "workflows": [
+    {
+      "name": "Collect press candidates",
+      "latest": {
+        "conclusion": "success",
+        "at": "2026-12-19T05:23:01Z",
+        "event": "workflow_dispatch",
+        "url": "https://github.com/gianmariasisti-afk/nodo-data/actions/runs/50448522531"
+      },
+      "lastSuccessAt": "2026-12-19T05:23:01Z"
+    },
+    {
+      "name": "Split portraits",
+      "latest": {
+        "conclusion": "success",
+        "at": "2026-12-19T06:37:01Z",
+        "event": "workflow_dispatch",
+        "url": "https://github.com/gianmariasisti-afk/nodo-data/actions/runs/50455292986"
+      },
+      "lastSuccessAt": "2026-12-19T06:37:01Z"
+    },
+    {
+      "name": "Update Commission and cabinets",
+      "latest": {
+        "conclusion": "success",
+        "at": "2026-12-18T04:41:01Z",
+        "event": "workflow_dispatch",
+        "url": "https://github.com/gianmariasisti-afk/nodo-data/actions/runs/50226483483"
+      },
+      "lastSuccessAt": "2026-12-18T04:41:01Z"
+    },
+    {
+      "name": "Update MEP activity",
+      "latest": {
+        "conclusion": "success",
+        "at": "2026-12-19T03:30:01Z",
+        "event": "workflow_dispatch",
+        "url": "https://github.com/gianmariasisti-afk/nodo-data/actions/runs/50437918214"
+      },
+      "lastSuccessAt": "2026-12-19T03:30:01Z"
+    },
+    {
+      "name": "Update MEP directory",
+      "latest": {
+        "conclusion": "success",
+        "at": "2026-12-18T05:11:01Z",
+        "event": "workflow_dispatch",
+        "url": "https://github.com/gianmariasisti-afk/nodo-data/actions/runs/50230233554"
+      },
+      "lastSuccessAt": "2026-12-18T05:11:01Z"
+    },
+    {
+      "name": "Update file stream",
+      "latest": {
+        "conclusion": "success",
+        "at": "2026-12-19T06:41:00Z",
+        "event": "workflow_dispatch",
+        "url": "https://github.com/gianmariasisti-afk/nodo-data/actions/runs/50455660926"
+      },
+      "lastSuccessAt": "2026-12-19T06:41:00Z"
+    },
+    {
+      "name": "Update plenary agenda",
+      "latest": {
+        "conclusion": "success",
+        "at": "2026-12-18T17:17:01Z",
+        "event": "workflow_dispatch",
+        "url": "https://github.com/gianmariasisti-afk/nodo-data/actions/runs/50347551488"
+      },
+      "lastSuccessAt": "2026-12-18T17:17:01Z"
+    },
+    {
+      "name": "Validate data",
+      "latest": {
+        "conclusion": "success",
+        "at": "2026-12-18T09:46:08Z",
+        "event": "push",
+        "url": "https://github.com/gianmariasisti-afk/nodo-data/actions/runs/50269359992"
+      },
+      "lastSuccessAt": "2026-12-18T09:46:08Z"
+    }
+  ],
+  "openIssues": [
+    {
+      "number": 118,
+      "title": "MEPs: changes to review",
+      "labels": [
+        "structural",
+        "meps"
+      ],
+      "createdAt": "2026-12-16T05:27:50Z",
+      "url": "https://github.com/gianmariasisti-afk/nodo-data/issues/118"
+    },
+    {
+      "number": 117,
+      "title": "Agenda found (2026-12-15 05:18)",
+      "labels": [
+        "agenda"
+      ],
+      "createdAt": "2026-12-15T05:18:02Z",
+      "url": "https://github.com/gianmariasisti-afk/nodo-data/issues/117"
+    }
+  ],
+  "reviewBranches": [
+    "review/meps",
+    "review/press"
+  ]
+}
