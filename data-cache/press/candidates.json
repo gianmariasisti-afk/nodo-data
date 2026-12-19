@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T05:23:14.935Z",
+ "generated": "2026-12-19T05:23:24.129Z",
  "windowDays": 30,
  "items": [
   {
@@ -16,6 +16,36 @@
    ],
    "people": [],
    "seen": "2026-12-18"
+  },
+  {
+   "title": "EU countries delay talks on ‘Made in Europe’, auto emission rules",
+   "url": "https://www.rapporteur.com/news/eu-countries-delay-talks-on-made-in-europe-auto-emission-rules/",
+   "date": "2026-12-18",
+   "summary": "Negotiations on two of the bloc’s key industrial files will resume on Monday",
+   "feed": "euractiv",
+   "source": "Euractiv",
+   "inst": "press",
+   "kind": "press",
+   "files": [
+    "industrial-accelerator-act"
+   ],
+   "people": [],
+   "seen": "2026-12-19"
+  },
+  {
+   "title": "VOLTAGE: Car CO2 standards vs. Made in Europe",
+   "url": "https://www.rapporteur.com/news/voltage-car-co2-standards-vs-made-in-europe/",
+   "date": "2026-12-18",
+   "summary": "In today's edition: gas subsidies, green budget, seabed mining",
+   "feed": "euractiv",
+   "source": "Euractiv",
+   "inst": "press",
+   "kind": "press",
+   "files": [
+    "industrial-accelerator-act"
+   ],
+   "people": [],
+   "seen": "2026-12-19"
   },
   {
    "title": "Europe has the biotech ambition; 2027 must deliver the deal [Partner Content]",
