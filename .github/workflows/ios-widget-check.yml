@@ -26,7 +26,8 @@ jobs:
           cd "$RUNNER_TEMP/widget" && rm -f check
           git init -q -b ios-widget-shots && git add *.png
           git -c user.name="nodo-data bot" -c user.email="actions@users.noreply.github.com" commit -q -m "Widget pictures from ${GITHUB_SHA}"
-          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" ios-widget-shots
+          # No credential helper: a login saved in the keychain makes Xcode wait for a click in the build below.
+          git -c credential.helper= push -q -f "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" ios-widget-shots
       - name: Build the app and the widget for the simulator
         run: |
           set -o pipefail

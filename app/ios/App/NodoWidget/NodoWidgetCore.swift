@@ -156,6 +156,7 @@ struct StepLabel {
     static func clean(_ what: String, part: String?) -> String {
         var w = what.replacing("\\s*\\([^)]*\\)", "")
         if let p = part, w.lowercased().hasPrefix(p.lowercased() + ":") { w = String(w.dropFirst(p.count + 1)) }
+        else if part != nil, let m = w.match("^[^:,;]{1,60}: ") { w = String(w.dropFirst(m.groups[0].count)) }   // the part's long name
         if let cut = w.firstIndex(where: { $0 == "," || $0 == ";" }) { w = String(w[..<cut]) }
         return w.trimmingCharacters(in: .whitespaces).firstUp
     }

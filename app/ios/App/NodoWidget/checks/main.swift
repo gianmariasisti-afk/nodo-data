@@ -43,6 +43,7 @@ check(label("Coreper I at 10:00: Council negotiating mandate, continued") == "Co
 check(label("Telecoms Council: progress report") == "Telecoms Council", "named Council")
 check(label("Coreper postponed to 2027") == "Coreper postponed to 2027", "a postponed meeting keeps its words")
 check(label("MEPs' vote on the Partnership Plans, on which the CAP vote depends (reported)") == "MEPs' vote on the Partnership Plans", "a vote says what it is on")
+check(StepLabel.clean("National and Regional Partnership Plans: MEPs' vote on the regulation (x)", part: "NRPP") == "MEPs' vote on the regulation", "a part's long name gives way to its short one")
 check(StepLabel.withPart("Environment Council", "Directive") == "Directive: Environment Council", "Council names keep their capitals")
 check(NodoLink.url("mff-2028-2034").absoluteString == "eu.getnodo.app://file/mff-2028-2034", "link")
 
