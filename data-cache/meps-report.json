@@ -1,74 +1,12 @@
 {
- "run": "2026-12-18T05:11:23.151Z",
- "checked": "2026-12-18",
+ "run": "2026-12-21T05:11:14.884Z",
+ "checked": "2026-12-21",
  "api": 719,
- "nodo": 719,
+ "nodo": 718,
  "failed": [],
- "auto": [
-  {
-   "id": "34232",
-   "name": "Kristian VIGENIN",
-   "changes": {
-    "homepage": {
-     "from": "",
-     "to": "https://vigenin.eu"
-    }
-   }
-  },
-  {
-   "id": "256851",
-   "name": "Ondřej DOSTÁL",
-   "changes": {
-    "committees": {
-     "from": [],
-     "to": [
-      "JURI Substitute"
-     ]
-    }
-   }
-  },
-  {
-   "id": "257070",
-   "name": "Marcin SYPNIEWSKI",
-   "changes": {
-    "committees": {
-     "from": [
-      "ITRE Member",
-      "JURI Substitute",
-      "PETI Member"
-     ],
-     "to": [
-      "ITRE Member",
-      "PETI Member"
-     ]
-    }
-   }
-  },
-  {
-   "id": "257080",
-   "name": "Piotr MÜLLER",
-   "changes": {
-    "party": {
-     "from": "PiS",
-     "to": "Rozwój Plus"
-    }
-   }
-  },
-  {
-   "id": "257118",
-   "name": "Luis-Vicențiu LAZARUS",
-   "changes": {
-    "delegations": {
-     "from": [
-      "D-US Member",
-      "DKOR Member"
-     ],
-     "to": []
-    }
-   }
-  }
- ],
- "structural": [
+ "auto": [],
+ "structural": [],
+ "confirmed": [
   {
    "type": "all-committees-gone",
    "from": [
@@ -76,14 +14,16 @@
     "TRAN"
    ],
    "id": "257118",
-   "name": "Luis-Vicențiu LAZARUS"
+   "name": "Luis-Vicențiu LAZARUS",
+   "firstSeen": "2026-12-18"
   },
   {
    "type": "group",
    "from": "NI",
    "to": "ESN",
    "id": "257118",
-   "name": "Luis-Vicențiu LAZARUS"
+   "name": "Luis-Vicențiu LAZARUS",
+   "firstSeen": "2026-12-18"
   },
   {
    "type": "arrived",
@@ -97,23 +37,14 @@
     "AGRI Substitute",
     "ITRE Substitute"
    ],
-   "note": "no photo yet"
-  }
- ],
- "confirmed": [
-  {
-   "type": "left",
-   "id": "23816",
-   "name": "András GYÜRK",
-   "country": "HU",
-   "group": "PfE",
-   "firstSeen": "2026-12-16"
+   "note": "no photo yet",
+   "firstSeen": "2026-12-18"
   }
  ],
  "summary": {
-  "auto": 5,
-  "confirmed": 1,
-  "structural": 3,
+  "auto": 0,
+  "confirmed": 3,
+  "structural": 0,
   "failed": 0,
   "notListed": 0,
   "changed": true
