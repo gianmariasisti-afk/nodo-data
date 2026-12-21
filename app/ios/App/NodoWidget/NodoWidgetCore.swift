@@ -83,7 +83,7 @@ private extension String {
     var firstUp: String { prefix(1).uppercased() + dropFirst() }
     /// "Plenary vote" → "plenary vote"; "EMPL vote" and "MEPs' vote" stay.
     var firstLow: String {
-        guard let second = dropFirst().first, second.isLowercase, !hasPrefix("Coreper"), !hasPrefix("Council") else { return self }
+        guard let second = dropFirst().first, second.isLowercase, !hasPrefix("Coreper"), !contains("Council") else { return self }
         return prefix(1).lowercased() + dropFirst()
     }
 }
@@ -104,7 +104,6 @@ struct StepLabel {
         ("working part(?:y|ies)", 2, { _ in "Council working party" }),
         ("(?:(first|second|third|fourth|fifth|sixth|next|final) )?(?:political )?trilogue", 5, { ($0[1].isEmpty ? "" : $0[1] + " ") + "trilogue" }),
         ("plenary vote", 5, { _ in "Plenary vote" }),
-        ("meps['’] vote", 5, { _ in "MEPs' vote" }),
         ("(?-i:\\b([A-Z]{4}(?:[-–][A-Z]{4})*))(?: committee)? vote", 5, { $0[1] + " vote" }),
     ]
 
@@ -130,7 +129,7 @@ struct StepLabel {
         } else {
             text = clean(what, part: partName)
         }
-        return StepLabel(text: withPart(text, partName), weight: best?.weight ?? 3, time: time)
+        return StepLabel(text: withPart(text, partName), weight: best?.weight ?? (what.match("\\bvote\\b") != nil ? 5 : 3), time: time)
     }
 
     static func forCommittee(_ s: CommitteeDoc.Step, part: FilesDoc.Part?) -> StepLabel {
