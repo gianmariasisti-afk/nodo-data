@@ -1,4 +1,15 @@
 {
-  "generatedAt": "2026-12-20T00:00:00Z",
-  "events": []
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "events": [
+    {
+      "id": "military-mobility:next:2026-12-21:c356fa",
+      "fileId": "military-mobility",
+      "date": "2026-12-21",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Coreper I: confirmation of the final compromise text, without discussion (doc 17259/26)",
+      "push": true,
+      "pushOn": "2026-12-21"
+    }
+  ]
 }

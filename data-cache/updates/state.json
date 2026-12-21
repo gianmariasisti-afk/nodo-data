@@ -2064,7 +2064,8 @@
     "industrial-accelerator-act:next:2026-12-16:63d4af": true,
     "medical-devices:next:2026-12-16:8b7295": true,
     "industrial-accelerator-act:next:2026-12-17:d4b41c": true,
-    "co2-cars:next:2026-12-17:0d27cd": true
+    "co2-cars:next:2026-12-17:0d27cd": true,
+    "military-mobility:next:2026-12-21:c356fa": true
   },
   "seededProcs": {
     "2025-0571": true,

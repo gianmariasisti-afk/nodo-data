@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T00:00:00Z",
+  "generatedAt": "2026-12-21T00:00:00Z",
   "events": [
     {
       "id": "ai-act-implementation:next:2027-12-02:95a2f0",
@@ -4430,32 +4430,6 @@
       "title": "Chips Act 2.0: opinion shadow rapporteur recorded",
       "personId": "257070",
       "group": "ESN",
-      "push": false
-    },
-    {
-      "id": "tech-sovereignty-package:ep:2026-0138-NMSR-256883-2026-09-21",
-      "fileId": "tech-sovereignty-package",
-      "date": "2026-09-21",
-      "source": "ep",
-      "proc": "2026-0138",
-      "part": "cada",
-      "kind": "people",
-      "title": "CADA: shadow rapporteur recorded",
-      "personId": "256883",
-      "group": "PfE",
-      "push": false
-    },
-    {
-      "id": "tech-sovereignty-package:ep:2026-0138-NMSR-257057-2026-09-21",
-      "fileId": "tech-sovereignty-package",
-      "date": "2026-09-21",
-      "source": "ep",
-      "proc": "2026-0138",
-      "part": "cada",
-      "kind": "people",
-      "title": "CADA: shadow rapporteur recorded",
-      "personId": "257057",
-      "group": "Renew",
       "push": false
     }
   ]
