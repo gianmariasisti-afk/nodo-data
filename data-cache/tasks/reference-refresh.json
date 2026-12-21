@@ -1,6 +1,6 @@
 {
  "task": "reference-refresh",
- "at": "2026-12-18T09:46:03.072Z",
+ "at": "2026-12-21T09:55:33.658Z",
  "result": "ok",
- "note": "Catch-up run: 3 files (industrial-accelerator-act, co2-cars, medical-devices). Plenary confirmed the IAA mandate; Coreper moved the IAA and CO2 cars mandates to 18 December. No MEP changes applied, 5 skipped. freshness.mjs lists none."
+ "note": "Full run, 29 files: 20 statuses and 17 ledes updated (first MISP trilogue, EU Inc. Council mandate, packaging relief signed, housing reasoned opinions, January working parties); Lithuanian Presidency programme added; 267 auto pages; Parliament calendar not readable, left unchecked; MEP lists: 5 diff"
 }
