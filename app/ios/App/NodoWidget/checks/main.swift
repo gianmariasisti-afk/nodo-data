@@ -66,7 +66,7 @@ let shots: [(String, WidgetContent, ColorScheme, Bool, CGFloat)] = [
 ]
 MainActor.assumeIsolated {
     for (name, content, scheme, flat, w) in shots {
-        let v = NodoMediumView(content: content, scheme: scheme, flat: flat).frame(width: w, height: w == 321 ? 148 : 158)
+        let v = NodoMediumView(content: content, scheme: scheme, flat: flat, links: false).frame(width: w, height: w == 321 ? 148 : 158)
             .background(NodoPalette.of(scheme).ground).clipShape(RoundedRectangle(cornerRadius: 22, style: .continuous))
         let r = ImageRenderer(content: v); r.scale = 3
         guard let img = r.cgImage, let png = NSBitmapImageRep(cgImage: img).representation(using: .png, properties: [:]) else { check(false, "draw " + name); continue }

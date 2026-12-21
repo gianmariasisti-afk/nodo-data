@@ -26,6 +26,8 @@ struct NodoMediumView: View {
     let scheme: ColorScheme
     /// True when iOS draws widgets in one tint: no fills, so text on a tile stays readable.
     var flat = false
+    /// Off only in checks/: the Mac's picture renderer cannot draw links.
+    var links = true
     var body: some View {
         let p = NodoPalette.of(scheme)
         VStack(alignment: .leading, spacing: 0) {
@@ -44,7 +46,9 @@ struct NodoMediumView: View {
                 Spacer(minLength: 4)
                 VStack(spacing: 2) {
                     ForEach(Array(content.rows.enumerated()), id: \.offset) { _, r in
-                        Link(destination: NodoLink.url(r.fileId)) { NodoRow(row: r, p: p, flat: flat) }
+                        if links {
+                            Link(destination: NodoLink.url(r.fileId)) { NodoRow(row: r, p: p, flat: flat) }
+                        } else { NodoRow(row: r, p: p, flat: flat) }
                     }
                 }
                 if content.rows.count < 3 { Spacer(minLength: 0) }
