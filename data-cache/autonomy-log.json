@@ -738,5 +738,53 @@
     "check": "second source"
    }
   ]
+ },
+ {
+  "at": "2026-12-21T09:03:36.427Z",
+  "source": "press",
+  "changes": [
+   {
+    "type": "published",
+    "name": "co2-cars: Handelsblatt 2026-12-17",
+    "url": "https://www.handelsblatt.com/politik/deutschland/auto-eu-staaten-vertagen-entscheidung-zu-verbrenner-aus/100278773.html",
+    "check": "verified on two runs"
+   },
+   {
+    "type": "published",
+    "name": "industrial-accelerator-act: Agence Europe 2026-12-18",
+    "url": "https://agenceurope.eu/en/bulletin/article/14007/6/industrial-accelerator-surprise-proposal-from-paris-rome-berlin-postpones-eu-council-discussions-until-21-december",
+    "check": "second source"
+   },
+   {
+    "type": "published",
+    "name": "environmental-omnibus: Council press release 2026-12-17",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/simplification-council-greenlights-law-to-cut-red-tape-for-small-packaging-producers/",
+    "check": "second source"
+   },
+   {
+    "type": "dropped",
+    "name": "mff-2028-2034: Agence Europe (de477b6896)",
+    "url": "https://agenceurope.eu/en/bulletin/article/14005/1/special-european-budget-summit-to-start-on-thursday-21-january",
+    "check": "not submitted again by 2 later runs"
+   },
+   {
+    "type": "dropped",
+    "name": "industrial-accelerator-act: Agence Europe (6d0714e6c3)",
+    "url": "https://agenceurope.eu/en/bulletin/article/14005/6/industrial-accelerator-act-irish-presidency-of-eu-council-makes-final-adjustments-to-automotive-section-to-secure-mandate",
+    "check": "not submitted again by 2 later runs"
+   },
+   {
+    "type": "dropped",
+    "name": "medical-devices: Agence Europe (2f51b9f6aa)",
+    "url": "https://agenceurope.eu/en/bulletin/article/14005/26/medical-devices-and-in-vitro-diagnostic-medical-devices-european-parliament-adopts-position-on-revision-of-regulations",
+    "check": "not submitted again by 2 later runs"
+   },
+   {
+    "type": "dropped",
+    "name": "industrial-accelerator-act: Handelsblatt (036cbec19e)",
+    "url": "https://www.handelsblatt.com/politik/deutschland/auto-eu-staaten-vertagen-entscheidung-zu-verbrenner-aus/100278773.html",
+    "check": "failed its second look"
+   }
+  ]
  }
 ]

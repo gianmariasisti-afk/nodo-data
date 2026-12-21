@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T08:56:34.416Z",
+ "generated": "2026-12-21T09:03:40.159Z",
  "windowDays": 30,
  "maxPerFile": 3,
  "files": {
@@ -87,6 +87,19 @@
    }
   ],
   "co2-cars": [
+   {
+    "id": "25a6330761",
+    "date": "2026-12-17",
+    "source": "Handelsblatt",
+    "inst": "press",
+    "kind": "press",
+    "text": "Handelsblatt reports that member states again postponed a decision on new combustion cars after 2035 on 17 December. The Irish Presidency says most points are agreed; talks are to resume on 18 December.",
+    "url": "https://www.handelsblatt.com/politik/deutschland/auto-eu-staaten-vertagen-entscheidung-zu-verbrenner-aus/100278773.html",
+    "people": [],
+    "stage": false,
+    "paywall": false,
+    "added": "2026-12-21"
+   },
    {
     "id": "5e86e32844",
     "date": "2026-12-16",
@@ -234,6 +247,19 @@
    }
   ],
   "environmental-omnibus": [
+   {
+    "id": "e8c81ae7a2",
+    "date": "2026-12-17",
+    "source": "Council press release",
+    "inst": "council",
+    "kind": "institutional",
+    "text": "The Council gave final approval on 17 December to suspending the duty on EU packaging producers to appoint a representative in other member states. The suspension runs until 1 January 2032 at the latest.",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/simplification-council-greenlights-law-to-cut-red-tape-for-small-packaging-producers/",
+    "people": [],
+    "stage": true,
+    "paywall": false,
+    "added": "2026-12-21"
+   },
    {
     "id": "7d94ea1e30",
     "date": "2026-12-15",
@@ -558,6 +584,19 @@
    }
   ],
   "industrial-accelerator-act": [
+   {
+    "id": "d5765a9fbd",
+    "date": "2026-12-18",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports that member states again delayed a deal on the Council's Industrial Accelerator Act mandate on 18 December. Talks are to resume on Monday 21 December.",
+    "url": "https://agenceurope.eu/en/bulletin/article/14007/6/industrial-accelerator-surprise-proposal-from-paris-rome-berlin-postpones-eu-council-discussions-until-21-december",
+    "people": [],
+    "stage": false,
+    "paywall": true,
+    "added": "2026-12-21"
+   },
    {
     "id": "17c6eb2868",
     "date": "2026-12-17",

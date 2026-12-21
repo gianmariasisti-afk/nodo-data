@@ -1,90 +1,111 @@
 [
  {
-  "id": "de477b6896",
-  "firstSeen": "2026-12-17",
+  "id": "3047af95dd",
+  "firstSeen": "2026-12-21",
+  "item": {
+   "file": "co2-cars",
+   "date": "2026-12-18",
+   "source": "Agence Europe",
+   "inst": "press",
+   "kind": "press",
+   "text": "Agence Europe reports that 24 member states opposed a joint German, French and Italian proposal on car CO2 rules. Coreper is to resume on 21 December; without a deal this year, the file passes to the Lithuanian Presidency.",
+   "url": "https://agenceurope.eu/en/bulletin/article/14007/7/car-co2-emissions-germany-france-and-italy-go-it-alone-putting-agreement-in-eu-council-further-out-of-reach",
+   "people": [],
+   "stage": false,
+   "paywall": true
+  }
+ },
+ {
+  "id": "94bc91c589",
+  "firstSeen": "2026-12-21",
   "item": {
    "file": "mff-2028-2034",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "source": "Agence Europe",
    "inst": "press",
    "kind": "press",
-   "text": "Agence Europe reports that António Costa convened EU leaders for 21 January 2027 to seek a unanimous deal on the MFF 2028–2034. He is to present a new negotiating box a few days before the summit.",
-   "url": "https://agenceurope.eu/en/bulletin/article/14005/1/special-european-budget-summit-to-start-on-thursday-21-january",
-   "people": [],
-   "stage": false,
+   "text": "Agence Europe reports that BUDG and CONT adopted their position on the Performance Regulation on 17 December by 44 votes to 21. Talks with the Council could begin at the end of January at the earliest.",
+   "url": "https://agenceurope.eu/en/bulletin/article/14006/29/mff-2028-2034-meps-approve-compromise-resembling-a-christmas-miracle-on-performance-regulation",
+   "people": [
+    "ep:256901",
+    "ep:197412"
+   ],
+   "stage": true,
    "paywall": true
-  },
-  "missed": 1,
-  "lastMissed": "2026-12-18"
+  }
  },
  {
-  "id": "6d0714e6c3",
-  "firstSeen": "2026-12-17",
+  "id": "d15583c1ed",
+  "firstSeen": "2026-12-21",
   "item": {
-   "file": "industrial-accelerator-act",
-   "date": "2026-12-16",
+   "file": "savings-investments-union",
+   "date": "2026-12-18",
    "source": "Agence Europe",
    "inst": "press",
    "kind": "press",
-   "text": "Agence Europe reports that a 16 December Irish Presidency draft limits the automotive provisions to EFTA countries and the UK, leaving out Japan and South Korea. Member states are to discuss it on 17 December.",
-   "url": "https://agenceurope.eu/en/bulletin/article/14005/6/industrial-accelerator-act-irish-presidency-of-eu-council-makes-final-adjustments-to-automotive-section-to-secure-mandate",
+   "text": "Agence Europe reports that the first trilogue on the market integration and supervision package took place on 17 December. The next meeting is set for 27 January 2027 under the Lithuanian Presidency.",
+   "url": "https://agenceurope.eu/en/bulletin/article/14007/29/interinstitutional-negotiations-between-eu-co-legislators-on-misp-legislative-package-begin",
+   "people": [],
+   "stage": true,
+   "paywall": true
+  }
+ },
+ {
+  "id": "4523781d7d",
+  "firstSeen": "2026-12-21",
+  "item": {
+   "file": "fair-labour-mobility",
+   "date": "2026-12-17",
+   "source": "Agence Europe",
+   "inst": "press",
+   "kind": "press",
+   "text": "Agence Europe reports that Jeroen Lenaers is Parliament's rapporteur on the European Labour Authority's new mandate, with Gabriele Bischoff, Séverine Werbrouck, Chiara Gemma, Jana Toom, Benedetta Scuderi and Rudi Kennes as shadows.",
+   "url": "https://agenceurope.eu/en/bulletin/article/14006/43/european-parliament-appoints-rapporteurs-on-new-mandate-of-european-labour-authority",
+   "people": [
+    "ep:95074",
+    "ep:197435",
+    "ep:261796",
+    "ep:197794",
+    "ep:124700",
+    "ep:257139",
+    "ep:256890"
+   ],
+   "stage": false,
+   "paywall": true
+  }
+ },
+ {
+  "id": "0011f08727",
+  "firstSeen": "2026-12-21",
+  "item": {
+   "file": "cap-2028-2034",
+   "date": "2026-12-18",
+   "source": "Agence Europe",
+   "inst": "press",
+   "kind": "press",
+   "text": "Agence Europe reports that AGRI could vote on the draft CAP reports in February 2027, provided MEPs vote on the National and Regional Partnership Plans on 26 January.",
+   "url": "https://agenceurope.eu/en/bulletin/article/14007/15/common-agricultural-policy-and-unfair-practices-top-lithuanias-list-of-priorities",
    "people": [],
    "stage": false,
    "paywall": true
-  },
-  "missed": 1,
-  "lastMissed": "2026-12-18"
+  }
  },
  {
-  "id": "2f51b9f6aa",
-  "firstSeen": "2026-12-17",
+  "id": "717e18fb9a",
+  "firstSeen": "2026-12-21",
   "item": {
    "file": "medical-devices",
    "date": "2026-12-16",
-   "source": "Agence Europe",
-   "inst": "press",
-   "kind": "press",
-   "text": "Agence Europe reports that Parliament adopted its position on medical devices on 16 December by 492 votes to 42 with 104 abstentions. Negotiations with the Council can now begin.",
-   "url": "https://agenceurope.eu/en/bulletin/article/14005/26/medical-devices-and-in-vitro-diagnostic-medical-devices-european-parliament-adopts-position-on-revision-of-regulations",
+   "source": "Legislative Observatory",
+   "inst": "ep",
+   "kind": "institutional",
+   "text": "Parliament took its first-reading decision on the medical devices revision on 16 December and referred the file back to the Public Health Committee for negotiations with the Council. The rapporteur is Oliver Schenk.",
+   "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file/pdf?reference=2025%2F0404%28COD%29",
    "people": [
     "ep:256979"
    ],
    "stage": true,
-   "paywall": true
-  },
-  "missed": 1,
-  "lastMissed": "2026-12-18"
- },
- {
-  "id": "25a6330761",
-  "firstSeen": "2026-12-18",
-  "item": {
-   "file": "co2-cars",
-   "date": "2026-12-17",
-   "source": "Handelsblatt",
-   "inst": "press",
-   "kind": "press",
-   "url": "https://www.handelsblatt.com/politik/deutschland/auto-eu-staaten-vertagen-entscheidung-zu-verbrenner-aus/100278773.html",
-   "people": [],
-   "stage": false,
-   "paywall": false,
-   "text": "Handelsblatt reports that member states again postponed a decision on new combustion cars after 2035 on 17 December. The Irish Presidency says most points are agreed; talks are to resume on 18 December."
-  }
- },
- {
-  "id": "036cbec19e",
-  "firstSeen": "2026-12-18",
-  "item": {
-   "file": "industrial-accelerator-act",
-   "date": "2026-12-17",
-   "source": "Handelsblatt",
-   "inst": "press",
-   "kind": "press",
-   "url": "https://www.handelsblatt.com/politik/deutschland/auto-eu-staaten-vertagen-entscheidung-zu-verbrenner-aus/100278773.html",
-   "people": [],
-   "stage": false,
-   "paywall": false,
-   "text": "Handelsblatt reports that the Irish Presidency tabled new proposals on 17 December on Made in Europe quotas for state support in the car sector. Member states found no compromise and are to resume talks on 18 December."
+   "paywall": false
   }
  }
 ]
