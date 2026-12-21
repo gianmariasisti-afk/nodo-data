@@ -93,7 +93,7 @@ private struct NodoRow: View {
     @ViewBuilder private var tile: some View {
         if row.showsTile {
             let on = row.isToday && !flat
-            VStack(spacing: 0) {
+            VStack(spacing: -3) {
                 Text(row.tileTop).font(NodoFont.text(10, "SemiBold"))
                 Text(row.tileNumber).font(NodoFont.display(14))
             }
