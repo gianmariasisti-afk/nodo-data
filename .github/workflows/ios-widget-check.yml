@@ -1,0 +1,37 @@
+# Compiles the iPhone app with its widget and checks the widget. Runs only on the ios-widget branch. Signs and uploads nothing.
+name: iOS widget check
+on:
+  push:
+    branches: [ios-widget]
+permissions:
+  contents: read
+concurrency:
+  group: ios-widget-check
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: macos-15
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Use today's data from main
+        run: git fetch -q --depth 1 origin main && git checkout -q FETCH_HEAD -- v1
+      - name: Widget rules and pictures
+        run: app/ios/App/NodoWidget/checks/run.sh "$RUNNER_TEMP/widget"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: widget
+          path: ${{ runner.temp }}/widget/*.png
+      - name: Build the app and the widget for the simulator
+        run: |
+          set -o pipefail
+          cd app && npm ci --no-audit --no-fund && node scripts/build-www.mjs && npx cap sync ios
+          cd ios/App
+          xcodebuild -project App.xcodeproj -scheme App -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -configuration Release -derivedDataPath "$RUNNER_TEMP/dd" CODE_SIGNING_ALLOWED=NO build | grep -E '(error|warning: .*[Ww]idget|BUILD)' 
+          APP="$RUNNER_TEMP/dd/Build/Products/Release-iphonesimulator/App.app"
+          ls "$APP/PlugIns/NodoWidget.appex"
+          plutil -p "$APP/PlugIns/NodoWidget.appex/Info.plist" | grep -E 'Version|Identifier'

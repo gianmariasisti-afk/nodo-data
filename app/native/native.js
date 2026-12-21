@@ -51,8 +51,39 @@
     await Browser.open({ url: data.url, presentationStyle: "popover" });
   }
 
+  /* Home Screen widget (21 Dec 2026), iOS only: NodoWidgetPlugin in SceneDelegate.swift.
+     The followed files' ids go to the widget at start, after taps and when the app leaves the screen; the plugin
+     ignores a list that has not changed. A tap on the widget comes back as eu.getnodo.app://file/<id> or
+     eu.getnodo.app://calendar and waits here until index.html listens (onWidgetTap). */
+  const WidgetPlugin = platform === "ios" ? Cap.registerPlugin("NodoWidget") : null;
+  if (WidgetPlugin) {
+    let sent = null;
+    const send = () => {
+      let raw = "[]"; try { raw = localStorage.getItem("nodo.follow") || "[]"; } catch { return; }
+      if (raw === sent) return;
+      let files; try { files = JSON.parse(raw); } catch { return; }
+      if (!Array.isArray(files)) return;
+      sent = raw;
+      WidgetPlugin.setFollow({ files: files.map(String) }).catch((e) => { sent = null; console.warn("nodo: widget not updated", e); });
+    };
+    send();
+    let t = 0;
+    document.addEventListener("click", () => { clearTimeout(t); t = setTimeout(send, 600); }, true);
+    document.addEventListener("visibilitychange", send);
+  }
+  let widgetTap = null, widgetFn = null;
+  function widgetLink(url) {
+    const m = /^eu\.getnodo\.app:\/\/(?:file\/([\w%.~-]+)|calendar)\/?$/.exec(url || "");
+    if (!m) return false;
+    let files = []; try { if (m[1]) files = [decodeURIComponent(m[1])]; } catch { /* the calendar */ }
+    const d = { kind: "widget", files };
+    if (widgetFn) widgetFn(d); else widgetTap = d;
+    return true;
+  }
+
   /* The provider sends people back to eu.getnodo.app://auth with a code (PKCE) or tokens in the fragment (implicit). */
   App.addListener("appUrlOpen", async ({ url }) => {
+    if (widgetLink(url)) return;
     if (!url || !url.startsWith(CALLBACK)) return;
     const client = pending; pending = null;
     try { await Browser.close(); } catch { /* already closed */ }
@@ -113,6 +144,7 @@
     webUrl: WEB_URL,
     beforeDelete,
     push,
+    onWidgetTap(fn) { widgetFn = fn; if (widgetTap) { const d = widgetTap; widgetTap = null; fn(d); } },
     async oauth(provider, client) {
       if (provider === "apple" && platform === "ios") return apple(client);
       return browserFlow(provider, client);

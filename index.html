@@ -8780,7 +8780,18 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
      The web app is unchanged (it has its service worker). */
   const FR = { native: !!window.nodoNative, loadedAt: Date.now(), hiddenAt: 0, KEY: "nodo.pendingTap" };
   const frBusy = () => !$("sheet").hidden || !$("profile").hidden || !$("onb").hidden;
-  const frTap = (d) => { if (PN.on) pnOpen(d); else PN.tapped = d; };
+  /* A tap on the iPhone widget opens the file it shows, or Calendar. It waits for sign-in to settle, 20 seconds at most. */
+  function wgOpen(d) {
+    let tries = 0;
+    (function land() {
+      if (!acct.user || !$("onb").hidden) { if (tries++ < 80) setTimeout(land, 250); return; }
+      const id = (d.files || [])[0];
+      Track.log("widget_open", { section: "widget", item: String(id || "").slice(0, 200) });
+      if (!$("sheet").hidden) closeSheet();
+      if (id && FILE_BY[id]) openFile(id); else setView("cal");
+    })();
+  }
+  const frTap = (d) => { if (d && d.kind === "widget") wgOpen(d); else if (PN.on) pnOpen(d); else PN.tapped = d; };
   if (FR.native) {
     document.addEventListener("visibilitychange", () => {
       if (document.visibilityState === "hidden") { FR.hiddenAt = Date.now(); return; }
@@ -8792,12 +8803,14 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
       if (saved) { sessionStorage.removeItem(FR.KEY); frTap(JSON.parse(saved)); }
     } catch { /* nothing waiting */ }
   }
-  if (PN.api) PN.api.onTap((d) => {
+  const frLand = (d) => {
     if (FR.native && Date.now() - FR.loadedAt >= 15 * 60e3) {
       try { sessionStorage.setItem(FR.KEY, JSON.stringify(d || {})); Track.flush(); location.reload(); return; } catch { /* land on the data in memory */ }
     }
     frTap(d);
-  });
+  };
+  if (PN.api) PN.api.onTap(frLand);
+  if (FR.native && window.nodoNative.onWidgetTap) window.nodoNative.onWidgetTap(frLand);
 
   /* Sign-in and sign-out: register this phone for the new account, release it from the old one. */
   const pnIdBase = identityChanged;

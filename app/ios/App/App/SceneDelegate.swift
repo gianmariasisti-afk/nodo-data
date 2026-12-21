@@ -3,6 +3,7 @@ import Capacitor
 import AuthenticationServices
 import CryptoKit
 import UserNotifications
+import WidgetKit
 
 class SceneDelegate: UIResponder, UIWindowSceneDelegate {
     var window: UIWindow?
@@ -31,6 +32,7 @@ class NodoBridgeViewController: CAPBridgeViewController {
     override open func capacitorDidLoad() {
         bridge?.registerPluginInstance(NodoAppleSignInPlugin())
         bridge?.registerPluginInstance(NodoPushPlugin())
+        bridge?.registerPluginInstance(NodoWidgetPlugin())
     }
 }
 
@@ -193,5 +195,29 @@ public class NodoPushPlugin: CAPPlugin, CAPBridgedPlugin, NotificationHandlerPro
         let info = response.notification.request.content.userInfo
         let nodo = info["nodo"] as? [String: Any] ?? [:]
         notifyListeners("tap", data: JSTypes.coerceDictionaryToJSObject(nodo) ?? [:], retainUntilConsumed: true)
+    }
+}
+
+/// Home Screen widget (21 Dec 2026). The web layer hands over the ids of the followed files; the widget
+/// (NodoWidget/) reads them from the shared group and fetches the dates itself. Nothing else is shared.
+@objc(NodoWidgetPlugin)
+public class NodoWidgetPlugin: CAPPlugin, CAPBridgedPlugin {
+    public let identifier = "NodoWidgetPlugin"
+    public let jsName = "NodoWidget"
+    public let pluginMethods: [CAPPluginMethod] = [
+        CAPPluginMethod(name: "setFollow", returnType: CAPPluginReturnPromise)
+    ]
+
+    @objc func setFollow(_ call: CAPPluginCall) {
+        let files = (call.getArray("files") ?? []).compactMap { $0 as? String }.sorted()
+        guard let shared = UserDefaults(suiteName: "group.eu.getnodo.app") else {
+            call.reject("The shared group is not available")
+            return
+        }
+        if shared.stringArray(forKey: "nodo.follow") != files {
+            shared.set(files, forKey: "nodo.follow")
+            WidgetCenter.shared.reloadAllTimelines()
+        }
+        call.resolve()
     }
 }
