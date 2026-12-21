@@ -4,7 +4,7 @@ on:
   push:
     branches: [ios-widget]
 permissions:
-  contents: read
+  contents: write   # only for the ios-widget-shots branch
 concurrency:
   group: ios-widget-check
   cancel-in-progress: true
@@ -21,11 +21,12 @@ jobs:
         run: git fetch -q --depth 1 origin main && git checkout -q FETCH_HEAD -- v1
       - name: Widget rules and pictures
         run: app/ios/App/NodoWidget/checks/run.sh "$RUNNER_TEMP/widget"
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: widget
-          path: ${{ runner.temp }}/widget/*.png
+      - name: Put the pictures on the ios-widget-shots branch
+        run: |
+          cd "$RUNNER_TEMP/widget" && rm -f check
+          git init -q -b ios-widget-shots && git add *.png
+          git -c user.name="nodo-data bot" -c user.email="actions@users.noreply.github.com" commit -q -m "Widget pictures from ${GITHUB_SHA}"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" ios-widget-shots
       - name: Build the app and the widget for the simulator
         run: |
           set -o pipefail
