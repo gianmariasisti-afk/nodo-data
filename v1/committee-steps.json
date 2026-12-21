@@ -1,23 +1,39 @@
 {
- "generated": "2026-12-17T06:42:32Z",
+ "generated": "2026-12-21T06:34:40Z",
  "source": "European Parliament committees: draft agendas and draft reports (europarl.europa.eu), read by nodo",
- "fetched": "2026-12-17",
+ "fetched": "2026-12-21",
  "files": {
-  "mff-2028-2034": [
+  "biotech-act": [
    {
-    "date": "2026-12-17",
-    "what": "Performance: BUDG–CONT vote on opening trilogue negotiations",
-    "kind": "mandate-vote",
-    "committee": "BUDG–CONT",
-    "doc": "CJ13-OJ-2026-12-17-1",
-    "url": "https://www.europarl.europa.eu/doceo/document/CJ13-OJ-2026-12-17-1_EN.html",
-    "src": "ep-oj-CJ13-OJ-2026-12-17-1",
-    "item": 4,
-    "agendaItem": "Establishing a budget expenditure tracking and performance framework and other horizontal rules for the Union programmes and activities",
-    "time": "09.15",
-    "rapporteur": "Jean-Marc Germain Niclas Herbst",
-    "procedure": "2025/0545(COD)",
-    "part": "performance"
+    "date": "2027-01-14",
+    "what": "Directive: SANT report back on the trilogue negotiations",
+    "kind": "debate",
+    "committee": "SANT",
+    "doc": "SANT-OJ-2027-01-14-1",
+    "url": "https://www.europarl.europa.eu/doceo/document/SANT-OJ-2027-01-14-1_EN.html",
+    "src": "ep-oj-SANT-OJ-2027-01-14-1",
+    "item": 8,
+    "agendaItem": "Amending Directives 2001/18/EC and 2010/53/EU as regards the placing on the market of genetically modified micro-organisms and the processing of organs",
+    "time": "09.00",
+    "rapporteur": "Marta Temido Adam Jarubas",
+    "procedure": "2025/0405(COD)",
+    "part": "directive"
+   }
+  ],
+  "medical-devices": [
+   {
+    "date": "2027-01-14",
+    "what": "SANT report back on the trilogue negotiations",
+    "kind": "debate",
+    "committee": "SANT",
+    "doc": "SANT-OJ-2027-01-14-1",
+    "url": "https://www.europarl.europa.eu/doceo/document/SANT-OJ-2027-01-14-1_EN.html",
+    "src": "ep-oj-SANT-OJ-2027-01-14-1",
+    "item": 9,
+    "agendaItem": "Amending Regulations (EU) 2017/745 and (EU) 2017/746 as regards simplifying and reducing the burden of the rules on medical devices and in vitro diagnostic medi",
+    "time": "09.00",
+    "rapporteur": "Oliver Schenk",
+    "procedure": "2025/0404(COD)"
    }
   ],
   "public-procurement-act": [
@@ -68,9 +84,9 @@
     "doc": "ECON-OJ-2027-01-14-2",
     "url": "https://www.europarl.europa.eu/doceo/document/ECON-OJ-2027-01-14-2_EN.html",
     "src": "ep-oj-ECON-OJ-2027-01-14-2",
-    "item": 8,
+    "item": 7,
     "agendaItem": "Amending Regulation (EU) 2019/1238 on a pan-European Personal Pension Product (PEPP)",
-    "time": "12.45",
+    "time": "10.15",
     "rapporteur": "Stéphanie Yon-Courtin",
     "procedure": "2025/0363(COD)",
     "part": "pepp"
@@ -83,9 +99,9 @@
     "doc": "ECON-OJ-2027-01-14-2",
     "url": "https://www.europarl.europa.eu/doceo/document/ECON-OJ-2027-01-14-2_EN.html",
     "src": "ep-oj-ECON-OJ-2027-01-14-2",
-    "item": 7,
+    "item": 6,
     "agendaItem": "Amending Regulation (EU) 2019/2088 on sustainability-related disclosures in the financial services sector (SFDR), Regulation (EU) No 1286/2014 on key informatio",
-    "time": "12.45",
+    "time": "10.15",
     "rapporteur": "Gerben-Jan Gerbrandy",
     "procedure": "2025/0361(COD)",
     "part": "sfdr"
