@@ -32,7 +32,11 @@ jobs:
           set -o pipefail
           cd app && npm ci --no-audit --no-fund && node scripts/build-www.mjs && npx cap sync ios
           cd ios/App
-          xcodebuild -project App.xcodeproj -scheme App -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -configuration Release -derivedDataPath "$RUNNER_TEMP/dd" CODE_SIGNING_ALLOWED=NO build | grep -E '(error|warning: .*[Ww]idget|BUILD)' 
+          # The package download sometimes hangs on GitHub's Macs: four minutes a try, three tries.
+          limit() { perl -e 'alarm shift; exec @ARGV' "$@"; }
+          for n in 1 2 3; do limit 240 xcodebuild -resolvePackageDependencies -project App.xcodeproj -scheme App -derivedDataPath "$RUNNER_TEMP/dd" && break; echo "packages: try $n failed"; pkill -f xcodebuild || true; [ $n -lt 3 ]; done
+          limit 600 xcodebuild -project App.xcodeproj -scheme App -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -configuration Release -derivedDataPath "$RUNNER_TEMP/dd" -disableAutomaticPackageResolution CODE_SIGNING_ALLOWED=NO build > "$RUNNER_TEMP/build.log" 2>&1 || { tail -60 "$RUNNER_TEMP/build.log"; exit 1; }
+          grep -E '(error:|warning: .*[Ww]idget|BUILD)' "$RUNNER_TEMP/build.log"
           APP="$RUNNER_TEMP/dd/Build/Products/Release-iphonesimulator/App.app"
           ls "$APP/PlugIns/NodoWidget.appex"
           plutil -p "$APP/PlugIns/NodoWidget.appex/Info.plist" | grep -E 'Version|Identifier'
