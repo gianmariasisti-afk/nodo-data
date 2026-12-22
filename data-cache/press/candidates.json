@@ -1,7 +1,22 @@
 {
- "generated": "2026-12-21T05:23:14.936Z",
+ "generated": "2026-12-22T05:23:24.579Z",
  "windowDays": 30,
  "items": [
+  {
+   "title": "EU freezes talks on ‘Made in Europe’ and auto emission rules",
+   "url": "https://www.rapporteur.com/news/eu-freezes-talks-on-made-in-europe-and-auto-emission-rules/",
+   "date": "2026-12-21",
+   "summary": "Negotiations on two of the EU's key industrial files are paused until next year",
+   "feed": "euractiv",
+   "source": "Euractiv",
+   "inst": "press",
+   "kind": "press",
+   "files": [
+    "industrial-accelerator-act"
+   ],
+   "people": [],
+   "seen": "2026-12-22"
+  },
   {
    "title": "EU regions seek a greater say in Europe’s defence build-up",
    "url": "https://www.rapporteur.com/news/eu-regions-seek-a-greater-say-in-europes-defence-build-up/",
@@ -16,6 +31,21 @@
    ],
    "people": [],
    "seen": "2026-12-21"
+  },
+  {
+   "title": "FIREPOWER: EU to send Kyiv another €8bn in defence aid",
+   "url": "https://www.rapporteur.com/news/firepower-eu-to-send-kyiv-another-e8bn-in-defence-aid/",
+   "date": "2026-12-21",
+   "summary": "In today's edition: cohesion funds, MFF, joint procurement",
+   "feed": "euractiv",
+   "source": "Euractiv",
+   "inst": "press",
+   "kind": "press",
+   "files": [
+    "mff-2028-2034"
+   ],
+   "people": [],
+   "seen": "2026-12-22"
   },
   {
    "title": "Council eyes time-out for online games industry under child safety law",
