@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated": "2026-12-22T05:17:28.395Z",
+ "generated": "2026-12-22T05:27:32.644Z",
  "files": {
   "meps": {
    "path": "meps.json",
    "description": "Members of the European Parliament: name, group, country, committees, contacts",
-   "bytes": 3684178,
-   "sha256": "a4152b5471137cd48163b3e2eaadc5c39ecd4346a1baf8fd20fd44909e23d6eb"
+   "bytes": 3684187,
+   "sha256": "40af6b2121e43459fc8cb4250046f8eeacc228a4b684812a9793af52fb94dba3"
   },
   "commission": {
    "path": "commission.json",

@@ -1,49 +1,26 @@
 {
- "run": "2026-12-21T05:11:14.884Z",
- "checked": "2026-12-21",
+ "run": "2026-12-22T05:11:15.477Z",
+ "checked": "2026-12-22",
  "api": 719,
- "nodo": 718,
+ "nodo": 719,
  "failed": [],
- "auto": [],
- "structural": [],
- "confirmed": [
+ "auto": [
   {
-   "type": "all-committees-gone",
-   "from": [
-    "AGRI",
-    "TRAN"
-   ],
-   "id": "257118",
-   "name": "Luis-Vicențiu LAZARUS",
-   "firstSeen": "2026-12-18"
-  },
-  {
-   "type": "group",
-   "from": "NI",
-   "to": "ESN",
-   "id": "257118",
-   "name": "Luis-Vicențiu LAZARUS",
-   "firstSeen": "2026-12-18"
-  },
-  {
-   "type": "arrived",
-   "id": "283380",
-   "name": "Svante LINUSSON",
-   "country": "SE",
-   "group": "Renew",
-   "party": "",
-   "committees": [
-    "ENVI Member",
-    "AGRI Substitute",
-    "ITRE Substitute"
-   ],
-   "note": "no photo yet",
-   "firstSeen": "2026-12-18"
+   "id": "99878",
+   "name": "Waldemar BUDA",
+   "changes": {
+    "party": {
+     "from": "PiS",
+     "to": "Rozwój Plus"
+    }
+   }
   }
  ],
+ "structural": [],
+ "confirmed": [],
  "summary": {
-  "auto": 0,
-  "confirmed": 3,
+  "auto": 1,
+  "confirmed": 0,
   "structural": 0,
   "failed": 0,
   "notListed": 0,
