@@ -13,7 +13,9 @@
    "people": [],
    "stage": false,
    "paywall": true
-  }
+  },
+  "missed": 1,
+  "lastMissed": "2026-12-22"
  },
  {
   "id": "94bc91c589",
@@ -32,7 +34,9 @@
    ],
    "stage": true,
    "paywall": true
-  }
+  },
+  "missed": 1,
+  "lastMissed": "2026-12-22"
  },
  {
   "id": "d15583c1ed",
@@ -48,7 +52,9 @@
    "people": [],
    "stage": true,
    "paywall": true
-  }
+  },
+  "missed": 1,
+  "lastMissed": "2026-12-22"
  },
  {
   "id": "4523781d7d",
@@ -72,7 +78,9 @@
    ],
    "stage": false,
    "paywall": true
-  }
+  },
+  "missed": 1,
+  "lastMissed": "2026-12-22"
  },
  {
   "id": "0011f08727",
@@ -88,7 +96,9 @@
    "people": [],
    "stage": false,
    "paywall": true
-  }
+  },
+  "missed": 1,
+  "lastMissed": "2026-12-22"
  },
  {
   "id": "717e18fb9a",
@@ -106,6 +116,8 @@
    ],
    "stage": true,
    "paywall": false
-  }
+  },
+  "missed": 1,
+  "lastMissed": "2026-12-22"
  }
 ]
