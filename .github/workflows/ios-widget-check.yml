@@ -41,3 +41,9 @@ jobs:
           APP="$RUNNER_TEMP/dd/Build/Products/Release-iphonesimulator/App.app"
           ls "$APP/PlugIns/NodoWidget.appex"
           plutil -p "$APP/PlugIns/NodoWidget.appex/Info.plist" | grep -E 'Version|Identifier'
+          v() { plutil -extract "$2" raw "$1/Info.plist"; }
+          for k in CFBundleShortVersionString CFBundleVersion; do
+            [ "$(v "$APP" $k)" = "$(v "$APP/PlugIns/NodoWidget.appex" $k)" ] || { echo "App and widget differ on $k"; exit 1; }
+          done
+          echo "Version $(v "$APP" CFBundleShortVersionString) ($(v "$APP" CFBundleVersion)), same in app and widget"
+          for f in "$APP" "$APP/PlugIns/NodoWidget.appex"; do plutil -lint "$f/PrivacyInfo.xcprivacy"; done
