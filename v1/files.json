@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21T09:50:21Z",
- "asOf": "2026-12-21",
+ "generated": "2026-12-22T09:42:16Z",
+ "asOf": "2026-12-22",
  "source": "Parliament Open Data Portal (basis ep-open-data); Parliament Legislative Observatory procedure files (basis ep-procedure-file); press and Council documents (basis press); commission.json for commissioners and cabinets",
  "legend": {
   "roles": [
@@ -1852,12 +1852,12 @@
    "procedure": "2026/0068(COD)",
    "proposal": "COM(2026)100",
    "stage": "positions-in-preparation",
-   "status": "Plenary confirmed Parliament's negotiating mandate on 17 December by 318 votes to 185 with 20 abstentions. Coreper failed to agree the Council's mandate on 17 December, its 18 December meeting was cancelled, and it resumes on 21 December at 10:00; Agence Europe reports that the file otherwise passes to the Lithuanian Presidency. The fight is over the \"Made in Europe\" car rules: according to Agence Europe, a Presidency paper kept Japanese and South Korean components eligible until 2030, and a joint proposal by France, Germany and Italy drops that in exchange for looser car CO2 rules. Parliament's text opens public tenders and support schemes automatically only to EU and EFTA companies, sets a 25% Union-made and low-carbon threshold for steel, cement and aluminium from 2029, and lowers the foreign investment screening threshold from €100m to €70m.",
+   "status": "Plenary confirmed Parliament's negotiating mandate on 17 December by 318 votes to 185 with 20 abstentions. Coreper failed again on 21 December to agree the Council's mandate, and Agence Europe reports that the file passes to the Lithuanian Presidency, which starts on 1 January 2027. The fight is over the \"Made in Europe\" car rules: the Presidency text kept Japanese and South Korean components eligible until 2030, and a joint proposal by France, Germany and Italy drops that in exchange for looser car CO2 rules, according to Agence Europe. Parliament's text opens public tenders and support schemes automatically only to EU and EFTA companies, sets a 25% Union-made and low-carbon threshold for steel, cement and aluminium from 2029, and lowers the foreign investment screening threshold from €100m to €70m.",
    "next": [
     {
-     "date": "2026-12-21",
-     "what": "Coreper I at 10:00: Council negotiating mandate, continued from 17 December (doc 17079/26)",
-     "src": "council-17193-rev4"
+     "date": null,
+     "what": "Council negotiating mandate under the Lithuanian Presidency, from 1 January 2027; no date set",
+     "src": "agenceurope-14008-10-iaa"
     },
     {
      "date": null,
@@ -2255,11 +2255,16 @@
      "id": "agenceurope-14007-6-iaa",
      "title": "Agence Europe: Industrial Accelerator, surprise proposal from Paris, Rome and Berlin (18 December 2026)",
      "url": "https://agenceurope.eu/en/bulletin/article/14007/6/industrial-accelerator-surprise-proposal-from-paris-rome-berlin-postpones-eu-council-discussions-until-21-december"
+    },
+    {
+     "id": "agenceurope-14008-10-iaa",
+     "title": "Agence Europe: Car CO2 emissions, without agreement file passes to incoming Lithuanian Presidency of EU Council, 21 December 2026",
+     "url": "https://agenceurope.eu/en/bulletin/article/14008/10/car-co2-emissions-without-agreement-file-passes-to-incoming-lithuanian-presidency-of-eu-council"
     }
    ],
-   "checked": "2026-12-21",
-   "lede": "Coreper makes a last attempt at a Council mandate on 21 December; without a deal the file goes to Lithuania. Parliament's mandate dates from 17 December.",
-   "ledeChecked": "2026-12-21"
+   "checked": "2026-12-22",
+   "lede": "Coreper failed on 21 December to agree the Council's mandate, so the file passes to Lithuania; Parliament's mandate dates from 17 December.",
+   "ledeChecked": "2026-12-22"
   },
   {
    "id": "digital-networks-act",
@@ -4019,14 +4024,14 @@
    "procedure": "2025/0420(COD)",
    "stage": "positions-in-preparation",
    "sector": "transport",
-   "lede": "Coreper returns to the Council's mandate on 21 December after 24 member states opposed a Franco-German-Italian proposal, Agence Europe reports.",
-   "ledeChecked": "2026-12-21",
-   "status": "Parliament adopted its position on cars and vans on 15 December by 363 votes to 189 with 102 abstentions: the 2035 CO2 cut for cars falls from 100% to 95%, against the Commission's 90%. Coreper did not agree the Council's mandate on 17 December, its 18 December meeting was cancelled, and it resumes on 21 December at 10:00; without a deal this year, Agence Europe reports, the file passes to the Lithuanian Presidency. According to Agence Europe, 24 member states opposed a proposal by France, Germany and Italy to recognise cars running on carbon-neutral fuels from 2030, up to 25% in 2035, and the Presidency offered to raise the cap on low-carbon material credits from 3% to 4%. On corporate vehicles, Parliament voted on 15 December by 420 to 209 with 27 abstentions for indicative national targets instead of binding ones; the Council has no position yet.",
+   "lede": "Coreper failed on 21 December to agree the Council's mandate on cars and vans, so the file passes to Lithuania, Agence Europe reports.",
+   "ledeChecked": "2026-12-22",
+   "status": "Parliament adopted its position on cars and vans on 15 December by 363 votes to 189 with 102 abstentions: the 2035 CO2 cut for cars falls from 100% to 95%, against the Commission's 90%. Coreper failed again on 21 December to agree the Council's mandate, and Agence Europe reports that the file passes to the Lithuanian Presidency, which starts on 1 January 2027. The split is over fuels: according to Agence Europe, 24 member states opposed a proposal by France, Germany and Italy to recognise cars running on carbon-neutral fuels from 2030, up to 25% in 2035, and whether biofuels count as eligible fuels remained open. On corporate vehicles, Parliament voted on 15 December by 420 to 209 with 27 abstentions for indicative national targets instead of binding ones; the Council has no position yet.",
    "next": [
     {
-     "date": "2026-12-21",
-     "what": "Cars and vans: Coreper I at 10:00, Council negotiating mandate, continued from 17 December (doc 17099/26)",
-     "src": "council-17193-rev4",
+     "date": null,
+     "what": "Cars and vans: Council negotiating mandate under the Lithuanian Presidency, from 1 January 2027; no date set",
+     "src": "agenceurope-14008-10-co2",
      "part": "light-duty"
     },
     {
@@ -4402,9 +4407,14 @@
      "id": "agenceurope-14007-7-co2",
      "title": "Agence Europe: Car CO2 emissions, Germany, France and Italy go it alone (18 December 2026)",
      "url": "https://agenceurope.eu/en/bulletin/article/14007/7/car-co2-emissions-germany-france-and-italy-go-it-alone-putting-agreement-in-eu-council-further-out-of-reach"
+    },
+    {
+     "id": "agenceurope-14008-10-co2",
+     "title": "Agence Europe: Car CO2 emissions, without agreement file passes to incoming Lithuanian Presidency of EU Council, 21 December 2026",
+     "url": "https://agenceurope.eu/en/bulletin/article/14008/10/car-co2-emissions-without-agreement-file-passes-to-incoming-lithuanian-presidency-of-eu-council"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "asOf": "2026-10-21",
    "parts": [
     {
@@ -5695,15 +5705,10 @@
    "procedure": "2025/0847(COD)",
    "stage": "trilogue",
    "sector": "defence",
-   "lede": "The 10 December military mobility deal is on Coreper's agenda for confirmation on 21 December; plenary is indicated for 12 April 2027.",
-   "ledeChecked": "2026-12-21",
-   "status": "Council and Parliament reached a provisional agreement on 10 December 2026, within the European Council's end-2026 deadline (co-rapporteurs Michał Szczerba and Roberts Zīle). Certain military transport permissions must be granted within five calendar days; the European Military Mobility Enhanced Response System (EMMERS) gives harmonised procedures, priority access to transport networks and EU-wide derogations for large-scale transport in exceptional circumstances, with member states keeping the final word on operations crossing their territory, and a Solidarity Pool lets them share transport and logistics capabilities. Member states may extend the framework to non-EU NATO allies and, under conditions, to Ukraine and Moldova. Coreper is due to confirm the final compromise text on 21 December; SEDE and TRAN have still to vote, and the Observatory indicates the plenary vote for 12 April 2027, before formal adoption.",
+   "lede": "Coreper endorsed the 10 December military mobility deal on 21 December; SEDE and TRAN vote next, and plenary is indicated for 12 April 2027.",
+   "ledeChecked": "2026-12-22",
+   "status": "Council and Parliament reached a provisional agreement on 10 December 2026, within the European Council's end-2026 deadline (co-rapporteurs Michał Szczerba and Roberts Zīle). Certain military transport permissions must be granted within five calendar days; the European Military Mobility Enhanced Response System (EMMERS) gives harmonised procedures, priority access to transport networks and EU-wide derogations for large-scale transport in exceptional circumstances, with member states keeping the final word on operations crossing their territory, and a Solidarity Pool lets them share transport and logistics capabilities. Member states may extend the framework to non-EU NATO allies and, under conditions, to Ukraine and Moldova. Coreper endorsed the final compromise text on 21 December (Council doc 17261/26); the two committees have still to vote, and the Observatory indicates the plenary vote for 12 April 2027, before formal adoption.",
    "next": [
-    {
-     "date": "2026-12-21",
-     "what": "Coreper I: confirmation of the final compromise text, without discussion (doc 17259/26)",
-     "src": "council-17193-rev4"
-    },
     {
      "date": "2027-04-12",
      "what": "Plenary vote on the provisional agreement (indicative date in the Observatory)",
@@ -5712,7 +5717,7 @@
     {
      "date": null,
      "what": "SEDE and TRAN vote on the provisional agreement before plenary; no date set",
-     "src": "council-milmob-20261210"
+     "src": "council-17261"
     }
    ],
    "ep": {
@@ -5933,9 +5938,14 @@
      "id": "council-17193-rev4",
      "title": "Council: provisional agenda of Coreper I, 16, 17 and 21 December 2026 (doc 17193/4/26 REV 4)",
      "url": "https://data.consilium.europa.eu/doc/document/ST-17193-2026-REV-4/en/pdf"
+    },
+    {
+     "id": "council-17261",
+     "title": "Council: outcome of proceedings 17261/26, letter to the Chairs of SEDE and TRAN, 21 December 2026",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-17261-2026-INIT/en/pdf"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "asOf": "2026-10-21"
   },
   {
