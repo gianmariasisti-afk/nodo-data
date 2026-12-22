@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T00:00:00Z",
+  "generatedAt": "2026-12-22T00:00:00Z",
   "events": [
     {
       "id": "ai-act-implementation:next:2027-12-02:95a2f0",
@@ -10,6 +10,16 @@
       "title": "Annex III high-risk obligations apply",
       "push": true,
       "pushOn": "2027-12-02"
+    },
+    {
+      "id": "military-mobility:next:2027-04-12:108ab5",
+      "fileId": "military-mobility",
+      "date": "2027-04-12",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Plenary vote on the provisional agreement (indicative date in the Observatory)",
+      "push": true,
+      "pushOn": "2027-04-12"
     },
     {
       "id": "ets-review:next:2027-03-12:266173",
@@ -72,14 +82,34 @@
       "pushOn": "2027-03-08"
     },
     {
-      "id": "cap-2028-2034:next:2027-01-27:7e2fa2",
-      "fileId": "cap-2028-2034",
+      "id": "savings-investments-union:next:2027-01-27:7adad8",
+      "fileId": "savings-investments-union",
       "date": "2027-01-27",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "AGRI committee vote on the Lins report (planned 27–28 January, subject to agreement on the partnership plans)",
+      "title": "Market integration and supervision: second trilogue, under the Lithuanian Presidency (reported by Agence Europe)",
       "push": true,
       "pushOn": "2027-01-27"
+    },
+    {
+      "id": "cap-2028-2034:next:2027-01-26:58bf1b",
+      "fileId": "cap-2028-2034",
+      "date": "2027-01-26",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "MEPs' vote on the National and Regional Partnership Plans, on which the CAP vote depends (reported by Agence Europe)",
+      "push": true,
+      "pushOn": "2027-01-26"
+    },
+    {
+      "id": "mff-2028-2034:next:2027-01-26:d81a64",
+      "fileId": "mff-2028-2034",
+      "date": "2027-01-26",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "National and Regional Partnership Plans: MEPs' vote on the regulation (reported by Agence Europe)",
+      "push": true,
+      "pushOn": "2027-01-26"
     },
     {
       "id": "mff-2028-2034:next:2027-01-21:2e3f68",
@@ -112,6 +142,66 @@
       "pushOn": "2027-01-13"
     },
     {
+      "id": "medical-devices:next:2027-01-11:98cd65",
+      "fileId": "medical-devices",
+      "date": "2027-01-11",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Working Party on Pharmaceuticals and Medical Devices: exchange of views on Parliament's negotiating mandate (doc 17250/26)",
+      "push": true,
+      "pushOn": "2027-01-11"
+    },
+    {
+      "id": "public-procurement-act:next:2027-01-11:000a1e",
+      "fileId": "public-procurement-act",
+      "date": "2027-01-11",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Working Party on Competitiveness and Growth (Public Procurement), 11 and 12 January: continued examination of the proposal (doc 12969/26)",
+      "push": true,
+      "pushOn": "2027-01-11"
+    },
+    {
+      "id": "environmental-omnibus:next:2027-01-07:f55513",
+      "fileId": "environmental-omnibus",
+      "date": "2027-01-07",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Batteries: Antici Group (Simplification) examines Parliament's position",
+      "push": true,
+      "pushOn": "2027-01-07"
+    },
+    {
+      "id": "era-act:next:2027-01-07:b3dcbb",
+      "fileId": "era-act",
+      "date": "2027-01-07",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Research Working Party: exchange of views on the impact assessment and examination of the proposal (doc 16804/26)",
+      "push": true,
+      "pushOn": "2027-01-07"
+    },
+    {
+      "id": "co2-cars:next:2026-12-21:98af7e",
+      "fileId": "co2-cars",
+      "date": "2026-12-21",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Cars and vans: Coreper I at 10:00, Council negotiating mandate, continued from 17 December (doc 17099/26)",
+      "push": true,
+      "pushOn": "2026-12-21"
+    },
+    {
+      "id": "industrial-accelerator-act:next:2026-12-21:dfbe2f",
+      "fileId": "industrial-accelerator-act",
+      "date": "2026-12-21",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Coreper I at 10:00: Council negotiating mandate, continued from 17 December (doc 17079/26)",
+      "push": true,
+      "pushOn": "2026-12-21"
+    },
+    {
       "id": "military-mobility:next:2026-12-21:c356fa",
       "fileId": "military-mobility",
       "date": "2026-12-21",
@@ -120,16 +210,6 @@
       "title": "Coreper I: confirmation of the final compromise text, without discussion (doc 17259/26)",
       "push": true,
       "pushOn": "2026-12-21"
-    },
-    {
-      "id": "co2-cars:next:2026-12-18:98af7e",
-      "fileId": "co2-cars",
-      "date": "2026-12-18",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Cars and vans: Coreper I at 10:00, Council negotiating mandate, continued from 17 December (doc 17099/26)",
-      "push": true,
-      "pushOn": "2026-12-18"
     },
     {
       "id": "environmental-omnibus:ep:2025-0395-SIGN-2026-12-18",
@@ -141,16 +221,6 @@
       "kind": "milestone",
       "title": "EPR packaging: act signed",
       "push": true
-    },
-    {
-      "id": "industrial-accelerator-act:next:2026-12-18:dfbe2f",
-      "fileId": "industrial-accelerator-act",
-      "date": "2026-12-18",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Coreper I at 10:00: Council negotiating mandate, continued from 17 December (doc 17079/26)",
-      "push": true,
-      "pushOn": "2026-12-18"
     },
     {
       "id": "medical-devices:stage:trilogue",
@@ -4379,57 +4449,6 @@
       "title": "CADA: shadow rapporteur recorded",
       "personId": "257096",
       "group": "ECR",
-      "push": false
-    },
-    {
-      "id": "cybersecurity-act-2:ep:2026-0011-NMSR-197545-2026-09-22",
-      "fileId": "cybersecurity-act-2",
-      "date": "2026-09-22",
-      "source": "ep",
-      "proc": "2026-0011",
-      "part": "csa2",
-      "kind": "people",
-      "title": "CSA2: opinion shadow rapporteur recorded",
-      "personId": "197545",
-      "group": "ECR",
-      "push": false
-    },
-    {
-      "id": "ets-review:ep:2026-0211:amendments:2026-09-22",
-      "fileId": "ets-review",
-      "date": "2026-09-22",
-      "source": "ep",
-      "proc": "2026-0211",
-      "part": "benchmarks",
-      "kind": "milestone",
-      "title": "Benchmarks: amendments tabled in committee",
-      "count": 1,
-      "push": true
-    },
-    {
-      "id": "tech-sovereignty-package:ep:2026-0138-NMSR-28390-2026-09-22",
-      "fileId": "tech-sovereignty-package",
-      "date": "2026-09-22",
-      "source": "ep",
-      "proc": "2026-0138",
-      "part": "cada",
-      "kind": "people",
-      "title": "CADA: shadow rapporteur recorded",
-      "personId": "28390",
-      "group": "EPP",
-      "push": false
-    },
-    {
-      "id": "tech-sovereignty-package:ep:2026-0139-NMSR-257070-2026-09-22",
-      "fileId": "tech-sovereignty-package",
-      "date": "2026-09-22",
-      "source": "ep",
-      "proc": "2026-0139",
-      "part": "chips-act-2",
-      "kind": "people",
-      "title": "Chips Act 2.0: opinion shadow rapporteur recorded",
-      "personId": "257070",
-      "group": "ESN",
       "push": false
     }
   ]

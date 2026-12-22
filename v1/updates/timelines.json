@@ -1,6 +1,16 @@
 {
   "mff-2028-2034": [
     {
+      "id": "mff-2028-2034:next:2027-01-26:d81a64",
+      "fileId": "mff-2028-2034",
+      "date": "2027-01-26",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "National and Regional Partnership Plans: MEPs' vote on the regulation (reported by Agence Europe)",
+      "push": true,
+      "pushOn": "2027-01-26"
+    },
+    {
       "id": "mff-2028-2034:next:2027-01-21:2e3f68",
       "fileId": "mff-2028-2034",
       "date": "2027-01-21",
@@ -7638,14 +7648,14 @@
   ],
   "industrial-accelerator-act": [
     {
-      "id": "industrial-accelerator-act:next:2026-12-18:dfbe2f",
+      "id": "industrial-accelerator-act:next:2026-12-21:dfbe2f",
       "fileId": "industrial-accelerator-act",
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "source": "nodo",
       "kind": "scheduled",
       "title": "Coreper I at 10:00: Council negotiating mandate, continued from 17 December (doc 17079/26)",
       "push": true,
-      "pushOn": "2026-12-18"
+      "pushOn": "2026-12-21"
     },
     {
       "id": "industrial-accelerator-act:ep:2026-0068-DEC-PLEIN1-2026-12-17",
@@ -11052,14 +11062,14 @@
   ],
   "co2-cars": [
     {
-      "id": "co2-cars:next:2026-12-18:98af7e",
+      "id": "co2-cars:next:2026-12-21:98af7e",
       "fileId": "co2-cars",
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "source": "nodo",
       "kind": "scheduled",
       "title": "Cars and vans: Coreper I at 10:00, Council negotiating mandate, continued from 17 December (doc 17099/26)",
       "push": true,
-      "pushOn": "2026-12-18"
+      "pushOn": "2026-12-21"
     },
     {
       "id": "co2-cars:ep:2025-0420-DEC-DCPL-2026-12-15",
@@ -11819,6 +11829,16 @@
   ],
   "afir-review": [],
   "medical-devices": [
+    {
+      "id": "medical-devices:next:2027-01-11:98cd65",
+      "fileId": "medical-devices",
+      "date": "2027-01-11",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Working Party on Pharmaceuticals and Medical Devices: exchange of views on Parliament's negotiating mandate (doc 17250/26)",
+      "push": true,
+      "pushOn": "2027-01-11"
+    },
     {
       "id": "medical-devices:stage:trilogue",
       "fileId": "medical-devices",
@@ -13574,6 +13594,16 @@
   ],
   "era-act": [
     {
+      "id": "era-act:next:2027-01-07:b3dcbb",
+      "fileId": "era-act",
+      "date": "2027-01-07",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Research Working Party: exchange of views on the impact assessment and examination of the proposal (doc 16804/26)",
+      "push": true,
+      "pushOn": "2027-01-07"
+    },
+    {
       "id": "era-act:stage:positions-in-preparation",
       "fileId": "era-act",
       "date": "2026-12-05",
@@ -13584,6 +13614,16 @@
     }
   ],
   "military-mobility": [
+    {
+      "id": "military-mobility:next:2027-04-12:108ab5",
+      "fileId": "military-mobility",
+      "date": "2027-04-12",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Plenary vote on the provisional agreement (indicative date in the Observatory)",
+      "push": true,
+      "pushOn": "2027-04-12"
+    },
     {
       "id": "military-mobility:next:2026-12-21:c356fa",
       "fileId": "military-mobility",
@@ -14034,14 +14074,14 @@
   ],
   "cap-2028-2034": [
     {
-      "id": "cap-2028-2034:next:2027-01-27:7e2fa2",
+      "id": "cap-2028-2034:next:2027-01-26:58bf1b",
       "fileId": "cap-2028-2034",
-      "date": "2027-01-27",
+      "date": "2027-01-26",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "AGRI committee vote on the Lins report (planned 27–28 January, subject to agreement on the partnership plans)",
+      "title": "MEPs' vote on the National and Regional Partnership Plans, on which the CAP vote depends (reported by Agence Europe)",
       "push": true,
-      "pushOn": "2027-01-27"
+      "pushOn": "2027-01-26"
     },
     {
       "id": "cap-2028-2034:ep:opinions:2026-11-19",
@@ -15999,6 +16039,16 @@
       "pushOn": "2027-03-08"
     },
     {
+      "id": "savings-investments-union:next:2027-01-27:7adad8",
+      "fileId": "savings-investments-union",
+      "date": "2027-01-27",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Market integration and supervision: second trilogue, under the Lithuanian Presidency (reported by Agence Europe)",
+      "push": true,
+      "pushOn": "2027-01-27"
+    },
+    {
       "id": "savings-investments-union:ep:2025-0381-MEET-TRI1-2026-12-17",
       "fileId": "savings-investments-union",
       "date": "2026-12-17",
@@ -17799,6 +17849,16 @@
   ],
   "public-procurement-act": [
     {
+      "id": "public-procurement-act:next:2027-01-11:000a1e",
+      "fileId": "public-procurement-act",
+      "date": "2027-01-11",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Working Party on Competitiveness and Growth (Public Procurement), 11 and 12 January: continued examination of the proposal (doc 12969/26)",
+      "push": true,
+      "pushOn": "2027-01-11"
+    },
+    {
       "id": "public-procurement-act:ep:2026-0265-NMSR-197691-2026-12-11",
       "fileId": "public-procurement-act",
       "date": "2026-12-11",
@@ -19495,6 +19555,16 @@
       "title": "INSPIRE: plenary vote on the provisional agreement (indicative date in the Observatory)",
       "push": true,
       "pushOn": "2027-03-08"
+    },
+    {
+      "id": "environmental-omnibus:next:2027-01-07:f55513",
+      "fileId": "environmental-omnibus",
+      "date": "2027-01-07",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Batteries: Antici Group (Simplification) examines Parliament's position",
+      "push": true,
+      "pushOn": "2027-01-07"
     },
     {
       "id": "environmental-omnibus:ep:2025-0395-SIGN-2026-12-18",

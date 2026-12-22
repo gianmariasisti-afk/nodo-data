@@ -1902,7 +1902,17 @@
     "savings-investments-union:ep:2025-0381-MEET-TRI1-2026-12-17": true,
     "savings-investments-union:ep:2025-0382-MEET-TRI1-2026-12-17": true,
     "savings-investments-union:ep:2025-0383-MEET-TRI1-2026-12-17": true,
-    "environmental-omnibus:ep:2025-0395-SIGN-2026-12-18": true
+    "environmental-omnibus:ep:2025-0395-SIGN-2026-12-18": true,
+    "mff-2028-2034:next:2027-01-26:d81a64": true,
+    "industrial-accelerator-act:next:2026-12-21:dfbe2f": true,
+    "co2-cars:next:2026-12-21:98af7e": true,
+    "medical-devices:next:2027-01-11:98cd65": true,
+    "era-act:next:2027-01-07:b3dcbb": true,
+    "military-mobility:next:2027-04-12:108ab5": true,
+    "cap-2028-2034:next:2027-01-26:58bf1b": true,
+    "savings-investments-union:next:2027-01-27:7adad8": true,
+    "public-procurement-act:next:2027-01-11:000a1e": true,
+    "environmental-omnibus:next:2027-01-07:f55513": true
   },
   "seeded": {
     "mff-2028-2034": true,
