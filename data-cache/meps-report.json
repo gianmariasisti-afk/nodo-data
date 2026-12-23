@@ -1,29 +1,18 @@
 {
- "run": "2026-12-22T05:11:15.477Z",
- "checked": "2026-12-22",
+ "run": "2026-12-23T05:11:15.395Z",
+ "checked": "2026-12-23",
  "api": 719,
  "nodo": 719,
  "failed": [],
- "auto": [
-  {
-   "id": "99878",
-   "name": "Waldemar BUDA",
-   "changes": {
-    "party": {
-     "from": "PiS",
-     "to": "Rozwój Plus"
-    }
-   }
-  }
- ],
+ "auto": [],
  "structural": [],
  "confirmed": [],
  "summary": {
-  "auto": 1,
+  "auto": 0,
   "confirmed": 0,
   "structural": 0,
   "failed": 0,
   "notListed": 0,
-  "changed": true
+  "changed": false
  }
 }
