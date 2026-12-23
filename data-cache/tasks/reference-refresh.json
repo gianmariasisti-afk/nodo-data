@@ -1,6 +1,6 @@
 {
  "task": "reference-refresh",
- "at": "2026-12-22T09:42:35.445Z",
+ "at": "2026-12-23T09:39:33.539Z",
  "result": "ok",
- "note": "catch-up run: 3 files (industrial-accelerator-act, co2-cars, military-mobility); Coreper 21 Dec: no Council mandate on IAA or cars CO2, both pass to Lithuania; military mobility compromise endorsed (17261/26); MEP lists: 5 differences, none applied; freshness clean"
+ "note": "catch-up run, 0 files gone through (no past next items, freshness empty); MEP diff 5 differences, none applied (4 MEPs not in meps.json, 1 ep-open-data removal to check by hand); no data change"
 }
