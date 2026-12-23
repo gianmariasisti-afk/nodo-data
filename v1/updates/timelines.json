@@ -754,7 +754,7 @@
       "part": "ecf",
       "kind": "milestone",
       "title": "ECF: amendments tabled in committee",
-      "count": 7,
+      "count": 5,
       "push": true
     },
     {
@@ -7648,16 +7648,6 @@
   ],
   "industrial-accelerator-act": [
     {
-      "id": "industrial-accelerator-act:next:2026-12-21:dfbe2f",
-      "fileId": "industrial-accelerator-act",
-      "date": "2026-12-21",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Coreper I at 10:00: Council negotiating mandate, continued from 17 December (doc 17079/26)",
-      "push": true,
-      "pushOn": "2026-12-21"
-    },
-    {
       "id": "industrial-accelerator-act:ep:2026-0068-DEC-PLEIN1-2026-12-17",
       "fileId": "industrial-accelerator-act",
       "date": "2026-12-17",
@@ -8406,6 +8396,18 @@
     }
   ],
   "tech-sovereignty-package": [
+    {
+      "id": "tech-sovereignty-package:ep:2026-0138:amendments:2026-12-18",
+      "fileId": "tech-sovereignty-package",
+      "date": "2026-12-18",
+      "source": "ep",
+      "proc": "2026-0138",
+      "part": "cada",
+      "kind": "milestone",
+      "title": "CADA: amendments tabled in committee",
+      "count": 12,
+      "push": true
+    },
     {
       "id": "tech-sovereignty-package:ep:amendments:2026-12-07",
       "fileId": "tech-sovereignty-package",
@@ -11062,16 +11064,6 @@
   ],
   "co2-cars": [
     {
-      "id": "co2-cars:next:2026-12-21:98af7e",
-      "fileId": "co2-cars",
-      "date": "2026-12-21",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Cars and vans: Coreper I at 10:00, Council negotiating mandate, continued from 17 December (doc 17099/26)",
-      "push": true,
-      "pushOn": "2026-12-21"
-    },
-    {
       "id": "co2-cars:ep:2025-0420-DEC-DCPL-2026-12-15",
       "fileId": "co2-cars",
       "date": "2026-12-15",
@@ -13625,16 +13617,6 @@
       "pushOn": "2027-04-12"
     },
     {
-      "id": "military-mobility:next:2026-12-21:c356fa",
-      "fileId": "military-mobility",
-      "date": "2026-12-21",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Coreper I: confirmation of the final compromise text, without discussion (doc 17259/26)",
-      "push": true,
-      "pushOn": "2026-12-21"
-    },
-    {
       "id": "military-mobility:ep:2025-0847-MEET-TRI1-2026-12-09",
       "fileId": "military-mobility",
       "date": "2026-12-09",
@@ -13922,6 +13904,18 @@
       "title": "Opinion shadow rapporteur recorded",
       "personId": "197684",
       "group": "The Left",
+      "push": false
+    },
+    {
+      "id": "kids-act:ep:2026-0286-NMSR-256834-2026-12-04",
+      "fileId": "kids-act",
+      "date": "2026-12-04",
+      "source": "ep",
+      "proc": "2026-0286",
+      "kind": "people",
+      "title": "Shadow rapporteur recorded",
+      "personId": "256834",
+      "group": "PfE",
       "push": false
     },
     {
@@ -18273,6 +18267,18 @@
     }
   ],
   "affordable-housing-act": [
+    {
+      "id": "affordable-housing-act:ep:2026-0268-NMSR-256853-2026-12-01",
+      "fileId": "affordable-housing-act",
+      "date": "2026-12-01",
+      "source": "ep",
+      "proc": "2026-0268",
+      "kind": "people",
+      "title": "Shadow rapporteur recorded",
+      "personId": "256853",
+      "group": "PfE",
+      "push": false
+    },
     {
       "id": "affordable-housing-act:ep:2026-0268-NMCOR-275087-IMCO-2026-11-16",
       "fileId": "affordable-housing-act",

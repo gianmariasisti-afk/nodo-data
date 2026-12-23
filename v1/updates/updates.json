@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:00:00Z",
+  "generatedAt": "2026-12-23T00:00:00Z",
   "events": [
     {
       "id": "ai-act-implementation:next:2027-12-02:95a2f0",
@@ -182,36 +182,6 @@
       "pushOn": "2027-01-07"
     },
     {
-      "id": "co2-cars:next:2026-12-21:98af7e",
-      "fileId": "co2-cars",
-      "date": "2026-12-21",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Cars and vans: Coreper I at 10:00, Council negotiating mandate, continued from 17 December (doc 17099/26)",
-      "push": true,
-      "pushOn": "2026-12-21"
-    },
-    {
-      "id": "industrial-accelerator-act:next:2026-12-21:dfbe2f",
-      "fileId": "industrial-accelerator-act",
-      "date": "2026-12-21",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Coreper I at 10:00: Council negotiating mandate, continued from 17 December (doc 17079/26)",
-      "push": true,
-      "pushOn": "2026-12-21"
-    },
-    {
-      "id": "military-mobility:next:2026-12-21:c356fa",
-      "fileId": "military-mobility",
-      "date": "2026-12-21",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Coreper I: confirmation of the final compromise text, without discussion (doc 17259/26)",
-      "push": true,
-      "pushOn": "2026-12-21"
-    },
-    {
       "id": "environmental-omnibus:ep:2025-0395-SIGN-2026-12-18",
       "fileId": "environmental-omnibus",
       "date": "2026-12-18",
@@ -229,6 +199,18 @@
       "source": "nodo",
       "kind": "milestone",
       "title": "Stage change: positions in preparation to trilogue",
+      "push": true
+    },
+    {
+      "id": "tech-sovereignty-package:ep:2026-0138:amendments:2026-12-18",
+      "fileId": "tech-sovereignty-package",
+      "date": "2026-12-18",
+      "source": "ep",
+      "proc": "2026-0138",
+      "part": "cada",
+      "kind": "milestone",
+      "title": "CADA: amendments tabled in committee",
+      "count": 12,
       "push": true
     },
     {
@@ -1050,6 +1032,18 @@
       "push": false
     },
     {
+      "id": "kids-act:ep:2026-0286-NMSR-256834-2026-12-04",
+      "fileId": "kids-act",
+      "date": "2026-12-04",
+      "source": "ep",
+      "proc": "2026-0286",
+      "kind": "people",
+      "title": "Shadow rapporteur recorded",
+      "personId": "256834",
+      "group": "PfE",
+      "push": false
+    },
+    {
       "id": "kids-act:ep:2026-0286-NMSR-257050-2026-12-04",
       "fileId": "kids-act",
       "date": "2026-12-04",
@@ -1155,6 +1149,18 @@
       "title": "Opinion shadow rapporteur recorded",
       "personId": "257143",
       "group": "ECR",
+      "push": false
+    },
+    {
+      "id": "affordable-housing-act:ep:2026-0268-NMSR-256853-2026-12-01",
+      "fileId": "affordable-housing-act",
+      "date": "2026-12-01",
+      "source": "ep",
+      "proc": "2026-0268",
+      "kind": "people",
+      "title": "Shadow rapporteur recorded",
+      "personId": "256853",
+      "group": "PfE",
       "push": false
     },
     {
@@ -4371,83 +4377,6 @@
       "kind": "people",
       "title": "Chips Act 2.0: opinion shadow rapporteur recorded",
       "personId": "257073",
-      "group": "ECR",
-      "push": false
-    },
-    {
-      "id": "business-wallets:ep:tabled:2026-09-23",
-      "fileId": "business-wallets",
-      "date": "2026-09-23",
-      "source": "ep",
-      "proc": "2025-0358",
-      "kind": "procedural",
-      "title": "Report tabled for plenary",
-      "count": 1,
-      "push": false
-    },
-    {
-      "id": "cybersecurity-act-2:ep:2026-0011-NMSR-58766-2026-09-23",
-      "fileId": "cybersecurity-act-2",
-      "date": "2026-09-23",
-      "source": "ep",
-      "proc": "2026-0011",
-      "part": "csa2",
-      "kind": "people",
-      "title": "CSA2: opinion shadow rapporteur recorded",
-      "personId": "58766",
-      "group": "Greens/EFA",
-      "push": false
-    },
-    {
-      "id": "ets-review:ep:2026-0212-NMCP-257121-TRAN-2026-09-23",
-      "fileId": "ets-review",
-      "date": "2026-09-23",
-      "source": "ep",
-      "proc": "2026-0212",
-      "part": "directive",
-      "kind": "people",
-      "title": "Directive: opinion rapporteur named",
-      "personId": "257121",
-      "group": "S&D",
-      "committee": "TRAN",
-      "push": false
-    },
-    {
-      "id": "tech-sovereignty-package:ep:2026-0138-NMSR-256911-2026-09-23",
-      "fileId": "tech-sovereignty-package",
-      "date": "2026-09-23",
-      "source": "ep",
-      "proc": "2026-0138",
-      "part": "cada",
-      "kind": "people",
-      "title": "CADA: opinion shadow rapporteur recorded",
-      "personId": "256911",
-      "group": "The Left",
-      "push": false
-    },
-    {
-      "id": "tech-sovereignty-package:ep:2026-0138-NMSR-257028-2026-09-23",
-      "fileId": "tech-sovereignty-package",
-      "date": "2026-09-23",
-      "source": "ep",
-      "proc": "2026-0138",
-      "part": "cada",
-      "kind": "people",
-      "title": "CADA: opinion shadow rapporteur recorded",
-      "personId": "257028",
-      "group": "EPP",
-      "push": false
-    },
-    {
-      "id": "tech-sovereignty-package:ep:2026-0138-NMSR-257096-2026-09-23",
-      "fileId": "tech-sovereignty-package",
-      "date": "2026-09-23",
-      "source": "ep",
-      "proc": "2026-0138",
-      "part": "cada",
-      "kind": "people",
-      "title": "CADA: shadow rapporteur recorded",
-      "personId": "257096",
       "group": "ECR",
       "push": false
     }
