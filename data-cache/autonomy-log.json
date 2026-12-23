@@ -786,5 +786,47 @@
     "check": "failed its second look"
    }
   ]
+ },
+ {
+  "at": "2026-12-23T08:57:02.532Z",
+  "source": "press",
+  "changes": [
+   {
+    "type": "dropped",
+    "name": "co2-cars: Agence Europe (3047af95dd)",
+    "url": "https://agenceurope.eu/en/bulletin/article/14007/7/car-co2-emissions-germany-france-and-italy-go-it-alone-putting-agreement-in-eu-council-further-out-of-reach",
+    "check": "not submitted again by 2 later runs"
+   },
+   {
+    "type": "dropped",
+    "name": "mff-2028-2034: Agence Europe (94bc91c589)",
+    "url": "https://agenceurope.eu/en/bulletin/article/14006/29/mff-2028-2034-meps-approve-compromise-resembling-a-christmas-miracle-on-performance-regulation",
+    "check": "not submitted again by 2 later runs"
+   },
+   {
+    "type": "dropped",
+    "name": "savings-investments-union: Agence Europe (d15583c1ed)",
+    "url": "https://agenceurope.eu/en/bulletin/article/14007/29/interinstitutional-negotiations-between-eu-co-legislators-on-misp-legislative-package-begin",
+    "check": "not submitted again by 2 later runs"
+   },
+   {
+    "type": "dropped",
+    "name": "fair-labour-mobility: Agence Europe (4523781d7d)",
+    "url": "https://agenceurope.eu/en/bulletin/article/14006/43/european-parliament-appoints-rapporteurs-on-new-mandate-of-european-labour-authority",
+    "check": "not submitted again by 2 later runs"
+   },
+   {
+    "type": "dropped",
+    "name": "cap-2028-2034: Agence Europe (0011f08727)",
+    "url": "https://agenceurope.eu/en/bulletin/article/14007/15/common-agricultural-policy-and-unfair-practices-top-lithuanias-list-of-priorities",
+    "check": "not submitted again by 2 later runs"
+   },
+   {
+    "type": "dropped",
+    "name": "medical-devices: Legislative Observatory (717e18fb9a)",
+    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file/pdf?reference=2025%2F0404%28COD%29",
+    "check": "not submitted again by 2 later runs"
+   }
+  ]
  }
 ]
