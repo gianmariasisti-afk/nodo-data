@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-24T05:00:06.827Z",
+ "generated": "2026-12-24T05:17:37.880Z",
  "files": {
   "meps": {
    "path": "meps.json",
@@ -30,7 +30,7 @@
    "path": "agenda.json",
    "description": "Plenary agendas by session, keyed by first sitting day",
    "bytes": 80516,
-   "sha256": "0c5a0b4db11b055054c7b39fcdf770b7a09c79b76dfb49a93067dcec78bd9cf5"
+   "sha256": "d443e6bb0a89214b948b68ec05282abd9a88d8d89eb2d8df19b1a23c838bc3f7"
   },
   "activity": {
    "path": "activity/index.json",
