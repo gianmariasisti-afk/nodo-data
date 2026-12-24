@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T09:42:16Z",
- "asOf": "2026-12-22",
+ "generated": "2026-12-24T09:42:15Z",
+ "asOf": "2026-12-24",
  "source": "Parliament Open Data Portal (basis ep-open-data); Parliament Legislative Observatory procedure files (basis ep-procedure-file); press and Council documents (basis press); commission.json for commissioners and cabinets",
  "legend": {
   "roles": [
@@ -1527,7 +1527,7 @@
      "url": "https://agenceurope.eu/en/bulletin/article/14007/15/common-agricultural-policy-and-unfair-practices-top-lithuanias-list-of-priorities"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-24",
    "parts": [
     {
      "id": "ecf",
@@ -1570,7 +1570,7 @@
     }
    ],
    "lede": "Costa convened EU leaders for 21 January 2027 to seek a unanimous MFF deal, Agence Europe reports, with a new negotiating box a few days before.",
-   "ledeChecked": "2026-12-21"
+   "ledeChecked": "2026-12-24"
   },
   {
    "id": "digital-omnibus-data",
@@ -3353,7 +3353,7 @@
    "stage": "trilogue",
    "sector": "energy",
    "lede": "Coreper approved the TEN-E deal on 16 December; plenary votes are indicated for 18 January on permitting and 8 March on TEN-E.",
-   "ledeChecked": "2026-12-21",
+   "ledeChecked": "2026-12-24",
    "status": "Council and Parliament reached provisional agreements on the permitting directive on 18 November and on the TEN-E regulation overnight on 1–2 December. ITRE confirmed the permitting deal on 14 December, by 64 votes to 13 with 8 abstentions according to Agence Europe, and the Observatory indicates the plenary vote for 18 January 2027. Coreper approved the TEN-E deal on 16 December; ITRE still has to vote, and the Observatory indicates plenary for 8 March 2027. Under the TEN-E deal, according to Agence Europe, grid operators put 10% of congestion income into congestion-reducing cross-border projects from 2028, rising to 30% by 2032, against the 25% the Commission proposed. The network charges proposal (COM(2026) 600) of 17 July 2026, with an indicative target of 46% electricity in final energy use by 2040, awaits a decision in ITRE.",
    "next": [
     {
@@ -3741,7 +3741,7 @@
      "url": "https://agenceurope.eu/en/bulletin/article/14005/44/eu-council-confirms-agreement-reached-with-european-parliament-on-ten-e-regulation"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-24",
    "asOf": "2026-10-21"
   },
   {
@@ -4512,7 +4512,7 @@
    "stage": "trilogue",
    "sector": "health",
    "lede": "Parliament adopted its position on 16 December; the Council's working party discusses it on 11 January, before trilogues open.",
-   "ledeChecked": "2026-12-21",
+   "ledeChecked": "2026-12-24",
    "status": "The Commission proposed on 16 December 2025 to simplify the MDR and IVDR, with adapted pathways for breakthrough and orphan devices, more proportionate surveillance and changes to software classification. Agence Europe reports that Parliament adopted its position, on Oliver Schenk's (EPP) report, on 16 December 2026 by 492 votes to 42 with 104 abstentions: it halves conformity assessment fees for micro and small enterprises developing orphan or paediatric devices and widens the clinical data that can be used. The Council's working party discusses Parliament's mandate on 11 January 2027; no trilogue date is set. Under the Council's general approach of 8 December, as reported by Agence Europe, certificates for high-risk devices stay valid for five years, followed by a one-off reassessment of technical documentation, and cyber incidents enter the vigilance system.",
    "next": [
     {
@@ -4703,7 +4703,7 @@
      "url": "https://data.consilium.europa.eu/doc/document/CM-5497-2026-INIT/en/pdf"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-24",
    "asOf": "2026-10-21"
   },
   {
@@ -5123,7 +5123,7 @@
    "stage": "trilogue",
    "sector": "finance",
    "lede": "Council and Parliament agreed the digital euro and cash package on 10 December; formal endorsement is next, and a pilot is expected in 2027.",
-   "ledeChecked": "2026-12-21",
+   "ledeChecked": "2026-12-24",
    "status": "Council and Parliament reached a political agreement on 10 December 2026 on the single currency package: the digital euro regulation, a regulation on its distribution by payment providers outside the euro area and a regulation safeguarding cash, which shops must accept with few exceptions. Businesses must accept the digital euro at physical points of sale 18 months after its first public introduction; basic services are free for consumers, and merchant and interchange fees are capped at a level based on comparable digital payments during a transition and on actual costs after it. The ECB sets holding limits within a ceiling the Council fixes by implementing decision on an ECB recommendation, revisable every two years, and decides the date of first issuance, with a pilot expected in 2027. The texts now need finalising and formal endorsement by the Council and Parliament (rapporteur Fernando Navarrete).",
    "next": [
     {
@@ -5294,7 +5294,7 @@
      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-24",
    "asOf": "2026-10-21"
   },
   {
@@ -5539,7 +5539,7 @@
    "stage": "positions-in-preparation",
    "sector": "research",
    "lede": "The Council's Research Working Party starts examining the ERA Act on 7 January; Parliament has not yet decided which committee leads.",
-   "ledeChecked": "2026-12-21",
+   "ledeChecked": "2026-12-24",
    "status": "Commissioner Ekaterina Zaharieva presented the Commission's proposal for a regulation on the European Research Area on 2 December 2026. It would protect the freedom of scientific research, enforceable before national courts, ease researcher mobility and the recognition of doctorates, create a shared research data space, and require member states to plan research investment and reform, without a binding 3% of GDP spending target. The Commission presented it to the Council's Research Working Party on 10 December, and the examination of the text starts on 7 January 2027; Parliament has not yet decided which committee leads. Parliament set out its expectations in a resolution of 10 March 2026, adopted by 399 votes to 78 with 69 abstentions and tabled for ITRE by Eszter Lakos (EPP), Sofie Eriksson (S&D), Ivars Ijabs (Renew) and Ville Niinistö (Greens/EFA).",
    "next": [
     {
@@ -5678,7 +5678,7 @@
      "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0377(COD)"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-24",
    "asOf": "2026-10-21",
    "related": [
     {
@@ -5706,7 +5706,7 @@
    "stage": "trilogue",
    "sector": "defence",
    "lede": "Coreper endorsed the 10 December military mobility deal on 21 December; SEDE and TRAN vote next, and plenary is indicated for 12 April 2027.",
-   "ledeChecked": "2026-12-22",
+   "ledeChecked": "2026-12-24",
    "status": "Council and Parliament reached a provisional agreement on 10 December 2026, within the European Council's end-2026 deadline (co-rapporteurs Michał Szczerba and Roberts Zīle). Certain military transport permissions must be granted within five calendar days; the European Military Mobility Enhanced Response System (EMMERS) gives harmonised procedures, priority access to transport networks and EU-wide derogations for large-scale transport in exceptional circumstances, with member states keeping the final word on operations crossing their territory, and a Solidarity Pool lets them share transport and logistics capabilities. Member states may extend the framework to non-EU NATO allies and, under conditions, to Ukraine and Moldova. Coreper endorsed the final compromise text on 21 December (Council doc 17261/26); the two committees have still to vote, and the Observatory indicates the plenary vote for 12 April 2027, before formal adoption.",
    "next": [
     {
@@ -5945,7 +5945,7 @@
      "url": "https://data.consilium.europa.eu/doc/document/ST-17261-2026-INIT/en/pdf"
     }
    ],
-   "checked": "2026-12-22",
+   "checked": "2026-12-24",
    "asOf": "2026-10-21"
   },
   {
@@ -6678,9 +6678,9 @@
   },
   {
    "added": "2026-12-05",
-   "checked": "2026-12-21",
+   "checked": "2026-12-24",
    "asOf": "2026-12-05",
-   "ledeChecked": "2026-12-21",
+   "ledeChecked": "2026-12-24",
    "id": "organic-regulation",
    "short": "Organic regulation",
    "title": "Organic production and labelling: targeted revision (imports, EU logo, certification)",
@@ -7344,9 +7344,9 @@
   },
   {
    "added": "2026-11-26",
-   "checked": "2026-12-21",
+   "checked": "2026-12-24",
    "asOf": "2026-11-26",
-   "ledeChecked": "2026-12-21",
+   "ledeChecked": "2026-12-24",
    "caveats": [
     "Rapporteurs, shadows and opinion rapporteurs come from the Parliament's open data and procedure files (rechecked each week)."
    ],
@@ -8657,9 +8657,9 @@
   },
   {
    "added": "2026-11-26",
-   "checked": "2026-12-21",
+   "checked": "2026-12-24",
    "asOf": "2026-11-26",
-   "ledeChecked": "2026-12-21",
+   "ledeChecked": "2026-12-24",
    "caveats": [
     "Rapporteurs, shadows and opinion rapporteurs come from the Parliament's open data (checked 26 November 2026)."
    ],
@@ -8671,8 +8671,13 @@
    "procedure": "2025/0358(COD)",
    "stage": "trilogue",
    "lede": "Negotiators reached a provisional deal on the Business Wallets regulation overnight on 10–11 December; Coreper, ITRE and plenary must now endorse it.",
-   "status": "The Commission proposed the European Business Wallets regulation on 19 November 2025 (COM(2025)838): digital wallets for companies and the self-employed to prove their identity, share certified information, sign and seal documents and delegate powers to staff. ITRE adopted Eero Heinäluoma's (S&D) report on 10 September and plenary confirmed the mandate on 7 October; trilogues opened on 14 October. Council and Parliament negotiators reached a provisional agreement, announced by the Council on 11 December 2026, which sets common EU security and reliability requirements for wallet providers and lets users export their data to switch provider. The Presidency's debriefing on the outcome was on Coreper's agenda on 16 December; the deal now needs endorsement by Coreper and by ITRE and plenary, then formal adoption after legal-linguistic revision; no dates are set.",
+   "status": "The Commission proposed the European Business Wallets regulation on 19 November 2025 (COM(2025)838): digital wallets for companies and the self-employed to prove their identity, share certified information, sign and seal documents and delegate powers to staff. ITRE adopted Eero Heinäluoma's (S&D) report on 10 September and plenary confirmed the mandate on 7 October; trilogues opened on 14 October. Council and Parliament negotiators reached a provisional agreement, announced by the Council on 11 December 2026, which sets common EU security and reliability requirements for wallet providers and lets users export their data to switch provider. The deal now needs endorsement by Coreper and by ITRE and plenary, then formal adoption after legal-linguistic revision; the Presidency informs the Council's telecommunications working party about the file on 12 January 2027; no endorsement dates are set.",
    "next": [
+    {
+     "date": "2027-01-12",
+     "what": "Working Party on Telecommunications and Information Society: information from the Presidency on the Business Wallets regulation",
+     "src": "council-cm-5521"
+    },
     {
      "date": null,
      "what": "Endorsement of the provisional agreement by Coreper, ITRE and plenary; no dates set",
@@ -8800,6 +8805,11 @@
      "id": "council-17193-rev2",
      "title": "Council: provisional agenda of Coreper I, 16, 17 and 21 December 2026 (17193/2/26 REV 2)",
      "url": "https://data.consilium.europa.eu/doc/document/ST-17193-2026-REV-2/en/pdf"
+    },
+    {
+     "id": "council-cm-5521",
+     "title": "Council: notice of meeting CM 5521/26, Working Party on Telecommunications and Information Society, 12 January 2027",
+     "url": "https://data.consilium.europa.eu/doc/document/CM-5521-2026-INIT/en/pdf"
     }
    ]
   },
@@ -9211,9 +9221,9 @@
   },
   {
    "added": "2026-11-26",
-   "checked": "2026-12-21",
+   "checked": "2026-12-24",
    "asOf": "2026-11-26",
-   "ledeChecked": "2026-12-21",
+   "ledeChecked": "2026-12-24",
    "caveats": [
     "Rapporteurs, shadows and opinion rapporteurs come from the Parliament's open data (checked 26 November 2026).",
     "People on the other five procedures are not listed yet."

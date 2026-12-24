@@ -1,6 +1,6 @@
 {
  "task": "reference-refresh",
- "at": "2026-12-23T09:39:33.539Z",
+ "at": "2026-12-24T09:42:29.723Z",
  "result": "ok",
- "note": "catch-up run, 0 files gone through (no past next items, freshness empty); MEP diff 5 differences, none applied (4 MEPs not in meps.json, 1 ep-open-data removal to check by hand); no data change"
+ "note": "short run, 10 files gone through (8 in trilogue or negotiating box, ERA Act and environmental omnibus with steps by 7 Jan); business wallets: Telecom working party 12 Jan added; others confirmed; MEP diff 5 differences all skipped (3 MEPs not in meps.json, 1 ep-open-data removal); freshness none"
 }
