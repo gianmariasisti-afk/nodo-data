@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-21T06:34:40Z",
+ "generated": "2026-12-24T06:35:05Z",
  "source": "European Parliament committees: draft agendas and draft reports (europarl.europa.eu), read by nodo",
- "fetched": "2026-12-21",
+ "fetched": "2026-12-24",
  "files": {
   "biotech-act": [
    {
@@ -105,6 +105,22 @@
     "rapporteur": "Gerben-Jan Gerbrandy",
     "procedure": "2025/0361(COD)",
     "part": "sfdr"
+   }
+  ],
+  "tech-sovereignty-package": [
+   {
+    "date": "2027-01-26",
+    "what": "Chips Act 2.0: IMCO vote on its opinion",
+    "kind": "opinion-vote",
+    "committee": "IMCO",
+    "doc": "IMCO-OJ-2027-01-25-1",
+    "url": "https://www.europarl.europa.eu/doceo/document/IMCO-OJ-2027-01-25-1_EN.html",
+    "src": "ep-oj-IMCO-OJ-2027-01-25-1",
+    "item": 13,
+    "agendaItem": "Chips Act 2.0",
+    "time": "09.45",
+    "procedure": "2026/0139(COD)",
+    "part": "chips-act-2"
    }
   ]
  }
