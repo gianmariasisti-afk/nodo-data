@@ -1,17 +1,4 @@
 {
-  "generatedAt": "2026-12-23T00:00:00Z",
-  "events": [
-    {
-      "id": "tech-sovereignty-package:ep:2026-0138:amendments:2026-12-18",
-      "fileId": "tech-sovereignty-package",
-      "date": "2026-12-18",
-      "source": "ep",
-      "proc": "2026-0138",
-      "part": "cada",
-      "kind": "milestone",
-      "title": "CADA: amendments tabled in committee",
-      "count": 12,
-      "push": true
-    }
-  ]
+  "generatedAt": "2026-12-24T00:00:00Z",
+  "events": []
 }

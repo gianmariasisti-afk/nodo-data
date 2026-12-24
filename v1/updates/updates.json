@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "events": [
     {
       "id": "ai-act-implementation:next:2027-12-02:95a2f0",
@@ -4327,57 +4327,6 @@
       "title": "CADA: opinion shadow rapporteur recorded",
       "personId": "197490",
       "group": "EPP",
-      "push": false
-    },
-    {
-      "id": "cybersecurity-act-2:ep:ITRE-PR-792221-DEPOT-2026-09-24",
-      "fileId": "cybersecurity-act-2",
-      "date": "2026-09-24",
-      "source": "ep",
-      "proc": "2026-0012",
-      "part": "nis2",
-      "kind": "milestone",
-      "title": "NIS2: draft report tabled",
-      "push": true,
-      "ref": "ITRE-PR-792221"
-    },
-    {
-      "id": "ets-review:ep:2026-0210-NMSR-257103-2026-09-24",
-      "fileId": "ets-review",
-      "date": "2026-09-24",
-      "source": "ep",
-      "proc": "2026-0210",
-      "part": "maritime",
-      "kind": "people",
-      "title": "Maritime MRV: opinion shadow rapporteur recorded",
-      "personId": "257103",
-      "group": "S&D",
-      "push": false
-    },
-    {
-      "id": "tech-sovereignty-package:ep:2026-0139-NMSR-127766-2026-09-24",
-      "fileId": "tech-sovereignty-package",
-      "date": "2026-09-24",
-      "source": "ep",
-      "proc": "2026-0139",
-      "part": "chips-act-2",
-      "kind": "people",
-      "title": "Chips Act 2.0: shadow rapporteur recorded",
-      "personId": "127766",
-      "group": "The Left",
-      "push": false
-    },
-    {
-      "id": "tech-sovereignty-package:ep:2026-0139-NMSR-257073-2026-09-24",
-      "fileId": "tech-sovereignty-package",
-      "date": "2026-09-24",
-      "source": "ep",
-      "proc": "2026-0139",
-      "part": "chips-act-2",
-      "kind": "people",
-      "title": "Chips Act 2.0: opinion shadow rapporteur recorded",
-      "personId": "257073",
-      "group": "ECR",
       "push": false
     }
   ]
