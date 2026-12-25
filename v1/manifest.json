@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-25T13:17:28.457Z",
+ "generated": "2026-12-25T16:00:46.765Z",
  "files": {
   "meps": {
    "path": "meps.json",
@@ -36,7 +36,7 @@
    "path": "activity/index.json",
    "description": "MEP activity: speeches, written questions, rapporteur and shadow roles (one file per MEP in activity/)",
    "bytes": 166,
-   "sha256": "97af1e7dc9616fc84c31909686e93a094c0dfb17374842cad04a57cdeb203157"
+   "sha256": "a53babbd2f19cf2f0636b22a8736641196a5703cf8170eea0d820c5f0e2a41ff"
   },
   "files": {
    "path": "files.json",
