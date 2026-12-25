@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated": "2026-12-25T05:17:42.440Z",
+ "generated": "2026-12-25T05:27:39.318Z",
  "files": {
   "meps": {
    "path": "meps.json",
    "description": "Members of the European Parliament: name, group, country, committees, contacts",
-   "bytes": 3684187,
-   "sha256": "40af6b2121e43459fc8cb4250046f8eeacc228a4b684812a9793af52fb94dba3"
+   "bytes": 3672952,
+   "sha256": "dffa4904ba7aa36b9a02fa56bdc5bd529207dedb2180a3bde56f64f5988cabc7"
   },
   "commission": {
    "path": "commission.json",
@@ -95,14 +95,14 @@
   "offices": {
    "path": "offices.json",
    "description": "MEP offices (Brussels, Strasbourg) and accredited assistants, names only, from the MEP pages",
-   "bytes": 243381,
-   "sha256": "fb0680255fa2db8ab0b998060bedbefcc440d16762f6965065a287f53a16e326"
+   "bytes": 241679,
+   "sha256": "e1c2eae76265ab4d2c562dee79dc60c162d44deefdced3d6b153f3e51acbbccc"
   },
   "former-meps": {
    "path": "former-meps.json",
    "description": "MEPs who left Parliament during the term, so past minutes and votes still name them",
-   "bytes": 328,
-   "sha256": "561ae8ec4bbbd0f15c9e9a2d5937c3e4aea2a8e13b1e6c42f4941b7fa1312151"
+   "bytes": 724,
+   "sha256": "c198156772cd4774c0e0255ac116575c973d41d073d5b2bbf502b1e4d573cd15"
   }
  }
 }

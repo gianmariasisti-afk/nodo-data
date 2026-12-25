@@ -10,6 +10,26 @@
    "group": "PfE",
    "party": "Fidesz-KDNP",
    "removed": "2026-12-18"
+  },
+  {
+   "id": "257034",
+   "name": "Carmen CRESPO DÍAZ",
+   "given": "Carmen",
+   "family": "Crespo Díaz",
+   "country": "ES",
+   "group": "EPP",
+   "party": "PP",
+   "removed": "2026-12-25"
+  },
+  {
+   "id": "257035",
+   "name": "Alma EZCURRA ALMANSA",
+   "given": "Alma",
+   "family": "Ezcurra Almansa",
+   "country": "ES",
+   "group": "EPP",
+   "party": "PP",
+   "removed": "2026-12-25"
   }
  ]
 }
