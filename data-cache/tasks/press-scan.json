@@ -1,6 +1,6 @@
 {
  "task": "press-scan",
- "at": "2026-12-24T08:56:36.022Z",
- "result": "failed",
- "note": "0 published, 0 waiting, 0 dropped; page reading was blocked again (fetch permission not answered), so no new item could be verified"
+ "at": "2026-12-25T08:51:43.076Z",
+ "result": "ok",
+ "note": "0 published, 0 waiting for a second look, 0 dropped; holiday window 22-24 Dec had no new items"
 }
