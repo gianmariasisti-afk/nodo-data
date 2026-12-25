@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T00:00:00Z",
+  "generatedAt": "2026-12-25T00:00:00Z",
   "events": [
     {
       "id": "ai-act-implementation:next:2027-12-02:95a2f0",
@@ -140,6 +140,16 @@
       "title": "ETS directive: first Coreper I under the Lithuanian Presidency, which is to draft a fifth compromise (reported by Agence Europe)",
       "push": true,
       "pushOn": "2027-01-13"
+    },
+    {
+      "id": "business-wallets:next:2027-01-12:b9fb1e",
+      "fileId": "business-wallets",
+      "date": "2027-01-12",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Working Party on Telecommunications and Information Society: information from the Presidency on the Business Wallets regulation",
+      "push": true,
+      "pushOn": "2027-01-12"
     },
     {
       "id": "medical-devices:next:2027-01-11:98cd65",
@@ -4276,57 +4286,6 @@
       "title": "Directive: opinion shadow rapporteur recorded",
       "personId": "257147",
       "group": "ECR",
-      "push": false
-    },
-    {
-      "id": "ets-review:ep:2026-0210-NMSR-257003-2026-09-25",
-      "fileId": "ets-review",
-      "date": "2026-09-25",
-      "source": "ep",
-      "proc": "2026-0210",
-      "part": "maritime",
-      "kind": "people",
-      "title": "Maritime MRV: opinion shadow rapporteur recorded",
-      "personId": "257003",
-      "group": "Renew",
-      "push": false
-    },
-    {
-      "id": "ets-review:ep:2026-0212-NMSR-127766-2026-09-25",
-      "fileId": "ets-review",
-      "date": "2026-09-25",
-      "source": "ep",
-      "proc": "2026-0212",
-      "part": "directive",
-      "kind": "people",
-      "title": "Directive: opinion shadow rapporteur recorded",
-      "personId": "127766",
-      "group": "The Left",
-      "push": false
-    },
-    {
-      "id": "public-procurement-act:ep:2026-0265-NMSR-257003-2026-09-25",
-      "fileId": "public-procurement-act",
-      "date": "2026-09-25",
-      "source": "ep",
-      "proc": "2026-0265",
-      "kind": "people",
-      "title": "Shadow rapporteur recorded",
-      "personId": "257003",
-      "group": "Renew",
-      "push": false
-    },
-    {
-      "id": "tech-sovereignty-package:ep:2026-0138-NMSR-197490-2026-09-25",
-      "fileId": "tech-sovereignty-package",
-      "date": "2026-09-25",
-      "source": "ep",
-      "proc": "2026-0138",
-      "part": "cada",
-      "kind": "people",
-      "title": "CADA: opinion shadow rapporteur recorded",
-      "personId": "197490",
-      "group": "EPP",
       "push": false
     }
   ]

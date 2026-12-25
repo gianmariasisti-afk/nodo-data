@@ -18666,6 +18666,16 @@
   ],
   "business-wallets": [
     {
+      "id": "business-wallets:next:2027-01-12:b9fb1e",
+      "fileId": "business-wallets",
+      "date": "2027-01-12",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Working Party on Telecommunications and Information Society: information from the Presidency on the Business Wallets regulation",
+      "push": true,
+      "pushOn": "2027-01-12"
+    },
+    {
       "id": "business-wallets:ep:2025-0358-MEET-TRI1-2026-12-10",
       "fileId": "business-wallets",
       "date": "2026-12-10",
