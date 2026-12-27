@@ -8,7 +8,7 @@ struct NodoPalette {
     static let onLime = Color(red: 17 / 255, green: 19 / 255, blue: 18 / 255)
     static func of(_ s: ColorScheme) -> NodoPalette {
         s == .dark
-            ? NodoPalette(ground: hex(0x111312), ink: hex(0xf4f6f2), muted: hex(0xa3aaa4), tile: hex(0x262c27))
+            ? NodoPalette(ground: hex(0x111312), ink: hex(0xf4f6f2), muted: hex(0xa3aaa4), tile: hex(0x414a43))
             : NodoPalette(ground: hex(0xffffff), ink: hex(0x111312), muted: hex(0x5c635e), tile: hex(0xe3e7e1))
     }
     private static func hex(_ v: UInt32) -> Color {
@@ -43,15 +43,17 @@ struct NodoMediumView: View {
                     .font(NodoFont.display(20)).foregroundColor(p.ink).fixedSize(horizontal: false, vertical: true)
                 Spacer(minLength: 0)
             } else {
+                // One or two rows are drawn larger, so a thin week still fills the widget.
+                let big = content.rows.count < 3
                 Spacer(minLength: 4)
-                VStack(spacing: 2) {
+                VStack(spacing: big ? 6 : 2) {
                     ForEach(Array(content.rows.enumerated()), id: \.offset) { _, r in
                         if links {
-                            Link(destination: NodoLink.url(r.fileId)) { NodoRow(row: r, p: p, flat: flat) }
-                        } else { NodoRow(row: r, p: p, flat: flat) }
+                            Link(destination: NodoLink.url(r.fileId)) { NodoRow(row: r, p: p, flat: flat, big: big) }
+                        } else { NodoRow(row: r, p: p, flat: flat, big: big) }
                     }
                 }
-                if content.rows.count < 3 { Spacer(minLength: 0) }
+                if content.rows.count == 1 { Spacer(minLength: 0) }
             }
         }
         .padding(14)
@@ -71,20 +73,21 @@ private struct NodoRow: View {
     let row: WidgetRow
     let p: NodoPalette
     let flat: Bool
+    let big: Bool
     var body: some View {
-        HStack(spacing: 10) {
-            tile.frame(width: 34, height: 30)
+        HStack(spacing: big ? 12 : 10) {
+            tile.frame(width: big ? 42 : 34, height: big ? 40 : 30)
             VStack(alignment: .leading, spacing: 0) {
-                Text(row.title).font(NodoFont.text(13, "SemiBold")).foregroundColor(p.ink)
-                Text(row.detail).font(NodoFont.text(12)).foregroundColor(p.muted)
+                Text(row.title).font(NodoFont.text(big ? 15 : 13, "SemiBold")).foregroundColor(p.ink)
+                Text(row.detail).font(NodoFont.text(big ? 13 : 12)).foregroundColor(p.muted)
             }
             .lineLimit(1)
             Spacer(minLength: 0)
             if !row.time.isEmpty {
-                Text(row.time).font(NodoFont.text(12, "Medium")).monospacedDigit().foregroundColor(p.ink).fixedSize()
+                Text(row.time).font(NodoFont.text(big ? 13 : 12, "Medium")).monospacedDigit().foregroundColor(p.ink).fixedSize()
             }
         }
-        .frame(height: 34)
+        .frame(height: big ? 46 : 34)
         .contentShape(Rectangle())
         .accessibilityElement(children: .ignore)
         .accessibilityLabel([row.isToday ? "Today" : row.tileTop + " " + row.tileNumber, row.time, row.title, row.detail]
@@ -94,12 +97,12 @@ private struct NodoRow: View {
         if row.showsTile {
             let on = row.isToday && !flat
             VStack(spacing: -3) {
-                Text(row.tileTop).font(NodoFont.text(10, "SemiBold"))
-                Text(row.tileNumber).font(NodoFont.display(14))
+                Text(row.tileTop).font(NodoFont.text(big ? 11 : 10, "SemiBold"))
+                Text(row.tileNumber).font(NodoFont.display(big ? 18 : 14))
             }
             .foregroundColor(on ? NodoPalette.onLime : p.ink)
             .frame(maxWidth: .infinity, maxHeight: .infinity)
-            .background(RoundedRectangle(cornerRadius: 9, style: .continuous)
+            .background(RoundedRectangle(cornerRadius: big ? 11 : 9, style: .continuous)
                 .fill(flat ? p.ink.opacity(row.isToday ? 0.3 : 0.12) : on ? NodoPalette.lime : p.tile))
         } else { Color.clear }
     }

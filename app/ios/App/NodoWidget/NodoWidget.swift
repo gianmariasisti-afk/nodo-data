@@ -5,6 +5,13 @@ import WidgetKit
 enum NodoShared {
     static let group = "group.eu.getnodo.app"
     static let followKey = "nodo.follow"
+    /// Debug builds only: a chosen day for store pictures taken in the simulator. Release builds always use the real one.
+    static var now: Date {
+        #if DEBUG
+        if let s = UserDefaults(suiteName: group)?.string(forKey: "nodo.pictureDay"), let d = NodoCalendar.date(s) { return d.addingTimeInterval(9 * 3600) }
+        #endif
+        return Date()
+    }
     static var follow: Set<String>? {
         UserDefaults(suiteName: group)?.stringArray(forKey: followKey).map(Set.init)
     }
@@ -43,7 +50,7 @@ struct NodoProvider: TimelineProvider {
     }
     func getSnapshot(in context: Context, completion: @escaping (NodoEntry) -> Void) {
         Task {
-            let data = await NodoLoader.load(), now = Date()
+            let data = await NodoLoader.load(), now = NodoShared.now
             var follow = NodoShared.follow
             // In the widget gallery, someone who follows nothing yet sees nodo's own files.
             if context.isPreview, follow?.isEmpty ?? true, let all = data?.files.files.items { follow = Set(all.map { $0.id }) }
@@ -53,12 +60,12 @@ struct NodoProvider: TimelineProvider {
     }
     func getTimeline(in context: Context, completion: @escaping (Timeline<NodoEntry>) -> Void) {
         Task {
-            let data = await NodoLoader.load(), follow = NodoShared.follow, now = Date()
+            let data = await NodoLoader.load(), follow = NodoShared.follow, now = NodoShared.now
             // One entry now and one at each of the next two midnights in Brussels, so "today" is right even offline.
             let midnight = NodoCalendar.cal.startOfDay(for: now)
             let dates = [now] + (1...2).map { NodoCalendar.add($0, to: midnight) }
-            let entries = dates.map { NodoEntry(date: $0, content: WidgetBuilder.content(data, follow: follow, now: $0)) }
-            completion(Timeline(entries: entries, policy: .after(now.addingTimeInterval(data == nil ? 30 * 60 : 6 * 3600))))
+            let entries = dates.map { NodoEntry(date: $0 == now ? Date() : $0, content: WidgetBuilder.content(data, follow: follow, now: $0)) }
+            completion(Timeline(entries: entries, policy: .after(Date().addingTimeInterval(data == nil ? 30 * 60 : 6 * 3600))))
         }
     }
 }

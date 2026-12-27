@@ -63,6 +63,9 @@ let shots: [(String, WidgetContent, ColorScheme, Bool, CGFloat)] = [
     ("3-quiet", WidgetBuilder.content(live, follow: sample, now: at("2026-12-22")), .light, false, 338),
     ("4-small-phone", WidgetBuilder.content(live, follow: every, now: at("2027-01-11")), .light, false, 321),
     ("5-tinted", WidgetBuilder.content(live, follow: sample, now: at("2027-01-11")), .dark, true, 338),
+    ("7-two-rows", WidgetBuilder.content(live, follow: ["military-mobility"], now: at("2026-12-27")), .dark, false, 338),
+    ("8-two-rows-small", WidgetBuilder.content(live, follow: ["military-mobility"], now: at("2026-12-27")), .light, false, 321),
+    ("9-store", WidgetBuilder.content(live, follow: ["medical-devices", "public-procurement-act", "ets-review", "savings-investments-union", "business-wallets"], now: at("2027-01-11")), .light, false, 338),
     ("6-no-file", WidgetBuilder.content(live, follow: [], now: at("2027-01-11")), .light, false, 338),
 ]
 MainActor.assumeIsolated {
