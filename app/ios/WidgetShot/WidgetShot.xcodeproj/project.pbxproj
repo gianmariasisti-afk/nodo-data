@@ -1,0 +1,18 @@
+// !$*UTF8*$!
+{
+archiveVersion = 1; classes = {}; objectVersion = 56;
+objects = {
+B2E0F0000000000000000001 = {isa = PBXBuildFile; fileRef = B2E0F0000000000000000002; };
+B2E0F0000000000000000002 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetShot.swift; sourceTree = "<group>"; };
+B2E0F0000000000000000003 = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WidgetShot.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+B2E0F0000000000000000004 = {isa = PBXGroup; children = (B2E0F0000000000000000002, B2E0F0000000000000000003); sourceTree = "<group>"; };
+B2E0F0000000000000000005 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (B2E0F0000000000000000001); runOnlyForDeploymentPostprocessing = 0; };
+B2E0F0000000000000000006 = {isa = PBXNativeTarget; name = WidgetShot; productName = WidgetShot; productReference = B2E0F0000000000000000003; productType = "com.apple.product-type.bundle.ui-testing"; buildPhases = (B2E0F0000000000000000005); buildRules = (); dependencies = (); buildConfigurationList = B2E0F0000000000000000007; };
+B2E0F0000000000000000007 = {isa = XCConfigurationList; buildConfigurations = (B2E0F0000000000000000008); defaultConfigurationName = Debug; };
+B2E0F0000000000000000008 = {isa = XCBuildConfiguration; name = Debug; buildSettings = {PRODUCT_NAME = WidgetShot; PRODUCT_BUNDLE_IDENTIFIER = eu.getnodo.widgetshot; GENERATE_INFOPLIST_FILE = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = 1; CODE_SIGN_STYLE = Manual; CODE_SIGN_IDENTITY = "-"; }; };
+B2E0F0000000000000000009 = {isa = XCConfigurationList; buildConfigurations = (B2E0F000000000000000000A); defaultConfigurationName = Debug; };
+B2E0F000000000000000000A = {isa = XCBuildConfiguration; name = Debug; buildSettings = {SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 17.0; ONLY_ACTIVE_ARCH = YES; }; };
+B2E0F000000000000000000B = {isa = PBXProject; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en); mainGroup = B2E0F0000000000000000004; buildConfigurationList = B2E0F0000000000000000009; projectDirPath = ""; projectRoot = ""; targets = (B2E0F0000000000000000006); };
+};
+rootObject = B2E0F000000000000000000B;
+}
