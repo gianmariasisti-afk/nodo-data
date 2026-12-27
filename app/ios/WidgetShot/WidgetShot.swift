@@ -28,8 +28,11 @@ final class WidgetShot: XCTestCase {
         guard tap([sb.buttons.matching(add).firstMatch], "6-added", wait: 10) else { return XCTFail("no Add button") }
         // Other calendars show the Mac's date, so they go; so does the map.
         let away = NSPredicate(format: "(identifier == 'Maps' AND value BEGINSWITH 'Widget') OR identifier == 'Calendar'")
-        for n in 0..<4 {
-            let icon = sb.icons.matching(away).firstMatch
+        let nodo = NSPredicate(format: "(identifier ==[c] 'nodo' OR label ==[c] 'nodo') AND value BEGINSWITH 'Widget'")
+        for n in 0..<6 {
+            // An earlier run leaves its widget behind: keep one.
+            let mine = sb.icons.matching(nodo)
+            let icon = mine.count > 1 ? mine.element(boundBy: 1) : sb.icons.matching(away).firstMatch
             guard icon.exists, icon.isHittable else { break }
             icon.buttons["DeleteButton"].firstMatch.tap(); sleep(1)
             let yes = NSPredicate(format: "label BEGINSWITH 'Remove'")
