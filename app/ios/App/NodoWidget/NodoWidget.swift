@@ -20,19 +20,19 @@ enum NodoShared {
 enum NodoLoader {
     static let base = URL(string: "https://gianmariasisti-afk.github.io/nodo-data/v1/")!
 
-    static func load() async -> NodoData? {
-        async let f = get("files.json", FilesDoc.self)
-        async let c = get("committee-steps.json", CommitteeDoc.self)
-        async let k = get("calendar.json", CalendarDoc.self)
+    static func load(keptOnly: Bool = false) async -> NodoData? {
+        async let f = get("files.json", FilesDoc.self, keptOnly)
+        async let c = get("committee-steps.json", CommitteeDoc.self, keptOnly)
+        async let k = get("calendar.json", CalendarDoc.self, keptOnly)
         let (files, committees, calendar) = await (f, c, k)
         return files.map { NodoData(files: $0, committees: committees, calendar: calendar) }
     }
     /// The network first, then the last copy that could be read.
-    private static func get<T: Decodable>(_ name: String, _ type: T.Type) async -> T? {
+    private static func get<T: Decodable>(_ name: String, _ type: T.Type, _ keptOnly: Bool) async -> T? {
         let kept = FileManager.default.containerURL(forSecurityApplicationGroupIdentifier: NodoShared.group)?.appendingPathComponent("widget-" + name)
         var req = URLRequest(url: base.appendingPathComponent(name), cachePolicy: .reloadRevalidatingCacheData, timeoutInterval: 12)
         req.setValue("nodo-widget", forHTTPHeaderField: "X-Requested-With")
-        if let (data, res) = try? await URLSession.shared.data(for: req), (res as? HTTPURLResponse)?.statusCode == 200,
+        if !keptOnly, let (data, res) = try? await URLSession.shared.data(for: req), (res as? HTTPURLResponse)?.statusCode == 200,
            let doc = try? JSONDecoder().decode(type, from: data) {
             if let kept = kept { try? data.write(to: kept, options: .atomic) }
             return doc
@@ -45,16 +45,19 @@ struct NodoEntry: TimelineEntry { let date: Date; let content: WidgetContent }
 
 struct NodoProvider: TimelineProvider {
     func placeholder(in context: Context) -> NodoEntry {
-        let r = WidgetRow(date: "", tileTop: "Mon", tileNumber: "11", showsTile: true, isToday: false, title: "File name", detail: "Committee or Council step", time: "", fileId: nil)
-        return NodoEntry(date: Date(), content: WidgetContent(title: "This week", note: "", rows: [r, r, r]))
+        // An example, also shown in the widget gallery to someone who has no dates on the phone yet.
+        func r(_ d: String, _ n: String, _ on: Bool, _ t: String, _ w: String, _ h: String) -> WidgetRow {
+            WidgetRow(date: "", tileTop: d, tileNumber: n, showsTile: true, isToday: on, title: t, detail: w, time: h, fileId: nil)
+        }
+        return NodoEntry(date: Date(), content: WidgetContent(title: "This week", note: "", rows: [
+            r("Mon", "11", true, "Grids Package", "Plenary vote", ""), r("Wed", "13", false, "ETS review and ETS2", "Coreper I", ""),
+            r("Thu", "14", false, "Savings and Investments Union", "ECON vote", "10:15")]))
     }
     func getSnapshot(in context: Context, completion: @escaping (NodoEntry) -> Void) {
         Task {
-            let data = await NodoLoader.load(), now = NodoShared.now
-            var follow = NodoShared.follow
-            // In the widget gallery, someone who follows nothing yet sees nodo's own files.
-            if context.isPreview, follow?.isEmpty ?? true, let all = data?.files.files.items { follow = Set(all.map { $0.id }) }
-            if context.isPreview, data == nil { return completion(placeholder(in: context)) }
+            // The widget gallery does not wait for the network: the dates already on the phone, else the example.
+            let data = await NodoLoader.load(keptOnly: context.isPreview), now = NodoShared.now, follow = NodoShared.follow
+            if context.isPreview, data == nil || follow?.isEmpty ?? true { return completion(placeholder(in: context)) }
             completion(NodoEntry(date: now, content: WidgetBuilder.content(data, follow: follow, now: now)))
         }
     }

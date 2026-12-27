@@ -26,6 +26,16 @@ final class WidgetShot: XCTestCase {
         sleep(3)
         let add = NSPredicate(format: "label CONTAINS[c] 'Add Widget'")
         guard tap([sb.buttons.matching(add).firstMatch], "6-added", wait: 10) else { return XCTFail("no Add button") }
+        // Other calendars show the Mac's date, so they go; so does the map.
+        let away = NSPredicate(format: "(identifier == 'Maps' AND value BEGINSWITH 'Widget') OR identifier == 'Calendar'")
+        for n in 0..<4 {
+            let icon = sb.icons.matching(away).firstMatch
+            guard icon.exists, icon.isHittable else { break }
+            icon.buttons["DeleteButton"].firstMatch.tap(); sleep(1)
+            let yes = NSPredicate(format: "label BEGINSWITH 'Remove'")
+            for _ in 0..<2 { let b = sb.buttons.matching(yes).firstMatch; if b.waitForExistence(timeout: 2) { b.tap(); sleep(1) } }
+            snap("6-removed-\(n)")
+        }
         _ = tap([sb.buttons["Done"]], "7-done"); XCUIDevice.shared.press(.home); sleep(8); snap("8-final")
     }
 }
