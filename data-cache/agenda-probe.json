@@ -1,27 +1,27 @@
 {
- "run": "2026-12-28T13:17:29.493Z",
+ "run": "2026-12-28T17:17:30.337Z",
  "sessions": {
   "2027-01-18": {
    "days": {
     "2027-01-18": {
-     "status": 204,
+     "status": 0,
      "activities": 0
     },
     "2027-01-19": {
-     "status": 204,
+     "status": 0,
      "activities": 0
     },
     "2027-01-20": {
-     "status": 204,
+     "status": 0,
      "activities": 0
     },
     "2027-01-21": {
-     "status": 204,
+     "status": 0,
      "activities": 0
     }
    },
    "types": {},
-   "items": 0
+   "kept": "a sitting day failed to load; the published entry stays"
   }
  }
 }
