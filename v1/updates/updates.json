@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T00:00:00Z",
+  "generatedAt": "2026-12-28T00:00:00Z",
   "events": [
     {
       "id": "ai-act-implementation:next:2027-12-02:95a2f0",
@@ -4260,33 +4260,6 @@
       "kind": "milestone",
       "title": "Erasmus+: report adopted in committee",
       "push": true
-    },
-    {
-      "id": "ets-review:ep:2026-0210-NMCP-256920-TRAN-2026-09-28",
-      "fileId": "ets-review",
-      "date": "2026-09-28",
-      "source": "ep",
-      "proc": "2026-0210",
-      "part": "maritime",
-      "kind": "people",
-      "title": "Maritime MRV: opinion rapporteur named",
-      "personId": "256920",
-      "group": "EPP",
-      "committee": "TRAN",
-      "push": false
-    },
-    {
-      "id": "ets-review:ep:2026-0212-NMSR-257147-2026-09-28",
-      "fileId": "ets-review",
-      "date": "2026-09-28",
-      "source": "ep",
-      "proc": "2026-0212",
-      "part": "directive",
-      "kind": "people",
-      "title": "Directive: opinion shadow rapporteur recorded",
-      "personId": "257147",
-      "group": "ECR",
-      "push": false
     }
   ]
 }
