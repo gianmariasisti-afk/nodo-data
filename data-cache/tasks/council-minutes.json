@@ -1,6 +1,6 @@
 {
  "task": "council-minutes",
- "at": "2026-12-24T06:35:23.300Z",
+ "at": "2026-12-28T06:46:12.322Z",
  "result": "failed",
- "note": "council: failed (consilium.europa.eu browser check did not clear, HTTP 403); minutes: pushed 1 new; committee steps: pushed 8 steps"
+ "note": "council: FAILED (HTTP 403 bot check on consilium calendar); minutes unchanged; committee steps unchanged; offices pushed c957c350"
 }
