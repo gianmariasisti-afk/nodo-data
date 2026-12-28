@@ -171,8 +171,8 @@ grant execute on function public.admin_overview() to authenticated;
 
 -- Data health for the maintenance dashboard (applied as migration data_status_from_github, 15 Nov 2026).
 -- public.data_status holds one row: the latest status.json from the status branch. It has row-level security and no
--- grants, so only the dashboard's own SQL connection reads it. The "Publish health status" workflow calls
--- refresh_data_status() with the publishable key after each publish. The function takes no input and fetches the file
+-- grants, so only the dashboard's own SQL connection reads it. The pg_cron job
+-- data-status calls refresh_data_status() four times an hour. The function takes no input and fetches the file
 -- from this repo itself (GitHub API first, raw.githubusercontent.com as a fallback), at most once every 30 seconds,
 -- and never replaces a newer file with an older one. Needs the `http` extension.
 create extension if not exists http with schema extensions;
@@ -245,8 +245,9 @@ begin
   return jsonb_build_object('status', 'ok', 'source', src, 'generated', doc ->> 'generated', 'fetched_at', now());
 end;
 $$;
-revoke execute on function public.refresh_data_status() from public, authenticated;
-grant execute on function public.refresh_data_status() to anon, service_role;
+revoke execute on function public.refresh_data_status() from public, anon, authenticated;
+grant execute on function public.refresh_data_status() to service_role;
+select cron.schedule('data-status', '7,22,37,52 * * * *', $j$ select public.refresh_data_status() $j$); -- needs pg_cron (dispatch.sql)
 
 -- nodo push notifications (16 Nov 2026). Applied as migration push_notifications; also appended to schema.sql.
 -- Tiers: file moves (instant), weekday roundup (08:30 Brussels), Monday week ahead (08:30). One per person per day.

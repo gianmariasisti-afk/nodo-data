@@ -81,6 +81,7 @@ end;
 $$;
 drop trigger if exists events_to_requests on public.events;
 create trigger events_to_requests after insert on public.events for each row execute function public.events_to_requests();
+revoke execute on function public.events_to_requests() from public, anon, authenticated; -- the trigger still fires
 
 -- Lower-case, curly quotes and dashes made plain, spaces squeezed.
 create or replace function public.req_fold(s text)
