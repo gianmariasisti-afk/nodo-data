@@ -828,5 +828,17 @@
     "check": "not submitted again by 2 later runs"
    }
   ]
+ },
+ {
+  "at": "2026-12-28T08:57:49.219Z",
+  "source": "press",
+  "changes": [
+   {
+    "type": "published",
+    "name": "affordable-housing-act: European Economic and Social Committee 2026-12-18",
+    "url": "https://www.eesc.europa.eu/en/news-media/news/housing-crisis-eesc-asks-commission-withdraw-current-housing-proposal-and-put-forward-more-nuanced-european-framework",
+    "check": "institution's own page"
+   }
+  ]
  }
 ]

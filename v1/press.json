@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-21T09:03:40.159Z",
+ "generated": "2026-12-28T08:57:57.629Z",
  "windowDays": 30,
  "maxPerFile": 3,
  "files": {
   "affordable-housing-act": [
+   {
+    "id": "57240ab627",
+    "date": "2026-12-18",
+    "source": "European Economic and Social Committee",
+    "inst": "advisory",
+    "kind": "institutional",
+    "text": "The EESC adopted its opinion on the EU Affordable Housing Act at its 16-17 December plenary. It asks the Commission to withdraw the proposal and replace it with a more nuanced European framework.",
+    "url": "https://www.eesc.europa.eu/en/news-media/news/housing-crisis-eesc-asks-commission-withdraw-current-housing-proposal-and-put-forward-more-nuanced-european-framework",
+    "people": [],
+    "stage": false,
+    "paywall": false,
+    "added": "2026-12-28"
+   },
    {
     "id": "2bf540ded0",
     "date": "2026-11-28",
