@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T09:42:15Z",
- "asOf": "2026-12-24",
+ "generated": "2026-12-29T09:53:55Z",
+ "asOf": "2026-12-29",
  "source": "Parliament Open Data Portal (basis ep-open-data); Parliament Legislative Observatory procedure files (basis ep-procedure-file); press and Council documents (basis press); commission.json for commissioners and cabinets",
  "legend": {
   "roles": [
@@ -8184,9 +8184,9 @@
   },
   {
    "added": "2026-11-26",
-   "checked": "2026-12-21",
+   "checked": "2026-12-29",
    "asOf": "2026-11-26",
-   "ledeChecked": "2026-12-21",
+   "ledeChecked": "2026-12-29",
    "caveats": [
     "Rapporteurs, shadows and opinion rapporteurs come from the Parliament's open data (checked 26 November 2026)."
    ],
@@ -8197,13 +8197,18 @@
    "area": "industry",
    "procedure": "2026/0265(COD)",
    "stage": "positions-in-preparation",
-   "lede": "The Council working party resumes its examination on 11 and 12 January; IMCO rapporteur Christian Doleschal (EPP) has no draft report date yet.",
-   "status": "The Commission proposed the Public Procurement Act on 9 September 2026 (COM(2026)590): one regulation replacing the three 2014 directives on concessions, public procurement and utilities. It is on the 2027 priority list. IMCO leads, with Christian Doleschal (EPP) as rapporteur since 16 November; ITRE, INTA, EMPL, ENVI, AGRI and JURI give opinions and have named their rapporteurs, while LIBE decided not to give one. The Council's public procurement working party examined the proposal on 9 and 10 December and continues on 11 and 12 January 2027 under the Lithuanian Presidency.",
+   "lede": "The Council working party resumes talks on 11 and 12 January; IMCO's amendment deadline is forecast for 6 April 2027, with no draft report date yet.",
+   "status": "The Commission proposed the Public Procurement Act on 9 September 2026 (COM(2026)590): one regulation replacing the three 2014 directives on concessions, public procurement and utilities. IMCO leads with Christian Doleschal (EPP) as rapporteur; the Observatory forecasts the committee amendment deadline for 6 April 2027, and no draft report date is set. Ministers held a policy debate at the Competitiveness Council on 3 December, where Agence Europe reports a majority of member states opposed the choice of a regulation; the Italian Chamber of Deputies sent a reasoned opinion on subsidiarity on 18 December. The Council working party resumes its examination on 11 and 12 January 2027 under the Lithuanian Presidency.",
    "next": [
     {
      "date": "2027-01-11",
      "what": "Working Party on Competitiveness and Growth (Public Procurement), 11 and 12 January: continued examination of the proposal (doc 12969/26)",
      "src": "council-cm-5554"
+    },
+    {
+     "date": "2027-04-06",
+     "what": "IMCO: deadline for tabling amendments (Observatory forecast)",
+     "src": "oeil-2026-0265-cod"
     },
     {
      "date": null,
