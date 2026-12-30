@@ -1,1 +1,18 @@
 __pycache__/
+
+# Keys and secrets: never commit these. They live in GitHub Secrets, Supabase Secrets and Supabase Vault.
+.env
+.env.*
+!.env.example
+*.p8
+*.p12
+*.pem
+*.key
+*.jks
+*.keystore
+*.mobileprovision
+google-services.json
+GoogleService-Info.plist
+*firebase-adminsdk*.json
+*service-account*.json
+*service_account*.json
