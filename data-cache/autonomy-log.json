@@ -840,5 +840,29 @@
     "check": "institution's own page"
    }
   ]
+ },
+ {
+  "at": "2026-12-30T08:56:41.161Z",
+  "source": "press",
+  "changes": [
+   {
+    "type": "dropped",
+    "name": "industrial-accelerator-act: Agence Europe (393b835fce)",
+    "url": "https://agenceurope.eu/en/bulletin/article/14008/9/lithuanian-presidency-of-eu-council-tasked-with-finding-miracle-solution-on-draft-industrial-accelerator-act",
+    "check": "not submitted again by 2 later runs"
+   },
+   {
+    "type": "dropped",
+    "name": "co2-cars: Agence Europe (450454dcf4)",
+    "url": "https://agenceurope.eu/en/bulletin/article/14008/10/car-co2-emissions-without-agreement-file-passes-to-incoming-lithuanian-presidency-of-eu-council",
+    "check": "not submitted again by 2 later runs"
+   },
+   {
+    "type": "dropped",
+    "name": "mff-2028-2034: Agence Europe (65b37cd222)",
+    "url": "https://agenceurope.eu/en/bulletin/article/14008/21/mff-2028-2034-meps-could-vote-on-regulation-establishing-nrpp-plans-cornerstone-of-future-budget-as-early-as-12-january",
+    "check": "not submitted again by 2 later runs"
+   }
+  ]
  }
 ]
