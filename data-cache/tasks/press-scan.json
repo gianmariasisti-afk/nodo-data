@@ -1,6 +1,6 @@
 {
  "task": "press-scan",
- "at": "2026-12-29T08:56:54.509Z",
+ "at": "2026-12-30T08:56:58.782Z",
  "result": "ok",
- "note": "0 published, 3 waiting for a second look, 0 dropped; second look not possible (page fetch blocked), holiday week"
+ "note": "0 published, 0 waiting for a second look, 3 dropped (missed looks: Agence Europe pages could not be fetched)"
 }
