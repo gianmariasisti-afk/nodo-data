@@ -1,6 +1,6 @@
 {
  "task": "reference-refresh",
- "at": "2026-12-30T09:41:40.139Z",
+ "at": "2026-12-31T09:48:48.004Z",
  "result": "ok",
- "note": "catch-up run: 1 file (ets-review) gone through, no change, lede confirmed; MEP lists 5 differences, none applied (2 MEPs not in meps.json, 1 ep-open-data removal to check by hand); freshness after run: none"
+ "note": "short run, 12 files gone through; organic-regulation published in OJ 29 Dec (Reg 2026/2818), stage in-force; 11 files no change; MEP diff 5 differences, 0 applied (4 MEPs not in meps.json, 1 ep-open-data name to check by hand); freshness: none"
 }
