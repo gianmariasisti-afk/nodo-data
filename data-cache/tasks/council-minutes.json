@@ -1,6 +1,6 @@
 {
  "task": "council-minutes",
- "at": "2026-12-28T06:46:12.322Z",
+ "at": "2026-12-31T06:35:40.161Z",
  "result": "failed",
- "note": "council: FAILED (HTTP 403 bot check on consilium calendar); minutes unchanged; committee steps unchanged; offices pushed c957c350"
+ "note": "council: FAILED (HTTP 403 bot check on consilium calendar, challenge never cleared); minutes unchanged; committee steps unchanged"
 }
