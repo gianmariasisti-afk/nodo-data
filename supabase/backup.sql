@@ -2,7 +2,7 @@
 -- The free Supabase plan keeps no backups. This copies the user tables every night at 02:17 UTC into the private
 -- schema backup (not reachable from the app or the API) and keeps 14 nights.
 -- It protects against a bad write, a wrong delete or a broken app release. It does not protect against losing the
--- whole project: for that, the Pro plan (daily backups kept 7 days) or an off-site export is needed.
+-- whole project: since 1 Jan 2027 offsite-backup.sql sends each night, encrypted, to Cloudflare for that.
 --
 -- Copied: user_state (follows, lists, notes, profile), user_file_people, user_council_names, file_requests, waitlist,
 -- push_devices, admins, and the auth.users fields needed to match rows to people (id, email, created_at).
@@ -42,7 +42,7 @@ begin
     into cnt, j from auth.users u;
   insert into backup.snapshots (taken_on, tbl, n, rows) values (current_date, 'auth.users', cnt, j)
   on conflict (taken_on, tbl) do update set n = excluded.n, rows = excluded.rows, taken_at = now();
-  delete from backup.snapshots where taken_on < current_date - 14;
+  delete from backup.snapshots where taken_on < current_date - 13;
   return total + cnt;
 end;
 $$;

@@ -320,3 +320,20 @@ Built by the Mon and Thu refresh on the Mac (task "nodo Council refresh (Mon and
 - **Closed source.** `scripts/source-open.mjs` runs before every build that reads Parliament's open data portal. A portal that announces a closure ends the build green without new data and is recorded in `data-cache/source-status.json` (`sources` in `status.json`); a portal that is down with no notice fails the build within a minute and a half.
 - **Latest developments.** An institution's own page publishes at once, also when it changes a stage. A page that could not be opened no longer counts against a waiting item; it waits ten days.
 - **Dates against the Observatory.** `tools/files/oeil_diff.py` also prints `dateIssues`: plenary dates and amendment deadlines that moved, deadlines nodo lacks, recent trilogues the status does not mention. Differences settled by hand are in `tools/files/oeil-known.json`.
+
+## Backup outside Supabase (1 January 2027)
+
+Every night at 02:17 UTC `backup.take()` copies what users made inside the Supabase project (`supabase/backup.sql`). At 02:37, and again at 05:37 if that failed, `backup.offsite()` encrypts the same night with a public key and sends it to the Worker `nodo-backup` on Gianmaria's Cloudflare account, which keeps 14 nights in the D1 database `nodo-backups` (EU jurisdiction) (`supabase/offsite-backup.sql`, `tools/backup/worker.js`). Old copies go only when a new one arrives, so the last ones stay if Supabase is lost. The Worker accepts new copies and nothing else.
+
+Only the private key opens a copy: `~/nodo-keys/nodo-backup-private.asc` on Gianmaria's Mac, with a second copy in his password manager. It is never in this repository.
+
+Open a copy, on the Mac:
+
+    cd ~/Developer/nodo-backup
+    npx wrangler login
+    npx wrangler d1 execute nodo-backups --remote --json --command "select body from copies order by id desc limit 1" > copy.json
+    node -e 'const r=JSON.parse(require("fs").readFileSync("copy.json"));require("fs").writeFileSync("copy.asc",r[0].results[0].body)'
+    node restore.mjs copy.asc                    # counts only
+    node restore.mjs copy.asc --out ~/nodo-restore   # one JSON file per table; delete the folder afterwards
+
+To rebuild the project: new Supabase project, run `migrations.json` in order, recreate the accounts with the same ids and emails from `auth.users.json`, then insert the other tables. People sign in again with the same email, Google or Apple account. Passwords are not in the backup: those accounts use the sign-in link. Vault secrets, Edge Function secrets and sign-in provider settings are entered again by hand. Tested on 1 January 2027: the copy opened and every count matched; a full rebuild has not been rehearsed.

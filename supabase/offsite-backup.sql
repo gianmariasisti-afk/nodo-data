@@ -32,7 +32,7 @@ begin
       'migrations', (select coalesce(jsonb_agg(jsonb_build_object('version', m.version, 'name', m.name, 'statements', m.statements) order by m.version), '[]'::jsonb) from supabase_migrations.schema_migrations m))::text into plain;
     body := extensions.armor(extensions.pgp_pub_encrypt(plain, extensions.dearmor(s.public_key), 'cipher-algo=aes256, compress-algo=2'));
     sum := encode(extensions.digest(body, 'sha256'), 'hex');
-    perform extensions.http_set_curlopt('CURLOPT_TIMEOUT_MSEC', '30000');
+    perform extensions.http_set_curlopt('CURLOPT_TIMEOUT_MS', '30000');
     r := extensions.http(('POST', s.url, array[extensions.http_header('Authorization', 'Bearer ' || tok), extensions.http_header('X-Taken-On', d::text), extensions.http_header('X-Sha256', sum)], 'text/plain', body)::extensions.http_request);
     good := r.status = 200 and (r.content::jsonb ->> 'sha256') = sum;
     msg := 'HTTP ' || r.status || ' ' || left(r.content, 200);

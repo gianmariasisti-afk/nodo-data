@@ -20,7 +20,7 @@ export default {
     if (body.length > 1900000) return json({ error: "too large for one row" }, 413);
     if ((await sha(body)) !== sum) return json({ error: "checksum differs" }, 400);
     await env.DB.prepare("insert into copies (taken_on, sha256, bytes, body) values (?1, ?2, ?3, ?4)").bind(day, sum, body.length, body).run();
-    await env.DB.prepare("delete from copies where taken_on < date('now', '-14 days')").run();
+    await env.DB.prepare("delete from copies where taken_on < date('now', '-13 days')").run();
     const { results } = await env.DB.prepare("select count(*) as copies, min(taken_on) as oldest, max(taken_on) as newest from copies").all();
     return json({ ok: true, sha256: sum, ...results[0] });
   },

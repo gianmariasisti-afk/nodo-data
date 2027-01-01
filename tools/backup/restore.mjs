@@ -1,7 +1,7 @@
 /* Opens one encrypted backup of nodo. Run on the Mac that holds the key.
      node restore.mjs <file.asc>                 counts only: shows that the backup opens and what it holds
      node restore.mjs <file.asc> --out <folder>  also writes one JSON file per table (personal data: delete the folder afterwards)
-   Getting a file: Cloudflare dashboard > Storage & databases > D1 > nodo-backups > table copies, column body (README, "Backup outside Supabase"). */
+   Getting a file: see README, "Backup outside Supabase". */
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
