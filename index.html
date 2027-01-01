@@ -2072,6 +2072,9 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
     return [...m.values()].map((o) => ({ ...o, _hay: words(o.name + " " + countryName(o.cc)) }));
   })();
   const fmtIso = (s, o) => fmtD(fromIso(s), o || { day: "numeric", month: "short" });
+  /* "Lithuanian Presidency", as Brussels says it. */
+  const PRES_ADJ = { IE: "Irish", LT: "Lithuanian", EL: "Greek", GR: "Greek", IT: "Italian", LV: "Latvian", LU: "Luxembourg", NL: "Dutch", SK: "Slovak", MT: "Maltese", EE: "Estonian", CY: "Cypriot", DK: "Danish", PL: "Polish", BE: "Belgian", HU: "Hungarian" };
+  const presName = (c) => (PRES_ADJ[c] || countryName(c)) + " Presidency";
   const presOf = (d) => { const ym = isoD(d).slice(0, 7); return CO.presidency.rotation.find(([, a, b]) => ym >= a && ym <= b); };
   const coResultRow = (r) => {
     if (r.k === "c") return row({ attrs: tap(`data-country="${r.c.cc}"`), lead: codeAva(r.c.cc), name: esc(r.c.name), meta: `${pct(share(r.c.cc))} of EU population · country page`, tail: go });
@@ -2098,7 +2101,7 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
     const now = new Date(), cur = presOf(now);
     const fc = followedConfs();
     const nm = CO.meetings.filter((m) => m.kind === "council" && m.start >= isoD(now) && (!fc.size || (m.conf && fc.has(m.conf))))[0];
-    $("metaCo").innerHTML = `<span>${esc(cur ? countryName(cur[0]) + " Presidency" : "27 delegations")}</span>${nm ? `<span>Next: ${esc(nm.conf ? CONF_BY[nm.conf].short : nm.title)}, ${esc(fmtIso(nm.start))}</span>` : ""}`;
+    $("metaCo").innerHTML = `<span>${esc(cur ? presName(cur[0]) : "27 delegations")}</span>${nm ? `<span>Next: ${esc(nm.conf ? CONF_BY[nm.conf].short : nm.title)}, ${esc(fmtIso(nm.start))}</span>` : ""}`;
   }
   const segs = (n, on) => Array.from({ length: n }, (_, i) => `<span class="eu-meter__seg${i < on ? " is-on" : ""}"></span>`).join("");
   function renderCo() {
@@ -2118,7 +2121,7 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
       const upcoming = CO.meetings.filter((m) => m.start >= today && (m.kind === "council" || m.kind === "ec")).slice(0, 6);
       const corRow = (w, name, confs) => row({ cls: "is-static", lead: disc("group"), name, meta: confs, wrap: true,
         tail: `<span class="row-aside">${nxtCor(w) ? esc(fmtIso(nxtCor(w), { weekday: "short", day: "numeric", month: "short" })) : "–"}</span>` });
-      h = `<section class="eu-stat eu-stat--mint mt"><div class="eu-stat__head"><span class="eu-tile__disc">${icon("flag")}</span><span class="eu-stat__title">${esc(countryName(cur[0]))} Presidency</span><span class="eu-badge">Month ${mIn} of 6</span></div>
+      h = `<section class="eu-stat eu-stat--mint mt"><div class="eu-stat__head"><span class="eu-tile__disc">${icon("flag")}</span><span class="eu-stat__title">${esc(presName(cur[0]))}</span><span class="eu-badge">Month ${mIn} of 6</span></div>
           <div class="eu-stat__figure"><span class="eu-stat__num">${left}</span><span class="eu-stat__of">days left · ${esc(per(cur))}</span></div>
           <div class="eu-meter" role="img" aria-label="Month ${mIn} of 6 of the Presidency">${segs(6, mIn)}</div>
           ${PR ? `<p class="eu-stat__foot">“${esc(PR.motto)}”${PR.mottoGa ? ` · ${esc(PR.mottoGa)}` : ""}</p>` : ""}</section>
@@ -2168,7 +2171,7 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
         <p class="note">Standard qualified majority (Article 16(4) TEU) for Commission proposals: 55% of member states representing 65% of the EU population. A blocking minority needs at least four member states. Population figures for 2026 from Council Decision (EU, Euratom) 2025/2427.</p>`;
     }
     $("coBody").innerHTML = h;
-    $("coNote").textContent = tab === "qmv" ? "" : tab === "perms" ? `Ambassador and deputy names from the Council's participant lists and the Permanent Representations' official sources, checked ${fmtIso(String(CO.fetched).slice(0, 10), { day: "numeric", month: "short", year: "numeric" })}. Any other name is one you added, saved to your account.` : `Sources: Council of the EU meeting calendar and participant lists, checked ${fmtIso(String(CO.fetched).slice(0, 10), { day: "numeric", month: "short", year: "numeric" })}.`;
+    $("coNote").textContent = tab === "qmv" ? "" : tab === "perms" ? `Ambassador and deputy names from the Council's participant lists and the Permanent Representations' official sources, checked ${fmtIso(String(CO.fetched).slice(0, 10), { day: "numeric", month: "short", year: "numeric" })}. Any other name is one you added, saved to your account.` : `Sources: Council of the EU meeting dates, checked ${fmtIso(String(CO.calendarChecked || CO.fetched).slice(0, 10), { day: "numeric", month: "short", year: "numeric" })}; participant lists, checked ${fmtIso(String(CO.fetched).slice(0, 10), { day: "numeric", month: "short", year: "numeric" })}.`;
   }
 
   /* ---------- permanent representations ---------- */
@@ -2198,6 +2201,7 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
       const age = (fromIso(today) - fromIso(src[1])) / 864e5;
       if (cor && cor.kind !== "yes") return { name: person(src[0]), kind: "warn", label: corLabel(cor) };
       if (cor && cor.kind === "yes") return { name: person(src[0]), kind: "ok", label: "Confirmed by you " + dShort(cor.date) };
+      if (src[3] === "acting" && age <= 150) return { name: person(src[0]), acting: true, kind: "ok", label: "Acting · listed " + dShort(src[1]) };
       return age > 150 ? { name: person(src[0]), kind: "warn", label: "Needs check · listed " + dShort(src[1]) } : { name: person(src[0]), kind: "ok", label: "Listed " + dShort(src[1]) };
     }
     return { name: "", kind: "none", label: "No name yet" };
@@ -2427,8 +2431,8 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
     const confMine = confs.filter((c) => fc.has(c.id)), confRest = confs.filter((c) => !fc.has(c.id));
     const groups = GROUP_ORDER.map((g) => [g, meps.filter((m) => m.group === g).length]).filter((x) => x[1]);
     const mx = Math.max(1, ...groups.map((x) => x[1]));
-    const prRow = (k, lab, sub) => row({ cls: "is-static", lead: disc("user"), name: pr[k] ? esc(person(pr[k][0])) : "Not listed in 2026 Council lists", wrap: true,
-      meta: `${esc(lab)}${pr[k] ? " · listed " + esc(fmtIso(pr[k][1], { day: "numeric", month: "short", year: "numeric" })) : ""}`, tail: `<span class="row-aside">${esc(sub)}</span>` });
+    const prRow = (k, lab, sub) => row({ cls: "is-static", lead: disc("user"), name: pr[k] ? esc(person(pr[k][0])) : "Not in official sources", wrap: true,
+      meta: `${esc((pr[k] && pr[k][3] === "acting" ? "Acting " : "") + lab)}${pr[k] ? " · listed " + esc(fmtIso(pr[k][1], { day: "numeric", month: "short", year: "numeric" })) : ""}`, tail: `<span class="row-aside">${esc(sub)}</span>` });
     const mon = monOf(cc);
     showProfile(`
       <div class="tb"><button class="eu-iconbtn" type="button" data-close aria-label="Back">${icon("back")}</button>${mon ? monPlace(mon) : ""}</div>
@@ -2608,6 +2612,18 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
     const l = state.lists[f.id] || {}, rem = new Set(l.rem || []), all = baseOf(f), have = new Set(all.map((x) => x.key));
     return { base: all.filter((x) => !rem.has(x.key)), added: (l.add || []).filter((k) => BYKEY.has(k) && !have.has(k)).map((k) => ({ key: k, role: "added", mine: true })), removed: [...rem].filter((k) => BYKEY.has(k)) };
   }
+  /* One person, one row: an MEP with the same role on several parts of a package is listed once, with every committee
+     and part (the environmental omnibus showed one rapporteur twice, 1 Jan 2027). */
+  function onePerson(xs) {
+    const by = new Map();
+    xs.forEach((x) => {
+      const k = x.key + "|" + x.role, had = by.get(k);
+      if (!had) { by.set(k, { ...x }); return; }
+      const bits = [...String(had.cmte || "").split(" · "), ...String(x.cmte || "").split(" · ")].filter(Boolean);
+      had.cmte = [...new Set(bits)].join(" · ");
+    });
+    return [...by.values()];
+  }
   function countsOf(f) {
     const m = membersOf(f), all = [...m.base, ...m.added];
     const n = (t) => new Set(all.filter((x) => BYKEY.get(x.key).t === t).map((x) => x.key)).size;
@@ -2742,7 +2758,7 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
     state.open = "file:" + id;
     const m = membersOf(f), c = countsOf(f), edit = !!state.fedit, tab = state.ftab || "ep";
     const typeOf = (x) => BYKEY.get(x.key).t;
-    const mineEp = m.added.filter((x) => typeOf(x) === "ep"), mineCo = m.added.filter((x) => typeOf(x) !== "ep"), baseEp = m.base.filter((x) => typeOf(x) === "ep");
+    const mineEp = m.added.filter((x) => typeOf(x) === "ep"), mineCo = m.added.filter((x) => typeOf(x) !== "ep"), baseEp = onePerson(m.base.filter((x) => typeOf(x) === "ep"));
     const sec = (title, xs) => (xs.length ? `<h3>${title} <small>${xs.length}</small></h3><div class="list">${xs.map(fileRow).join("")}</div>` : "");
     let body = "";
     if (tab === "ep") {
@@ -4791,7 +4807,7 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
     return [...seen.values()].sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : 0));
   }
   /* Which institution a step belongs to, for its colour mark. Read from the step's own words. */
-  const edInst = (what) => /council|working party|ministers|coreper|gac\b|presidency/i.test(what) ? "co"
+  const edInst = (what) => /council|working party|ministers|coreper|antici|mertens|gac\b|presidency/i.test(what) ? "co"
     : /commission|proposal expected/i.test(what) ? "ec" : /plenary|parliament|committee|vote|itre|imco|libe|inta|budg/i.test(what) ? "ep" : "cal";
 
   function edGreeting() {
@@ -4984,7 +5000,7 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
       key.forEach((x) => {
         if (!BYKEY.has(x.key)) return;
         if (!by.has(x.key)) by.set(x.key, { key: x.key, t: BYKEY.get(x.key).t, role: x.role, cmte: x.cmte, files: [] });
-        by.get(x.key).files.push(f);
+        if (!by.get(x.key).files.includes(f)) by.get(x.key).files.push(f);
       });
     });
     /* Saved people first, then one of each kind in turn (rapporteur, commissioner, cabinet) so the first five show all three sides. */
@@ -5754,7 +5770,7 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
         ${fr("Speeches and written questions", "Twice a day")}
         ${fr("Plenary agendas", "Every weekday")}
         ${fr("Council meetings and delegations", "Twice a week")}
-        ${fr("Rapporteurs, file status and next steps", "Twice a week")}
+        ${fr("Rapporteurs, file status and next steps", "Every weekday")}
       </ul>
       <p class="cap ab-note">Each file shows the date its status was last checked.</p>
 
@@ -6179,8 +6195,8 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
     const end = new Date(+cur[2].slice(0, 4), +cur[2].slice(5, 7), 0), left = Math.round((end - new Date(now.getFullYear(), now.getMonth(), now.getDate())) / 864e5);
     const mIn = Math.max(1, Math.min(6, (now.getFullYear() - +cur[1].slice(0, 4)) * 12 + now.getMonth() + 1 - +cur[1].slice(5, 7) + 1));
     const months = [0, 1, 2, 3, 4, 5].map((i) => fmtD(new Date(+cur[1].slice(0, 4), +cur[1].slice(5, 7) - 1 + i, 1), { month: "short" }));
-    return `<button class="eu-stat eu-stat--mint co-pres" type="button" data-cov="pres" aria-label="${esc(`${countryName(cur[0])} Presidency, ${left} days left, month ${mIn} of 6. Open priorities, trio and rotation.`)}">
-        <span class="eu-stat__head"><span class="eu-tile__disc">${icon("flag")}</span><span class="eu-stat__title">${esc(countryName(cur[0]))} Presidency</span><span class="eu-badge">Month ${mIn} of 6</span></span>
+    return `<button class="eu-stat eu-stat--mint co-pres" type="button" data-cov="pres" aria-label="${esc(`${presName(cur[0])}, ${left} days left, month ${mIn} of 6. Open priorities, trio and rotation.`)}">
+        <span class="eu-stat__head"><span class="eu-tile__disc">${icon("flag")}</span><span class="eu-stat__title">${esc(presName(cur[0]))}</span><span class="eu-badge">Month ${mIn} of 6</span></span>
         <span class="eu-stat__figure"><span class="eu-stat__num">${left}</span><span class="eu-stat__of">days left · ends ${esc(fmtD(end, { day: "numeric", month: "short" }))}</span></span>
         <span class="eu-meter" aria-hidden="true">${segs(6, mIn)}</span>
         <span class="co-months" aria-hidden="true">${months.map((m, i) => `<span${i === mIn - 1 ? ' class="is-now"' : ""}>${esc(m)}</span>`).join("")}</span>
@@ -6200,7 +6216,7 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
   function coDelRow(cc, presCc) {
     const a = slotInfo(cc, "pr"), b = slotInfo(cc, "dpr");
     return row({ attrs: tap(`data-country="${cc}"`), lead: codeAva(cc), name: esc(countryName(cc)) + (cc === presCc ? ` <span class="co-tag">Presidency</span>` : ""), wrap: true,
-      meta: a.name ? "Ambassador " + esc(a.name) : "Ambassador not in official sources",
+      meta: a.name ? `${a.acting ? "Acting ambassador" : "Ambassador"} ${esc(a.name)}` : "Ambassador not in official sources",
       extra: `<span class="co-dpr">${b.name ? "Deputy " + esc(b.name) : "Deputy not in official sources"}</span>`, tail: go });
   }
   function coConfRow(c) {
@@ -6258,7 +6274,7 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
       $("coCount").textContent = "27 delegations"; $("coCount").classList.remove("is-on");
     } else {
       $("coBody").innerHTML = coHome();
-      $("coNote").textContent = `Sources: Council of the EU meeting calendar and participant lists, checked ${fmtIso(String(CO.fetched).slice(0, 10), { day: "numeric", month: "short", year: "numeric" })}.`;
+      $("coNote").textContent = `Sources: Council of the EU meeting dates, checked ${fmtIso(String(CO.calendarChecked || CO.fetched).slice(0, 10), { day: "numeric", month: "short", year: "numeric" })}; participant lists, checked ${fmtIso(String(CO.fetched).slice(0, 10), { day: "numeric", month: "short", year: "numeric" })}.`;
     }
     if (!$("sheet").hidden && state.sheet === "qmv") coQmvPaint();
   };
@@ -6369,16 +6385,19 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
   function coUpHtml() {
     const today = todayIso(), until = isoD(addD(new Date(), 21)), fc = followedConfs(), fol = followedFiles();
     const mine = CO.meetings.filter((m) => m.kind === "council" && m.conf && fc.has(m.conf) && m.start >= today && m.start <= until).slice(0, 3);
+    /* working parties, Coreper and summits dated on those files; a minister's meeting already listed above is not repeated */
+    const steps = edSteps(fol, today, until).filter((s) => edInst(s.what) === "co" && !mine.some((m) => m.start <= s.date && s.date <= m.end)).slice(0, Math.max(0, 4 - mine.length));
     const want = new Set([...fc].map((c) => (CONF_BY[c] && CONF_BY[c].coreper === "II" ? "II" : "I")));
     const cor = CO.coreper.find(([d, ks]) => d >= today && (!want.size || ks.some((x) => want.has(x))));
     const rows = [];
     if (cor) rows.push({ d: cor[0], t: "Coreper " + cor[1].slice().sort().reverse().join(" and "), s: cor[1].length > 1 ? "Ambassadors and deputies" : cor[1][0] === "II" ? "Ambassadors" : "Deputies", attrs: `data-view="cal"` });
     mine.forEach((m) => rows.push({ d: m.start, t: CONF_BY[m.conf].short, files: fol.filter((f) => ((f.council || {}).configs || []).includes(m.conf)).map(fileTag), hot: true, attrs: `data-conf="${esc(m.conf)}"` }));
+    steps.forEach((s) => rows.push({ d: s.date, t: edWhat(s), files: s.files.map(fileTag), hot: true, attrs: `data-file="${esc(s.files[0].id)}" data-filetab="next"` }));
     if (!fc.size) { const m = CO.meetings.find((x) => x.kind === "council" && x.start >= today); if (m) rows.push({ d: m.start, t: m.conf && CONF_BY[m.conf] ? CONF_BY[m.conf].short : m.title, s: m.conf && CONF_BY[m.conf] ? CONF_BY[m.conf].name : "", attrs: m.conf && CONF_BY[m.conf] ? `data-conf="${esc(m.conf)}"` : `data-view="cal"` }); }
     if (!rows.length) return "";
     rows.sort((a, b) => (a.d < b.d ? -1 : a.d > b.d ? 1 : 0));
-    const title = mine.length ? "Coming up on your files" : "Coming up in the Council";
-    const cap = mine.length ? "Council and Coreper, next three weeks" : fc.size ? "No Council meeting on your files in the next three weeks" : "Follow a file to see its Council meetings here";
+    const title = mine.length || steps.length ? "Coming up on your files" : "Coming up in the Council";
+    const cap = mine.length || steps.length ? "Ministers, ambassadors and working parties, next three weeks" : fc.size ? "Nothing dated in the Council on your files in the next three weeks" : "Follow a file to see its Council meetings here";
     return `<section class="co-up" aria-labelledby="coUpT"><h3 class="co-up__h" id="coUpT">${title}</h3><p class="co-up__cap">${cap}</p>
       <div class="co-up__rows">${rows.map((r) => { const d = fromIso(r.d);
         return `<button class="co-up__row" type="button" ${r.attrs}><span class="co-up__d${r.hot ? " is-hot" : ""}"><span>${esc(fmtD(d, { weekday: "short" }).toUpperCase())}</span><b>${d.getDate()}</b></span>
@@ -9182,9 +9201,9 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
         <span class="smp-step__d" aria-hidden="true"><small>${esc(fmtD(d, { weekday: "short" }))}</small><b>${d.getDate()}</b><small>${esc(fmtD(d, { month: "short" }))}</small></span>
         <span class="smp-step__t"><span class="smp-k">${esc(when)}</span><span class="smp-step__w">${esc(edWhat({ what: st.what, files: [f] }))}</span>
         <span class="smp-step__m sr">${esc(fmtD(d, { weekday: "long", day: "numeric", month: "long" }))}</span></span></button>` : "";
-    const m = membersOf(f).base, raps = m.filter((x) => x.role === "rapporteur" && BYKEY.has(x.key)).slice(0, 3);
+    const m = membersOf(f).base, raps = onePerson(m.filter((x) => x.role === "rapporteur" && BYKEY.has(x.key))).slice(0, 3);
     const ppl = raps.map((x) => { const o = BYKEY.get(x.key).o, mm = (f.meps || []).find((y) => "ep:" + y.id === x.key);
-      const lab = [raps.length > 1 ? "Co-rapporteur" : "Rapporteur", mm && mm.committee].filter(Boolean).join(", ");
+      const lab = [raps.length > 1 && !(f.parts || []).length ? "Co-rapporteur" : "Rapporteur", mm && mm.committee].filter(Boolean).join(", ");
       return row({ attrs: tap(`data-open="${esc(x.key)}"`), lead: avaOf(x.key), name: esc(o.name), meta: esc([lab, o.group, o.country].filter(Boolean).join(" · ")), wrap: true }); }).join("");
     const c = countsOf(f), wp = wpGroups(f).length;
     const rest = [c.ep - raps.length > 0 ? `${c.ep - raps.length} more ${pl(c.ep - raps.length, "MEP", "MEPs")}` : "",
@@ -9614,7 +9633,6 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
   }
   const brGroup = (p) => String(p.group || "").replace(/^Greens\/EFA$/, "Greens/EFA");
   /* What goes on the page, as plain data. */
-  const BR_PRES = { IE: "Irish", LT: "Lithuanian", EL: "Greek", GR: "Greek", IT: "Italian", LV: "Latvian", NL: "Dutch", CY: "Cypriot", DK: "Danish", PL: "Polish", BE: "Belgian", HU: "Hungarian" };
   function brData(f, o, lvl = 0) {
     const m = membersOf(f), keep = new Set(m.base.map((x) => x.key)), t = todayIso();
     const ep = (x) => { const e = BYKEY.get("ep:" + x.id); return e && e.o; };
@@ -9641,7 +9659,7 @@ button.eu-iconbtn--sm::after { content: ""; position: absolute; inset: -4px; bor
        without its first word ("von der Leyen", not "Leyen"). */
     const fam = (n) => String(n || "").split(" ").slice(1).join(" ") || n;
     const cabs = cabG.size > 1 ? [{ label: "Cabinets", text: [...cabG.entries()].map(([k, v]) => `${fam(k)}: ${v.join("; ")}`).join(" · ") }] : [...cabG.values()].map((v) => ({ label: "Cabinet", text: v.join("; ") }));
-    const co = f.council || {}, pres = co.presidency ? (BR_PRES[co.presidency] ? BR_PRES[co.presidency] + " Presidency" : "Presidency: " + countryName(co.presidency)) : "";
+    const co = f.council || {}, prNow = presOf(new Date()), pres = prNow ? presName(prNow[0]) : co.presidency ? presName(co.presidency) : "";
     const confs = (co.configs || []).map((id) => (CONF_BY[id] ? CONF_BY[id].name : id));
     const wps = (co.workingParties || []).filter((w) => !w.part).map((w) => w.name);
     const ahead = (f.next || []).filter((x) => x.date && x.date >= t).sort((a, b) => a.date.localeCompare(b.date) || String((a.cs || {}).time || "99").localeCompare(String((b.cs || {}).time || "99")));
