@@ -32,12 +32,23 @@ jobs:
           node-version: 22
       - name: Run tests
         run: node --test tests/meps/meps.test.mjs
+      - name: Is Parliament's data portal open?
+        id: portal
+        run: |
+          set -o pipefail
+          node scripts/source-open.mjs 2>&1 | tee build.log
+      - name: Record a change of the portal's state
+        if: always()
+        run: |
+          scripts/push-file.sh data-cache/source-status.json "Record the state of Parliament's data portal $(date -u +%F)"
       - name: Build
+        timeout-minutes: 30
+        if: steps.portal.outputs.state == 'open'
         env:
           REPORT_ONLY: ${{ inputs.report_only }}
         run: set -o pipefail; node scripts/build-meps.mjs 2>&1 | tee build.log
       - name: Commit to main
-        if: always()
+        if: always() && steps.portal.outputs.state == 'open'
         env:
           REPORT_ONLY: ${{ inputs.report_only }}
         run: |
@@ -73,7 +84,7 @@ jobs:
           done
           echo "Could not push after 4 tries"; exit 1
       - name: Review branch and issue
-        if: success()
+        if: success() && steps.portal.outputs.state == 'open'
         env:
           GH_TOKEN: ${{ github.token }}
           REPORT_ONLY: ${{ inputs.report_only }}
@@ -110,7 +121,7 @@ jobs:
           if [ -n "$PRN" ]; then gh pr edit "$PRN" --body-file pr.md || true
           else gh pr create --head "$B" --base main --title "$T" --body-file pr.md || echo "::warning::No pull request opened. In Settings > Actions > General, tick 'Allow GitHub Actions to create and approve pull requests'."; fi
       - name: Close the failure issue when the build recovered
-        if: success()
+        if: success() && steps.portal.outputs.state == 'open'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -120,7 +131,7 @@ jobs:
             gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/$N" -f state=closed -f state_reason=completed >/dev/null
           done
       - name: Open an issue when the build failed
-        if: failure()
+        if: failure() || cancelled()
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

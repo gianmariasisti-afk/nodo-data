@@ -25,8 +25,20 @@ jobs:
         with:
           node-version: 22
       - name: Run tests
-        run: node --test tests/updates/updates.test.mjs
+        run: node --test tests/updates/updates.test.mjs tests/sources/sources.test.mjs
+      - name: Is Parliament's data portal open?
+        id: portal
+        run: |
+          set -o pipefail
+          node scripts/source-open.mjs --soft 2>&1 | tee build.log
+      - name: Record a change of the portal's state
+        if: always()
+        run: |
+          scripts/push-file.sh data-cache/source-status.json "Record the state of Parliament's data portal $(date -u +%F)"
       - name: Build updates
+        timeout-minutes: 30
+        env:
+          PORTAL: ${{ steps.portal.outputs.state }}
         run: |
           set -o pipefail
           ARGS=""
@@ -47,6 +59,8 @@ jobs:
             mkdir -p v1 data-cache
             [ -d "$RUNNER_TEMP/out/updates" ] && { rm -rf v1/updates; cp -r "$RUNNER_TEMP/out/updates" v1/updates; }
             [ -d "$RUNNER_TEMP/out/state" ] && { rm -rf data-cache/updates; cp -r "$RUNNER_TEMP/out/state" data-cache/updates; }
+            # 1 January and 1 July: the new Presidency on every file and its prepared profile (scripts/presidency-sync.mjs).
+            node scripts/presidency-sync.mjs
             # Also keeps the manifest honest for files.json, which is edited by hand: its entry is recomputed from the file,
             # and anything in the files map that is not an entry is removed.
             node -e 'const f=require("fs"),c=require("crypto");const e=JSON.parse(f.readFileSync(process.env.RUNNER_TEMP+"/out/entry.json","utf8"));const m=JSON.parse(f.readFileSync("v1/manifest.json","utf8"));m.files=m.files||{};for(const k of Object.keys(m.files))if(!m.files[k]||typeof m.files[k]!=="object")delete m.files[k];if(e)m.files.updates=e;if(m.files.files&&f.existsSync("v1/files.json")){const b=f.readFileSync("v1/files.json");Object.assign(m.files.files,{bytes:b.length,sha256:c.createHash("sha256").update(b).digest("hex")})}m.generated=new Date().toISOString();f.writeFileSync("v1/manifest.json",JSON.stringify(m,null,1)+"\n")'
@@ -58,7 +72,7 @@ jobs:
           done
           echo "Could not push after 4 tries"; exit 1
       - name: Close the failure issue when the build recovered
-        if: success()
+        if: success() && steps.portal.outputs.state == 'open'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -68,7 +82,7 @@ jobs:
             gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/$N" -f state=closed -f state_reason=completed >/dev/null
           done
       - name: Open an issue when the build failed
-        if: failure()
+        if: failure() || cancelled()
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

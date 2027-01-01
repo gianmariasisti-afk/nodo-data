@@ -27,9 +27,21 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: 22
+      - name: Is Parliament's data portal open?
+        id: portal
+        run: |
+          set -o pipefail
+          node scripts/source-open.mjs 2>&1 | tee build.log
+      - name: Record a change of the portal's state
+        if: always()
+        run: |
+          scripts/push-file.sh data-cache/source-status.json "Record the state of Parliament's data portal $(date -u +%F)"
       - name: Install pdftotext
+        if: steps.portal.outputs.state == 'open'
         run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
       - name: Build agenda
+        timeout-minutes: 10
+        if: steps.portal.outputs.state == 'open'
         id: build
         env:
           DAYS_AHEAD: ${{ inputs.days_ahead || '21' }}
@@ -38,7 +50,7 @@ jobs:
           set -o pipefail
           if [ -n "$PROBE_PATHS" ]; then node scripts/probe-api.mjs 2>&1 | tee build.log; else node scripts/build-agenda.mjs 2>&1 | tee build.log; fi
       - name: Commit agenda to main
-        if: always()
+        if: always() && steps.portal.outputs.state == 'open'
         run: |
           git config user.name "nodo-data bot"
           git config user.email "actions@users.noreply.github.com"
@@ -63,7 +75,7 @@ jobs:
           done
           echo "Could not push after 4 tries"; exit 1
       - name: Review branch and issue for unmatched rapporteurs
-        if: always()
+        if: always() && steps.portal.outputs.state == 'open'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -78,7 +90,7 @@ jobs:
             gh issue create --title "$T" --label agenda --body-file um.md
           fi
       - name: Announce a new agenda
-        if: always()
+        if: always() && steps.portal.outputs.state == 'open'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -93,7 +105,7 @@ jobs:
           NEW=$(gh issue create --title "Agenda found ($(date -u '+%F %H:%M'))" --label agenda --body-file ann.md) || exit 0
           for n in $OLD; do gh issue close "$n" --comment "Superseded by $NEW" || true; done
       - name: Close the failure issue when the build recovered
-        if: success()
+        if: success() && steps.portal.outputs.state == 'open'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -103,7 +115,7 @@ jobs:
             gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/$N" -f state=closed -f state_reason=completed >/dev/null
           done
       - name: Open an issue when the build failed
-        if: failure()
+        if: failure() || cancelled()
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

@@ -181,7 +181,7 @@ async function loadProcedure(id, { fixturesDir, fetchImpl, retryDelay = 5000 }) 
 const byDateDesc = (a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.id < b.id ? -1 : 1);
 const addDays = (iso, n) => new Date(Date.parse(iso) + n * 86400000).toISOString().slice(0, 10);
 
-export async function run({ filesPath, outDir, stateDir = outDir, fixturesDir, today, fetchImpl = globalThis.fetch, retryDelay = 5000 }) {
+export async function run({ filesPath, outDir, stateDir = outDir, fixturesDir, today, fetchImpl = globalThis.fetch, retryDelay = 5000, portal }) {
   const files = (JSON.parse(await readFile(filesPath, 'utf8'))).files;
   await mkdir(outDir, { recursive: true });
   await mkdir(stateDir, { recursive: true });
@@ -195,7 +195,7 @@ export async function run({ filesPath, outDir, stateDir = outDir, fixturesDir, t
   const timelines = {};
   const failures = [];
   // Three procedures in a row that do not answer: the portal is down. The rest keep what they showed, without waiting for each.
-  let streak = 0;
+  let streak = portal && portal !== 'open' ? 3 : 0;
   const pushQueue = [];
   let newEvents = 0;
 
@@ -299,10 +299,12 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
     outDir: a.out ?? './data',
     stateDir: a.state ?? a.out ?? './data',
     fixturesDir: a.fixtures,
+    portal: process.env.PORTAL,
     today: a.today ?? new Date().toISOString().slice(0, 10),
   });
   if (a.manifest) await registerManifest(a.manifest, a.out ?? './data');
   console.log(`new events: ${result.newEvents}, push candidates: ${result.pushQueue.length}, failures: ${result.failures.length}`);
   for (const f of result.failures) console.error(`FAILED ${f.fileId} (${f.procedure}): ${f.error}`);
-  process.exitCode = result.failures.length ? 2 : 0;
+  // A closed portal says so itself (scripts/source-open.mjs): Council dates and stages are done, the procedures wait.
+  process.exitCode = result.failures.length && process.env.PORTAL !== 'closed' ? 2 : 0;
 }

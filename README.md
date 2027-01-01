@@ -311,3 +311,12 @@ Built by the Mon and Thu refresh on the Mac (task "nodo Council refresh (Mon and
 ```
 
 `speakers` holds everyone who spoke, roles included: the app compares them with the file's own lists and shows only the MEPs with no role. Minutes name who spoke, not what they said, and come out a few weeks after each meeting. `scripts/validate-data.mjs` checks that every speaker is in `meps.json` and every file id exists.
+
+## Since the control check of 1 January 2027
+
+- **Presidency handover.** `scripts/presidency-sync.mjs` runs in the daily file stream and sets `council.presidency` on every file and `presidency.current` in `council.json` from the rotation. Prepare the next profile under `presidency.next` before the handover.
+- **Council dates from the document register.** `tools/council/register.py` reads the Presidency's note "Draft agendas for Council meetings" on data.consilium.europa.eu (documents named in `tools/council/register.json`) and fills the meetings the website calendar lacks. www.consilium.europa.eu shows a human check that automated browsers do not pass. Agendas go to `data-cache/council-agendas.json`. `council.json` keeps `fetched` for the participant lists and `calendarChecked` for the dates.
+- **Crossed titles.** `uncross()` in `tools/build-council.py` swaps the titles of two people of one delegation when a participant list gives each the other's usual post.
+- **Closed source.** `scripts/source-open.mjs` runs before every build that reads Parliament's open data portal. A portal that announces a closure ends the build green without new data and is recorded in `data-cache/source-status.json` (`sources` in `status.json`); a portal that is down with no notice fails the build within a minute and a half.
+- **Latest developments.** An institution's own page publishes at once, also when it changes a stage. A page that could not be opened no longer counts against a waiting item; it waits ten days.
+- **Dates against the Observatory.** `tools/files/oeil_diff.py` also prints `dateIssues`: plenary dates and amendment deadlines that moved, deadlines nodo lacks, recent trilogues the status does not mention. Differences settled by hand are in `tools/files/oeil-known.json`.

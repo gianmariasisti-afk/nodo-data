@@ -57,7 +57,9 @@ const extraDates = Object.values(extra).flatMap((s) => Object.values(s).map((v) 
 const reference = {
   calendar: { checked: (cal && (cal.checked || cal.fetched)) || null, checkedDays: ageDays(cal && (cal.checked || cal.fetched)), lastSession: (cal && cal.sessions && cal.sessions.length && cal.sessions[cal.sessions.length - 1].start) || null },
   presidency: { current: ci >= 0 ? rot[ci][0] : null, currentProfile: ci >= 0 ? prof(rot[ci][0]) : false, next: nxt ? nxt[0] : null, nextStarts: nxt ? nxt[1] + "-01" : null,
-    daysToHandover: nxt ? Math.round((Date.parse(nxt[1] + "-01") - Date.parse(today)) / 864e5) : null, nextProfile: nxt ? prof(nxt[0]) : false },
+    daysToHandover: nxt ? Math.round((Date.parse(nxt[1] + "-01") - Date.parse(today)) / 864e5) : null, nextProfile: nxt ? prof(nxt[0]) : false,
+    /* files whose council.presidency is not today's holder (scripts/presidency-sync.mjs corrects them each day) */
+    filesBehind: ci >= 0 ? ((files && files.files) || []).filter((f) => f.council && f.council.presidency !== rot[ci][0]).length : null },
   permrepsExtra: { entries: extraDates.length, oldestCheck: extraDates[0] || null, oldestDays: ageDays(extraDates[0]) },
   /* Scheduled Claude tasks: last run, result and whether it is late (scripts/task-heartbeat.mjs). late null = no heartbeat yet. */
   tasks: readHeartbeats(today),
@@ -67,6 +69,9 @@ const reference = {
   press: (() => { const pr = read("press.json"); const xs = Object.values((pr && pr.files) || {}); const dates = xs.flat().map((x) => x.date).sort();
     return { files: xs.filter((l) => l.length).length, of: ((files && files.files) || []).length, newest: dates[dates.length - 1] || null, newestDays: ageDays(dates[dates.length - 1]) }; })(),
 };
+
+/* Sources that closed or stopped answering (scripts/source-open.mjs). While one is closed its builds end green without new data. */
+let sources = {}; try { sources = JSON.parse(fs.readFileSync(path.join(ROOT, "data-cache", "source-status.json"), "utf8")); } catch { /* none recorded */ }
 
 /* Files whose summary (lede, status) is older than their newest step, event or news item (scripts/freshness.mjs). */
 let pendingPress = []; try { pendingPress = JSON.parse(fs.readFileSync(path.join(ROOT, "data-cache", "press", "pending.json"), "utf8")); } catch { /* none */ }
@@ -92,4 +97,4 @@ try {
     .map((e) => ({ at: day(e.at), source: e.source, changes: (e.changes || []).map((c) => `${c.type}: ${c.name || c.slug}${c.commissioner ? " (" + c.commissioner + ")" : ""}`) }));
 } catch { /* nothing applied yet */ }
 
-console.log(JSON.stringify({ today, freshness, files: fileDates, reference, summaries, manifest, autonomy }));
+console.log(JSON.stringify({ today, freshness, files: fileDates, reference, sources, summaries, manifest, autonomy }));
