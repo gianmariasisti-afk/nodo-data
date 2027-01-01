@@ -171,6 +171,8 @@ def build(old, raw, extra=None):
             continue
         ec = r["code"] == "european-council"
         meetings.append({"start": r["start"], "end": r["end"], "title": r["title"], "url": r["url"], "conf": conf, "kind": "ec" if ec else "council", "informal": False})
+        if r["title"].endswith(", possible"):
+            meetings[-1]["conf"] = None  # the app then shows the title, which says the meeting is only possible
     meetings.sort(key=lambda m: m["start"])
     # representatives at the last meeting of each configuration, and ambassadors named in any list
     # a list that could not be read (none published, or in French only) still dates the meeting
