@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T00:00:00Z",
+  "generatedAt": "2027-01-01T00:00:00Z",
   "events": [
     {
       "id": "ai-act-implementation:next:2027-12-02:95a2f0",
@@ -12,6 +12,116 @@
       "pushOn": "2027-12-02"
     },
     {
+      "id": "biotech-act:next:2027-06-11:84f3a1",
+      "fileId": "biotech-act",
+      "date": "2027-06-11",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Regulation: Health Council, general approach (indicative agenda)",
+      "push": true,
+      "pushOn": "2027-06-11"
+    },
+    {
+      "id": "digital-networks-act:next:2027-06-04:c4c715",
+      "fileId": "digital-networks-act",
+      "date": "2027-06-04",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Telecommunications Council: general approach (indicative agenda)",
+      "push": true,
+      "pushOn": "2027-06-04"
+    },
+    {
+      "id": "tech-sovereignty-package:next:2027-06-04:0557bc",
+      "fileId": "tech-sovereignty-package",
+      "date": "2027-06-04",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "CADA: Telecommunications Council, general approach (indicative agenda)",
+      "push": true,
+      "pushOn": "2027-06-04"
+    },
+    {
+      "id": "afir-review:next:2027-06-03:467e2f",
+      "fileId": "afir-review",
+      "date": "2027-06-03",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Transport Council: progress report, if the Commission has tabled its proposal (indicative agenda)",
+      "push": true,
+      "pushOn": "2027-06-03"
+    },
+    {
+      "id": "fair-labour-mobility:next:2027-05-21:b71453",
+      "fileId": "fair-labour-mobility",
+      "date": "2027-05-21",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Recognition of professional qualifications: Competitiveness Council, general approach (indicative agenda)",
+      "push": true,
+      "pushOn": "2027-05-21"
+    },
+    {
+      "id": "public-procurement-act:next:2027-05-21:af07f8",
+      "fileId": "public-procurement-act",
+      "date": "2027-05-21",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Competitiveness Council: general approach (indicative agenda)",
+      "push": true,
+      "pushOn": "2027-05-21"
+    },
+    {
+      "id": "era-act:next:2027-05-20:28d756",
+      "fileId": "era-act",
+      "date": "2027-05-20",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Competitiveness Council (Research): progress report (indicative agenda)",
+      "push": true,
+      "pushOn": "2027-05-20"
+    },
+    {
+      "id": "fair-labour-mobility:next:2027-05-11:90c338",
+      "fileId": "fair-labour-mobility",
+      "date": "2027-05-11",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Skills Portability Act: Education Council, general approach (indicative agenda)",
+      "push": true,
+      "pushOn": "2027-05-11"
+    },
+    {
+      "id": "kids-act:next:2027-05-10:9b48e3",
+      "fileId": "kids-act",
+      "date": "2027-05-10",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Culture and Audiovisual Council: general approach (indicative agenda)",
+      "push": true,
+      "pushOn": "2027-05-10"
+    },
+    {
+      "id": "affordable-housing-act:next:2027-04-29:9fcc16",
+      "fileId": "affordable-housing-act",
+      "date": "2027-04-29",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "IMCO: deadline for tabling amendments in committee",
+      "push": true,
+      "pushOn": "2027-04-29"
+    },
+    {
+      "id": "cap-2028-2034:next:2027-04-26:7da6c3",
+      "fileId": "cap-2028-2034",
+      "date": "2027-04-26",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Agriculture Council: policy debate on the CAP regulation (possible meeting, indicative agenda)",
+      "push": true,
+      "pushOn": "2027-04-26"
+    },
+    {
       "id": "military-mobility:next:2027-04-12:108ab5",
       "fileId": "military-mobility",
       "date": "2027-04-12",
@@ -22,12 +132,32 @@
       "pushOn": "2027-04-12"
     },
     {
-      "id": "ets-review:next:2027-03-12:266173",
+      "id": "public-procurement-act:next:2027-04-06:e0b959",
+      "fileId": "public-procurement-act",
+      "date": "2027-04-06",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "IMCO: deadline for tabling amendments (Observatory forecast)",
+      "push": true,
+      "pushOn": "2027-04-06"
+    },
+    {
+      "id": "fair-labour-mobility:next:2027-03-17:23520e",
+      "fileId": "fair-labour-mobility",
+      "date": "2027-03-17",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Deadline for tabling amendments in committee on digital recognition of professional qualifications",
+      "push": true,
+      "pushOn": "2027-03-17"
+    },
+    {
+      "id": "ets-review:next:2027-03-12:034047",
       "fileId": "ets-review",
       "date": "2027-03-12",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "ETS directive: next Environment Council after ministers failed to agree on 11 December (reported by Agence Europe)",
+      "title": "ETS directive and maritime reporting: Environment Council, general approach (indicative agenda)",
       "push": true,
       "pushOn": "2027-03-12"
     },
@@ -82,6 +212,76 @@
       "pushOn": "2027-03-08"
     },
     {
+      "id": "tech-sovereignty-package:next:2027-02-25:6363f3",
+      "fileId": "tech-sovereignty-package",
+      "date": "2027-02-25",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Chips Act 2.0: Competitiveness Council, general approach (indicative agenda)",
+      "push": true,
+      "pushOn": "2027-02-25"
+    },
+    {
+      "id": "mff-2028-2034:next:2027-02-23:0e4f51",
+      "fileId": "mff-2028-2034",
+      "date": "2027-02-23",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "European Competitiveness Fund: General Affairs Council, general approach (indicative agenda)",
+      "push": true,
+      "pushOn": "2027-02-23"
+    },
+    {
+      "id": "mff-2028-2034:next:2027-02-23:fc5b4d",
+      "fileId": "mff-2028-2034",
+      "date": "2027-02-23",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Global Europe: General Affairs Council, general approach (indicative agenda)",
+      "push": true,
+      "pushOn": "2027-02-23"
+    },
+    {
+      "id": "mff-2028-2034:next:2027-02-23:fe0f9b",
+      "fileId": "mff-2028-2034",
+      "date": "2027-02-23",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "NRPP: General Affairs Council, general approach (indicative agenda)",
+      "push": true,
+      "pushOn": "2027-02-23"
+    },
+    {
+      "id": "kids-act:next:2027-02-16:9fcc16",
+      "fileId": "kids-act",
+      "date": "2027-02-16",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "IMCO: deadline for tabling amendments in committee",
+      "push": true,
+      "pushOn": "2027-02-16"
+    },
+    {
+      "id": "grids-package:next:2027-02-15:09b9c6",
+      "fileId": "grids-package",
+      "date": "2027-02-15",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Permitting: plenary vote on the provisional agreement (indicative date in the Observatory)",
+      "push": true,
+      "pushOn": "2027-02-15"
+    },
+    {
+      "id": "fair-labour-mobility:next:2027-01-28:962a50",
+      "fileId": "fair-labour-mobility",
+      "date": "2027-01-28",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "EMPL: deadline for tabling amendments on ESSPASS",
+      "push": true,
+      "pushOn": "2027-01-28"
+    },
+    {
       "id": "savings-investments-union:next:2027-01-27:7adad8",
       "fileId": "savings-investments-union",
       "date": "2027-01-27",
@@ -112,24 +312,14 @@
       "pushOn": "2027-01-26"
     },
     {
-      "id": "mff-2028-2034:next:2027-01-21:2e3f68",
+      "id": "mff-2028-2034:next:2027-01-21:9f25ac",
       "fileId": "mff-2028-2034",
       "date": "2027-01-21",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "Special European Council on the MFF starts, with a new negotiating box a few days before (reported by Agence Europe)",
+      "title": "Special European Council on the MFF, 21 and 22 January, with a new negotiating box a few days before",
       "push": true,
       "pushOn": "2027-01-21"
-    },
-    {
-      "id": "grids-package:next:2027-01-18:09b9c6",
-      "fileId": "grids-package",
-      "date": "2027-01-18",
-      "source": "nodo",
-      "kind": "scheduled",
-      "title": "Permitting: plenary vote on the provisional agreement (indicative date in the Observatory)",
-      "push": true,
-      "pushOn": "2027-01-18"
     },
     {
       "id": "ets-review:next:2027-01-13:3fd58b",
@@ -142,12 +332,32 @@
       "pushOn": "2027-01-13"
     },
     {
+      "id": "biotech-act:next:2027-01-12:a00d47",
+      "fileId": "biotech-act",
+      "date": "2027-01-12",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Working Party on Pharmaceuticals and Medical Devices: fourth Presidency compromise on Chapters 2, 5 and 6 and first compromise on Chapter 3, access to funding (ST 17263/26 to 17266/26)",
+      "push": true,
+      "pushOn": "2027-01-12"
+    },
+    {
       "id": "business-wallets:next:2027-01-12:b9fb1e",
       "fileId": "business-wallets",
       "date": "2027-01-12",
       "source": "nodo",
       "kind": "scheduled",
       "title": "Working Party on Telecommunications and Information Society: information from the Presidency on the Business Wallets regulation",
+      "push": true,
+      "pushOn": "2027-01-12"
+    },
+    {
+      "id": "tech-sovereignty-package:next:2027-01-12:67e4d6",
+      "fileId": "tech-sovereignty-package",
+      "date": "2027-01-12",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Working Party on Telecommunications and Information Society: Presidency policy options for CADA Pillar 3",
       "push": true,
       "pushOn": "2027-01-12"
     },
@@ -172,12 +382,12 @@
       "pushOn": "2027-01-11"
     },
     {
-      "id": "environmental-omnibus:next:2027-01-07:f55513",
+      "id": "environmental-omnibus:next:2027-01-07:9af2aa",
       "fileId": "environmental-omnibus",
       "date": "2027-01-07",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "Batteries: Antici Group (Simplification) examines Parliament's position",
+      "title": "Batteries: Council Antici Group (Simplification) examines Parliament's position",
       "push": true,
       "pushOn": "2027-01-07"
     },
@@ -190,6 +400,15 @@
       "title": "Research Working Party: exchange of views on the impact assessment and examination of the proposal (doc 16804/26)",
       "push": true,
       "pushOn": "2027-01-07"
+    },
+    {
+      "id": "organic-regulation:stage:in-force",
+      "fileId": "organic-regulation",
+      "date": "2027-01-01",
+      "source": "nodo",
+      "kind": "milestone",
+      "title": "Stage change: trilogue to in force",
+      "push": true
     },
     {
       "id": "environmental-omnibus:ep:2025-0395-SIGN-2026-12-18",
@@ -4076,190 +4295,6 @@
       "title": "Performance: draft report tabled",
       "push": true,
       "ref": "CJ13-PR-787767"
-    },
-    {
-      "id": "ets-review:ep:2026-0212-NMSR-257296-2026-10-02",
-      "fileId": "ets-review",
-      "date": "2026-10-02",
-      "source": "ep",
-      "proc": "2026-0212",
-      "part": "directive",
-      "kind": "people",
-      "title": "Directive: opinion shadow rapporteur recorded",
-      "personId": "257296",
-      "group": "EPP",
-      "push": false
-    },
-    {
-      "id": "mff-2028-2034:ep:2025-0222:tabled:2026-10-02",
-      "fileId": "mff-2028-2034",
-      "date": "2026-10-02",
-      "source": "ep",
-      "proc": "2025-0222",
-      "part": "erasmus",
-      "kind": "procedural",
-      "title": "Erasmus+: report tabled for plenary",
-      "count": 1,
-      "push": false
-    },
-    {
-      "id": "biotech-act:ep:opinions:2026-10-01",
-      "fileId": "biotech-act",
-      "date": "2026-10-01",
-      "source": "ep",
-      "proc": "2025-0406",
-      "part": "regulation",
-      "kind": "milestone",
-      "title": "Regulation: committee opinions adopted",
-      "count": 1,
-      "push": false
-    },
-    {
-      "id": "cybersecurity-act-2:ep:2026-0011-NMSR-256941-2026-10-01",
-      "fileId": "cybersecurity-act-2",
-      "date": "2026-10-01",
-      "source": "ep",
-      "proc": "2026-0011",
-      "part": "csa2",
-      "kind": "people",
-      "title": "CSA2: opinion shadow rapporteur recorded",
-      "personId": "256941",
-      "group": "ESN",
-      "push": false
-    },
-    {
-      "id": "tech-sovereignty-package:ep:2026-0138-NMSR-256860-2026-10-01",
-      "fileId": "tech-sovereignty-package",
-      "date": "2026-10-01",
-      "source": "ep",
-      "proc": "2026-0138",
-      "part": "cada",
-      "kind": "people",
-      "title": "CADA: opinion shadow rapporteur recorded",
-      "personId": "256860",
-      "group": "PfE",
-      "push": false
-    },
-    {
-      "id": "tech-sovereignty-package:ep:2026-0138-NMSR-257014-2026-10-01",
-      "fileId": "tech-sovereignty-package",
-      "date": "2026-10-01",
-      "source": "ep",
-      "proc": "2026-0138",
-      "part": "cada",
-      "kind": "people",
-      "title": "CADA: opinion shadow rapporteur recorded",
-      "personId": "257014",
-      "group": "Renew",
-      "push": false
-    },
-    {
-      "id": "cybersecurity-act-2:ep:2026-0012-NMSR-257021-2026-09-30",
-      "fileId": "cybersecurity-act-2",
-      "date": "2026-09-30",
-      "source": "ep",
-      "proc": "2026-0012",
-      "part": "nis2",
-      "kind": "people",
-      "title": "NIS2: shadow rapporteur recorded",
-      "personId": "257021",
-      "group": "ECR",
-      "push": false
-    },
-    {
-      "id": "digital-euro:ep:2023-0212-MEET-TRI1-2026-09-30",
-      "fileId": "digital-euro",
-      "date": "2026-09-30",
-      "source": "ep",
-      "proc": "2023-0212",
-      "kind": "milestone",
-      "title": "Trilogue",
-      "push": true
-    },
-    {
-      "id": "environmental-omnibus:ep:2025-0393:tabled:2026-09-30",
-      "fileId": "environmental-omnibus",
-      "date": "2026-09-30",
-      "source": "ep",
-      "proc": "2025-0393",
-      "part": "inspire",
-      "kind": "procedural",
-      "title": "INSPIRE: report tabled for plenary",
-      "count": 1,
-      "push": false
-    },
-    {
-      "id": "grids-package:ep:2025-0399-MEET-TRI1-2026-09-30",
-      "fileId": "grids-package",
-      "date": "2026-09-30",
-      "source": "ep",
-      "proc": "2025-0399",
-      "part": "ten-e",
-      "kind": "milestone",
-      "title": "TEN-E: trilogue",
-      "push": true
-    },
-    {
-      "id": "environmental-omnibus:ep:2025-0393:tabled:2026-09-29",
-      "fileId": "environmental-omnibus",
-      "date": "2026-09-29",
-      "source": "ep",
-      "proc": "2025-0393",
-      "part": "inspire",
-      "kind": "procedural",
-      "title": "INSPIRE: report tabled for plenary",
-      "count": 1,
-      "push": false
-    },
-    {
-      "id": "ets-review:ep:2026-0210-NMSR-257097-2026-09-29",
-      "fileId": "ets-review",
-      "date": "2026-09-29",
-      "source": "ep",
-      "proc": "2026-0210",
-      "part": "maritime",
-      "kind": "people",
-      "title": "Maritime MRV: opinion shadow rapporteur recorded",
-      "personId": "257097",
-      "group": "ECR",
-      "push": false
-    },
-    {
-      "id": "ets-review:ep:2026-0212-NMSR-128483-2026-09-29",
-      "fileId": "ets-review",
-      "date": "2026-09-29",
-      "source": "ep",
-      "proc": "2026-0212",
-      "part": "directive",
-      "kind": "people",
-      "title": "Directive: opinion shadow rapporteur recorded",
-      "personId": "128483",
-      "group": "ESN",
-      "push": false
-    },
-    {
-      "id": "ets-review:ep:2026-0212-NMSR-257097-2026-09-29",
-      "fileId": "ets-review",
-      "date": "2026-09-29",
-      "source": "ep",
-      "proc": "2026-0212",
-      "part": "directive",
-      "kind": "people",
-      "title": "Directive: opinion shadow rapporteur recorded",
-      "personId": "257097",
-      "group": "ECR",
-      "push": false
-    },
-    {
-      "id": "mff-2028-2034:ep:2025-0222-DEC-ADCP-2026-09-29",
-      "fileId": "mff-2028-2034",
-      "date": "2026-09-29",
-      "source": "ep",
-      "proc": "2025-0222",
-      "part": "erasmus",
-      "kind": "milestone",
-      "title": "Erasmus+: report adopted in committee",
-      "push": true
     }
   ]
 }

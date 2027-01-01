@@ -1,6 +1,36 @@
 {
   "mff-2028-2034": [
     {
+      "id": "mff-2028-2034:next:2027-02-23:0e4f51",
+      "fileId": "mff-2028-2034",
+      "date": "2027-02-23",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "European Competitiveness Fund: General Affairs Council, general approach (indicative agenda)",
+      "push": true,
+      "pushOn": "2027-02-23"
+    },
+    {
+      "id": "mff-2028-2034:next:2027-02-23:fc5b4d",
+      "fileId": "mff-2028-2034",
+      "date": "2027-02-23",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Global Europe: General Affairs Council, general approach (indicative agenda)",
+      "push": true,
+      "pushOn": "2027-02-23"
+    },
+    {
+      "id": "mff-2028-2034:next:2027-02-23:fe0f9b",
+      "fileId": "mff-2028-2034",
+      "date": "2027-02-23",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "NRPP: General Affairs Council, general approach (indicative agenda)",
+      "push": true,
+      "pushOn": "2027-02-23"
+    },
+    {
       "id": "mff-2028-2034:next:2027-01-26:d81a64",
       "fileId": "mff-2028-2034",
       "date": "2027-01-26",
@@ -11,12 +41,12 @@
       "pushOn": "2027-01-26"
     },
     {
-      "id": "mff-2028-2034:next:2027-01-21:2e3f68",
+      "id": "mff-2028-2034:next:2027-01-21:9f25ac",
       "fileId": "mff-2028-2034",
       "date": "2027-01-21",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "Special European Council on the MFF starts, with a new negotiating box a few days before (reported by Agence Europe)",
+      "title": "Special European Council on the MFF, 21 and 22 January, with a new negotiating box a few days before",
       "push": true,
       "pushOn": "2027-01-21"
     },
@@ -8099,6 +8129,16 @@
   ],
   "digital-networks-act": [
     {
+      "id": "digital-networks-act:next:2027-06-04:c4c715",
+      "fileId": "digital-networks-act",
+      "date": "2027-06-04",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Telecommunications Council: general approach (indicative agenda)",
+      "push": true,
+      "pushOn": "2027-06-04"
+    },
+    {
       "id": "digital-networks-act:ep:opinions:2026-12-10",
       "fileId": "digital-networks-act",
       "date": "2026-12-10",
@@ -8396,6 +8436,36 @@
     }
   ],
   "tech-sovereignty-package": [
+    {
+      "id": "tech-sovereignty-package:next:2027-06-04:0557bc",
+      "fileId": "tech-sovereignty-package",
+      "date": "2027-06-04",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "CADA: Telecommunications Council, general approach (indicative agenda)",
+      "push": true,
+      "pushOn": "2027-06-04"
+    },
+    {
+      "id": "tech-sovereignty-package:next:2027-02-25:6363f3",
+      "fileId": "tech-sovereignty-package",
+      "date": "2027-02-25",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Chips Act 2.0: Competitiveness Council, general approach (indicative agenda)",
+      "push": true,
+      "pushOn": "2027-02-25"
+    },
+    {
+      "id": "tech-sovereignty-package:next:2027-01-12:67e4d6",
+      "fileId": "tech-sovereignty-package",
+      "date": "2027-01-12",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Working Party on Telecommunications and Information Society: Presidency policy options for CADA Pillar 3",
+      "push": true,
+      "pushOn": "2027-01-12"
+    },
     {
       "id": "tech-sovereignty-package:ep:2026-0138:amendments:2026-12-18",
       "fileId": "tech-sovereignty-package",
@@ -9700,14 +9770,14 @@
       "pushOn": "2027-03-08"
     },
     {
-      "id": "grids-package:next:2027-01-18:09b9c6",
+      "id": "grids-package:next:2027-02-15:09b9c6",
       "fileId": "grids-package",
-      "date": "2027-01-18",
+      "date": "2027-02-15",
       "source": "nodo",
       "kind": "scheduled",
       "title": "Permitting: plenary vote on the provisional agreement (indicative date in the Observatory)",
       "push": true,
-      "pushOn": "2027-01-18"
+      "pushOn": "2027-02-15"
     },
     {
       "id": "grids-package:ep:2025-0400-DEC-VOAGT-2026-12-14",
@@ -11819,7 +11889,18 @@
       "push": false
     }
   ],
-  "afir-review": [],
+  "afir-review": [
+    {
+      "id": "afir-review:next:2027-06-03:467e2f",
+      "fileId": "afir-review",
+      "date": "2027-06-03",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Transport Council: progress report, if the Commission has tabled its proposal (indicative agenda)",
+      "push": true,
+      "pushOn": "2027-06-03"
+    }
+  ],
   "medical-devices": [
     {
       "id": "medical-devices:next:2027-01-11:98cd65",
@@ -12154,6 +12235,16 @@
   ],
   "biotech-act": [
     {
+      "id": "biotech-act:next:2027-06-11:84f3a1",
+      "fileId": "biotech-act",
+      "date": "2027-06-11",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Regulation: Health Council, general approach (indicative agenda)",
+      "push": true,
+      "pushOn": "2027-06-11"
+    },
+    {
       "id": "biotech-act:next:2027-03-08:4e1f33",
       "fileId": "biotech-act",
       "date": "2027-03-08",
@@ -12162,6 +12253,16 @@
       "title": "Regulation: plenary vote (indicative date in the Observatory)",
       "push": true,
       "pushOn": "2027-03-08"
+    },
+    {
+      "id": "biotech-act:next:2027-01-12:a00d47",
+      "fileId": "biotech-act",
+      "date": "2027-01-12",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Working Party on Pharmaceuticals and Medical Devices: fourth Presidency compromise on Chapters 2, 5 and 6 and first compromise on Chapter 3, access to funding (ST 17263/26 to 17266/26)",
+      "push": true,
+      "pushOn": "2027-01-12"
     },
     {
       "id": "biotech-act:ep:2025-0405-MEET-TRI1-2026-12-07",
@@ -13586,6 +13687,16 @@
   ],
   "era-act": [
     {
+      "id": "era-act:next:2027-05-20:28d756",
+      "fileId": "era-act",
+      "date": "2027-05-20",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Competitiveness Council (Research): progress report (indicative agenda)",
+      "push": true,
+      "pushOn": "2027-05-20"
+    },
+    {
       "id": "era-act:next:2027-01-07:b3dcbb",
       "fileId": "era-act",
       "date": "2027-01-07",
@@ -13882,6 +13993,26 @@
   ],
   "kids-act": [
     {
+      "id": "kids-act:next:2027-05-10:9b48e3",
+      "fileId": "kids-act",
+      "date": "2027-05-10",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Culture and Audiovisual Council: general approach (indicative agenda)",
+      "push": true,
+      "pushOn": "2027-05-10"
+    },
+    {
+      "id": "kids-act:next:2027-02-16:9fcc16",
+      "fileId": "kids-act",
+      "date": "2027-02-16",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "IMCO: deadline for tabling amendments in committee",
+      "push": true,
+      "pushOn": "2027-02-16"
+    },
+    {
       "id": "kids-act:ep:2026-0286-NMCP-220801-LIBE-2026-12-07",
       "fileId": "kids-act",
       "date": "2026-12-07",
@@ -14067,6 +14198,16 @@
     }
   ],
   "cap-2028-2034": [
+    {
+      "id": "cap-2028-2034:next:2027-04-26:7da6c3",
+      "fileId": "cap-2028-2034",
+      "date": "2027-04-26",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Agriculture Council: policy debate on the CAP regulation (possible meeting, indicative agenda)",
+      "push": true,
+      "pushOn": "2027-04-26"
+    },
     {
       "id": "cap-2028-2034:next:2027-01-26:58bf1b",
       "fileId": "cap-2028-2034",
@@ -14508,6 +14649,15 @@
   ],
   "organic-regulation": [
     {
+      "id": "organic-regulation:stage:in-force",
+      "fileId": "organic-regulation",
+      "date": "2027-01-01",
+      "source": "nodo",
+      "kind": "milestone",
+      "title": "Stage change: trilogue to in force",
+      "push": true
+    },
+    {
       "id": "organic-regulation:ep:2025-0417-SIGN-2026-12-16",
       "fileId": "organic-regulation",
       "date": "2026-12-16",
@@ -14720,12 +14870,12 @@
   ],
   "ets-review": [
     {
-      "id": "ets-review:next:2027-03-12:266173",
+      "id": "ets-review:next:2027-03-12:034047",
       "fileId": "ets-review",
       "date": "2027-03-12",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "ETS directive: next Environment Council after ministers failed to agree on 11 December (reported by Agence Europe)",
+      "title": "ETS directive and maritime reporting: Environment Council, general approach (indicative agenda)",
       "push": true,
       "pushOn": "2027-03-12"
     },
@@ -17843,6 +17993,26 @@
   ],
   "public-procurement-act": [
     {
+      "id": "public-procurement-act:next:2027-05-21:af07f8",
+      "fileId": "public-procurement-act",
+      "date": "2027-05-21",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Competitiveness Council: general approach (indicative agenda)",
+      "push": true,
+      "pushOn": "2027-05-21"
+    },
+    {
+      "id": "public-procurement-act:next:2027-04-06:e0b959",
+      "fileId": "public-procurement-act",
+      "date": "2027-04-06",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "IMCO: deadline for tabling amendments (Observatory forecast)",
+      "push": true,
+      "pushOn": "2027-04-06"
+    },
+    {
       "id": "public-procurement-act:next:2027-01-11:000a1e",
       "fileId": "public-procurement-act",
       "date": "2027-01-11",
@@ -18267,6 +18437,16 @@
     }
   ],
   "affordable-housing-act": [
+    {
+      "id": "affordable-housing-act:next:2027-04-29:9fcc16",
+      "fileId": "affordable-housing-act",
+      "date": "2027-04-29",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "IMCO: deadline for tabling amendments in committee",
+      "push": true,
+      "pushOn": "2027-04-29"
+    },
     {
       "id": "affordable-housing-act:ep:2026-0268-NMSR-256853-2026-12-01",
       "fileId": "affordable-housing-act",
@@ -18990,6 +19170,46 @@
   ],
   "fair-labour-mobility": [
     {
+      "id": "fair-labour-mobility:next:2027-05-21:b71453",
+      "fileId": "fair-labour-mobility",
+      "date": "2027-05-21",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Recognition of professional qualifications: Competitiveness Council, general approach (indicative agenda)",
+      "push": true,
+      "pushOn": "2027-05-21"
+    },
+    {
+      "id": "fair-labour-mobility:next:2027-05-11:90c338",
+      "fileId": "fair-labour-mobility",
+      "date": "2027-05-11",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Skills Portability Act: Education Council, general approach (indicative agenda)",
+      "push": true,
+      "pushOn": "2027-05-11"
+    },
+    {
+      "id": "fair-labour-mobility:next:2027-03-17:23520e",
+      "fileId": "fair-labour-mobility",
+      "date": "2027-03-17",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "Deadline for tabling amendments in committee on digital recognition of professional qualifications",
+      "push": true,
+      "pushOn": "2027-03-17"
+    },
+    {
+      "id": "fair-labour-mobility:next:2027-01-28:962a50",
+      "fileId": "fair-labour-mobility",
+      "date": "2027-01-28",
+      "source": "nodo",
+      "kind": "scheduled",
+      "title": "EMPL: deadline for tabling amendments on ESSPASS",
+      "push": true,
+      "pushOn": "2027-01-28"
+    },
+    {
       "id": "fair-labour-mobility:ep:2026-0274-NMSR-257149-2026-12-07",
       "fileId": "fair-labour-mobility",
       "date": "2026-12-07",
@@ -19573,12 +19793,12 @@
       "pushOn": "2027-03-08"
     },
     {
-      "id": "environmental-omnibus:next:2027-01-07:f55513",
+      "id": "environmental-omnibus:next:2027-01-07:9af2aa",
       "fileId": "environmental-omnibus",
       "date": "2027-01-07",
       "source": "nodo",
       "kind": "scheduled",
-      "title": "Batteries: Antici Group (Simplification) examines Parliament's position",
+      "title": "Batteries: Council Antici Group (Simplification) examines Parliament's position",
       "push": true,
       "pushOn": "2027-01-07"
     },

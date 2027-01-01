@@ -1,4 +1,14 @@
 {
-  "generatedAt": "2026-12-28T00:00:00Z",
-  "events": []
+  "generatedAt": "2027-01-01T00:00:00Z",
+  "events": [
+    {
+      "id": "organic-regulation:stage:in-force",
+      "fileId": "organic-regulation",
+      "date": "2027-01-01",
+      "source": "nodo",
+      "kind": "milestone",
+      "title": "Stage change: trilogue to in force",
+      "push": true
+    }
+  ]
 }
