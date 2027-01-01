@@ -1,0 +1,4 @@
+01-01 11:49:26.625  3177  3177 E Capacitor/Console: File: https://localhost/update-webview.html - Line 1 - Msg: Uncaught TypeError: Cannot read property 'triggerEvent' of undefined
+01-01 11:49:26.629  3177  3177 E Capacitor/Console: File: https://localhost/update-webview.html - Line 1 - Msg: Uncaught TypeError: Cannot read property 'triggerEvent' of undefined
+01-01 11:49:38.998  3177  3177 E Capacitor/Console: File: https://localhost/update-webview.html - Line 1 - Msg: Uncaught TypeError: Cannot read property 'triggerEvent' of undefined
+01-01 11:49:39.000  3177  3177 E Capacitor/Console: File: https://localhost/update-webview.html - Line 1 - Msg: Uncaught TypeError: Cannot read property 'triggerEvent' of undefined

@@ -1,0 +1,21 @@
+01-01 11:48:55.983  2499  2499 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+01-01 11:48:55.999  2499  2499 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+01-01 11:48:56.002  2499  2499 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+01-01 11:48:56.004  2499  2499 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+01-01 11:48:56.005  2499  2499 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+01-01 11:48:56.503  2499  2499 I Capacitor/Console: File:  - Line 333 - Msg: undefined
+01-01 11:49:02.517  2499  2499 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+01-01 11:49:11.505  2499  2499 I Capacitor/Console: File:  - Line 333 - Msg: {"canGoBack":false}
+01-01 11:49:11.507  2499  2499 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+01-01 11:49:11.782  2499  2499 I Capacitor/Console: File:  - Line 333 - Msg: undefined
+01-01 11:49:12.425  2499  2499 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+01-01 11:49:17.004  2499  2499 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+01-01 11:49:17.009  2499  2499 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+01-01 11:49:17.010  2499  2499 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+01-01 11:49:17.010  2499  2499 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+01-01 11:49:17.011  2499  2499 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+01-01 11:49:17.250  2499  2499 I Capacitor/Console: File:  - Line 333 - Msg: undefined
+01-01 11:49:17.886  2499  2499 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+01-01 11:49:28.353  2499  2499 I Capacitor/Console: File:  - Line 333 - Msg: {"url":"eu.getnodo.app://auth?code=smoke"}
+01-01 11:49:28.354  2499  2499 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+01-01 11:49:28.366  2499  2499 I Capacitor/Console: File:  - Line 333 - Msg: undefined
