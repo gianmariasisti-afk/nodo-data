@@ -1,0 +1,1 @@
+{ "name": "nodo-backup", "private": true, "type": "module", "description": "Key and restore tool for nodo's encrypted backup outside Supabase", "dependencies": { "openpgp": "6.1.1" } }
