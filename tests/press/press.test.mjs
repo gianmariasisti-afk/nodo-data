@@ -68,15 +68,15 @@ test("citations may be analysis but not excluded or unmapped tier 3", () => {
 /* Autonomy: which Latest developments items go live without review (scripts/autonomy.mjs) */
 import { classifyPress } from "../../scripts/autonomy.mjs";
 const inst = { file: "iaa", date: "2026-11-05", source: "Council press release", inst: "council", kind: "institutional", url: "https://www.consilium.europa.eu/en/press/x", text: "x", stage: false };
-test("institutional items without a stage change publish; press and stage changes wait for the double check", () => {
+test("an institution's own page publishes, also when it changes a stage; press reporting waits for the double check", () => {
   const v = classifyPress([inst, { ...inst, stage: true }, { ...ok, file: "iaa" }, { ...inst, inst: "press" }], undefined, { today: "2026-11-12" });
-  assert.equal(v.auto.length, 1);
-  assert.equal(v.review.length, 3);
-  assert.equal(v.pending.length, 3);
-  assert.ok(v.reasons.some((r) => /stage/.test(r)) && v.reasons.some((r) => /press reporting/.test(r)));
+  assert.equal(v.auto.length, 2);
+  assert.equal(v.review.length, 2);
+  assert.equal(v.pending.length, 2);
+  assert.ok(v.reasons.some((r) => /press reporting/.test(r)));
 });
 test("a second source, or a later run, publishes a press item or a stage change", () => {
-  const press = { ...ok, file: "iaa" }, stage = { ...inst, stage: true };
+  const press = { ...ok, file: "iaa" }, stage = { ...ok, file: "iaa", url: ok.url + "2", stage: true };
   const id = (x) => x.file + "|" + x.url;
   assert.equal(classifyPress([{ ...press, confirm: "https://www.consilium.europa.eu/en/press/y" }], undefined, { today: "2026-11-12" }).auto.length, 1);
   const first = classifyPress([press, stage], undefined, { today: "2026-11-12", idOf: id });
@@ -110,19 +110,21 @@ test("MLex section links become the working article link; other urls are untouch
   assert.equal(canonicalUrl(ae), ae);
 });
 
-/* Waiting items never sit in silence: a failed second look drops them at once, two missed looks drop them too. */
+/* Waiting items never sit in silence: a failed second look drops them at once, pendingDays without one drops them too. A missed look does not (1 Jan 2027). */
 test("waiting items: failed, missed, resubmitted, same day", () => {
   const w = (id, firstSeen, extra = {}) => ({ id, firstSeen, item: { file: "iaa", source: "Agence Europe", url: "https://agenceurope.eu/" + id }, ...extra });
   const before = [w("a", "2026-11-12"), w("b", "2026-11-12"), w("c", "2026-11-12"), w("d", "2026-11-26"), w("e", "2026-11-12", { missed: 1, lastMissed: "2026-11-23" }), w("f", "2026-11-01")];
   const base = { today: "2026-11-26", resubmitted: new Set(["c"]), published: new Set(), keepFrom: "2026-11-12" };
   const r = carryPending(before, { ...base, failed: new Set(["a"]) });
-  assert.deepEqual(r.dropped.map((d) => d.id).sort(), ["a", "e", "f"]);
-  assert.deepEqual(r.carried.map((p) => p.id), ["b", "d"]);
+  assert.deepEqual(r.dropped.map((d) => d.id).sort(), ["a", "f"]);
+  assert.deepEqual(r.carried.map((p) => p.id), ["b", "d", "e"]);
   assert.equal(r.carried[0].missed, 1);
   assert.equal(r.carried[1].missed, undefined);
+  assert.equal(r.carried[2].missed, 2);
   /* a second run on the same day does not count the look twice */
   const again = carryPending(r.carried, { ...base, resubmitted: new Set() });
-  assert.deepEqual(again.carried.map((p) => [p.id, p.missed]), [["b", 1], ["d", undefined]]);
-  /* the next run that skips it again drops it */
-  assert.deepEqual(carryPending(again.carried, { ...base, today: "2026-11-30", resubmitted: new Set(), keepFrom: "2026-11-01" }).dropped.map((d) => d.id), ["b"]);
+  assert.deepEqual(again.carried.map((p) => [p.id, p.missed]), [["b", 1], ["d", undefined], ["e", 2]]);
+  /* only the age limit drops it, unless the config sets maxMissed */
+  assert.deepEqual(carryPending(again.carried, { ...base, today: "2026-11-30", resubmitted: new Set(), keepFrom: "2026-11-01" }).dropped, []);
+  assert.deepEqual(carryPending(again.carried, { ...base, today: "2026-11-30", resubmitted: new Set(), keepFrom: "2026-11-01", maxMissed: 2 }).dropped.map((d) => d.id), ["b", "e"]);
 });

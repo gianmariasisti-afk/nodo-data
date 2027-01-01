@@ -96,6 +96,43 @@ def pr_slot(title):
     return None
 
 
+def role_class(title):
+    """"rep" for a Permanent Representative (or deputy), "gov" for a minister, state secretary or other member of government."""
+    if pr_slot(title):
+        return "rep"
+    return "gov" if re.search(r"\bMinister\b|State Secretary|Secretary of State|Chancellor", title or "", re.I) else None
+
+
+def uncross(parts):
+    """Put crossed names and titles right (1 Jan 2027). The list of the Foreign Affairs Council of 1 December 2026 gave
+    Belgium's foreign minister the title "Permanent Representative" and the ambassador the minister's. When two people of one
+    delegation each carry the other's usual kind of title (at least two other lists say so for one of them, none the
+    opposite), their titles are swapped. Returns the lists, corrected, and what was swapped."""
+    seen = {}
+    for p in parts:
+        for cc, people in (p.get("data") or {}).items():
+            for n, t in people:
+                k, r = (cc, HON.sub("", clean_name(n))), role_class(t)
+                if r:
+                    seen.setdefault(k, []).append((p["href"], r))
+    usual = lambda cc, n, href: [r for h, r in seen.get((cc, HON.sub("", clean_name(n))), []) if h != href]
+    out, fixed = [], []
+    for p in parts:
+        data = {cc: [list(x) for x in people] for cc, people in (p.get("data") or {}).items()}
+        for cc, people in data.items():
+            odd = {"rep": None, "gov": None}  # title given in this list -> index of the person who usually has the other
+            for i, (n, t) in enumerate(people):
+                r, u = role_class(t), usual(cc, n, p["href"])
+                if r and u and all(x != r for x in u):
+                    odd[r] = (i, len(u))
+            a, b = odd["rep"], odd["gov"]
+            if a and b and max(a[1], b[1]) >= 2:
+                people[a[0]][1], people[b[0]][1] = people[b[0]][1], people[a[0]][1]
+                fixed.append(f"{p['href']} {cc}: {people[a[0]][0]} / {people[b[0]][0]}")
+        out.append({**p, "data": data})
+    return out, fixed
+
+
 def span(parts, fetched):
     """"January to October 2026", or "November 2026 to February 2027" across a year end."""
     first = min((date_of(p["href"]) for p in parts), default=fetched) or fetched
@@ -127,9 +164,18 @@ def build(old, raw, extra=None):
         kind = "ec" if ec else "summit" if code.startswith("international") or code == "european-council" else "eg" if code == "eurogroup" else "council"
         meetings.append({"start": a, "end": b or a, "title": title, "url": BASE + href, "conf": conf_of(code, title),
                          "kind": kind, "informal": title.lower().startswith("informal")})
+    # dates from the Council's document register (tools/council/register.py) fill what the website calendar lacks
+    for r in (raw.get("register") or {}).get("meetings", []):
+        conf = conf_of(r["code"], r["title"])
+        if any(m["start"] <= r["end"] and r["start"] <= m["end"] and m["url"].startswith(BASE + "/en/meetings/" + r["code"] + "/") and (m["conf"] == conf or not m["conf"] or not conf) for m in meetings):
+            continue
+        ec = r["code"] == "european-council"
+        meetings.append({"start": r["start"], "end": r["end"], "title": r["title"], "url": r["url"], "conf": conf, "kind": "ec" if ec else "council", "informal": False})
+    meetings.sort(key=lambda m: m["start"])
     # representatives at the last meeting of each configuration, and ambassadors named in any list
     # a list that could not be read (none published, or in French only) still dates the meeting
     parts = sorted([p for p in raw["parts"] if p.get("data") is not None], key=lambda p: date_of(p["href"]))
+    parts, _ = uncross(parts)
     hon = honorifics(parts)
     reps, last, prs, unassigned = {}, {}, {}, []
     for p in parts:
@@ -154,6 +200,10 @@ def build(old, raw, extra=None):
             cur = prs.get(cc, {}).get(s)
             if not cur or cur[1] < v[1]:
                 prs.setdefault(cc, {})[s] = v
+    # one person holds one post: an ambassador who was the deputy before leaves the deputy's post open
+    for cc, v in prs.items():
+        if "pr" in v and "dpr" in v and HON.sub("", v["pr"][0]) == HON.sub("", v["dpr"][0]):
+            del v["pr" if v["dpr"][1] > v["pr"][1] else "dpr"]
     configs = []
     for c in old["configs"]:
         n = dict(c)
@@ -169,6 +219,10 @@ def build(old, raw, extra=None):
                     "participants": f"Council of the EU, lists of participants of formal Council meetings, {span(parts, fetched)}",
                     "calendar": f"Consilium meeting calendar, checked {fetched}"},
     })
+    reg = raw.get("register")
+    if reg:
+        out["calendarChecked"] = max(fetched, reg["checked"])
+        out["sources"]["calendar"] = f"Council document register ({', '.join(reg['docs'])}), checked {reg['checked']}; Consilium meeting calendar, checked {fetched}"
     if extra:
         out["sources"]["permreps"] = ("Ambassadors and deputies not named in the participant lists come from official sources: the Permanent "
                                       "Representations' websites and Council documents (URL in the third field of the entry)")

@@ -1,0 +1,16 @@
+{
+ "about": "Differences between nodo and the Legislative Observatory that were checked by hand and stand. tools/files/oeil_diff.py lists them under settled. match: the fields that must be equal; why: what was checked; checked: the day.",
+ "known": [
+  {
+   "match": {
+    "file": "public-procurement-act",
+    "ref": "2026/0265(COD)",
+    "change": "gone",
+    "id": "208722",
+    "committee": "EMPL"
+   },
+   "why": "EMPL's draft opinion PA-798505 names Kim Van Sparrentak as its rapporteur; the Observatory does not list her yet.",
+   "checked": "2027-01-01"
+  }
+ ]
+}

@@ -79,6 +79,50 @@ def key_players(html):
     return [x for x in out if x["id"]]
 
 
+MON = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+
+
+def timeline(html):
+    """{"forecasts": [(iso, subject)], "events": [(iso, event)]} from the procedure file's Forecasts and Key events tables."""
+    d, res = BeautifulSoup(html, "html.parser"), {"forecasts": [], "events": []}
+    for t in d.find_all("table"):
+        heads = [T(h.get_text(" ")).lower() for h in t.select("thead th")]
+        kind = "events" if heads[:2] == ["date", "event"] else "forecasts" if heads[:2] == ["date", "subject"] else None
+        for tr in t.find_all("tr") if kind else []:
+            c = [T(x.get_text(" ")) for x in tr.find_all("td")]
+            m = re.match(r"^(\d\d)/(\d\d)/(\d{4})$", c[0]) if len(c) > 1 else None
+            if m:
+                res[kind].append((f"{m[3]}-{m[2]}-{m[1]}", c[1]))
+    return res
+
+
+def date_issues(f, ref, part, tl, today):
+    """Where the file's dates and the Observatory's no longer agree (since 1 Jan 2027: permitting showed 18 January in nodo
+    while the Observatory had moved to 15 February, and the first biotech trilogue of 7 December was nowhere on the page).
+      moved    a plenary date or amendment deadline nodo takes from the Observatory has another day there now, or is gone
+      missing  the Observatory forecasts an amendment deadline nodo does not show
+      event    a trilogue of the last 21 days whose day the status and lede do not mention"""
+    out, sid = [], "oeil-" + re.sub(r"[^a-z0-9]+", "-", ref.lower()).strip("-")
+    kind = lambda s: "plenary" if re.search("plenary", s, re.I) else "deadline" if re.search("deadline", s, re.I) else None
+    ahead = {k: [d for d, s in tl["forecasts"] if d >= today and kind(s) == k] for k in ("plenary", "deadline")}
+    mine = [n for n in f.get("next") or [] if n.get("date") and n.get("src") == sid]
+    for n in mine:
+        k = kind(n["what"])
+        if k and n["date"] not in ahead[k]:
+            out.append({"kind": "moved", "nodo": n["date"], "observatory": ahead[k] or None, "what": n["what"]})
+    shown = {n["date"] for n in f.get("next") or [] if n.get("date")}
+    for d in ahead["deadline"]:
+        if d not in shown and not any(x["kind"] == "moved" and kind(x["what"]) == "deadline" for x in out):
+            out.append({"kind": "missing", "observatory": d, "what": "amendment deadline in committee"})
+    text = f"{f.get('status') or ''} {f.get('lede') or ''}"
+    for d, s in tl["events"]:
+        if re.search("trilogue", s, re.I) and (date.fromisoformat(today) - date.fromisoformat(d)).days <= 21:
+            near = [date.fromordinal(date.fromisoformat(d).toordinal() + i) for i in (0, 1)]  # talks often end after midnight
+            if not any(re.search(rf"\b{x.day}(?:[–-]\d+)? {MON[x.month - 1]}\b|[–-]{x.day} {MON[x.month - 1]}\b", text) for x in near):
+                out.append({"kind": "event", "observatory": d, "what": s[:90]})
+    return [{"file": f["id"], "ref": ref, **({"part": part} if part else {}), **x} for x in out]
+
+
 def directory_ids():
     """Observatory links for some MEPs carry an id that is not the MEP directory's (Knot 10002779 for 270261,
     Günther, Tramacere, Schnurrbusch; 3 Dec 2026). Map those by name to the id in v1/meps.json."""
@@ -99,7 +143,9 @@ def main(argv):
     out_path = argv[argv.index("--out") + 1] if "--out" in argv else None
     files = json.load(open(FILES, encoding="utf-8"))["files"]
     ids, by_name, norm = directory_ids()
-    differences, errors, procedures = [], [], 0
+    differences, errors, procedures, issues, today = [], [], 0, [], date.today().isoformat()
+    former = {str(m["id"]) for m in json.load(open(os.path.join(ROOT, "v1", "former-meps.json"), encoding="utf-8"))["meps"]}
+    known = json.load(open(os.path.join(ROOT, "tools", "files", "oeil-known.json"), encoding="utf-8"))["known"]
     for f in files:
         targets = [(ref, None) for ref in f.get("procedures") or []] + [(p.get("procedure"), p.get("id")) for p in f.get("parts") or []]
         if not targets and f.get("procedure"):
@@ -108,7 +154,9 @@ def main(argv):
             if not ref:
                 continue
             try:
-                live = [to_directory(x, ids, by_name, norm) for x in key_players(get(BASE + urllib.parse.quote(ref, safe="")))]
+                html = get(BASE + urllib.parse.quote(ref, safe=""))
+                live = [to_directory(x, ids, by_name, norm) for x in key_players(html)]
+                issues += date_issues(f, ref, part, timeline(html), today)
                 procedures += 1
             except Exception as e:
                 errors.append(f"{ref}: {str(e)[:120]}")
@@ -153,7 +201,11 @@ def main(argv):
                     for e in es:
                         differences.append({"file": f["id"], "ref": ref, "change": "gone", "role": e["role"], "id": e["id"], "committee": e.get("committee")})
             time.sleep(0.5)
-    res = {"checked": date.today().isoformat(), "procedures": procedures, "differences": differences, "errors": errors}
+    # Settled before: MEPs who left Parliament (the Observatory keeps their name until a successor is appointed) and the
+    # differences checked by hand in tools/files/oeil-known.json. Listed apart, so a real difference stands out.
+    settled = lambda x: x["id"] in former or any(all(x.get(k) == v for k, v in y["match"].items()) for y in known)
+    res = {"checked": today, "procedures": procedures, "differences": [x for x in differences if not settled(x)],
+           "settled": [x for x in differences if settled(x)], "dateIssues": issues, "errors": errors}
     text = json.dumps(res, ensure_ascii=False)
     if out_path:
         open(out_path, "w", encoding="utf-8").write(text)

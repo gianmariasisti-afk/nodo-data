@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T09:46:29Z",
+ "generated": "2027-01-01T11:25:18Z",
  "asOf": "2027-01-01",
  "source": "Parliament Open Data Portal (basis ep-open-data); Parliament Legislative Observatory procedure files (basis ep-procedure-file); press and Council documents (basis press); commission.json for commissioners and cabinets",
  "legend": {
@@ -78,14 +78,32 @@
    "next": [
     {
      "date": "2027-01-21",
-     "what": "Special European Council on the MFF starts, with a new negotiating box a few days before (reported by Agence Europe)",
-     "src": "agenceurope-14005-1-mff"
+     "what": "Special European Council on the MFF, 21 and 22 January, with a new negotiating box a few days before",
+     "src": "eprs-797086"
     },
     {
      "date": "2027-01-26",
      "what": "National and Regional Partnership Plans: MEPs' vote on the regulation (reported by Agence Europe)",
      "src": "agenceurope-14007-15-agri",
      "part": "nrpp"
+    },
+    {
+     "date": "2027-02-23",
+     "what": "NRPP: General Affairs Council, general approach (indicative agenda)",
+     "src": "council-st-17440",
+     "part": "nrpp"
+    },
+    {
+     "date": "2027-02-23",
+     "what": "European Competitiveness Fund: General Affairs Council, general approach (indicative agenda)",
+     "src": "council-st-17440",
+     "part": "ecf"
+    },
+    {
+     "date": "2027-02-23",
+     "what": "Global Europe: General Affairs Council, general approach (indicative agenda)",
+     "src": "council-st-17440",
+     "part": "global-europe"
     },
     {
      "date": null,
@@ -1266,7 +1284,7 @@
      "GAC"
     ],
     "configsBasis": "source",
-    "presidency": "IE",
+    "presidency": "LT",
     "note": "GAC leads the horizontal negotiation. Sectoral programmes sit in the sectoral Council formations.",
     "workingParties": [
      {
@@ -1525,6 +1543,16 @@
      "id": "agenceurope-14007-15-agri",
      "title": "Agence Europe: CAP and unfair practices top Lithuania's list of priorities (18 December 2026)",
      "url": "https://agenceurope.eu/en/bulletin/article/14007/15/common-agricultural-policy-and-unfair-practices-top-lithuanias-list-of-priorities"
+    },
+    {
+     "id": "eprs-797086",
+     "title": "EPRS: Outcome of the European Council meeting of 16 December 2026",
+     "url": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/797086/EPRS_BRI(2026)797086_EN.pdf"
+    },
+    {
+     "id": "council-st-17440",
+     "title": "Council doc 17440/26: indicative agendas for Council meetings, January to June 2027 (Lithuanian Presidency, 21 Dec 2026)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-17440-2026-INIT/en/pdf"
     }
    ],
    "checked": "2026-12-31",
@@ -1758,7 +1786,7 @@
    "council": {
     "configs": [],
     "configsBasis": "none",
-    "presidency": "IE",
+    "presidency": "LT",
     "note": "Presidency compromise texts circulated from June 2026. The Council wants all omnibus texts adopted before the end of 2026.",
     "workingParties": [
      {
@@ -2087,7 +2115,7 @@
      "COMPET-IM"
     ],
     "configsBasis": "inferred",
-    "presidency": "IE",
+    "presidency": "LT",
     "note": "Irish Presidency 'partner origin' compromise, late July 2026. The industry working party meetings of 26 and 27 October carry a document titled IAA.",
     "workingParties": [
      {
@@ -2277,6 +2305,11 @@
    "status": "Proposed on 21 January 2026, the act replaces the EECC, the BEREC regulation and the Radio Spectrum Policy Programme and extends authorisation rules to cloud providers and CDNs. Council attachés discussed spectrum on 15 December; Agence Europe reports that a partial Irish Presidency compromise of 10 December removes Commission-run Union authorisations for satellite spectrum, leaves national authorities in charge and adds coordinated enforcement when a breach affects several Member States. The Presidency's second compromise on spectrum and numbering (doc 16669/26) already reduced the Commission's role and set a minimum of 20 years for individual rights of use, according to Agence Europe. In Parliament, ITRE published its draft report on 20 October (PE791.994), amendments were tabled on 26 November, IMCO adopted its opinion on 10 December and no ITRE vote date is set.",
    "next": [
     {
+     "date": "2027-06-04",
+     "what": "Telecommunications Council: general approach (indicative agenda)",
+     "src": "council-st-17440"
+    },
+    {
      "date": null,
      "what": "ITRE committee vote: no date set yet",
      "src": "oeil-2026-0013-cod"
@@ -2382,7 +2415,7 @@
      "TTE-TEL"
     ],
     "configsBasis": "source",
-    "presidency": "IE",
+    "presidency": "LT",
     "note": "Telecom working party reports to the Council; progress report ST 9685/26.",
     "workingParties": [
      {
@@ -2480,6 +2513,11 @@
      "id": "agenceurope-14004-7-dna",
      "title": "Agence Europe: partial compromise removes EU authorisation of satellite spectrum (15 Dec 2026)",
      "url": "https://agenceurope.eu/en/bulletin/article/14004/7/dna-new-partial-compromise-text-removes-all-reference-to-eu-authorisation-of-satellite-spectrum"
+    },
+    {
+     "id": "council-st-17440",
+     "title": "Council doc 17440/26: indicative agendas for Council meetings, January to June 2027 (Lithuanian Presidency, 21 Dec 2026)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-17440-2026-INIT/en/pdf"
     }
    ],
    "checked": "2027-01-01",
@@ -2576,7 +2614,7 @@
    "council": {
     "configs": [],
     "configsBasis": "none",
-    "presidency": "IE",
+    "presidency": "LT",
     "note": "Handled by the Working Party on Consumer Protection and Information, first exchange on 7 December 2026 (Council notice CM 5102/26)."
    },
    "caveats": [
@@ -2675,15 +2713,21 @@
      "part": "cada"
     },
     {
-     "date": null,
-     "what": "Parliament committee votes: no dates set yet",
-     "src": "oeil-2026-0139-cod"
+     "date": "2027-02-25",
+     "what": "Chips Act 2.0: Competitiveness Council, general approach (indicative agenda)",
+     "src": "council-st-17440",
+     "part": "chips-act-2"
+    },
+    {
+     "date": "2027-06-04",
+     "what": "CADA: Telecommunications Council, general approach (indicative agenda)",
+     "src": "council-st-17440",
+     "part": "cada"
     },
     {
      "date": null,
-     "what": "Council negotiating mandate on the Chips Act 2.0: expected under the Lithuanian Presidency (January to June 2027)",
-     "src": "agence-europe-13997",
-     "part": "chips-act-2"
+     "what": "Parliament committee votes: no dates set yet",
+     "src": "oeil-2026-0139-cod"
     }
    ],
    "ep": {
@@ -2950,7 +2994,7 @@
      "COMPET-IM"
     ],
     "configsBasis": "inferred",
-    "presidency": "IE",
+    "presidency": "LT",
     "note": "Working Party on Competitiveness resumed Chips Act 2.0 talks on 2 September 2026 (SEMI Europe) and met on it on 12 and 13 October (Council meeting documents).",
     "workingParties": [
      {
@@ -3069,6 +3113,11 @@
      "id": "council-cm-5521",
      "title": "Council: notice of meeting CM 5521/26, Working Party on Telecommunications and Information Society, 12 January 2027",
      "url": "https://data.consilium.europa.eu/doc/document/CM-5521-2026-INIT/en/pdf"
+    },
+    {
+     "id": "council-st-17440",
+     "title": "Council doc 17440/26: indicative agendas for Council meetings, January to June 2027 (Lithuanian Presidency, 21 Dec 2026)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-17440-2026-INIT/en/pdf"
     }
    ],
    "checked": "2027-01-01",
@@ -3312,7 +3361,7 @@
    "council": {
     "configs": [],
     "configsBasis": "none",
-    "presidency": "IE",
+    "presidency": "LT",
     "note": "Final Council approval 29 June 2026."
    },
    "caveats": [
@@ -3363,12 +3412,12 @@
    "procedure": null,
    "stage": "trilogue",
    "sector": "energy",
-   "lede": "Coreper approved the TEN-E deal on 16 December; plenary votes are indicated for 18 January on permitting and 8 March on TEN-E.",
-   "ledeChecked": "2026-12-31",
-   "status": "Council and Parliament reached provisional agreements on the permitting directive on 18 November and on the TEN-E regulation overnight on 1–2 December. ITRE confirmed the permitting deal on 14 December, by 64 votes to 13 with 8 abstentions according to Agence Europe, and the Observatory indicates the plenary vote for 18 January 2027. Coreper approved the TEN-E deal on 16 December; ITRE still has to vote, and the Observatory indicates plenary for 8 March 2027. Under the TEN-E deal, according to Agence Europe, grid operators put 10% of congestion income into congestion-reducing cross-border projects from 2028, rising to 30% by 2032, against the 25% the Commission proposed. The network charges proposal (COM(2026) 600) of 17 July 2026, with an indicative target of 46% electricity in final energy use by 2040, awaits a decision in ITRE.",
+   "lede": "Coreper approved the TEN-E deal on 16 December; plenary votes are indicated for 15 February on permitting and 8 March on TEN-E.",
+   "ledeChecked": "2027-01-01",
+   "status": "Council and Parliament reached provisional agreements on the permitting directive on 18 November and on the TEN-E regulation overnight on 1–2 December. ITRE confirmed the permitting deal on 14 December, by 64 votes to 13 with 8 abstentions according to Agence Europe, and the Observatory indicates the plenary vote for 15 February 2027. Coreper approved the TEN-E deal on 16 December; ITRE still has to vote, and the Observatory indicates plenary for 8 March 2027. Under the TEN-E deal, according to Agence Europe, grid operators put 10% of congestion income into congestion-reducing cross-border projects from 2028, rising to 30% by 2032, against the 25% the Commission proposed. The network charges proposal (COM(2026) 600) of 17 July 2026, with an indicative target of 46% electricity in final energy use by 2040, awaits a decision in ITRE.",
    "next": [
     {
-     "date": "2027-01-18",
+     "date": "2027-02-15",
      "what": "Permitting: plenary vote on the provisional agreement (indicative date in the Observatory)",
      "src": "oeil-2025-0400-cod",
      "part": "permitting"
@@ -3637,7 +3686,7 @@
      "TTE-EN"
     ],
     "configsBasis": "source",
-    "presidency": "IE",
+    "presidency": "LT",
     "note": "General approaches on both texts at the Energy Council of 26 June 2026 (Council docs 10740/26 and 10746/26).",
     "workingParties": [
      {
@@ -3752,7 +3801,7 @@
      "url": "https://agenceurope.eu/en/bulletin/article/14005/44/eu-council-confirms-agreement-reached-with-european-parliament-on-ten-e-regulation"
     }
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "asOf": "2026-10-21"
   },
   {
@@ -3957,7 +4006,7 @@
      "TTE-ENER"
     ],
     "configsBasis": "source",
-    "presidency": "IE",
+    "presidency": "LT",
     "note": "Partial general approach agreed at the Energy Council on 15 December 2025 (Council doc 16451/25), without financial and horizontal issues. The budget follows the MFF negotiation.",
     "workingParties": [
      {
@@ -4305,7 +4354,7 @@
      "ENVI"
     ],
     "configsBasis": "source",
-    "presidency": "IE",
+    "presidency": "LT",
     "note": "Progress report for the Environment Council of June 2026 (Council doc 10065/26); no general approach yet.",
     "workingParties": [
      {
@@ -4457,6 +4506,11 @@
    "status": "AFIR (Regulation 2023/1804) had to be reviewed by 31 December 2026. The Commission ran a public consultation from 11 May to 3 August 2026 and planned to adopt its proposal before the end of 2026; no proposal has been published yet. The review covers recharging and refuelling targets, including for trucks and hydrogen, payment and price transparency, and electricity supply at ports.",
    "next": [
     {
+     "date": "2027-06-03",
+     "what": "Transport Council: progress report, if the Commission has tabled its proposal (indicative agenda)",
+     "src": "council-st-17440"
+    },
+    {
      "date": null,
      "what": "Commission proposal: no adoption date set"
     }
@@ -4492,7 +4546,7 @@
      "TTE-TRANS"
     ],
     "configsBasis": "inferred",
-    "presidency": "IE",
+    "presidency": "LT",
     "note": "Nothing to negotiate until the proposal lands."
    },
    "caveats": [
@@ -4508,6 +4562,11 @@
      "id": "hydrogen-obs-afir",
      "title": "Clean Hydrogen Observatory: AFIR and its review by 31 December 2026",
      "url": "https://observatory.clean-hydrogen.europa.eu/eu-policy/alternative-fuels-infrastructure-regulation"
+    },
+    {
+     "id": "council-st-17440",
+     "title": "Council doc 17440/26: indicative agendas for Council meetings, January to June 2027 (Lithuanian Presidency, 21 Dec 2026)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-17440-2026-INIT/en/pdf"
     }
    ],
    "checked": "2027-01-01",
@@ -4639,7 +4698,7 @@
      "EPSCO-HEALTH"
     ],
     "configsBasis": "source",
-    "presidency": "IE",
+    "presidency": "LT",
     "note": "Progress report to the Health Council in June 2026 (Council doc 9801/26).",
     "workingParties": [
      {
@@ -4726,9 +4785,9 @@
    "procedure": null,
    "stage": "positions-in-preparation",
    "sector": "health",
-   "lede": "The Council working party takes the fourth Presidency compromise on the regulation on 12 January; Parliament voted the directive on 25 November.",
+   "lede": "Trilogues on the directive opened on 7 December; the Council working party takes the fourth compromise on the regulation on 12 January.",
    "ledeChecked": "2027-01-01",
-   "status": "The Commission proposed the European Biotech Act on 16 December 2025: a regulation covering health biotechnology from funding and clinical trials to authorisation and manufacturing, with a directive on genetically modified micro-organisms and the processing of organs. The Council agreed its position on the directive at the Health Council on 16 June 2026 and held a policy debate on the regulation; the Presidency tabled its first compromise text on the regulation to the working party on 8 and 9 October, and its fourth compromise texts on Chapters 2, 5 and 6 go to the working party on 12 January 2027. In Parliament, SANT and ITRE share the regulation (Vytenis Andriukaitis and Wouter Beke) and ENVI and SANT share the directive (Marta Temido and Adam Jarubas), which they voted on 10 November 2026; plenary voted the amended directive on 25 November, 351 to 176 with 132 abstentions. A Biotech Act II on the wider bioeconomy is in preparation.",
+   "status": "The Commission proposed the European Biotech Act on 16 December 2025: a regulation covering health biotechnology from funding and clinical trials to authorisation and manufacturing, with a directive on genetically modified micro-organisms and the processing of organs. The Council agreed its position on the directive at the Health Council on 16 June 2026 and held a policy debate on the regulation; the Presidency tabled its first compromise text on the regulation to the working party on 8 and 9 October, and its fourth compromise texts on Chapters 2, 5 and 6 go to the working party on 12 January 2027. In Parliament, SANT and ITRE share the regulation (Vytenis Andriukaitis and Wouter Beke) and ENVI and SANT share the directive (Marta Temido and Adam Jarubas), which they voted on 10 November 2026; plenary voted the amended directive on 25 November, 351 to 176 with 132 abstentions. The first trilogue on the directive took place on 7 December.",
    "next": [
     {
      "date": "2027-01-12",
@@ -4741,6 +4800,18 @@
      "what": "Regulation: plenary vote (indicative date in the Observatory)",
      "src": "oeil-2025-0406-cod",
      "part": "regulation"
+    },
+    {
+     "date": "2027-06-11",
+     "what": "Regulation: Health Council, general approach (indicative agenda)",
+     "src": "council-st-17440",
+     "part": "regulation"
+    },
+    {
+     "date": null,
+     "what": "Directive: next trilogue; no date set",
+     "src": "oeil-2025-0405-cod",
+     "part": "directive"
     }
    ],
    "ep": {
@@ -5062,7 +5133,7 @@
      "EPSCO-HEALTH"
     ],
     "configsBasis": "source",
-    "presidency": "IE",
+    "presidency": "LT",
     "note": "Directive: Council position agreed on 16 June 2026. Regulation: first Presidency compromise text on 8 and 9 October 2026.",
     "workingParties": [
      {
@@ -5130,6 +5201,16 @@
      "id": "council-cm-5502",
      "title": "Council: notice of meeting CM 5502/26, Working Party on Pharmaceuticals and Medical Devices, 12 January 2027",
      "url": "https://data.consilium.europa.eu/doc/document/CM-5502-2026-INIT/en/pdf"
+    },
+    {
+     "id": "council-st-16619",
+     "title": "Council doc 16619/26: Directive on GMMs and organs, version for the trilogue of 7 December 2026",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-16619-2026-INIT/en/pdf"
+    },
+    {
+     "id": "council-st-17440",
+     "title": "Council doc 17440/26: indicative agendas for Council meetings, January to June 2027 (Lithuanian Presidency, 21 Dec 2026)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-17440-2026-INIT/en/pdf"
     }
    ],
    "checked": "2027-01-01",
@@ -5255,7 +5336,7 @@
      "ECOFIN"
     ],
     "configsBasis": "inferred",
-    "presidency": "IE",
+    "presidency": "LT",
     "note": "Council position agreed on 19 December 2025.",
     "workingParties": [
      {
@@ -5487,7 +5568,7 @@
      "AGRIFISH"
     ],
     "configsBasis": "inferred",
-    "presidency": "IE",
+    "presidency": "LT",
     "note": "Directive: position on 27 May 2026. Regulation: mandate on 30 September 2026.",
     "workingParties": [
      {
@@ -5570,6 +5651,11 @@
      "src": "council-cm-5538"
     },
     {
+     "date": "2027-05-20",
+     "what": "Competitiveness Council (Research): progress report (indicative agenda)",
+     "src": "council-st-17440"
+    },
+    {
      "date": null,
      "what": "Parliament: committee referral and rapporteur: not yet announced",
      "src": "oeil-2026-0377-cod"
@@ -5647,7 +5733,7 @@
      "COMPET-RS"
     ],
     "configsBasis": "inferred",
-    "presidency": "IE",
+    "presidency": "LT",
     "note": "Handled by the Research Working Party: first presentation on 10 December 2026, examination from 7 January 2027."
    },
    "caveats": [
@@ -5698,6 +5784,11 @@
      "id": "oeil-2026-0377-cod",
      "title": "Legislative Observatory: procedure file 2026/0377(COD)",
      "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0377(COD)"
+    },
+    {
+     "id": "council-st-17440",
+     "title": "Council doc 17440/26: indicative agendas for Council meetings, January to June 2027 (Lithuanian Presidency, 21 Dec 2026)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-17440-2026-INIT/en/pdf"
     }
    ],
    "checked": "2026-12-31",
@@ -5877,7 +5968,7 @@
    "council": {
     "configs": [],
     "configsBasis": "none",
-    "presidency": "IE",
+    "presidency": "LT",
     "note": "Coreper agreed the mandate on 17 June 2026 (Council doc 10730/26).",
     "workingParties": [
      {
@@ -5987,6 +6078,11 @@
      "date": "2027-02-16",
      "what": "IMCO: deadline for tabling amendments in committee",
      "src": "oeil-2026-0286-cod"
+    },
+    {
+     "date": "2027-05-10",
+     "what": "Culture and Audiovisual Council: general approach (indicative agenda)",
+     "src": "council-st-17440"
     },
     {
      "date": null,
@@ -6228,7 +6324,7 @@
      "EYCS-CS"
     ],
     "configsBasis": "inferred",
-    "presidency": "IE",
+    "presidency": "LT",
     "note": "Examined in the Audiovisual and Media Working Party (Council notices CM 4255/26, 4471/26, 4603/26, 4596/26); also presented to the internal market working party on 9 October.",
     "workingParties": [
      {
@@ -6292,6 +6388,11 @@
      "id": "agenceurope-14003-20-kids",
      "title": "Agence Europe: Kids Act, member states submit comments (14 December 2026)",
      "url": "https://agenceurope.eu/en/bulletin/article/14003/20/kids-act-implementation-period-ai-member-states-submit-comments-and-recommendations"
+    },
+    {
+     "id": "council-st-17440",
+     "title": "Council doc 17440/26: indicative agendas for Council meetings, January to June 2027 (Lithuanian Presidency, 21 Dec 2026)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-17440-2026-INIT/en/pdf"
     }
    ],
    "checked": "2027-01-01",
@@ -6354,6 +6455,11 @@
      "date": "2027-01-26",
      "what": "MEPs' vote on the National and Regional Partnership Plans, on which the CAP vote depends (reported by Agence Europe)",
      "src": "agenceurope-14007-15-agri"
+    },
+    {
+     "date": "2027-04-26",
+     "what": "Agriculture Council: policy debate on the CAP regulation (possible meeting, indicative agenda)",
+     "src": "council-st-17440"
     },
     {
      "date": null,
@@ -6618,7 +6724,7 @@
      "AGRIFISH"
     ],
     "configsBasis": "source",
-    "presidency": "IE",
+    "presidency": "LT",
     "note": "Partial general approach agreed at the AGRIFISH Council on 26 October 2026, without financial and horizontal issues. The budget follows the MFF negotiation.",
     "workingParties": [
      {
@@ -6698,6 +6804,11 @@
      "id": "agenceurope-14007-15-agri",
      "title": "Agence Europe: CAP and unfair practices top Lithuania's list of priorities (18 December 2026)",
      "url": "https://agenceurope.eu/en/bulletin/article/14007/15/common-agricultural-policy-and-unfair-practices-top-lithuanias-list-of-priorities"
+    },
+    {
+     "id": "council-st-17440",
+     "title": "Council doc 17440/26: indicative agendas for Council meetings, January to June 2027 (Lithuanian Presidency, 21 Dec 2026)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-17440-2026-INIT/en/pdf"
     }
    ],
    "checked": "2027-01-01",
@@ -6815,7 +6926,7 @@
      "AGRIFISH"
     ],
     "configsBasis": "source",
-    "presidency": "IE",
+    "presidency": "LT",
     "note": "The Council agreed its mandate in May 2026; the Irish Presidency negotiated the deal of 20 October.",
     "workingParties": [
      {
@@ -6904,9 +7015,8 @@
     },
     {
      "date": "2027-03-12",
-     "what": "ETS directive: next Environment Council after ministers failed to agree on 11 December (reported by Agence Europe)",
-     "src": "agenceurope-14003-16-ets",
-     "part": "directive"
+     "what": "ETS directive and maritime reporting: Environment Council, general approach (indicative agenda)",
+     "src": "council-st-17440"
     },
     {
      "date": null,
@@ -7252,7 +7362,7 @@
      "ENVI"
     ],
     "configsBasis": "inferred",
-    "presidency": "IE",
+    "presidency": "LT",
     "note": "Environment Council formation; working party not confirmed."
    },
    "sources": [
@@ -7365,6 +7475,11 @@
      "id": "agenceurope-14003-16-ets",
      "title": "Agence Europe: Member States fail to agree on the ETS revision (14 Dec 2026)",
      "url": "https://agenceurope.eu/en/bulletin/article/14003/16/eu-member-states-fail-to-agree-on-revision-of-ets"
+    },
+    {
+     "id": "council-st-17440",
+     "title": "Council doc 17440/26: indicative agendas for Council meetings, January to June 2027 (Lithuanian Presidency, 21 Dec 2026)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-17440-2026-INIT/en/pdf"
     }
    ]
   },
@@ -7853,7 +7968,7 @@
      "ECOFIN"
     ],
     "configsBasis": "inferred",
-    "presidency": "IE",
+    "presidency": "LT",
     "note": "Financial services files go to ECOFIN; working parties not confirmed per strand."
    },
    "sources": [
@@ -8162,7 +8277,7 @@
      "TTE-TEL"
     ],
     "configsBasis": "inferred",
-    "presidency": "IE",
+    "presidency": "LT",
     "note": "Telecoms Council formation; the Horizontal Working Party on Cyber Issues handles the file (Council notices CM 5345/26 and CM 5409/26)."
    },
    "sources": [
@@ -8235,6 +8350,11 @@
      "date": "2027-04-06",
      "what": "IMCO: deadline for tabling amendments (Observatory forecast)",
      "src": "oeil-2026-0265-cod"
+    },
+    {
+     "date": "2027-05-21",
+     "what": "Competitiveness Council: general approach (indicative agenda)",
+     "src": "council-st-17440"
     },
     {
      "date": null,
@@ -8355,7 +8475,7 @@
      "COMPET-IM"
     ],
     "configsBasis": "inferred",
-    "presidency": "IE",
+    "presidency": "LT",
     "note": "Competitiveness Council (internal market); working party not confirmed."
    },
    "sources": [
@@ -8383,6 +8503,11 @@
      "id": "council-cm-5554",
      "title": "Council: notice of meeting CM 5554/26, Working Party on Competitiveness and Growth (Public Procurement), 11 and 12 January 2027",
      "url": "https://data.consilium.europa.eu/doc/document/CM-5554-2026-INIT/en/pdf"
+    },
+    {
+     "id": "council-st-17440",
+     "title": "Council doc 17440/26: indicative agendas for Council meetings, January to June 2027 (Lithuanian Presidency, 21 Dec 2026)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-17440-2026-INIT/en/pdf"
     }
    ]
   },
@@ -8481,7 +8606,7 @@
    "council": {
     "configs": [],
     "configsBasis": "none",
-    "presidency": "IE",
+    "presidency": "LT",
     "note": "Council formation and working party not confirmed."
    },
    "sources": [
@@ -8650,7 +8775,7 @@
      "COMPET-IM"
     ],
     "configsBasis": "inferred",
-    "presidency": "IE",
+    "presidency": "LT",
     "note": "Council negotiating mandate agreed on 23 October 2026 (Council doc 14376/26). Company law sits with the Competitiveness Council."
    },
    "sources": [
@@ -8808,7 +8933,7 @@
      "TTE-TEL"
     ],
     "configsBasis": "inferred",
-    "presidency": "IE",
+    "presidency": "LT",
     "note": "Telecoms Council formation; working party not confirmed."
    },
    "sources": [
@@ -8877,6 +9002,18 @@
      "date": "2027-03-17",
      "what": "Deadline for tabling amendments in committee on digital recognition of professional qualifications",
      "src": "oeil-2026-0273-cod",
+     "part": "qualifications"
+    },
+    {
+     "date": "2027-05-11",
+     "what": "Skills Portability Act: Education Council, general approach (indicative agenda)",
+     "src": "council-st-17440",
+     "part": "skills"
+    },
+    {
+     "date": "2027-05-21",
+     "what": "Recognition of professional qualifications: Competitiveness Council, general approach (indicative agenda)",
+     "src": "council-st-17440",
      "part": "qualifications"
     },
     {
@@ -9191,7 +9328,7 @@
      "EPSCO-EMPL"
     ],
     "configsBasis": "inferred",
-    "presidency": "IE",
+    "presidency": "LT",
     "note": "Employment and social policy Council; working party not confirmed."
    },
    "sources": [
@@ -9264,6 +9401,11 @@
      "id": "council-17320",
      "title": "Council: mandate for negotiations on the European Labour Authority regulation, 16 December 2026 (17320/26)",
      "url": "https://data.consilium.europa.eu/doc/document/ST-17320-2026-INIT/en/pdf"
+    },
+    {
+     "id": "council-st-17440",
+     "title": "Council doc 17440/26: indicative agendas for Council meetings, January to June 2027 (Lithuanian Presidency, 21 Dec 2026)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-17440-2026-INIT/en/pdf"
     }
    ]
   },
@@ -9273,8 +9415,8 @@
    "asOf": "2026-11-26",
    "ledeChecked": "2026-12-31",
    "caveats": [
-    "Rapporteurs, shadows and opinion rapporteurs come from the Parliament's open data (checked 26 November 2026).",
-    "People on the other five procedures are not listed yet."
+    "Rapporteurs, shadows and opinion rapporteurs come from the Parliament's procedure files (rechecked each week).",
+    "The procedure files on environmental assessments and INSPIRE still name Emma Ytterell, who left Parliament on 3 December 2026."
    ],
    "id": "environmental-omnibus",
    "short": "Environmental omnibus",
@@ -9288,7 +9430,7 @@
    "next": [
     {
      "date": "2027-01-07",
-     "what": "Batteries: Antici Group (Simplification) examines Parliament's position",
+     "what": "Batteries: Council Antici Group (Simplification) examines Parliament's position",
      "src": "council-cm-5430",
      "part": "batteries"
     },
@@ -9364,7 +9506,7 @@
     "lead": [
      "ENVI"
     ],
-    "note": "People listed are on environmental assessments, 2025/0391(COD)."
+    "note": "ENVI leads all six procedures. The rapporteur on environmental assessments and INSPIRE, Emma Ytterell, left Parliament on 3 December 2026; no replacement is published yet."
    },
    "meps": [
     {
@@ -9772,7 +9914,7 @@
      "ENVI"
     ],
     "configsBasis": "inferred",
-    "presidency": "IE",
+    "presidency": "LT",
     "note": "Environment Council formation. The Antici Group (Simplification) examines the batteries text on 7 January 2027 (Council notice CM 5430/26)."
    },
    "sources": [

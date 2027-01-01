@@ -52,26 +52,13 @@
    },
    {
     "date": "2027-01-13",
-    "what": "EMPL deadline for amendments to the draft opinion",
+    "what": "EMPL deadline for amendments to the draft opinion: the draft says 13 January, the committee agenda 25 January",
     "kind": "deadline",
     "committee": "EMPL",
     "doc": "EMPL-PA-798505",
     "url": "https://www.europarl.europa.eu/doceo/document/EMPL-PA-798505_EN.html",
     "src": "ep-draft-EMPL-PA-798505",
     "rapporteur": "Kim Van Sparrentak",
-    "procedure": "2026/0265(COD)"
-   },
-   {
-    "date": "2027-01-25",
-    "what": "EMPL deadline for amendments to the draft opinion",
-    "kind": "deadline",
-    "committee": "EMPL",
-    "doc": "EMPL-OJ-2027-01-11-1",
-    "url": "https://www.europarl.europa.eu/doceo/document/EMPL-OJ-2027-01-11-1_EN.html",
-    "src": "ep-oj-EMPL-OJ-2027-01-11-1",
-    "item": 5,
-    "agendaItem": "Public Procurement Act",
-    "time": "12.00",
     "procedure": "2026/0265(COD)"
    }
   ],

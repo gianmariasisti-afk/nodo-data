@@ -216,6 +216,29 @@ def parse_draft(x):
     return [(p, dict(step, procedure=p)) for p in procs]
 
 
+def one_deadline(xs):
+    """One amendment deadline per document on a file. When the draft opinion and the committee's agenda give different days
+    (EMPL on public procurement: 13 and 25 January 2027), one step stays, on the earlier day, and says both."""
+    out, by = [], {}
+    for s in xs:
+        if s["kind"] != "deadline":
+            out.append(s)
+            continue
+        by.setdefault((s["committee"], s["procedure"], s.get("part"), "opinion" in s["what"]), []).append(s)
+    for g in by.values():
+        g.sort(key=lambda s: s["date"])
+        days = sorted({s["date"] for s in g})
+        s = dict(g[0])
+        if len(days) == 2 and len({x["src"].startswith("ep-draft-") for x in g}) == 2 and ": the draft says" not in s["what"]:
+            say = lambda d: date.fromisoformat(d).strftime("%-d %B")
+            draft = next(x["date"] for x in g if x["src"].startswith("ep-draft-"))
+            s["what"] += f": the draft says {say(draft)}, the committee agenda {say(next(d for d in days if d != draft))}"
+            out.append(s)
+        else:
+            out += g
+    return out
+
+
 def main(argv):
     dry = "--dry-run" in argv
     paths = [a for a in argv if not a.startswith("--")]
@@ -285,6 +308,7 @@ def main(argv):
             if s["date"] >= today and s.get("doc") not in read_docs and fid in {f["id"] for f in files}:
                 new.setdefault(fid, []).append(s)
     for fid in new:
+        new[fid] = one_deadline(new[fid])
         new[fid].sort(key=lambda s: (s["date"], s.get("time") or "99", s["what"]))
     body = {"source": "European Parliament committees: draft agendas and draft reports (europarl.europa.eu), read by nodo",
             "fetched": col.get("fetched"), "files": dict(sorted(new.items()))}

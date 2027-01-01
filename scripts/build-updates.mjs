@@ -194,6 +194,8 @@ export async function run({ filesPath, outDir, stateDir = outDir, fixturesDir, t
 
   const timelines = {};
   const failures = [];
+  // Three procedures in a row that do not answer: the portal is down. The rest keep what they showed, without waiting for each.
+  let streak = 0;
   const pushQueue = [];
   let newEvents = 0;
 
@@ -206,10 +208,13 @@ export async function run({ filesPath, outDir, stateDir = outDir, fixturesDir, t
 
     for (const [i, pid] of pids.entries()) {
       try {
+        if (streak >= 3) throw new Error('portal down, not asked');
         ep.push(...normaliseProcedure(file, await loadProcedure(pid, { fixturesDir, fetchImpl, retryDelay }), { pid, main: i === 0 }));
+        streak = 0;
         fetchedPids.push(pid);
       } catch (e) {
         fetched = false;
+        streak++;
         failures.push({ fileId: file.id, procedure: pid, error: String(e.message ?? e) });
         // keep what this procedure showed before (events written before procedures were tagged belong to the main one)
         ep.push(...prev.filter((x) => x.source === 'ep' && (x.proc ? x.proc === pid : i === 0)));

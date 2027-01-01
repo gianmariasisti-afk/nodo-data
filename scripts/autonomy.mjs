@@ -79,7 +79,7 @@ export function classifyPress(items, policy = POLICY.press, opts = {}) {
   for (const x of items) {
     if (x.kind === "analysis") { review.push(x); reasons.push(`${x.file}: analysis is never published (${x.source})`); continue; }
     const own = x.kind === "institutional" && policy.autoInst.includes(x.inst) && sure(x);
-    if (own && x.stage !== true) { auto.push(x); continue; }
+    if (own) { auto.push(x); continue; } // since 1 Jan 2027 also when it changes a stage: the institution's own page is the proof
     const why = x.stage === true ? "changes the file's stage" : x.kind === "institutional" ? "source is not a named EU institution on the source list" : "press reporting";
     const first = seen.get(idOf(x)) || today;
     if (x.confirm || first < today) { auto.push(x); continue; }

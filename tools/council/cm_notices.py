@@ -126,24 +126,32 @@ def main(argv):
         print("pdftotext missing (apt-get install poppler-utils)", file=sys.stderr)
         return 1
     files = json.load(open(FILES, encoding="utf-8"))["files"]
-    y, yy = today.year, today.year % 100
-    cited = [int(n) for n in re.findall(rf"CM[- ](\d+)[-/](?:{y}|{yy})\b", json.dumps(files))]
-    start = max(1, (max(cited) if cited else 1) - BACK)
     H = hints(files)
-    notices, read, misses, n, last = [], 0, 0, start, start
-    while misses < MISSES:
+    notices, read, start, last = [], 0, None, None
+    # In January most notices still carry last year's numbers (the meetings of 7 to 14 January 2027 were CM 5430/26 to
+    # 5554/26), so both years are read until 15 February. Before 1 Jan 2027 the new year's run read nothing at all.
+    years = [today.year] + ([today.year - 1] if today < date(today.year, 2, 15) else [])
+    for y in years:
+      yy = y % 100
+      cited = [int(n) for n in re.findall(rf"CM[- ](\d+)[-/](?:{y}|{yy})\b", json.dumps(files))]
+      first = max(1, (max(cited) if cited else 1) - BACK)
+      if y == today.year:
+          start = last = first
+      misses, n = 0, first
+      while misses < MISSES:
         pdf = fetch(n, y)
         if pdf is None:
             misses += 1
         else:
-            misses, read, last = 0, read + 1, n
+            misses, read = 0, read + 1
+            last = n if y == today.year else last
             p = parse(text_of(pdf), y)
             if p and any(today.isoformat() <= d <= until.isoformat() for d in p["dates"]):
                 p["files"], p["workingPartyOf"] = match(p, H)
                 notices.append({"cm": f"CM {n}/{yy}", "url": URL.format(n=n, y=y), **p})
             time.sleep(0.2)
         n += 1
-    res = {"checked": today.isoformat(), "year": y, "from": start, "to": last, "read": read, "notices": notices}
+    res = {"checked": today.isoformat(), "year": today.year, "years": years, "from": start, "to": last, "read": read, "notices": notices}
     text = json.dumps(res, ensure_ascii=False, indent=1)
     if out_path:
         open(out_path, "w", encoding="utf-8").write(text + "\n")

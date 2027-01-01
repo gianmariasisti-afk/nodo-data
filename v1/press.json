@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T08:57:57.629Z",
+ "generated": "2027-01-01T11:29:05.829Z",
  "windowDays": 30,
  "maxPerFile": 3,
  "files": {
@@ -65,6 +65,36 @@
     "added": "2026-11-16"
    }
   ],
+  "business-wallets": [
+   {
+    "id": "941555ef55",
+    "date": "2026-12-11",
+    "source": "Council press release",
+    "inst": "council",
+    "kind": "institutional",
+    "text": "Council and Parliament negotiators reached a deal on the European Business Wallets, digital tools to simplify interactions with public authorities.",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
+    "people": [],
+    "stage": true,
+    "paywall": false,
+    "added": "2027-01-01"
+   }
+  ],
+  "cap-2028-2034": [
+   {
+    "id": "0011f08727",
+    "date": "2026-12-18",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports that AGRI could vote on the draft CAP reports in February 2027, provided MEPs vote on the National and Regional Partnership Plans on 26 January.",
+    "url": "https://agenceurope.eu/en/bulletin/article/14007/15/common-agricultural-policy-and-unfair-practices-top-lithuanias-list-of-priorities",
+    "people": [],
+    "stage": false,
+    "paywall": true,
+    "added": "2027-01-01"
+   }
+  ],
   "cef-2028-2034": [
    {
     "id": "b6ee551d29",
@@ -100,6 +130,32 @@
    }
   ],
   "co2-cars": [
+   {
+    "id": "450454dcf4",
+    "date": "2026-12-21",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports that Coreper I resumed talks on 21 December without agreeing a Council mandate on car and van CO2 standards. The file passes to the Lithuanian Presidency from 1 January 2027.",
+    "url": "https://agenceurope.eu/en/bulletin/article/14008/10/car-co2-emissions-without-agreement-file-passes-to-incoming-lithuanian-presidency-of-eu-council",
+    "people": [],
+    "stage": false,
+    "paywall": true,
+    "added": "2027-01-01"
+   },
+   {
+    "id": "3047af95dd",
+    "date": "2026-12-18",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports that 24 member states opposed a joint German, French and Italian proposal on car CO2 rules. Coreper is to resume on 21 December; without a deal this year, the file passes to the Lithuanian Presidency.",
+    "url": "https://agenceurope.eu/en/bulletin/article/14007/7/car-co2-emissions-germany-france-and-italy-go-it-alone-putting-agreement-in-eu-council-further-out-of-reach",
+    "people": [],
+    "stage": false,
+    "paywall": true,
+    "added": "2027-01-01"
+   },
    {
     "id": "25a6330761",
     "date": "2026-12-17",
@@ -186,6 +242,34 @@
     "added": "2026-12-08"
    }
   ],
+  "digital-euro": [
+   {
+    "id": "4be25c3e6f",
+    "date": "2026-12-10",
+    "source": "Commission press release",
+    "inst": "commission",
+    "kind": "institutional",
+    "text": "The Commission welcomed the political agreement between Parliament and Council on the digital euro, which also safeguards the use of cash.",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2481",
+    "people": [],
+    "stage": true,
+    "paywall": false,
+    "added": "2027-01-01"
+   },
+   {
+    "id": "20b853872f",
+    "date": "2026-12-09",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports that Christine Lagarde said on 9 December that digital euro holdings would be capped at around €3,000, while Parliament and Council negotiators disagree on who sets the limit.",
+    "url": "https://agenceurope.eu/en/bulletin/article/14000/33/digital-euro-holdings-capped-at-around-eur3000-christine-lagarde-says-amid-european-parliament-eu-council-negotiations",
+    "people": [],
+    "stage": false,
+    "paywall": true,
+    "added": "2027-01-01"
+   }
+  ],
   "digital-fairness-act": [
    {
     "id": "9d747fe0e5",
@@ -214,6 +298,19 @@
     "stage": false,
     "paywall": true,
     "added": "2026-12-17"
+   },
+   {
+    "id": "a408646ed0",
+    "date": "2026-12-09",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports that the Irish Presidency's partial compromise of 4 December on radio spectrum reduces the Commission's role and sets a minimum licence duration of 20 years.",
+    "url": "https://agenceurope.eu/en/bulletin/article/14000/13/dna-irish-presidencys-partial-compromise-reduces-commissions-role-in-radio-spectrum-management",
+    "people": [],
+    "stage": false,
+    "paywall": true,
+    "added": "2027-01-01"
    },
    {
     "id": "ba26170ad6",
@@ -455,6 +552,27 @@
   ],
   "fair-labour-mobility": [
    {
+    "id": "4523781d7d",
+    "date": "2026-12-17",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports that Jeroen Lenaers is Parliament's rapporteur on the European Labour Authority's new mandate, with Gabriele Bischoff, Séverine Werbrouck, Chiara Gemma, Jana Toom, Benedetta Scuderi and Rudi Kennes as shadows.",
+    "url": "https://agenceurope.eu/en/bulletin/article/14006/43/european-parliament-appoints-rapporteurs-on-new-mandate-of-european-labour-authority",
+    "people": [
+     "ep:95074",
+     "ep:197435",
+     "ep:261796",
+     "ep:197794",
+     "ep:124700",
+     "ep:257139",
+     "ep:256890"
+    ],
+    "stage": false,
+    "paywall": true,
+    "added": "2027-01-01"
+   },
+   {
     "id": "e2e0d04edc",
     "date": "2026-12-16",
     "source": "Council press release",
@@ -597,6 +715,19 @@
    }
   ],
   "industrial-accelerator-act": [
+   {
+    "id": "393b835fce",
+    "date": "2026-12-21",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports that Coreper I found no qualified majority for a Council mandate on the Industrial Accelerator Act on 21 December. The file passes to the Lithuanian Presidency.",
+    "url": "https://agenceurope.eu/en/bulletin/article/14008/9/lithuanian-presidency-of-eu-council-tasked-with-finding-miracle-solution-on-draft-industrial-accelerator-act",
+    "people": [],
+    "stage": false,
+    "paywall": true,
+    "added": "2027-01-01"
+   },
    {
     "id": "d5765a9fbd",
     "date": "2026-12-18",
@@ -831,6 +962,21 @@
   ],
   "medical-devices": [
    {
+    "id": "fd9981b34e",
+    "date": "2026-12-16",
+    "source": "Legislative Observatory",
+    "inst": "ep",
+    "kind": "institutional",
+    "text": "Parliament took its first-reading decision on the medical devices revision on 16 December and referred the file back to the Public Health Committee for negotiations with the Council. The rapporteur is Oliver Schenk.",
+    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025%2F0404(COD)",
+    "people": [
+     "ep:256979"
+    ],
+    "stage": true,
+    "paywall": false,
+    "added": "2027-01-01"
+   },
+   {
     "id": "6349fdbeba",
     "date": "2026-12-03",
     "source": "European Parliament press release",
@@ -847,6 +993,48 @@
    }
   ],
   "mff-2028-2034": [
+   {
+    "id": "65b37cd222",
+    "date": "2026-12-21",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports that the AGRI, BUDG and REGI committees are expected to vote on the National and Regional Partnership Plans regulation in January 2027, possibly as early as 12 January.",
+    "url": "https://agenceurope.eu/en/bulletin/article/14008/21/mff-2028-2034-meps-could-vote-on-regulation-establishing-nrpp-plans-cornerstone-of-future-budget-as-early-as-12-january",
+    "people": [],
+    "stage": false,
+    "paywall": true,
+    "added": "2027-01-01"
+   },
+   {
+    "id": "94bc91c589",
+    "date": "2026-12-17",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports that BUDG and CONT adopted their position on the Performance Regulation on 17 December by 44 votes to 21. Talks with the Council could begin at the end of January at the earliest.",
+    "url": "https://agenceurope.eu/en/bulletin/article/14006/29/mff-2028-2034-meps-approve-compromise-resembling-a-christmas-miracle-on-performance-regulation",
+    "people": [
+     "ep:256901",
+     "ep:197412"
+    ],
+    "stage": true,
+    "paywall": true,
+    "added": "2027-01-01"
+   },
+   {
+    "id": "de477b6896",
+    "date": "2026-12-16",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports that António Costa convened EU leaders for 21 January 2027 to seek a unanimous deal on the MFF 2028–2034. He is to present a new negotiating box a few days before the summit.",
+    "url": "https://agenceurope.eu/en/bulletin/article/14005/1/special-european-budget-summit-to-start-on-thursday-21-january",
+    "people": [],
+    "stage": false,
+    "paywall": true,
+    "added": "2027-01-01"
+   },
    {
     "id": "466b15cef6",
     "date": "2026-12-10",
@@ -1087,6 +1275,19 @@
   ],
   "military-mobility": [
    {
+    "id": "19c3867268",
+    "date": "2026-12-10",
+    "source": "Commission press release",
+    "inst": "commission",
+    "kind": "institutional",
+    "text": "The Commission welcomed the political agreement between Parliament and Council on the Military Mobility Regulation. Both still have to approve it formally.",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2726",
+    "people": [],
+    "stage": true,
+    "paywall": false,
+    "added": "2027-01-01"
+   },
+   {
     "id": "ade67cbfeb",
     "date": "2026-11-30",
     "source": "Agence Europe",
@@ -1115,6 +1316,21 @@
     "added": "2026-11-16"
    }
   ],
+  "organic-regulation": [
+   {
+    "id": "f30c327ff7",
+    "date": "2026-12-10",
+    "source": "Council press release",
+    "inst": "council",
+    "kind": "institutional",
+    "text": "The Council adopted the updated organic farming rules, which simplify requirements for EU producers.",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/organic-farming-council-adopts-updated-rules-to-simplify-requirements-and-support-eu-producers/",
+    "people": [],
+    "stage": true,
+    "paywall": false,
+    "added": "2027-01-01"
+   }
+  ],
   "public-procurement-act": [
    {
     "id": "bf29e0ff24",
@@ -1131,6 +1347,19 @@
    }
   ],
   "savings-investments-union": [
+   {
+    "id": "d15583c1ed",
+    "date": "2026-12-18",
+    "source": "Agence Europe",
+    "inst": "press",
+    "kind": "press",
+    "text": "Agence Europe reports that the first trilogue on the market integration and supervision package took place on 17 December. The next meeting is set for 27 January 2027 under the Lithuanian Presidency.",
+    "url": "https://agenceurope.eu/en/bulletin/article/14007/29/interinstitutional-negotiations-between-eu-co-legislators-on-misp-legislative-package-begin",
+    "people": [],
+    "stage": true,
+    "paywall": true,
+    "added": "2027-01-01"
+   },
    {
     "id": "b6977b4b0d",
     "date": "2026-12-16",

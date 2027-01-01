@@ -2,6 +2,16 @@
  "source": "MEPs removed from meps.json when they left Parliament; kept so past minutes and votes still name them",
  "meps": [
   {
+   "id": "214839",
+   "name": "Emma YTTERELL",
+   "given": "Emma",
+   "family": "Ytterell",
+   "country": "SE",
+   "group": "Renew",
+   "party": "C",
+   "removed": "2026-12-08"
+  },
+  {
    "id": "23816",
    "name": "András GYÜRK",
    "given": "András",

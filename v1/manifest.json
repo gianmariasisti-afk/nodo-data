@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2027-01-01T09:46:51.612Z",
+ "generated": "2027-01-01T11:29:05.830Z",
  "files": {
   "meps": {
    "path": "meps.json",
@@ -23,8 +23,8 @@
   "council": {
    "path": "council.json",
    "description": "Council of the EU: configurations, meetings, presidency rotation, voting weights",
-   "bytes": 82718,
-   "sha256": "452344f91910977f17d5db1cfe9ecc620b24e2cfb24f450e9f7b897fb6a2d036"
+   "bytes": 84478,
+   "sha256": "70802d9eb4a63d375c0c485cb343b49e390cb4df6bfafd1df1324fa4a3b2cd41"
   },
   "agenda": {
    "path": "agenda.json",
@@ -41,8 +41,8 @@
   "files": {
    "path": "files.json",
    "description": "Legislative files linked to MEPs, Commissioners, cabinet members and Council configurations",
-   "bytes": 318791,
-   "sha256": "1139af9e4887358549cf3c9d5f5516db9bd9affd1461f1c3614e91b14b1efa8e"
+   "bytes": 324750,
+   "sha256": "6fa4ca73906808c269bb646f4b5b90d4c57967dfb25785701fcfca5faaa3b3df"
   },
   "updates": {
    "path": "updates/updates.json",
@@ -59,8 +59,8 @@
   "press": {
    "path": "press.json",
    "description": "Latest developments: dated press and institutional items on nodo's files, each with nodo's own takeaway and a link to the source",
-   "bytes": 51514,
-   "sha256": "a646fc26a58d76856927c65e8410d8b82fe8eeb94b31d8cb8bdf53523343d328"
+   "bytes": 61016,
+   "sha256": "dcab5ab430da53e0eee9ce5188123fbba3fad469487478cee2bc8b40f88545a6"
   },
   "sources": {
    "path": "sources.json",
@@ -89,8 +89,8 @@
   "committeeSteps": {
    "path": "committee-steps.json",
    "description": "Dated committee steps ahead on nodo's files, from the committees' draft agendas and draft reports",
-   "bytes": 4435,
-   "sha256": "969fa4339ef61c1ca15c51c1fa3e144384bc43b5f865306e717fa9bf334af542"
+   "bytes": 4065,
+   "sha256": "75731e584ee628a3f38ce85556ac28badaac7cf4cad6e735ea09793e0495ee84"
   },
   "offices": {
    "path": "offices.json",
@@ -101,8 +101,8 @@
   "former-meps": {
    "path": "former-meps.json",
    "description": "MEPs who left Parliament during the term, so past minutes and votes still name them",
-   "bytes": 724,
-   "sha256": "c198156772cd4774c0e0255ac116575c973d41d073d5b2bbf502b1e4d573cd15"
+   "bytes": 910,
+   "sha256": "756aff34dc61f694080bcca71a29f427e4600bf570197a8f2285689c55dd1bc1"
   }
  }
 }

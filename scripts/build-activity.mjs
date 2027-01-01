@@ -89,6 +89,7 @@ const skippedPages = [];
 async function pageAll(p, params, { limit = 100, maxPages = 50, tolerant = false } = {}) {
   const all = [];
   let streak = 0;
+  if (!okStage.speech) tolerant = false; // the portal was down a moment ago: fail on the first page, not the fifth
   for (let page = 0; page < maxPages; page++) {
     const url = `${API}${p}?${qs({ ...params, limit, offset: page * limit })}`;
     let j;
@@ -173,7 +174,7 @@ const TERM_START = "2024-07-16";
 const SPEECH_MAX_PAGES = 40;
 const speechFailed = new Set();
 async function speeches() {
-  let n = 0;
+  let n = 0, streak = 0;
   const until = NOW.toISOString().slice(0, 10);
   for (const m of MEPS) {
     const id = String(m.id);
@@ -190,11 +191,11 @@ async function speeches() {
         const url = speechUrl(r);
         items.get(id).speech.push({ type: "speech", id: String(key), date, title: title.replace(/\s*\((debate|debates)\)\s*$/i, "").trim(), meta: "Plenary debate", role: "Speaker", ...(url ? { url } : {}) });
       }
-      n += items.get(id).speech.length;
+      n += items.get(id).speech.length; streak = 0;
     } catch (e) {
       speechFailed.add(id); stageErr.speech = e.message;
       log("speeches failed for", id, e.message);
-      if (speechFailed.size > MEPS.length * 0.1 + 5) { okStage.speech = false; break; }
+      if (++streak >= 5 || speechFailed.size > MEPS.length * 0.1 + 5) { okStage.speech = false; break; }
     }
   }
   log("speeches:", n, "failed MEPs:", speechFailed.size);

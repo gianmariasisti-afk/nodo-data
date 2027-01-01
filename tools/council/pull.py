@@ -88,7 +88,8 @@ def merge(cache, p, today):
             newest[bc.conf_of(x["href"].split("/")[3], x.get("title", ""))] = x["href"]
     cut = (today - timedelta(days=KEEP_DAYS)).isoformat()
     kept = [x for x in ordered if bc.date_of(x["href"]) >= cut or x["href"] in newest.values()]
-    return {"fetched": p["fetched"], "parser": p.get("parser"), "cal": p["cal"], "coreper": p["coreper"], "parts": kept}
+    reg = {"register": cache["register"]} if (cache or {}).get("register") else {}  # from tools/council/register.py
+    return {"fetched": p["fetched"], "parser": p.get("parser"), "cal": p["cal"], "coreper": p["coreper"], "parts": kept, **reg}
 
 
 def check_result(old, new):

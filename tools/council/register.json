@@ -1,0 +1,9 @@
+{
+ "about": "Council documents tools/council/register.py reads. documents: one per Presidency semester, the note 'Draft agendas for Council meetings during the ... semester' (published in the last weeks before the semester; find the next one with a web search on data.consilium.europa.eu). Revisions are found by the script. extra: meetings no register document lists, each with an https source.",
+ "documents": [
+  { "doc": "ST-17440-2026-INIT", "presidency": "LT", "from": "2027-01-01", "until": "2027-06-30" }
+ ],
+ "extra": [
+  { "start": "2027-01-21", "end": "2027-01-22", "code": "european-council", "title": "Special European Council", "url": "https://www.consilium.europa.eu/en/meetings/calendar/", "checked": "2027-01-01" }
+ ]
+}
