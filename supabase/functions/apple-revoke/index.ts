@@ -3,8 +3,7 @@
 //
 // Body: { code }  the authorizationCode from a fresh Sign in with Apple sheet.
 // The code is exchanged at Apple for a refresh token, which is then revoked.
-// Body: { check: true }  configuration check, no account needed: exchanges a dummy code and reports
-// whether Apple accepted nodo's client secret ("invalid_grant" = key OK, "invalid_client" = key wrong).
+// Every call needs a signed-in account. The open configuration check ({ check: true }) was removed on 1 January 2027.
 //
 // Secrets (Supabase > Edge Functions > Secrets): APPLE_TEAM_ID, APPLE_KEY_ID, APPLE_CLIENT_ID, APPLE_PRIVATE_KEY.
 import { createClient } from "jsr:@supabase/supabase-js@2";
@@ -61,35 +60,10 @@ Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: CORS });
   if (req.method !== "POST") return json({ error: "POST only" }, 405);
 
-  let input: { code?: string; check?: boolean } = {};
+  let input: { code?: string } = {};
   try { input = await req.json(); } catch { /* empty body */ }
 
-  if (input.check) {
-    const need = ["APPLE_TEAM_ID", "APPLE_KEY_ID", "APPLE_CLIENT_ID", "APPLE_PRIVATE_KEY"];
-    const missing = need.filter((n) => !Deno.env.get(n));
-    if (missing.length) {
-      const seen = Object.keys(Deno.env.toObject()).filter((k) => /apple|team|key_id|client_id|private/i.test(k) && !k.startsWith("SUPABASE_"));
-      return json({ keyAccepted: false, missing, similarNamesFound: seen });
-    }
-  }
-
   try {
-    const secret = await clientSecret();
-
-    if (input.check) {
-      // Apple answers invalid_grant to a dummy code before it checks the client, so this only proves the key parses.
-      // The format report helps spot a wrong value without revealing the private key.
-      const show = (n: string) => { const raw = Deno.env.get(n) ?? "", v = raw.trim(); return { length: v.length, starts: v.slice(0, 3), extraSpaces: raw !== v }; };
-      const pk = Deno.env.get("APPLE_PRIVATE_KEY") ?? "";
-      return json({
-        keyParses: true,
-        teamId: show("APPLE_TEAM_ID"),
-        keyId: show("APPLE_KEY_ID"),
-        clientIdIsBundleId: Deno.env.get("APPLE_CLIENT_ID")?.trim() === "eu.getnodo.app",
-        privateKey: { hasBeginLine: pk.includes("BEGIN PRIVATE KEY"), length: pk.length },
-      });
-    }
-
     const auth = req.headers.get("Authorization") ?? "";
     const sb = createClient(env("SUPABASE_URL"), env("SUPABASE_ANON_KEY"), { global: { headers: { Authorization: auth } } });
     const { data, error } = await sb.auth.getUser();
@@ -99,6 +73,7 @@ Deno.serve(async (req) => {
     if (!apple) return json({ revoked: false, reason: "no Apple sign-in on this account" });
     if (!input.code) return json({ error: "Missing code" }, 400);
 
+    const secret = await clientSecret();
     const r = await exchange(input.code, secret);
     if (!r.ok) {
       console.error("apple-revoke: token exchange refused", JSON.stringify(r.body));
@@ -127,6 +102,7 @@ Deno.serve(async (req) => {
     console.log("apple-revoke: revoked", hint);
     return json({ revoked: true });
   } catch (e) {
-    return json({ error: e instanceof Error ? e.message : String(e) }, 500);
+    console.error("apple-revoke:", e instanceof Error ? e.message : String(e));
+    return json({ error: "Could not revoke the Apple sign-in" }, 500);
   }
 });
