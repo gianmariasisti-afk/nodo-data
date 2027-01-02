@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T00:00:00Z",
+  "generatedAt": "2027-01-02T00:00:00Z",
   "events": [
     {
       "id": "ai-act-implementation:next:2027-12-02:95a2f0",
@@ -404,7 +404,7 @@
     {
       "id": "organic-regulation:stage:in-force",
       "fileId": "organic-regulation",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "source": "nodo",
       "kind": "milestone",
       "title": "Stage change: trilogue to in force",
